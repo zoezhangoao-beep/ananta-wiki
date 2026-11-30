@@ -350,11 +350,198 @@ h1 {
     }
 
     footer {
+      background: var(--bg);
       border-top: 1px solid var(--border);
-      padding: 30px 0;
+      padding: 48px 0 28px;
       color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    footer .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(260px, 1.45fr) repeat(2, minmax(170px, 1fr));
+      gap: 36px 40px;
+      align-items: start;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    footer .footer-logo {
+      display: inline-block;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: #ffffff;
+      margin-bottom: 12px;
+      white-space: nowrap;
+    }
+
+    footer .footer-logo span {
+      color: var(--gold);
+    }
+
+    footer .footer-notice {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-width: 380px;
       font-size: 13px;
-      text-align: center;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer .footer-notice strong {
+      color: #dcd6c8;
+      font-weight: 600;
+    }
+
+    footer nav {
+      display: block;
+      order: 0;
+      width: auto;
+      justify-content: flex-start;
+      flex-wrap: nowrap;
+      gap: 0;
+      white-space: normal;
+    }
+
+    footer .footer-heading {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    footer .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    footer .footer-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 4px 0;
+      color: #cfcfd4;
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: normal;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    footer .footer-links a:hover,
+    footer .footer-links a:focus-visible {
+      color: var(--gold);
+      transform: translateX(2px);
+      outline: none;
+    }
+
+    footer .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-top: 22px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    footer .footer-top-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 7px 14px;
+      border-radius: 6px;
+      background: rgba(216, 184, 121, 0.08);
+      border: 1px solid rgba(216, 184, 121, 0.35);
+      color: var(--gold);
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    footer .footer-top-link:hover,
+    footer .footer-top-link:focus-visible {
+      background: rgba(216, 184, 121, 0.16);
+      border-color: var(--gold);
+      color: #ebd097;
+      outline: none;
+    }
+
+    @media (max-width: 900px) {
+      footer {
+        padding: 40px 0 26px;
+      }
+
+      footer .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 32px;
+        padding-bottom: 26px;
+      }
+
+      footer .footer-brand {
+        grid-column: 1 / -1;
+      }
+
+      footer .footer-notice {
+        max-width: 540px;
+      }
+
+      footer .footer-links a {
+        min-height: 40px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      footer {
+        padding: 36px 0 24px;
+      }
+
+      footer .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding-bottom: 22px;
+      }
+
+      footer .footer-brand {
+        grid-column: auto;
+      }
+
+      footer .footer-heading {
+        margin-bottom: 10px;
+      }
+
+      footer .footer-links {
+        gap: 2px;
+      }
+
+      footer .footer-links a {
+        width: 100%;
+        min-height: 44px;
+        padding: 8px 0;
+        font-size: 14px;
+      }
+
+      footer .footer-bottom {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 14px;
+        padding-top: 18px;
+      }
+
+      footer .footer-top-link {
+        width: 100%;
+        min-height: 44px;
+        font-size: 13px;
+      }
     }
 
   .countdown-date {
@@ -1628,9 +1815,40 @@ h1 {
 
 <footer>
   <div class="container">
-    <p>ANANTA Wiki is an independent fan-made website.</p>
-    <p>Not affiliated with the official game developers.</p>
-    <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">ANANTA <span>WIKI</span></a>
+        <div class="footer-notice">
+          <p><strong>ANANTA Wiki is an independent fan-made website.</strong></p>
+          <p>Not affiliated with the official game developers.</p>
+        </div>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#characters">Characters</a></li>
+          <li><a href="#database">Database</a></li>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="#news">News</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Guides navigation">
+        <h3 class="footer-heading">Guides</h3>
+        <ul class="footer-links">
+          <li><a href="guides/beginners-guide.html">Beginners Guide</a></li>
+          <li><a href="guides/exploration-guide.html">Exploration Guide</a></li>
+          <li><a href="guides/combat-guide.html">Combat Guide</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+      <a href="#" class="footer-top-link">Back to Top ↑</a>
+    </div>
   </div>
 </footer>
 <script>
