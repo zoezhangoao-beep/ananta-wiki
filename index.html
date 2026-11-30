@@ -990,6 +990,337 @@ h1 {
   }
 }
 
+/* Latest News & Updates */
+#news .section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+#news .section-heading h2 {
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+#news .section-heading-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+#news .news-eyebrow {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+#news .news-all-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gold);
+  border-bottom: 1px solid rgba(216, 184, 121, 0.35);
+  padding-bottom: 2px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+#news .news-all-link:hover {
+  color: #ebd097;
+  border-color: var(--gold);
+}
+
+#news .news-featured {
+  background: linear-gradient(145deg, #212228, #16171b);
+  border: 1px solid rgba(216, 184, 121, 0.42);
+  border-radius: 10px;
+  padding: 24px 26px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  min-width: 0;
+  max-width: 100%;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#news .news-featured:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+}
+
+#news .news-featured-body {
+  flex: 1;
+  min-width: 0;
+}
+
+#news .news-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+#news .news-tag {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: rgba(216, 184, 121, 0.12);
+  border: 1px solid rgba(216, 184, 121, 0.34);
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+#news .news-date {
+  font-size: 12px;
+  font-weight: 600;
+  color: #dcd6c8;
+  white-space: nowrap;
+}
+
+#news .news-source {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+#news .news-featured h3 {
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+#news .news-featured p {
+  font-size: 13.5px;
+  color: #cfcfd4;
+  line-height: 1.6;
+  max-width: 760px;
+}
+
+#news .news-featured-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+#news .btn-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 11px 18px;
+  border-radius: 6px;
+  background: var(--gold);
+  color: #121215;
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#news .btn-gold:hover {
+  background: #e5c787;
+}
+
+#news .btn-sublink {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+#news .btn-sublink:hover {
+  text-decoration: underline;
+}
+
+#news .cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+#news .card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  padding: 22px;
+  background: linear-gradient(145deg, #202024, #151518);
+  border: 1px solid #39383a;
+  border-radius: 10px;
+  color: inherit;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#news .card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+}
+
+#news .news-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+#news .card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+
+#news .card p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 18px;
+  flex: 1;
+}
+
+#news .news-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+#news .news-domain {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+#news .official-channels {
+  margin-top: 18px;
+  padding: 13px 18px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+#news .official-channels strong {
+  color: var(--text);
+}
+
+#news .channel-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+#news .channel-links a {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+#news .channel-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  #news .news-featured {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 22px;
+  }
+
+  #news .news-featured-actions {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  #news .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  #news .card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 520px) {
+  #news .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-bottom: 18px;
+  }
+
+  #news .section-heading h2 {
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  #news .news-featured {
+    padding: 18px;
+  }
+
+  #news .news-featured h3 {
+    font-size: 18px;
+  }
+
+  #news .news-featured-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  #news .cards {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  #news .card:last-child {
+    grid-column: auto;
+  }
+
+  #news .card {
+    padding: 18px;
+  }
+
+  #news .official-channels {
+    padding: 14px;
+  }
+}
+
   </style>
 </head>
 
@@ -1217,15 +1548,78 @@ h1 {
   <section class="database" id="news">
     <div class="container">
       <div class="section-heading">
-        <h2>Latest News & Updates</h2>
-        <span>NEWS</span>
+        <h2>Latest News &amp; Updates</h2>
+        <div class="section-heading-right">
+          <span class="news-eyebrow">OFFICIAL FEED</span>
+          <a class="news-all-link" href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">Official Newsroom →</a>
+        </div>
       </div>
 
-      <div class="card news-card">
-        <div class="news-icon">✦</div>
-        <div>
-          <h3>ANANTA News & Updates</h3>
-          <p>Check back for the latest game news and updates.</p>
+      <article class="news-featured">
+        <div class="news-featured-body">
+          <div class="news-meta">
+            <span class="news-tag">Featured Announcement</span>
+            <span class="news-date">August 25, 2026</span>
+            <span class="news-source">@ANANTA_Game YouTube · PlayStation Blog</span>
+          </div>
+          <h3>Global Release — January 15, 2027</h3>
+          <p>The official Launch Date Trailer confirms ANANTA launches globally on January 15, 2027 across PlayStation 5, Steam/PC, App Store, and Google Play, featuring adventures between Nova City and Chongxiao's Lingyun City.</p>
+        </div>
+        <div class="news-featured-actions">
+          <a class="btn-gold" href="https://www.youtube.com/watch?v=MM60juTPkSM" target="_blank" rel="noopener noreferrer">Watch Launch Date Trailer ↗</a>
+          <a class="btn-sublink" href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">Official Pre-Registration →</a>
+        </div>
+      </article>
+
+      <div class="cards">
+        <a class="card" href="https://www.anantagame.com/news/official/20260827/41397_1312458.html" target="_blank" rel="noopener noreferrer">
+          <div class="news-card-top">
+            <span class="news-tag">PC TECH</span>
+            <span class="news-date">August 27, 2026</span>
+          </div>
+          <h3>ANANTA Adding DLSS 4.5</h3>
+          <p>Having previously confirmed support for DLSS 4, ANANTA upgrades to DLSS 4.5 with Super Resolution and Dynamic Multi Frame Generation for higher frame rates and improved ray-traced visuals.</p>
+          <div class="news-cta">
+            <span>Read Official Post ↗</span>
+            <span class="news-domain">anantagame.com</span>
+          </div>
+        </a>
+
+        <a class="card" href="https://www.anantagame.com/news/official/20250924/41397_1261256.html" target="_blank" rel="noopener noreferrer">
+          <div class="news-card-top">
+            <span class="news-tag">GAMEPLAY</span>
+            <span class="news-date">September 25, 2025</span>
+          </div>
+          <h3>ANANTA | Gameplay Video</h3>
+          <p>Follows the newly arrived task force captain through a chaotic first day in Nova City — from the company shutting down immediately upon reporting in to a viral Maniac Chaos traffic incident.</p>
+          <div class="news-cta">
+            <span>View Official Video ↗</span>
+            <span class="news-domain">anantagame.com</span>
+          </div>
+        </a>
+
+        <a class="card" href="https://www.anantagame.com/news/official/20250923/41397_1260743.html" target="_blank" rel="noopener noreferrer">
+          <div class="news-card-top">
+            <span class="news-tag">TRAILER</span>
+            <span class="news-date">September 23, 2025</span>
+          </div>
+          <h3>ANANTA | Gameplay Trailer</h3>
+          <p>Introduces playable squad roles — including the department head, a well-to-do elite, and a hacker — carrying out missions for Nova City organizations such as NCAA, DK9, and Cat Express.</p>
+          <div class="news-cta">
+            <span>View Official Trailer ↗</span>
+            <span class="news-domain">anantagame.com</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="official-channels">
+        <span><strong>Official ANANTA Channels:</strong> Direct sources for trailers, tech updates, and pre-registration</span>
+        <div class="channel-links">
+          <a href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">Official Site ↗</a>
+          <a href="https://www.youtube.com/@ANANTA_Game" target="_blank" rel="noopener noreferrer">YouTube (@ANANTA_Game) ↗</a>
+          <a href="https://twitter.com/Ananta_EN" target="_blank" rel="noopener noreferrer">X (@Ananta_EN) ↗</a>
+          <a href="https://discord.gg/ananta" target="_blank" rel="noopener noreferrer">Discord ↗</a>
+          <a href="https://blog.playstation.com/2026/08/25/gamescom-opening-night-live-highlights-19-games-coming-to-playstation/" target="_blank" rel="noopener noreferrer">PlayStation Blog ↗</a>
         </div>
       </div>
     </div>
