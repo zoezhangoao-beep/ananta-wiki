@@ -1502,6 +1502,193 @@ h1 {
   }
 }
 
+/* FAQ Section */
+section#faq {
+  background: var(--bg);
+  padding: 64px 0 68px;
+}
+
+#faq .section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+#faq .section-heading h2 {
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+#faq .section-heading span {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+#faq .faq-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+#faq .faq-item {
+  background: linear-gradient(145deg, #202024, #151518);
+  border: 1px solid #39383a;
+  border-radius: 10px;
+  overflow: hidden;
+  min-width: 0;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#faq .faq-item:hover {
+  border-color: rgba(216, 184, 121, 0.55);
+}
+
+#faq .faq-item.is-open {
+  border-color: var(--gold);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+}
+
+#faq .faq-trigger {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
+}
+
+#faq .faq-trigger:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+  border-radius: 10px;
+}
+
+#faq .faq-trigger-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+#faq .faq-meta {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+#faq .faq-question {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+#faq .faq-icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: rgba(216, 184, 121, 0.1);
+  border: 1px solid rgba(216, 184, 121, 0.34);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+#faq .faq-item.is-open .faq-icon {
+  background: rgba(216, 184, 121, 0.2);
+  border-color: var(--gold);
+}
+
+#faq .faq-icon::before,
+#faq .faq-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 2px;
+  background: var(--gold);
+  border-radius: 1px;
+  transform: translate(-50%, -50%);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+#faq .faq-icon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+#faq .faq-item.is-open .faq-icon::after {
+  transform: translate(-50%, -50%) rotate(0deg);
+  opacity: 0;
+}
+
+#faq .faq-panel {
+  padding: 0 20px 18px;
+  border-top: 1px solid rgba(48, 50, 58, 0.85);
+}
+
+#faq .faq-panel[hidden] {
+  display: none;
+}
+
+#faq .faq-panel p {
+  padding-top: 14px;
+  font-size: 13.5px;
+  color: #dcd6c8;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  section#faq {
+    padding: 48px 0 54px;
+  }
+}
+
+@media (max-width: 640px) {
+  section#faq {
+    padding: 42px 0 48px;
+  }
+
+  #faq .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-bottom: 18px;
+  }
+
+  #faq .section-heading h2 {
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  #faq .faq-trigger {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  #faq .faq-question {
+    font-size: 15px;
+  }
+
+  #faq .faq-panel {
+    padding: 0 16px 16px;
+  }
+}
+
   </style>
 </head>
 
@@ -1811,6 +1998,95 @@ h1 {
       </div>
     </div>
   </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Frequently Asked Questions</h2>
+        <span>FAQ</span>
+      </div>
+
+      <div class="faq-grid">
+        <article class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
+            <span class="faq-trigger-text">
+              <span class="faq-meta">01 — Game Basics</span>
+              <span class="faq-question">What is ANANTA?</span>
+            </span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div id="faq-panel-1" class="faq-panel" hidden>
+            <p>ANANTA is a free-to-play Urban Open World RPG developed by Naked Rain and published by NetEase Games.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+            <span class="faq-trigger-text">
+              <span class="faq-meta">02 — Release &amp; Platforms</span>
+              <span class="faq-question">When does ANANTA release?</span>
+            </span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div id="faq-panel-2" class="faq-panel" hidden>
+            <p>ANANTA is scheduled for a global release on January 15, 2027.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+            <span class="faq-trigger-text">
+              <span class="faq-meta">03 — Release &amp; Platforms</span>
+              <span class="faq-question">Which platforms will ANANTA support?</span>
+            </span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div id="faq-panel-3" class="faq-panel" hidden>
+            <p>ANANTA is announced for PC, PlayStation 5, iOS, and Android.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+            <span class="faq-trigger-text">
+              <span class="faq-meta">04 — Game Basics</span>
+              <span class="faq-question">Is ANANTA free to play?</span>
+            </span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div id="faq-panel-4" class="faq-panel" hidden>
+            <p>Yes. ANANTA is a free-to-play game.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
+            <span class="faq-trigger-text">
+              <span class="faq-meta">05 — World &amp; Gameplay</span>
+              <span class="faq-question">What kind of world is ANANTA set in?</span>
+            </span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div id="faq-panel-5" class="faq-panel" hidden>
+            <p>ANANTA is set in an urban open world featuring cities such as Nova City and Chongxiao.</p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6">
+            <span class="faq-trigger-text">
+              <span class="faq-meta">06 — World &amp; Gameplay</span>
+              <span class="faq-question">What can players do in ANANTA?</span>
+            </span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div id="faq-panel-6" class="faq-panel" hidden>
+            <p>Players can explore the city, interact with its characters, assemble a team, and experience action-packed combat.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -1877,6 +2153,20 @@ h1 {
 
   updateCountdown();
   setInterval(updateCountdown, 1000);
+</script>
+<script>
+  document.querySelectorAll('#faq .faq-trigger').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var item = button.closest('.faq-item');
+      var panelId = button.getAttribute('aria-controls');
+      var panel = panelId ? document.getElementById(panelId) : null;
+      var isOpen = button.getAttribute('aria-expanded') === 'true';
+      var nextState = !isOpen;
+      button.setAttribute('aria-expanded', String(nextState));
+      if (item) item.classList.toggle('is-open', nextState);
+      if (panel) panel.hidden = !nextState;
+    });
+  });
 </script>
 </body>
 </html>
