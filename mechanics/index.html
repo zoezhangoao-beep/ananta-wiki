@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ANANTA Game Mechanics Database — Pre-launch reference covering 3C swinging traversal, vertical layers, combat mechanics, role switching, city interactivity, and unconfirmed systems.">
+  <link rel="canonical" href="https://anantawiki.app/mechanics/">
+  <title>ANANTA Game Mechanics Database — Pre-Launch Reference | ANANTA Wiki</title>
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="mechanics.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="../index.html" class="logo">ANANTA <span>WIKI</span></a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="../index.html#home">Home</a>
+        <a href="../characters/index.html">Characters</a>
+        <a href="../index.html#database" class="active-link">Database</a>
+        <a href="../index.html#guides">Guides</a>
+        <a href="../index.html#news">News</a>
+      </nav>
+
+      <div class="nav-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="header-search" type="search" aria-label="Search ANANTA Wiki" placeholder="Search ANANTA Wiki...">
+      </div>
+    </div>
+  </header>
+
+  <main class="db-main" id="top">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="../index.html#database">Game Database</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="current" aria-current="page">Game Mechanics</span>
+      </nav>
+
+      <section class="guide-hero">
+        <div class="guide-hero-top">
+          <span class="guide-eyebrow">Game Database · Core Gameplay Systems</span>
+          <span class="status-pill">Pre-Launch Reference · Controls, Stats &amp; Specs TBC</span>
+        </div>
+        <h1>ANANTA Game Mechanics Database</h1>
+        <p class="guide-subtitle">Official Core Systems, Traversal, Combat &amp; Pre-Launch Reference</p>
+        <p class="guide-intro">
+          Pre-launch reference compiled strictly from official NetEase Games announcements, the official ANANTA website, Steam Store disclosures, and PlayStation Store listings ahead of global release (<strong>January 15, 2027</strong>). Text-confirmed systems, Steam platform disclosures, visual-only HUD sightings, and unconfirmed mechanics are kept strictly distinct.
+        </p>
+        <div class="quick-nav-links">
+          <a class="quick-pill" href="#traversal-vehicles">3C Traversal, Verticality &amp; Vehicles</a>
+          <a class="quick-pill" href="#combat-systems">Core Combat &amp; Interaction Loop</a>
+          <a class="quick-pill" href="#roles-social">Role Switching, City Ecosystem &amp; Social</a>
+          <a class="quick-pill" href="#visual-platform">Visual UI &amp; Platform Disclosures</a>
+          <a class="quick-pill" href="#unconfirmed-mechanics">Unconfirmed Mechanics &amp; Progression</a>
+        </div>
+      </section>
+
+      <!-- Filter & Search Controls -->
+      <section aria-label="Filter game mechanics reference">
+        <div class="filter-bar">
+          <div class="filter-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="mechanics-search" type="search" aria-label="Filter game mechanics by keyword" placeholder="Filter by system, 3C, vehicle, role, HUD, or keyword...">
+          </div>
+          <div class="filter-controls" role="group" aria-label="Filter by mechanics category">
+            <button type="button" class="filter-pill is-active" data-filter="all">All Sections</button>
+            <button type="button" class="filter-pill" data-filter="traversal-vehicles">Traversal &amp; Vehicles (3)</button>
+            <button type="button" class="filter-pill" data-filter="combat-systems">Combat Systems (3)</button>
+            <button type="button" class="filter-pill" data-filter="roles-social">Roles, Social &amp; City (4)</button>
+            <button type="button" class="filter-pill" data-filter="visual-platform">Visual HUD &amp; Platform (2)</button>
+            <button type="button" class="filter-pill" data-filter="unconfirmed-mechanics">Unconfirmed Mechanics (5)</button>
+          </div>
+        </div>
+        <div class="filter-meta">
+          <span>Showing <strong id="visible-count">17</strong> matching entries across <strong id="visible-sections">5</strong> sections</span>
+          <span>Primary Sources: <a class="source-link" href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase Announcement (2025-09-22) ↗</a> · <a class="source-link" href="https://store.steampowered.com/app/4814120/ANANTA/?l=english" target="_blank" rel="noopener noreferrer">Steam App 4814120 ↗</a></span>
+        </div>
+      </section>
+
+      <!-- Section 1: 3C Traversal, Verticality & Vehicles (3) -->
+      <section class="dir-section" id="traversal-vehicles" data-section="traversal-vehicles" aria-labelledby="traversal-vehicles-heading">
+        <div class="dir-section-head">
+          <h2 id="traversal-vehicles-heading">1. 3C Traversal, Verticality &amp; Vehicles</h2>
+          <span>Text Confirmed · Visual Context</span>
+        </div>
+
+        <div class="item-grid">
+          <!-- 1. 3C System & Swinging Traversal -->
+          <article class="item-card" id="swinging-3c" data-group="traversal-vehicles" data-search="3c character camera control free movement swinging reach anywhere on foot">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">Text Confirmed</span>
+              <span class="status-chip is-tbc">Stamina &amp; Controls TBC</span>
+            </div>
+            <div class="item-media is-text-only">
+              <span class="text-only-kicker">NetEase TGS Release · Steam · PS Store</span>
+              <span class="text-only-title">Ultra-Free 3C Movement</span>
+              <span class="text-only-note">Official movement architecture combining Character, Camera, Control responsiveness with swinging traversal across buildings.</span>
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">3C System &amp; Swinging Traversal</h3>
+              <span class="item-qty">Character · Camera · Control</span>
+            </div>
+            <p class="item-quote">"Players can use the ultra-free 3C (Character, Camera, Control) system to reach anywhere in sight. Use special traversal techniques like swinging to reach just about any destination."</p>
+            <p class="item-desc">Steam and PlayStation listings add <em>"take to the skies, swinging freely between buildings"</em> alongside on-foot exploration. Keybinds and whether swinging consumes stamina remain <strong>unconfirmed</strong> (see <a href="../guides/exploration-guide.html">Exploration Guide →</a>).</p>
+            <ul class="item-meta-list">
+              <li><strong>Confirmed Methods:</strong> On foot, swinging, unconventional traversal</li>
+              <li><strong>Physics / Stamina / Cooldowns:</strong> <em>To be confirmed</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase 2025-09-22 · Store Copy</span>
+              <span class="item-card-foot-links">
+                <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase News ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=english" target="_blank" rel="noopener noreferrer">Steam Store ↗</a>
+              </span>
+            </div>
+          </article>
+
+          <!-- 2. Three-Layer Vertical Interiors -->
+          <article class="item-card" id="vertical-interiors" data-group="traversal-vehicles" data-search="verticality three vertical layers rooftops mid-levels ground floors interiors indoor outdoor nova city">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">Text Confirmed</span>
+              <span class="status-chip is-visual">Visual Skyline</span>
+            </div>
+            <div class="item-media is-artwork">
+              <img src="../images/mechanics/nova-city-rooftop-skyline.jpg" alt="Captain sitting on a rooftop safety railing holding a phone while overlooking mid-level city blocks, ground avenues, a distant Ferris wheel, and skyscrapers in Nova City" width="3840" height="2160" loading="eager">
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Three-Layer Vertical Interiors</h3>
+              <span class="item-qty">Rooftops · Mid-Levels · Ground Floors</span>
+            </div>
+            <p class="item-quote">"Indoor and Outdoor scene interactions align with real-life experiences. The city features accessible interiors across three vertical layers: rooftops, mid-levels, and ground floors."</p>
+            <p class="item-desc">NetEase confirms navigable buildings span rooftops, mid-levels, and street-level interiors, illustrated visually by rooftop sightlines across <a href="../locations/#downtown">Nova City's skyline →</a>.</p>
+            <ul class="item-meta-list">
+              <li><strong>Visual Shown:</strong> Captain on a rooftop railing above mid-level blocks and avenues</li>
+              <li><strong>Interior Door Counts / Transitions:</strong> <em>To be confirmed</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase News · Official Artwork</span>
+              <span class="item-card-foot-links">
+                <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase News ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">anantagame.com/en/ ↗</a>
+              </span>
+            </div>
+          </article>
+
+          <!-- 3. Vehicles, Transit & Ocean Travel -->
+          <article class="item-card" id="vehicles-transit" data-group="traversal-vehicles" data-search="vehicles transit cars taxis buses subways helicopters bikes sail ocean water boat weilan lake">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">Text Confirmed</span>
+              <span class="status-chip is-visual">Water Visual</span>
+            </div>
+            <div class="item-media is-artwork">
+              <img src="../images/mechanics/weilan-lake-rowboat.jpg" alt="Two figures paddling a wooden rowboat across calm sunlit water past stone lanterns topped with birds and forested hills below Bachong Pagoda" width="3840" height="2160" loading="eager">
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Vehicles, Transit &amp; Ocean Travel</h3>
+              <span class="item-qty">Road · Public Transit · Air · Sea</span>
+            </div>
+            <p class="item-quote">"Players can utilize public transportation like subways and buses, along with cars, taxis, and helicopters. Beyond cruising vast maps, players also make use of vehicles to complete missions..."</p>
+            <p class="item-desc">Steam and PlayStation descriptions add bikes (<em>"hop on a bike"</em>) and water navigation (<em>"sail the ocean blue"</em>). Ownership, summoning, and vehicle customization rules remain <strong>To be confirmed</strong> (see <a href="../locations/#weilan-lake">Locations →</a>).</p>
+            <ul class="item-meta-list">
+              <li><strong>Visual Shown:</strong> Wooden rowboat crossing sunlit water beside stone lanterns</li>
+              <li><strong>Summoning / Fuel / Upgrades:</strong> <em>To be confirmed</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase · Steam · PS Store</span>
+              <span class="item-card-foot-links">
+                <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=english" target="_blank" rel="noopener noreferrer">Steam Store ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://store.playstation.com/en-us/concept/10009022/" target="_blank" rel="noopener noreferrer">PS Store ↗</a>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Core Combat & Interaction Loop (3) -->
+      <section class="dir-section" id="combat-systems" data-section="combat-systems" aria-labelledby="combat-systems-heading">
+        <div class="dir-section-head">
+          <h2 id="combat-systems-heading">2. Core Combat &amp; Interaction Loop</h2>
+          <span>Text Confirmed · Detailed Gear Tracked in Weapons</span>
+        </div>
+
+        <div class="item-grid">
+          <!-- 4. Interactive Terrain & Urban Props -->
+          <article class="item-card" id="combat-terrain-props" data-group="combat-systems" data-search="combat terrain environmental props golf clubs trash bins interactive choreography">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">Text Confirmed</span>
+              <span class="status-chip is-tbc">Damage Values TBC</span>
+            </div>
+            <div class="item-media is-text-only">
+              <span class="text-only-kicker">Combat Loop · NetEase 2025-09-22</span>
+              <span class="text-only-title">Environmental Prop Combat</span>
+              <span class="text-only-note">Fast-paced urban skirmishes incorporating interactive city terrain and street objects as weapons.</span>
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Interactive Terrain &amp; Urban Props</h3>
+              <span class="item-qty">Improvised City Combat</span>
+            </div>
+            <p class="item-quote">"Dynamic environmental combat inspired by various action-movie legends fills each battle scene... Items like golf clubs or trash bins are effective weapons to help players defeat enemies."</p>
+            <p class="item-desc">Combat takes place directly across interactive streets and interiors rather than static arenas. Visual screenshots and prop documentation are housed in the <a href="../weapons/#urban-props">Weapons Database →</a> and <a href="../guides/combat-guide.html">Combat Guide →</a>.</p>
+            <ul class="item-meta-list">
+              <li><strong>Confirmed Loop:</strong> Interactive terrain + environmental props</li>
+              <li><strong>Durability / Respawn / Damage:</strong> <em>To be confirmed</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase Announcement · 2025-09-22</span>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">Official Post ↗</a>
+            </div>
+          </article>
+
+          <!-- 5. Enemy Disarming & Style Adaptation -->
+          <article class="item-card" id="combat-disarming" data-group="combat-systems" data-search="disarm take enemy weapons combat styles strategic flexibility battle">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">Text Confirmed</span>
+              <span class="status-chip is-tbc">Loadout Rules TBC</span>
+            </div>
+            <div class="item-media is-text-only">
+              <span class="text-only-kicker">Combat Loop · Strategic Flexibility</span>
+              <span class="text-only-title">Mid-Battle Weapon Adaptation</span>
+              <span class="text-only-note">Disarming opponents during active encounters to adopt enemy weapons and switch fighting styles.</span>
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Enemy Disarming &amp; Style Adaptation</h3>
+              <span class="item-qty">Mid-Fight Weapon Stealing</span>
+            </div>
+            <p class="item-quote">"In addition to their own gear, players can take enemy weapons during battle to experience different combat styles."</p>
+            <p class="item-desc">Characters are not locked to one static fighting style during a brawl; disarming expands improvised tactical options mid-combat. Exact weapon slots and carry limits are tracked as <em>TBC</em> in <a href="../weapons/#disarming-weapons">Weapons →</a>.</p>
+            <ul class="item-meta-list">
+              <li><strong>Confirmed Loop:</strong> Disarm foes &amp; adopt enemy gear</li>
+              <li><strong>Ammo / Keep-After-Battle Rules:</strong> <em>To be confirmed</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase Announcement · 2025-09-22</span>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">Official Post ↗</a>
+            </div>
+          </article>
+
+          <!-- 6. Dodge, Block & Counterattack Defense -->
+          <article class="item-card" id="combat-defense-counters" data-group="combat-systems" data-search="dodge block counterattack martial arts fists defense timing">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">Text Confirmed</span>
+              <span class="status-chip is-tbc">Frame Timings TBC</span>
+            </div>
+            <div class="item-media is-text-only">
+              <span class="text-only-kicker">Multi-Mechanic Defense · Steam &amp; NetEase</span>
+              <span class="text-only-title">Reactive Counter Combat</span>
+              <span class="text-only-note">Precise dodging and blocking built atop hand-to-hand martial arts skirmishes.</span>
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Dodge, Block &amp; Counterattack Defense</h3>
+              <span class="item-qty">Martial Arts &amp; Defensive Timing</span>
+            </div>
+            <p class="item-quote">"In combat with enemies, players can use precise dodging and blocking to counterattack."</p>
+            <p class="item-desc">Pairs defensive timing with Steam's <em>"Exhilarating Martial Arts Battles"</em> overview and <a href="../characters/richie.html">Richie</a>'s unarmed combat profile. Guard gauges, parry windows, and counterattack multipliers remain <strong>To be confirmed</strong>.</p>
+            <ul class="item-meta-list">
+              <li><strong>Confirmed Mechanics:</strong> Dodge, block, counterattack, fists</li>
+              <li><strong>Guard Meter / Timing Windows:</strong> <em>To be confirmed</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase · Steam App 4814120</span>
+              <span class="item-card-foot-links">
+                <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase News ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=english" target="_blank" rel="noopener noreferrer">Steam Store ↗</a>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Role Switching, City Ecosystem & Social Systems (4) -->
+      <section class="dir-section" id="roles-social" data-section="roles-social" aria-labelledby="roles-social-heading">
+        <div class="dir-section-head">
+          <h2 id="roles-social-heading">3. Role Switching, City Ecosystem &amp; Social Systems</h2>
+          <span>Text Confirmed · Multi-Role &amp; Open-World Simulation</span>
+        </div>
+
+        <div class="item-grid is-two-col">
+          <!-- 7. Seamless Role Switching -->
+          <article class="item-card" id="role-switching" data-group="roles-social" data-search="role switching seamless cop ncca ncaa hacker delivery live-streamer department head elite gang leader acd">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">Text Confirmed</span>
+              <span class="status-chip is-tbc">NCCA / NCAA Unresolved</span>
+            </div>
+            <div class="item-media is-text-only">
+              <span class="text-only-kicker">Gameplay System · Squad Variety</span>
+              <span class="text-only-title">Seamless Role Transitions</span>
+              <span class="text-only-note">Switching across distinct urban professions and playable cast roles without a single rigid job lock.</span>
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Seamless Role Switching</h3>
+              <span class="item-qty">Squad Member &amp; Occupation Swaps</span>
+            </div>
+            <p class="item-quote">"By seamlessly switching between diverse roles, they'll experience multifaceted urban lives—each with unique personal stories."</p>
+            <p class="item-desc">Sources confirm inhabiting a <strong>cop / NCCA officer</strong>, <strong>hacker</strong>, <strong>delivery worker</strong>, <strong>live-streamer</strong>, <strong>department head</strong>, <strong>well-to-do elite</strong>, and <strong>gang leader</strong>. The spelling discrepancy between <strong>NCCA</strong> (official bios &amp; Steam) and <strong>NCAA</strong> (Sep 23 trailer post) remains <strong>unresolved</strong>; story clients live in <a href="../missions/#mission-clients">Missions →</a>.</p>
+            <ul class="item-meta-list">
+              <li><strong>Playable Roster Links:</strong> <a href="../characters/index.html">Characters Directory →</a></li>
+              <li><strong>Switch Cooldowns / Party Slots:</strong> <em>To be confirmed</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase · Trailer · Steam</span>
+              <span class="item-card-foot-links">
+                <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase News ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://www.anantagame.com/news/official/20250923/41397_1260743.html" target="_blank" rel="noopener noreferrer">Trailer Post ↗</a>
+              </span>
+            </div>
+          </article>
+
+          <!-- 8. Interactive Hotspots & Urban Impact -->
+          <article class="item-card" id="city-hotspots" data-group="roles-social" data-search="interactive hotspots petting cats gang clashes snoop phone reckless street racing traffic laws">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">Text Confirmed</span>
+              <span class="status-chip is-tbc">Consequences TBC</span>
+            </div>
+            <div class="item-media is-text-only">
+              <span class="text-only-kicker">NetEase Release · Restoring Reality</span>
+              <span class="text-only-title">Hotspots &amp; Reactive Consequences</span>
+              <span class="text-only-note">Map-wide interactive events plus player choices that ripple through city streets.</span>
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Interactive Hotspots &amp; Urban Impact</h3>
+              <span class="item-qty">Everyday Events · Player Agency</span>
+            </div>
+            <p class="item-quote">"The map is dotted with interactive hotspots where players can freely trigger events like petting cats in parks, gang clashes, and more... Players can snoop on passersby's phones or defy traffic laws with reckless street racing."</p>
+            <p class="item-desc">NetEase emphasizes that <em>"every choice ripples through the life of the city."</em> How traffic violations, police responses, or hotspot outcomes are tracked numerically remains <strong>To be confirmed</strong>.</p>
+            <ul class="item-meta-list">
+              <li><strong>Confirmed Actions:</strong> Petting park cats, gang clashes, phone snooping, street racing</li>
+              <li><strong>Wanted / Reputation Meters:</strong> <em>To be confirmed</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase Announcement · 2025-09-22</span>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">Official Post ↗</a>
+            </div>
+          </article>
+
+          <!-- 9. Lifelike NPCs & Whimsical Oddities -->
+          <article class="item-card" id="npc-oddities" data-group="roles-social" data-search="npc ecosystem intelligent lifelike whimsical oddities toilet sprouting legs chaos city life">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">Text Confirmed</span>
+              <span class="status-chip is-tbc">AI &amp; Spawns TBC</span>
+            </div>
+            <div class="item-media is-text-only">
+              <span class="text-only-kicker">Open-World Simulation · NetEase</span>
+              <span class="text-only-title">NPC Ecosystem &amp; Urban Oddities</span>
+              <span class="text-only-note">Intelligent civilian routines mixed with surreal Chaos phenomena across everyday streets.</span>
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Lifelike NPCs &amp; Whimsical Oddities</h3>
+              <span class="item-qty">Living City Population</span>
+            </div>
+            <p class="item-quote">"NPCs on screen present intelligent and lifelike behavior... if you see a toilet sprouting legs and sprinting down the road, don't be alarmed! Embrace the local customs, capture the hotspots..."</p>
+            <p class="item-desc">Calamity and commonplace routines intermingle across Nova City and Chongxiao. For in-universe Chongxiao anomaly filings documented on the LSA web portal, see <a href="../missions/#lsa-portal-cases">Agency Cases →</a>.</p>
+            <ul class="item-meta-list">
+              <li><strong>Confirmed Elements:</strong> Lifelike NPC crowd behaviors &amp; surreal oddities</li>
+              <li><strong>Encounter Schedules / Spawns:</strong> <em>To be confirmed</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase Announcement · 2025-09-22</span>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">Official Post ↗</a>
+            </div>
+          </article>
+
+          <!-- 10. Social Media & 24/7 Livestreaming -->
+          <article class="item-card" id="social-livestreaming" data-group="roles-social" data-search="social media livestream streamed anytime internet sensation yeet squad follower reputation taffy">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">Text Confirmed</span>
+              <span class="status-chip is-tbc">Follower Formulas TBC</span>
+            </div>
+            <div class="item-media is-text-only">
+              <span class="text-only-kicker">Steam Store · Gameplay Trailer</span>
+              <span class="text-only-title">Social Media &amp; Live Broadcasts</span>
+              <span class="text-only-note">Streaming round-the-clock city happenings and using online fame to bolster squad goals.</span>
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Social Media &amp; 24/7 Livestreaming</h3>
+              <span class="item-qty">Team Fame Loop</span>
+            </div>
+            <p class="item-quote">"Every hour has something new on offer, and it can all be streamed anytime... As for you, you have a secret weapon: Social media."</p>
+            <p class="item-desc">Gameplay Trailer notes position social media as a mechanism for bolstering your team's standing, echoing <a href="../characters/taffy.html">Taffy</a>'s Yeet Squad 1M-fan ambition and Captain going viral online (story context in <a href="../missions/#social-reputation">Missions →</a>).</p>
+            <ul class="item-meta-list">
+              <li><strong>Confirmed Hooks:</strong> Streamable hourly events &amp; squad reputation theme</li>
+              <li><strong>Fan Counters / Stream Rewards:</strong> <em>To be confirmed</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>Steam · Trailer 2025-09-23</span>
+              <span class="item-card-foot-links">
+                <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=english" target="_blank" rel="noopener noreferrer">Steam Store ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://www.anantagame.com/news/official/20250923/41397_1260743.html" target="_blank" rel="noopener noreferrer">Trailer Post ↗</a>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 4: Visual UI Observations & Confirmed Platform Features (2) -->
+      <section class="dir-section" id="visual-platform" data-section="visual-platform" aria-labelledby="visual-platform-heading">
+        <div class="dir-section-head">
+          <h2 id="visual-platform-heading">4. Visual UI Observations &amp; Confirmed Platform Features</h2>
+          <span>Visual Evidence Only · Store Disclosures · PC Tech</span>
+        </div>
+
+        <div class="section-note">
+          <strong>Accuracy Distinction:</strong> UI elements spotted in promotional artwork are documented strictly as <strong>Visual Evidence Only</strong> without assigning unconfirmed button meanings, while Steam's mode and monetization tags are cited verbatim as <strong>Steam Store Disclosure</strong>.
+        </div>
+
+        <div class="item-grid is-two-col">
+          <!-- 11. Promotional Traversal HUD -->
+          <article class="item-card" id="promotional-traversal-hud" data-group="visual-platform" data-search="visual evidence only hud minimap icon m portrait taffy 00:03 timer coiled cable swinging database-mechanics">
+            <div class="item-card-badges">
+              <span class="status-chip is-visual">Visual Evidence Only</span>
+              <span class="status-chip is-tbc">HUD Semantics TBC</span>
+            </div>
+            <div class="item-media is-artwork">
+              <img src="../database-mechanics.jfif" alt="Official ANANTA visual showing a character in yellow-and-blue overalls swinging via coiled black cables across city skyscrapers, with a street minimap and N/M markers at bottom-left and a portrait of Taffy reading 00:03 at top-right" width="3840" height="2160" loading="eager">
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Promotional Traversal HUD</h3>
+              <span class="item-qty">Observed Artwork UI Sighting</span>
+            </div>
+            <p class="item-desc">Promotional scene (reused on the homepage Game Mechanics card) visually shows a character swinging via dark coiled cables alongside a <strong>bottom-left street minimap</strong> (<code>N</code> compass, blue directional arrow, blue <strong><code>M</code></strong> icon, purple icon) and a <strong>top-right rounded portrait of Taffy displaying <code>00:03</code></strong>. No official documentation confirms what the <code>M</code> icon or <code>00:03</code> timer signify.</p>
+            <ul class="item-meta-list">
+              <li><strong>Visual Evidence:</strong> Homepage Key Art (<code>database-mechanics.jfif</code>, 3840×2160)</li>
+              <li><strong>Minimap <code>M</code> &amp; <code>00:03</code> Meanings:</strong> <em>Unconfirmed / TBC</em></li>
+            </ul>
+            <div class="item-card-foot">
+              <span>Visual Evidence Only · Artwork</span>
+              <a href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">anantagame.com/en/ ↗</a>
+            </div>
+          </article>
+
+          <!-- 12. Online Modes, Store Disclosures & DLSS 4.5 -->
+          <article class="item-card" id="store-disclosures-tech" data-group="visual-platform" data-search="steam store disclosure single-player mmo online co-op cross-platform multiplayer in-app purchases random element dlss 4.5 playstation">
+            <div class="item-card-badges">
+              <span class="status-chip is-disclosure">Steam Store Disclosure</span>
+              <span class="status-chip is-confirmed">DLSS 4.5 Confirmed</span>
+            </div>
+            <div class="item-media is-text-only">
+              <span class="text-only-kicker">Steam Feature Labels · Official PC Tech News</span>
+              <span class="text-only-title">Store Disclosures &amp; PC Tech</span>
+              <span class="text-only-note">Platform mode tags and monetization notices listed ahead of launch alongside confirmed DLSS 4.5 support.</span>
+            </div>
+            <div class="item-head">
+              <h3 class="item-name">Online Modes, Store Disclosures &amp; DLSS 4.5</h3>
+              <span class="item-qty">Steam Feature Labels &amp; PC Rendering</span>
+            </div>
+            <p class="item-desc">Under <strong>Steam Store Disclosure</strong>, App 4814120 lists <em>Single-player</em>, <em>MMO</em>, <em>Online Co-op</em>, <em>Cross-Platform Multiplayer</em>, <em>In-App Purchases</em>, and <em>"In-game purchases with random element"</em>; PlayStation adds <em>"Online Interactions Not Rated by the ESRB"</em>. Actual multiplayer architecture and the scope of random-element purchases have <strong>not been confirmed</strong> (monetization context in <a href="../items/#unconfirmed-systems">Items →</a>). Separately, NetEase confirms <strong>DLSS 4.5</strong> (Super Resolution &amp; Dynamic Multi Frame Generation) for PC ray-traced rendering.</p>
+            <ul class="item-meta-list">
+              <li><strong>Multiplayer &amp; Gacha/RNG Details:</strong> <em>Not yet confirmed by devs</em></li>
+              <li><strong>PC Tech Confirmed:</strong> DLSS 4.5 Super Resolution &amp; Frame Gen</li>
+            </ul>
+            <div class="item-card-foot">
+              <span>Steam · PS Store · Official News</span>
+              <span class="item-card-foot-links">
+                <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=english" target="_blank" rel="noopener noreferrer">Steam Store ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://www.anantagame.com/news/official/20260827/41397_1312458.html" target="_blank" rel="noopener noreferrer">DLSS 4.5 Post ↗</a>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 5: Unconfirmed Mechanics & Progression Rules (5) -->
+      <section class="dir-section" id="unconfirmed-mechanics" data-section="unconfirmed-mechanics" aria-labelledby="unconfirmed-mechanics-heading">
+        <div class="dir-section-head">
+          <h2 id="unconfirmed-mechanics-heading">5. Unconfirmed Mechanics &amp; Progression Rules</h2>
+          <span>Unpublished Ahead of Global Release (Jan 15, 2027)</span>
+        </div>
+
+        <article class="content-card">
+          <div class="content-card-head">
+            <h3>Mechanics Awaiting Official Confirmation</h3>
+            <span class="badge-tbc">Status: TBC</span>
+          </div>
+          <p>
+            Ahead of ANANTA's global release scheduled for <strong>January 15, 2027</strong>, NetEase Games and Naked Rain Studio have not released detailed manuals, numerical stats, control schemes, progression formulas, or multiplayer specifications. All mechanics below remain strictly <strong>To be confirmed</strong>.
+          </p>
+
+          <div class="tbc-grid">
+            <div class="tbc-cell" id="tbc-controls" data-group="unconfirmed-mechanics" data-search="unconfirmed controls keybinds controller layouts hud ui customization tbc">
+              <span class="tbc-label">13. Controls, Keybinds &amp; UI Customization · Status: TBC</span>
+              <span class="tbc-val">Keyboard/mouse binds, DualSense/gamepad layouts, mobile touch controls, and HUD toggle options are <strong>To be confirmed</strong>.</span>
+            </div>
+            <div class="tbc-cell" id="tbc-stamina" data-group="unconfirmed-mechanics" data-search="unconfirmed stamina cooldowns traversal limits swinging sprinting third-party claims tbc">
+              <span class="tbc-label">14. Stamina, Cooldowns &amp; Traversal Limits · Status: TBC</span>
+              <span class="tbc-val">No official English source specifies whether swinging, wall movement, or sprinting consumes stamina or has cooldowns; third-party claims are unverified and remain <strong>To be confirmed</strong>.</span>
+            </div>
+            <div class="tbc-cell" id="tbc-combat-numbers" data-group="unconfirmed-mechanics" data-search="unconfirmed combat numbers classes elemental damage stats frame timing durability tbc">
+              <span class="tbc-label">15. Combat Numbers, Classes &amp; Elemental Rules · Status: TBC</span>
+              <span class="tbc-val">Damage formulas, dodge/parry frame windows, prop durability, character archetypes, and attribute interactions remain <strong>To be confirmed</strong>.</span>
+            </div>
+            <div class="tbc-cell" id="tbc-progression" data-group="unconfirmed-mechanics" data-search="unconfirmed squad roster leveling customization outfits vehicle skins housing monetization random element tbc">
+              <span class="tbc-label">16. Squad Roster, Leveling &amp; Customization · Status: TBC</span>
+              <span class="tbc-val">Character acquisition rules, account leveling, cosmetic outfits, vehicle skins, housing customization, and the exact scope of Steam's random-element purchases are <strong>To be confirmed</strong>.</span>
+            </div>
+            <div class="tbc-cell" id="tbc-multiplayer" data-group="unconfirmed-mechanics" data-search="unconfirmed multiplayer sync co-op mmo cross-platform cross-progression rules tbc">
+              <span class="tbc-label">17. Multiplayer Sync &amp; Co-Op Boundaries · Status: TBC</span>
+              <span class="tbc-val">How Steam's <em>Single-player</em>, <em>MMO</em>, <em>Online Co-op</em>, and <em>Cross-Platform Multiplayer</em> labels translate into player counts, world persistence, and cross-save remains <strong>To be confirmed</strong>.</span>
+            </div>
+          </div>
+
+          <div class="source-citation">
+            <strong>Official Verification Sources:</strong>
+            <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase Announcement (2025-09-22) ↗</a> ·
+            <a href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">anantagame.com/en/ ↗</a> ·
+            <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=english" target="_blank" rel="noopener noreferrer">Steam Store (App 4814120) ↗</a> ·
+            <a href="https://store.playstation.com/en-us/concept/10009022/" target="_blank" rel="noopener noreferrer">PlayStation Store ↗</a>
+          </div>
+        </article>
+      </section>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p>No game mechanics entries matched your current filter or search keyword.</p>
+        <button type="button" class="empty-reset-btn" id="reset-filters-btn">Show All Mechanics Sections</button>
+      </div>
+
+      <div class="back-top-row">
+        <a class="back-link" href="../index.html#database">← Return to Game Database</a>
+        <a class="back-link" href="#top">↑ Back to Top</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="footer-logo">ANANTA <span>WIKI</span></a>
+          <div class="footer-notice">
+            <p><strong>ANANTA Wiki is an independent fan-made website.</strong></p>
+            <p>Not affiliated with the official game developers.</p>
+          </div>
+        </div>
+
+        <nav aria-label="Footer navigation">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#home">Home</a></li>
+            <li><a href="../characters/index.html">Characters</a></li>
+            <li><a href="../locations/">Locations &amp; Maps</a></li>
+            <li><a href="../items/">Items &amp; Resources</a></li>
+            <li><a href="../weapons/">Weapons &amp; Combat Equipment</a></li>
+            <li><a href="../missions/">Missions &amp; Quests</a></li>
+            <li><a href="#top">Game Mechanics</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Guides navigation">
+          <h3 class="footer-heading">Guides</h3>
+          <ul class="footer-links">
+            <li><a href="../guides/beginners-guide.html">Beginners Guide</a></li>
+            <li><a href="../guides/exploration-guide.html">Exploration Guide</a></li>
+            <li><a href="../guides/combat-guide.html">Combat Guide</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+        <a href="#top" class="footer-top-link">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('mechanics-search');
+      var headerSearch = document.getElementById('header-search');
+      var filterBtns = document.querySelectorAll('.filter-pill');
+      var sections = document.querySelectorAll('.dir-section[data-section]');
+      var filterItems = document.querySelectorAll('[data-group][data-search]');
+      var countEl = document.getElementById('visible-count');
+      var sectionsCountEl = document.getElementById('visible-sections');
+      var emptyEl = document.getElementById('empty-state');
+      var resetBtn = document.getElementById('reset-filters-btn');
+      var jumpLinks = document.querySelectorAll('.quick-pill');
+      var activeGroup = 'all';
+
+      function applyFilters() {
+        var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        var visibleEntries = 0;
+
+        filterItems.forEach(function (el) {
+          var group = el.getAttribute('data-group') || '';
+          var searchData = el.getAttribute('data-search') || '';
+          var textFallback = (el.textContent || '').toLowerCase();
+          var matchesGroup = activeGroup === 'all' || group === activeGroup;
+          var matchesQuery = !q || searchData.indexOf(q) !== -1 || textFallback.indexOf(q) !== -1;
+          var show = matchesGroup && matchesQuery;
+          el.hidden = !show;
+          if (show) visibleEntries++;
+        });
+
+        var visibleSectionsCount = 0;
+        sections.forEach(function (sec) {
+          var secKey = sec.getAttribute('data-section') || '';
+          var matchesSectionFilter = activeGroup === 'all' || secKey === activeGroup;
+          var hasVisibleChild = false;
+          var children = sec.querySelectorAll('[data-group][data-search]');
+          children.forEach(function (child) {
+            if (!child.hidden) hasVisibleChild = true;
+          });
+          var showSec = matchesSectionFilter && hasVisibleChild;
+          sec.hidden = !showSec;
+          if (showSec) visibleSectionsCount++;
+        });
+
+        if (countEl) countEl.textContent = String(visibleEntries);
+        if (sectionsCountEl) sectionsCountEl.textContent = String(visibleSectionsCount);
+        if (emptyEl) emptyEl.hidden = visibleEntries > 0;
+      }
+
+      function setFilter(group) {
+        activeGroup = group || 'all';
+        filterBtns.forEach(function (b) {
+          b.classList.toggle('is-active', (b.getAttribute('data-filter') || 'all') === activeGroup);
+        });
+        applyFilters();
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          if (headerSearch && headerSearch.value !== searchInput.value) {
+            headerSearch.value = searchInput.value;
+          }
+          applyFilters();
+        });
+      }
+
+      if (headerSearch && searchInput) {
+        headerSearch.addEventListener('input', function () {
+          searchInput.value = headerSearch.value;
+          applyFilters();
+        });
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setFilter(btn.getAttribute('data-filter') || 'all');
+        });
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          if (searchInput) searchInput.value = '';
+          if (headerSearch) headerSearch.value = '';
+          setFilter('all');
+        });
+      }
+
+      jumpLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (activeGroup !== 'all' || (searchInput && searchInput.value.trim() !== '')) {
+            if (searchInput) searchInput.value = '';
+            if (headerSearch) headerSearch.value = '';
+            setFilter('all');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
