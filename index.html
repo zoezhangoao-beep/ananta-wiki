@@ -553,7 +553,7 @@ h1 {
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .navbar {
     min-height: 68px;
     display: flex;
@@ -570,12 +570,6 @@ h1 {
     flex-shrink: 0;
   }
 
-  .nav-search {
-    width: 150px;
-    flex-shrink: 0;
-    padding: 8px 10px;
-  }
-
   nav {
     order: 3;
     width: 100%;
@@ -583,6 +577,9 @@ h1 {
     flex-wrap: wrap;
     gap: 16px;
   }
+}
+
+@media (max-width: 768px) {
 
   .hero {
     min-height: 560px;
@@ -1690,6 +1687,7 @@ section#faq {
 }
 
   </style>
+  <link rel="stylesheet" href="assets/search/search.css">
 </head>
 
 <body>
@@ -1707,9 +1705,13 @@ section#faq {
       <a href="#news">News</a>
     </nav>
 
-    <div class="nav-search">
-      <span>⌕</span>
-      <input type="search" placeholder="Search ANANTA Wiki...">
+    <div class="nav-search-wrap" data-search-base="">
+      <div class="nav-search">
+        <span class="nav-search-icon" aria-hidden="true">⌕</span>
+        <input id="header-search" type="search" placeholder="Search ANANTA Wiki..." aria-label="Search ANANTA Wiki" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+        <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="Clear search" hidden>✕</button>
+      </div>
+      <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="Search results" hidden></div>
     </div>
   </div>
 </header>
@@ -2168,5 +2170,6 @@ section#faq {
     });
   });
 </script>
+<script src="assets/search/search.js" defer></script>
 </body>
 </html>
