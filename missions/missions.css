@@ -93,37 +93,6 @@ nav.primary-nav a.active-link {
   color: var(--gold);
 }
 
-.nav-search {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 210px;
-  flex-shrink: 0;
-  padding: 10px 14px;
-  border: 1px solid #39383a;
-  border-radius: 6px;
-  background: #19191c;
-  color: var(--gold);
-}
-
-.nav-search span {
-  font-size: 20px;
-  line-height: 1;
-}
-
-.nav-search input {
-  width: 100%;
-  border: none;
-  outline: none;
-  background: transparent;
-  color: #ffffff;
-  font-size: 13px;
-}
-
-.nav-search input::placeholder {
-  color: #85858b;
-}
-
 /* Main Container & Breadcrumb */
 .db-main {
   padding: 32px 0 64px;
@@ -956,11 +925,6 @@ footer .footer-top-link {
 
   .logo {
     font-size: 18px;
-  }
-
-  .nav-search {
-    width: 150px;
-    padding: 8px 10px;
   }
 
   nav.primary-nav {

@@ -93,37 +93,6 @@ nav.primary-nav a.active-link {
   color: var(--gold);
 }
 
-.nav-search {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 210px;
-  flex-shrink: 0;
-  padding: 10px 14px;
-  border: 1px solid #39383a;
-  border-radius: 6px;
-  background: #19191c;
-  color: var(--gold);
-}
-
-.nav-search span {
-  font-size: 20px;
-  line-height: 1;
-}
-
-.nav-search input {
-  width: 100%;
-  border: none;
-  outline: none;
-  background: transparent;
-  color: #ffffff;
-  font-size: 13px;
-}
-
-.nav-search input::placeholder {
-  color: #85858b;
-}
-
 /* Guide Main Content */
 .guide-main {
   padding: 32px 0 64px;
@@ -519,8 +488,8 @@ footer {
   text-align: center;
 }
 
-/* Tablet */
-@media (max-width: 768px) {
+/* Navbar Collapse (matching Phase 1 global search breakpoint) */
+@media (max-width: 900px) {
   .navbar {
     min-height: 68px;
     flex-wrap: wrap;
@@ -534,12 +503,6 @@ footer {
     flex-shrink: 0;
   }
 
-  .nav-search {
-    width: 150px;
-    flex-shrink: 0;
-    padding: 8px 10px;
-  }
-
   nav.primary-nav {
     order: 3;
     width: 100%;
@@ -547,7 +510,10 @@ footer {
     flex-wrap: wrap;
     gap: 16px;
   }
+}
 
+/* Tablet */
+@media (max-width: 768px) {
   .guide-layout {
     grid-template-columns: 1fr;
   }

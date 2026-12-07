@@ -10,6 +10,7 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="stylesheet" href="missions.css">
+  <link rel="stylesheet" href="../assets/search/search.css">
 </head>
 <body>
   <header>
@@ -24,9 +25,13 @@
         <a href="../index.html#news">News</a>
       </nav>
 
-      <div class="nav-search">
-        <span aria-hidden="true">⌕</span>
-        <input id="header-search" type="search" aria-label="Search ANANTA Wiki" placeholder="Search ANANTA Wiki...">
+      <div class="nav-search-wrap" data-search-base="../">
+        <div class="nav-search">
+          <span class="nav-search-icon" aria-hidden="true">⌕</span>
+          <input id="header-search" type="search" placeholder="Search ANANTA Wiki..." aria-label="Search ANANTA Wiki" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+          <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="Clear search" hidden>✕</button>
+        </div>
+        <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="Search results" hidden></div>
       </div>
     </div>
   </header>
@@ -65,7 +70,7 @@
         <div class="filter-bar">
           <div class="filter-search">
             <span aria-hidden="true">⌕</span>
-            <input id="mission-search" type="search" aria-label="Filter missions reference by keyword" placeholder="Filter by faction, role, case, city, or keyword...">
+            <input id="mission-search" type="search" aria-label="Filter missions reference by keyword" placeholder="Filter missions, factions &amp; cases...">
           </div>
           <div class="filter-controls" role="group" aria-label="Filter by reference category">
             <button type="button" class="filter-pill is-active" data-filter="all">All Sections</button>
@@ -598,7 +603,6 @@
   <script>
     (function () {
       var searchInput = document.getElementById('mission-search');
-      var headerSearch = document.getElementById('header-search');
       var filterBtns = document.querySelectorAll('.filter-pill');
       var sections = document.querySelectorAll('.dir-section[data-section]');
       var filterItems = document.querySelectorAll('[data-group][data-search]');
@@ -652,19 +656,7 @@
       }
 
       if (searchInput) {
-        searchInput.addEventListener('input', function () {
-          if (headerSearch && headerSearch.value !== searchInput.value) {
-            headerSearch.value = searchInput.value;
-          }
-          applyFilters();
-        });
-      }
-
-      if (headerSearch && searchInput) {
-        headerSearch.addEventListener('input', function () {
-          searchInput.value = headerSearch.value;
-          applyFilters();
-        });
+        searchInput.addEventListener('input', applyFilters);
       }
 
       filterBtns.forEach(function (btn) {
@@ -676,7 +668,6 @@
       if (resetBtn) {
         resetBtn.addEventListener('click', function () {
           if (searchInput) searchInput.value = '';
-          if (headerSearch) headerSearch.value = '';
           setFilter('all');
         });
       }
@@ -685,12 +676,12 @@
         link.addEventListener('click', function () {
           if (activeGroup !== 'all' || (searchInput && searchInput.value.trim() !== '')) {
             if (searchInput) searchInput.value = '';
-            if (headerSearch) headerSearch.value = '';
             setFilter('all');
           }
         });
       });
     })();
   </script>
+  <script src="../assets/search/search.js" defer></script>
 </body>
 </html>

@@ -10,6 +10,7 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="stylesheet" href="characters.css">
+  <link rel="stylesheet" href="../assets/search/search.css">
 </head>
 <body>
   <header>
@@ -24,9 +25,13 @@
         <a href="../index.html#news">News</a>
       </nav>
 
-      <div class="nav-search">
-        <span aria-hidden="true">⌕</span>
-        <input type="search" aria-label="Search ANANTA Wiki" placeholder="Search ANANTA Wiki...">
+      <div class="nav-search-wrap" data-search-base="../">
+        <div class="nav-search">
+          <span class="nav-search-icon" aria-hidden="true">⌕</span>
+          <input id="header-search" type="search" placeholder="Search ANANTA Wiki..." aria-label="Search ANANTA Wiki" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+          <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="Clear search" hidden>✕</button>
+        </div>
+        <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="Search results" hidden></div>
       </div>
     </div>
   </header>
@@ -55,7 +60,7 @@
       <section class="filter-bar" aria-label="Filter characters">
         <div class="filter-search">
           <span aria-hidden="true">⌕</span>
-          <input id="char-search" type="search" aria-label="Filter characters by name" placeholder="Filter by character name (e.g. Captain, Taffy)...">
+          <input id="char-search" type="search" aria-label="Filter characters by name" placeholder="Filter characters (e.g. Captain, Taffy)...">
         </div>
         <div class="filter-controls" role="group" aria-label="Filter by confirmed affiliation">
           <button type="button" class="filter-pill is-active" data-filter="all">All (6)</button>
@@ -384,5 +389,6 @@
       });
     })();
   </script>
+  <script src="../assets/search/search.js" defer></script>
 </body>
 </html>
