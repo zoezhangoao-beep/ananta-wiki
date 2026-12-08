@@ -15,6 +15,36 @@
   var loadError = false;
   var currentMatches = [];
   var activeIndex = -1;
+  var searchTrackTimer = null;
+  var lastTrackedTerm = '';
+
+  function trackSearch(term, matchCount, targetUrl) {
+    var q = String(term || '').trim();
+    if (!q) return;
+    if (searchTrackTimer) {
+      clearTimeout(searchTrackTimer);
+      searchTrackTimer = null;
+    }
+    lastTrackedTerm = q.toLowerCase();
+    if (typeof window.gtag !== 'function') return;
+    var payload = {
+      search_term: q,
+      results_count: typeof matchCount === 'number' ? matchCount : 0
+    };
+    if (targetUrl) payload.destination_url = targetUrl;
+    window.gtag('event', 'search', payload);
+  }
+
+  function scheduleSearchTrack(term, matchCount) {
+    var q = String(term || '').trim();
+    if (q.length < 2) return;
+    if (searchTrackTimer) clearTimeout(searchTrackTimer);
+    searchTrackTimer = setTimeout(function () {
+      if (input.value.trim().toLowerCase() === q.toLowerCase() && q.toLowerCase() !== lastTrackedTerm) {
+        trackSearch(q, matchCount);
+      }
+    }, 1200);
+  }
 
   var BROWSE_CATEGORIES = [
     { label: 'Characters', url: 'characters/index.html' },
@@ -291,6 +321,7 @@
       empty.appendChild(resetBtn);
       panel.appendChild(empty);
       setExpanded(true);
+      scheduleSearchTrack(trimmed, 0);
       return;
     }
 
@@ -315,40 +346,44 @@
     list.className = 'nav-search-list';
 
     for (var i = 0; i < shown.length; i++) {
-      var entry = shown[i];
-      var link = document.createElement('a');
-      link.id = 'nav-search-opt-' + i;
-      link.className = 'nav-search-item';
-      link.href = resolveHref(entry.url);
-      link.setAttribute('role', 'option');
-      link.setAttribute('aria-selected', 'false');
+      (function (entry, idx) {
+        var link = document.createElement('a');
+        link.id = 'nav-search-opt-' + idx;
+        link.className = 'nav-search-item';
+        link.href = resolveHref(entry.url);
+        link.setAttribute('role', 'option');
+        link.setAttribute('aria-selected', 'false');
+        link.addEventListener('click', function () {
+          trackSearch(trimmed, matches.length, entry.url);
+        });
 
-      var top = document.createElement('div');
-      top.className = 'nav-search-item-top';
+        var top = document.createElement('div');
+        top.className = 'nav-search-item-top';
 
-      var titleSpan = document.createElement('span');
-      titleSpan.className = 'nav-search-title';
-      appendHighlightedText(titleSpan, entry.title, tokens);
+        var titleSpan = document.createElement('span');
+        titleSpan.className = 'nav-search-title';
+        appendHighlightedText(titleSpan, entry.title, tokens);
 
-      var catSpan = document.createElement('span');
-      catSpan.className = 'nav-search-cat';
-      catSpan.textContent = entry.category;
+        var catSpan = document.createElement('span');
+        catSpan.className = 'nav-search-cat';
+        catSpan.textContent = entry.category;
 
-      top.appendChild(titleSpan);
-      top.appendChild(catSpan);
+        top.appendChild(titleSpan);
+        top.appendChild(catSpan);
 
-      var descDiv = document.createElement('div');
-      descDiv.className = 'nav-search-desc';
-      appendHighlightedText(descDiv, entry.summary, tokens);
+        var descDiv = document.createElement('div');
+        descDiv.className = 'nav-search-desc';
+        appendHighlightedText(descDiv, entry.summary, tokens);
 
-      var urlDiv = document.createElement('div');
-      urlDiv.className = 'nav-search-url';
-      urlDiv.textContent = entry.url;
+        var urlDiv = document.createElement('div');
+        urlDiv.className = 'nav-search-url';
+        urlDiv.textContent = entry.url;
 
-      link.appendChild(top);
-      link.appendChild(descDiv);
-      link.appendChild(urlDiv);
-      list.appendChild(link);
+        link.appendChild(top);
+        link.appendChild(descDiv);
+        link.appendChild(urlDiv);
+        list.appendChild(link);
+      })(shown[i], i);
     }
 
     panel.appendChild(list);
@@ -359,6 +394,7 @@
     panel.appendChild(foot);
 
     setExpanded(true);
+    scheduleSearchTrack(trimmed, matches.length);
   }
 
   function buildCategoryChips() {
@@ -421,11 +457,14 @@
         var chosen = activeIndex >= 0 && currentMatches[activeIndex]
           ? currentMatches[activeIndex]
           : currentMatches[0];
+        trackSearch(input.value, currentMatches.length, chosen ? chosen.url : '');
         if (chosen) window.location.href = resolveHref(chosen.url);
       } else {
         loadIndex().then(function () {
           renderPanel(input.value);
-          if (currentMatches[0]) window.location.href = resolveHref(currentMatches[0].url);
+          var first = currentMatches[0];
+          trackSearch(input.value, currentMatches.length, first ? first.url : '');
+          if (first) window.location.href = resolveHref(first.url);
         });
       }
     } else if (e.key === 'Escape') {
@@ -450,4 +489,18 @@
   });
 
   updateClearVisibility();
+
+  if (window.location.search) {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var initialQuery = params.get('q');
+      if (initialQuery && initialQuery.trim()) {
+        input.value = initialQuery.trim();
+        updateClearVisibility();
+        loadIndex().then(function () {
+          renderPanel(input.value);
+        });
+      }
+    } catch (e) {}
+  }
 })();

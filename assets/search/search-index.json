@@ -622,5 +622,13 @@
     "url": "guides/exploration-guide.html#sec-3",
     "keywords": ["vehicles", "cars", "taxis", "buses", "subways", "helicopters", "boats"],
     "rank": 2
+  },
+  {
+    "title": "About ANANTA Wiki",
+    "category": "Site Information",
+    "summary": "Independent fan-made English reference covering ANANTA characters, database hubs, editorial verification standards, and contact information.",
+    "url": "about/",
+    "keywords": ["about", "editorial", "sources", "fan-made", "contact", "anantawiki"],
+    "rank": 2
   }
 ]
