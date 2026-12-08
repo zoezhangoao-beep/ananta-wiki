@@ -451,6 +451,37 @@ h1 {
       color: var(--muted);
     }
 
+    footer .footer-bottom-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 16px;
+    }
+
+    footer .footer-legal {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+    }
+
+    footer .footer-legal a {
+      color: #c8c7c4;
+      font-size: 12.5px;
+      font-weight: 400;
+      letter-spacing: normal;
+      text-decoration: underline;
+      text-decoration-color: rgba(216, 184, 121, 0.4);
+      text-underline-offset: 3px;
+      transition: color 0.2s ease, text-decoration-color 0.2s ease;
+    }
+
+    footer .footer-legal a:hover,
+    footer .footer-legal a:focus-visible {
+      color: var(--gold);
+      text-decoration-color: var(--gold);
+    }
+
     footer .footer-top-link {
       display: inline-flex;
       align-items: center;
@@ -535,6 +566,18 @@ h1 {
         align-items: flex-start;
         gap: 14px;
         padding-top: 18px;
+      }
+
+      footer .footer-bottom-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      footer .footer-legal a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 36px;
       }
 
       footer .footer-top-link {
@@ -1688,6 +1731,22 @@ section#faq {
 
   </style>
   <link rel="stylesheet" href="assets/search/search.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7NM16BHMZB');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpqsyp4grl");
+  </script>
 </head>
 
 <body>
@@ -2124,7 +2183,16 @@ section#faq {
     </div>
 
     <div class="footer-bottom">
-      <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+      <div class="footer-bottom-meta">
+        <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+        <nav class="footer-legal" aria-label="Site policies and contact">
+          <a href="privacy/">Privacy Policy</a>
+          <span aria-hidden="true">·</span>
+          <a href="terms/">Terms of Service</a>
+          <span aria-hidden="true">·</span>
+          <a href="contact/">Contact Us</a>
+        </nav>
+      </div>
       <a href="#" class="footer-top-link">Back to Top ↑</a>
     </div>
   </div>

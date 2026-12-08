@@ -488,6 +488,30 @@ footer {
   text-align: center;
 }
 
+footer .footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 10px;
+  font-size: 12.5px;
+}
+
+footer .footer-legal a {
+  color: #d6d7dc;
+  text-decoration: underline;
+  text-decoration-color: rgba(216, 184, 121, 0.4);
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+footer .footer-legal a:hover,
+footer .footer-legal a:focus-visible {
+  color: var(--gold);
+  text-decoration-color: var(--gold);
+}
+
 /* Navbar Collapse (matching Phase 1 global search breakpoint) */
 @media (max-width: 900px) {
   .navbar {
@@ -548,5 +572,11 @@ footer {
 
   .related-grid {
     grid-template-columns: 1fr;
+  }
+
+  footer .footer-legal a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
   }
 }
