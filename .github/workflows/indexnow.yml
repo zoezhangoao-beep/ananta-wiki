@@ -1,0 +1,192 @@
+name: IndexNow Auto-Submit
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Optional comma/space-separated URLs or HTML paths (leave blank to diff HEAD~1..HEAD)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-submit
+  cancel-in-progress: false
+
+jobs:
+  submit-indexnow:
+    runs-on: ubuntu-latest
+    env:
+      SITE_HOST: anantawiki.app
+      INDEXNOW_KEY: a28dfcdaa5db423bb98b8563cd5b449f
+      KEY_LOCATION: https://anantawiki.app/a28dfcdaa5db423bb98b8563cd5b449f.txt
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Detect changed HTML pages and map canonical URLs
+        id: detect
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          CURRENT_SHA: ${{ github.sha }}
+          MANUAL_URLS: ${{ inputs.urls }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+          import sys
+
+          host = os.environ["SITE_HOST"]
+          base_url = f"https://{host}"
+          key = os.environ["INDEXNOW_KEY"]
+          key_location = os.environ["KEY_LOCATION"]
+          event_name = os.environ.get("EVENT_NAME", "")
+          before_sha = os.environ.get("BEFORE_SHA", "").strip()
+          current_sha = os.environ.get("CURRENT_SHA", "HEAD").strip() or "HEAD"
+          manual_urls = os.environ.get("MANUAL_URLS", "").strip()
+
+          def map_html_path(rel_path: str):
+              p = rel_path.replace("\\", "/").strip().lstrip("./")
+              if not p or p == "404.html" or not p.endswith(".html"):
+                  return None
+              if p == "index.html":
+                  return f"{base_url}/"
+              if p.endswith("/index.html"):
+                  return f"{base_url}/{p[:-len('index.html')]}"
+              return f"{base_url}/{p}"
+
+          def normalize_manual_entry(token: str):
+              t = token.strip()
+              if not t:
+                  return None
+              if t.startswith("http://") or t.startswith("https://"):
+                  if not t.startswith(f"{base_url}/") and t != base_url:
+                      return None
+                  if t == base_url:
+                      return f"{base_url}/"
+                  rel = t[len(f"{base_url}/"):]
+                  rel = rel.split("#", 1)[0].split("?", 1)[0]
+                  if rel == "" or rel.endswith("/"):
+                      return f"{base_url}/{rel}"
+                  if rel.endswith(".html"):
+                      return map_html_path(rel)
+                  return None
+              return map_html_path(t)
+
+          urls = []
+          if event_name == "workflow_dispatch" and manual_urls:
+              for tok in re.split(r"[\s,]+", manual_urls):
+                  mapped = normalize_manual_entry(tok)
+                  if mapped:
+                      urls.append(mapped)
+          else:
+              zero_sha = "0" * 40
+              if event_name == "workflow_dispatch" or not before_sha or before_sha == zero_sha:
+                  has_parent = subprocess.run(
+                      ["git", "rev-parse", "--verify", "HEAD~1"],
+                      stdout=subprocess.DEVNULL,
+                      stderr=subprocess.DEVNULL,
+                  ).returncode == 0
+                  if has_parent:
+                      diff_cmd = ["git", "diff", "--name-status", "HEAD~1", "HEAD"]
+                  else:
+                      diff_cmd = None
+              else:
+                  diff_cmd = ["git", "diff", "--name-status", before_sha, current_sha]
+
+              if diff_cmd:
+                  out = subprocess.check_output(diff_cmd, text=True)
+                  for line in out.splitlines():
+                      if not line.strip():
+                          continue
+                      parts = line.split("\t")
+                      status = parts[0]
+                      candidates = []
+                      if status.startswith(("A", "M", "D")) and len(parts) >= 2:
+                          candidates.append(parts[1])
+                      elif status.startswith("R") and len(parts) >= 3:
+                          candidates.extend([parts[1], parts[2]])
+                      elif status.startswith("C") and len(parts) >= 3:
+                          candidates.append(parts[2])
+                      for path in candidates:
+                          mapped = map_html_path(path)
+                          if mapped:
+                              urls.append(mapped)
+              else:
+                  out = subprocess.check_output(["git", "ls-tree", "-r", "--name-only", "HEAD"], text=True)
+                  for path in out.splitlines():
+                      mapped = map_html_path(path)
+                      if mapped:
+                          urls.append(mapped)
+
+          deduped = list(dict.fromkeys(urls))
+          payload = {
+              "host": host,
+              "key": key,
+              "keyLocation": key_location,
+              "urlList": deduped,
+          }
+          with open("indexnow_payload.json", "w", encoding="utf-8") as f:
+              json.dump(payload, f, indent=2)
+
+          print(f"Detected {len(deduped)} IndexNow URL(s):")
+          for u in deduped:
+              print(f"  - {u}")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out_f:
+              out_f.write(f"has_urls={'true' if deduped else 'false'}\n")
+              out_f.write(f"url_count={len(deduped)}\n")
+          PY
+
+      - name: Wait for GitHub Pages deployment and verify key file
+        if: steps.detect.outputs.has_urls == 'true'
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            echo "Waiting 90s for GitHub Pages build and CDN refresh..."
+            sleep 90
+          fi
+          for i in 1 2 3 4 5 6; do
+            code=$(curl -sS -o /tmp/key.txt -w "%{http_code}" "$KEY_LOCATION" || echo "000")
+            body=$(tr -d '\r\n' < /tmp/key.txt 2>/dev/null || true)
+            if [ "$code" = "200" ] && [ "$body" = "$INDEXNOW_KEY" ]; then
+              echo "Verified $KEY_LOCATION (HTTP $code)"
+              exit 0
+            fi
+            echo "Attempt $i: HTTP $code, waiting 10s..."
+            sleep 10
+          done
+          echo "Failed to verify live IndexNow key at $KEY_LOCATION"
+          exit 1
+
+      - name: Submit URLs to IndexNow API
+        if: steps.detect.outputs.has_urls == 'true'
+        run: |
+          echo "Payload:"
+          cat indexnow_payload.json
+          echo ""
+          resp=$(curl -sS -w "\nHTTP_STATUS:%{http_code}" \
+            -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            --data-binary @indexnow_payload.json)
+          status=$(printf '%s\n' "$resp" | sed -n 's/^HTTP_STATUS://p')
+          body=$(printf '%s\n' "$resp" | sed '/^HTTP_STATUS:/d')
+          echo "IndexNow API HTTP Status: $status"
+          echo "IndexNow API Response Body: ${body:-<empty>}"
+          if [ "$status" = "200" ] || [ "$status" = "202" ]; then
+            echo "IndexNow submission succeeded."
+            exit 0
+          fi
+          echo "IndexNow submission failed with HTTP $status"
+          exit 1
