@@ -709,5 +709,70 @@
                          "news"
                      ],
         "rank":  1
+    },
+  {
+        "title":  "ANANTA Release Date, Platforms \u0026 Launch Timeline",
+        "category":  "Guides",
+        "summary":  "Confirmed January 15, 2027 global launch target across PS5, Steam/PC, iOS, and Android, plus full 2025–2027 milestone timeline.",
+        "url":  "release-date/",
+        "keywords":  [
+                         "release date",
+                         "january 15 2027",
+                         "launch date",
+                         "timeline",
+                         "ps5",
+                         "steam",
+                         "ios",
+                         "android"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "ANANTA System Requirements — PC, iOS \u0026 Android",
+        "category":  "Guides",
+        "summary":  "Platform compatibility matrix, confirmed NVIDIA DLSS 4.5 Super Resolution and frame generation details, and pre-launch storage prep.",
+        "url":  "system-requirements/",
+        "keywords":  [
+                         "system requirements",
+                         "pc specs",
+                         "dlss 4.5",
+                         "ios",
+                         "android",
+                         "ps5",
+                         "storage",
+                         "ray tracing"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "ANANTA Pre-Registration Guide \u0026 Milestone Tracker",
+        "category":  "Guides",
+        "summary":  "Step-by-step instructions to register on the official ANANTA portal, Steam wishlist, PlayStation Store, App Store, and Google Play.",
+        "url":  "pre-registration/",
+        "keywords":  [
+                         "pre-registration",
+                         "pre register",
+                         "wishlist",
+                         "rewards",
+                         "steam",
+                         "google play",
+                         "app store"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "ANANTA Redeem Codes \u0026 How to Claim Rewards",
+        "category":  "Guides",
+        "summary":  "Launch-tracked gift code status table with one-tap copy controls, in-game and web redemption steps, and error troubleshooting.",
+        "url":  "codes/",
+        "keywords":  [
+                         "redeem codes",
+                         "gift codes",
+                         "promo codes",
+                         "rewards",
+                         "claim rewards",
+                         "copy code"
+                     ],
+        "rank":  1
     }
 ]

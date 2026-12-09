@@ -164,6 +164,24 @@
 
       <div class="news-layout">
         <div class="news-article">
+          <div class="content-card news-video-embed">
+            <div class="news-video-frame">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="https://i.ytimg.com/vi/WhuqYZnHkW0/maxresdefault.jpg"
+                aria-label="ANANTA Official Gameplay Trailer (7:20)">
+                <source src="https://www.anantagame.com/2025/0922/e6d6799d3064d53e2f473ea6d83f4179.mp4" type="video/mp4">
+                Your browser does not support inline MP4 playback.
+              </video>
+            </div>
+            <div class="news-video-bar">
+              <span class="news-video-caption">Official Gameplay Trailer (7:20 · September 23, 2025)</span>
+              <a class="news-yt-btn" href="https://www.youtube.com/watch?v=WhuqYZnHkW0" target="_blank" rel="noopener noreferrer">Watch on YouTube (7:20) ↗</a>
+            </div>
+          </div>
+
           <article class="content-card" id="sec-roles">
             <div class="content-card-head">
               <h2>1. Playable Squad Roles &amp; Perspective Switching</h2>
@@ -284,18 +302,66 @@
 
   <footer>
     <div class="container">
-      <p>ANANTA Wiki is an independent fan-made website.</p>
-      <p>Not affiliated with the official game developers.</p>
-      <p>© 2026 ANANTA Wiki. All rights reserved.</p>
-      <nav class="footer-legal" aria-label="Site policies and contact">
-        <a href="../about/">About</a>
-        <span aria-hidden="true">·</span>
-        <a href="../privacy/">Privacy Policy</a>
-        <span aria-hidden="true">·</span>
-        <a href="../terms/">Terms of Service</a>
-        <span aria-hidden="true">·</span>
-        <a href="../contact/">Contact Us</a>
-      </nav>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="footer-logo">ANANTA <span>WIKI</span></a>
+          <div class="footer-notice">
+            <p><strong>ANANTA Wiki is an independent fan-made website.</strong></p>
+            <p>Not affiliated with the official game developers. All game assets, titles, and trademarks belong to their respective owners.</p>
+            <p class="footer-contact">Contact: <a href="mailto:contact@anantawiki.app">contact@anantawiki.app</a></p>
+          </div>
+        </div>
+
+        <nav aria-label="Footer navigation">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#home">Home</a></li>
+            <li><a href="../characters/index.html">Characters</a></li>
+            <li><a href="../index.html#database">Database</a></li>
+            <li><a href="../index.html#guides">Guides</a></li>
+            <li><a href="../news/">News</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Guides navigation">
+          <h3 class="footer-heading">Guides</h3>
+          <ul class="footer-links">
+            <li><a href="../guides/beginners-guide.html">Beginners Guide</a></li>
+            <li><a href="../guides/exploration-guide.html">Exploration Guide</a></li>
+            <li><a href="../guides/combat-guide.html">Combat Guide</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Launch resources">
+          <h3 class="footer-heading">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="../release-date/">Release Date</a></li>
+            <li><a href="../system-requirements/">System Requirements</a></li>
+            <li><a href="../pre-registration/">Pre-Registration</a></li>
+            <li><a href="../codes/">Redeem Codes</a></li>
+            <li><a href="../about/">About Us</a></li>
+            <li><a href="../contact/">Contact Us</a></li>
+            <li><a href="../privacy/">Privacy Policy</a></li>
+            <li><a href="../terms/">Terms of Service</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-meta">
+          <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+          <nav class="footer-legal" aria-label="Site policies and contact">
+            <a href="../about/">About</a>
+            <span aria-hidden="true">·</span>
+            <a href="../privacy/">Privacy Policy</a>
+            <span aria-hidden="true">·</span>
+            <a href="../terms/">Terms of Service</a>
+            <span aria-hidden="true">·</span>
+            <a href="../contact/">Contact Us</a>
+          </nav>
+        </div>
+        <a href="#top" class="footer-top-link">Back to Top ↑</a>
+      </div>
     </div>
   </footer>
   <script src="../assets/search/search.js" defer></script>

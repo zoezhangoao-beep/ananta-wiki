@@ -503,7 +503,7 @@ h1 {
 
     footer .footer-grid {
       display: grid;
-      grid-template-columns: minmax(260px, 1.45fr) repeat(2, minmax(170px, 1fr));
+      grid-template-columns: minmax(240px, 1.35fr) repeat(3, minmax(150px, 1fr));
       gap: 36px 40px;
       align-items: start;
       padding-bottom: 32px;
@@ -657,7 +657,7 @@ h1 {
       }
 
       footer .footer-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 28px 32px;
         padding-bottom: 26px;
       }
@@ -671,7 +671,7 @@ h1 {
       }
 
       footer .footer-links a {
-        min-height: 40px;
+        min-height: 44px;
       }
     }
 
@@ -1033,7 +1033,7 @@ h1 {
 
 @media (max-width: 768px) {
   #characters .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 14px;
   }
 
@@ -1096,7 +1096,7 @@ h1 {
 
 @media (max-width: 768px) {
   #database .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
   }
 
@@ -1144,7 +1144,7 @@ h1 {
 
 @media (max-width: 768px) {
   #database .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
   }
 
@@ -1352,7 +1352,7 @@ h1 {
 
 @media (max-width: 768px) {
   #guides .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 14px;
   }
 
@@ -1387,8 +1387,39 @@ h1 {
   }
 }
 
-/* Latest News & Updates */
-#news .section-heading {
+#guides .guides-resource-strip {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 12px;
+}
+
+#guides .guides-resource-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 9px 16px;
+  border-radius: 6px;
+  border: 1px solid rgba(216, 184, 121, 0.42);
+  background: rgba(216, 184, 121, 0.08);
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+#guides .guides-resource-link:hover,
+#guides .guides-resource-link:focus-visible {
+  background: rgba(216, 184, 121, 0.18);
+  border-color: var(--gold);
+  color: #ebd097;
+  outline: none;
+}
+
+/* Latest News & Updates */#news .section-heading {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
@@ -1692,7 +1723,7 @@ h1 {
   }
 
   #news .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 14px;
   }
 
@@ -1929,6 +1960,40 @@ section#faq {
   }
 }
 
+
+@media (max-width: 900px) {
+  footer .footer-links a,
+  footer .footer-legal a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+/* Unified Footer Contact & Touch Comfort */
+footer .footer-notice .footer-contact a {
+  color: var(--gold);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(216, 184, 121, 0.45);
+  text-underline-offset: 3px;
+}
+
+footer .footer-notice .footer-contact a:hover,
+footer .footer-notice .footer-contact a:focus-visible {
+  color: #ebd097;
+  text-decoration-color: var(--gold);
+}
+
+@media (max-width: 1024px) {
+  footer .footer-links a,
+  footer .footer-legal a,
+  footer .footer-notice .footer-contact a,
+  footer .footer-top-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
   </style>
   <link rel="stylesheet" href="assets/search/search.css">
 </head>
@@ -1973,7 +2038,7 @@ section#faq {
   </div>
 
   <div class="countdown-date">
-    January 15, 2027
+    <a href="release-date/" style="color: inherit; text-decoration: underline; text-decoration-color: rgba(216, 184, 121, 0.55); text-underline-offset: 4px;">January 15, 2027</a>
   </div>
 
   <div id="countdown">
@@ -2153,6 +2218,13 @@ section#faq {
           <div class="guide-cta"><span>Read Combat Guide →</span></div>
         </a>
       </div>
+
+      <div class="guides-resource-strip" aria-label="Launch planning resources">
+        <a class="guides-resource-link" href="release-date/">Release Date &amp; Timeline →</a>
+        <a class="guides-resource-link" href="system-requirements/">System Requirements →</a>
+        <a class="guides-resource-link" href="pre-registration/">Pre-Registration Guide →</a>
+        <a class="guides-resource-link" href="codes/">Redeem Codes Tracker →</a>
+      </div>
     </div>
   </section>
 
@@ -2276,7 +2348,7 @@ section#faq {
             <span class="faq-icon" aria-hidden="true"></span>
           </button>
           <div id="faq-panel-2" class="faq-panel" hidden>
-            <p>ANANTA is scheduled for a global release on January 15, 2027.</p>
+            <p>ANANTA is scheduled for a global release on January 15, 2027. Review full milestone details on the <a href="release-date/" style="color: var(--gold); text-decoration: underline;">ANANTA Release Date Hub</a> or follow our <a href="pre-registration/" style="color: var(--gold); text-decoration: underline;">Pre-Registration Guide</a>.</p>
           </div>
         </article>
 
@@ -2289,7 +2361,7 @@ section#faq {
             <span class="faq-icon" aria-hidden="true"></span>
           </button>
           <div id="faq-panel-3" class="faq-panel" hidden>
-            <p>ANANTA is announced for PC, PlayStation 5, iOS, and Android.</p>
+            <p>ANANTA is announced for PC, PlayStation 5, iOS, and Android. See compatibility notes and DLSS 4.5 details in <a href="system-requirements/" style="color: var(--gold); text-decoration: underline;">System Requirements</a> and launch reward tracking on the <a href="codes/" style="color: var(--gold); text-decoration: underline;">Redeem Codes page</a>.</p>
           </div>
         </article>
 
@@ -2343,7 +2415,8 @@ section#faq {
         <a href="#" class="footer-logo">ANANTA <span>WIKI</span></a>
         <div class="footer-notice">
           <p><strong>ANANTA Wiki is an independent fan-made website.</strong></p>
-          <p>Not affiliated with the official game developers.</p>
+          <p>Not affiliated with the official game developers. All game assets, titles, and trademarks belong to their respective owners.</p>
+          <p class="footer-contact">Contact: <a href="mailto:contact@anantawiki.app">contact@anantawiki.app</a></p>
         </div>
       </div>
 
@@ -2364,6 +2437,20 @@ section#faq {
           <li><a href="guides/beginners-guide.html">Beginners Guide</a></li>
           <li><a href="guides/exploration-guide.html">Exploration Guide</a></li>
           <li><a href="guides/combat-guide.html">Combat Guide</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Launch resources">
+        <h3 class="footer-heading">Resources</h3>
+        <ul class="footer-links">
+          <li><a href="release-date/">Release Date</a></li>
+          <li><a href="system-requirements/">System Requirements</a></li>
+          <li><a href="pre-registration/">Pre-Registration</a></li>
+          <li><a href="codes/">Redeem Codes</a></li>
+          <li><a href="about/">About Us</a></li>
+          <li><a href="contact/">Contact Us</a></li>
+          <li><a href="privacy/">Privacy Policy</a></li>
+          <li><a href="terms/">Terms of Service</a></li>
         </ul>
       </nav>
     </div>

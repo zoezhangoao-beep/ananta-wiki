@@ -356,7 +356,7 @@ footer {
 
 footer .footer-grid {
   display: grid;
-  grid-template-columns: minmax(260px, 1.45fr) repeat(2, minmax(170px, 1fr));
+  grid-template-columns: minmax(240px, 1.35fr) repeat(3, minmax(150px, 1fr));
   gap: 36px 40px;
   align-items: start;
   padding-bottom: 32px;
@@ -527,7 +527,7 @@ footer .footer-top-link:focus-visible {
   }
 
   footer .footer-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 28px 32px;
     padding-bottom: 26px;
   }
@@ -607,6 +607,40 @@ footer .footer-top-link:focus-visible {
 
   footer .footer-top-link {
     width: 100%;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 900px) {
+  footer .footer-links a,
+  footer .footer-legal a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+/* Unified Footer Contact & Touch Comfort */
+footer .footer-notice .footer-contact a {
+  color: var(--gold);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(216, 184, 121, 0.45);
+  text-underline-offset: 3px;
+}
+
+footer .footer-notice .footer-contact a:hover,
+footer .footer-notice .footer-contact a:focus-visible {
+  color: #ebd097;
+  text-decoration-color: var(--gold);
+}
+
+@media (max-width: 1024px) {
+  footer .footer-links a,
+  footer .footer-legal a,
+  footer .footer-notice .footer-contact a,
+  footer .footer-top-link {
+    display: inline-flex;
+    align-items: center;
     min-height: 44px;
   }
 }
