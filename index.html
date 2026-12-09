@@ -765,6 +765,18 @@ h1 {
   }
 }
 
+@media (max-width: 480px) {
+  .navbar nav {
+    flex-wrap: nowrap;
+    gap: clamp(10px, 3.2vw, 16px);
+  }
+
+  .navbar nav a {
+    font-size: clamp(12.5px, 3.4vw, 14px);
+    letter-spacing: 0.1px;
+  }
+}
+
 @media (max-width: 768px) {
 
   .hero {
@@ -775,21 +787,35 @@ h1 {
   }
 
   .hero-content {
-    padding: 55px 0;
+    padding: 22px 22px 44px;
     max-width: 100%;
     width: 100%;
   }
 
-  h1 {
-    font-size: clamp(42px, 10vw, 58px);
+  .hero .eyebrow {
+    font-size: clamp(10.5px, 2.8vw, 12px);
+    letter-spacing: clamp(1.6px, 0.48vw, 2.2px);
+    line-height: 1.45;
+    margin-bottom: 14px;
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 9.5vw, 54px);
     line-height: 1.08;
-    letter-spacing: -1.5px;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
   }
 
   .hero p {
-    max-width: 100%;
+    max-width: 46ch;
     font-size: 15px;
-    line-height: 1.7;
+    line-height: 1.75;
+    margin-bottom: 24px;
+  }
+
+  .hero .button {
+    margin-top: 4px;
   }
 
   .countdown-banner {
