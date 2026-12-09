@@ -630,5 +630,84 @@
     "url": "about/",
     "keywords": ["about", "editorial", "sources", "fan-made", "contact", "anantawiki"],
     "rank": 2
-  }
+  },
+  {
+        "title":  "ANANTA News \u0026 Feature Breakdowns",
+        "category":  "News",
+        "summary":  "Official ANANTA news coverage, DLSS 4.5 technical breakdowns, trailer analyses, and the January 15, 2027 global launch briefing.",
+        "url":  "news/index.html",
+        "keywords":  [
+                         "news",
+                         "updates",
+                         "dlss 4.5",
+                         "launch date",
+                         "gameplay video",
+                         "gameplay trailer"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "ANANTA Adding DLSS 4.5 — Tech Breakdown",
+        "category":  "News",
+        "summary":  "Breakdown of ANANTA upgrading to NVIDIA DLSS 4.5 with Super Resolution and Dynamic Multi Frame Generation for ray-traced PC performance.",
+        "url":  "news/ananta-dlss-4-5-support.html",
+        "keywords":  [
+                         "dlss 4.5",
+                         "dlss 4",
+                         "super resolution",
+                         "frame generation",
+                         "ray tracing",
+                         "pc tech",
+                         "news"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Global Release — January 15, 2027 Breakdown",
+        "category":  "News",
+        "summary":  "Coverage of the August 25, 2026 Launch Date Trailer confirming PS5, Steam/PC, App Store, and Google Play release across Nova City and Chongxiao.",
+        "url":  "news/global-release-january-15-2027.html",
+        "keywords":  [
+                         "january 15 2027",
+                         "global release",
+                         "launch date trailer",
+                         "ps5",
+                         "steam",
+                         "pre-registration",
+                         "news"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "ANANTA Gameplay Video Breakdown (10:27)",
+        "category":  "News",
+        "summary":  "Analysis of Captain arrival in Nova City, immediate company collapse, Maniac Chaos highway battle, 3C swinging, and environmental props.",
+        "url":  "news/gameplay-video-breakdown.html",
+        "keywords":  [
+                         "gameplay video",
+                         "captain",
+                         "maniac chaos",
+                         "traffic jam",
+                         "swinging",
+                         "props",
+                         "news"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "ANANTA Gameplay Trailer Analysis (7:20)",
+        "category":  "News",
+        "summary":  "Analysis of playable squad role switching, NCAA / DK9 / Cat Express client contracts, urban hotspots, and city vehicles.",
+        "url":  "news/gameplay-trailer-analysis.html",
+        "keywords":  [
+                         "gameplay trailer",
+                         "ncaa",
+                         "dk9",
+                         "cat express",
+                         "squad roles",
+                         "hacker",
+                         "news"
+                     ],
+        "rank":  1
+    }
 ]

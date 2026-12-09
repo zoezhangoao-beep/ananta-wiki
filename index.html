@@ -9,6 +9,7 @@
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="preload" as="image" href="/ananta_hero_background_preview.webp" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="website">
   <meta property="og:title" content="ANANTA Wiki - Game Database &amp; Guides">
@@ -1643,6 +1644,36 @@ h1 {
   color: var(--muted);
 }
 
+#news .news-section-footer {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+}
+
+#news .news-view-all {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 6px;
+  border: 1px solid rgba(216, 184, 121, 0.48);
+  background: rgba(216, 184, 121, 0.1);
+  color: var(--gold);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+#news .news-view-all:hover,
+#news .news-view-all:focus-visible {
+  background: rgba(216, 184, 121, 0.2);
+  border-color: var(--gold);
+  color: #ebd097;
+  outline: none;
+}
+
 @media (max-width: 900px) {
   #news .news-featured {
     grid-template-columns: minmax(0, 1.05fr) minmax(260px, 0.95fr);
@@ -1912,7 +1943,7 @@ section#faq {
       <a href="#characters">Characters</a>
       <a href="#database">Database</a>
       <a href="#guides">Guides</a>
-      <a href="#news">News</a>
+      <a href="news/">News</a>
     </nav>
 
     <div class="nav-search-wrap" data-search-base="">
@@ -2131,7 +2162,7 @@ section#faq {
         <h2>Latest News &amp; Updates</h2>
         <div class="section-heading-right">
           <span class="news-eyebrow">OFFICIAL FEED</span>
-          <a class="news-all-link" href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">Official Newsroom →</a>
+          <a class="news-all-link" href="news/">All News &amp; Breakdowns →</a>
         </div>
       </div>
 
@@ -2145,7 +2176,7 @@ section#faq {
           <h3>Global Release — January 15, 2027</h3>
           <p>The official Launch Date Trailer confirms ANANTA launches globally on January 15, 2027 across PlayStation 5, Steam/PC, App Store, and Google Play, featuring adventures between Nova City and Chongxiao's Lingyun City.</p>
           <div class="news-featured-actions">
-            <a class="btn-gold" href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">Official Pre-Registration →</a>
+            <a class="btn-gold" href="news/global-release-january-15-2027.html">Read Release Breakdown →</a>
           </div>
         </div>
 
@@ -2169,7 +2200,7 @@ section#faq {
       </article>
 
       <div class="cards">
-        <a class="card" href="https://www.anantagame.com/news/official/20260827/41397_1312458.html" target="_blank" rel="noopener noreferrer">
+        <a class="card" href="news/ananta-dlss-4-5-support.html">
           <div class="news-card-top">
             <span class="news-tag">PC TECH</span>
             <span class="news-date">August 27, 2026</span>
@@ -2177,12 +2208,12 @@ section#faq {
           <h3>ANANTA Adding DLSS 4.5</h3>
           <p>Having previously confirmed support for DLSS 4, ANANTA upgrades to DLSS 4.5 with Super Resolution and Dynamic Multi Frame Generation for higher frame rates and improved ray-traced visuals.</p>
           <div class="news-cta">
-            <span>Read Official Post ↗</span>
-            <span class="news-domain">anantagame.com</span>
+            <span>Read Tech Breakdown →</span>
+            <span class="news-domain">ANANTA Wiki News</span>
           </div>
         </a>
 
-        <a class="card" href="https://www.anantagame.com/news/official/20250924/41397_1261256.html" target="_blank" rel="noopener noreferrer">
+        <a class="card" href="news/gameplay-video-breakdown.html">
           <div class="news-card-top">
             <span class="news-tag">GAMEPLAY</span>
             <span class="news-date">September 25, 2025</span>
@@ -2190,12 +2221,12 @@ section#faq {
           <h3>ANANTA | Gameplay Video</h3>
           <p>Follows the newly arrived task force captain through a chaotic first day in Nova City — from the company shutting down immediately upon reporting in to a viral Maniac Chaos traffic incident.</p>
           <div class="news-cta">
-            <span>View Official Video ↗</span>
-            <span class="news-domain">anantagame.com</span>
+            <span>Read Video Breakdown →</span>
+            <span class="news-domain">ANANTA Wiki News</span>
           </div>
         </a>
 
-        <a class="card" href="https://www.anantagame.com/news/official/20250923/41397_1260743.html" target="_blank" rel="noopener noreferrer">
+        <a class="card" href="news/gameplay-trailer-analysis.html">
           <div class="news-card-top">
             <span class="news-tag">TRAILER</span>
             <span class="news-date">September 23, 2025</span>
@@ -2203,10 +2234,14 @@ section#faq {
           <h3>ANANTA | Gameplay Trailer</h3>
           <p>Introduces playable squad roles — including the department head, a well-to-do elite, and a hacker — carrying out missions for Nova City organizations such as NCAA, DK9, and Cat Express.</p>
           <div class="news-cta">
-            <span>View Official Trailer ↗</span>
-            <span class="news-domain">anantagame.com</span>
+            <span>Read Trailer Analysis →</span>
+            <span class="news-domain">ANANTA Wiki News</span>
           </div>
         </a>
+      </div>
+
+      <div class="news-section-footer">
+        <a class="news-view-all" href="news/">View All News →</a>
       </div>
     </div>
   </section>

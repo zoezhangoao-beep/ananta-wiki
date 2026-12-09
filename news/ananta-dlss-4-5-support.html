@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Analysis of ANANTA's official DLSS 4.5 upgrade on PC — covering Super Resolution, Dynamic Multi Frame Generation, ray-traced urban rendering, and launch platform context.">
+  <link rel="canonical" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html">
+  <title>ANANTA Adding DLSS 4.5: Super Resolution &amp; Frame Gen Breakdown | ANANTA Wiki</title>
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <meta property="og:site_name" content="ANANTA Wiki">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ANANTA Adding DLSS 4.5: Super Resolution &amp; Frame Gen Breakdown | ANANTA Wiki">
+  <meta property="og:description" content="Analysis of ANANTA's official DLSS 4.5 upgrade on PC — covering Super Resolution, Dynamic Multi Frame Generation, ray-traced urban rendering, and launch platform context.">
+  <meta property="og:url" content="https://anantawiki.app/news/ananta-dlss-4-5-support.html">
+  <meta property="og:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ANANTA Wiki - Game Database, Characters &amp; Guides">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ANANTA Adding DLSS 4.5: Super Resolution &amp; Frame Gen Breakdown | ANANTA Wiki">
+  <meta name="twitter:description" content="Analysis of ANANTA's official DLSS 4.5 upgrade on PC — covering Super Resolution, Dynamic Multi Frame Generation, ray-traced urban rendering, and launch platform context.">
+  <meta name="twitter:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="ANANTA Wiki - Game Database, Characters &amp; Guides">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "NewsArticle",
+        "@id": "https://anantawiki.app/news/ananta-dlss-4-5-support.html#article",
+        "headline": "ANANTA Adding DLSS 4.5: Super Resolution & Dynamic Multi Frame Generation Breakdown",
+        "description": "Analysis of ANANTA's official DLSS 4.5 upgrade on PC — covering Super Resolution, Dynamic Multi Frame Generation, ray-traced urban rendering, and launch platform context.",
+        "datePublished": "2026-08-27",
+        "dateModified": "2026-08-27",
+        "url": "https://anantawiki.app/news/ananta-dlss-4-5-support.html",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://anantawiki.app/news/ananta-dlss-4-5-support.html"
+        },
+        "image": "https://anantawiki.app/assets/images/og-cover.jpg",
+        "author": {
+          "@type": "Organization",
+          "name": "ANANTA Wiki",
+          "url": "https://anantawiki.app/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ANANTA Wiki",
+          "url": "https://anantawiki.app/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://anantawiki.app/apple-touch-icon.png"
+          }
+        },
+        "isPartOf": {
+          "@id": "https://anantawiki.app/#website"
+        },
+        "breadcrumb": {
+          "@id": "https://anantawiki.app/news/ananta-dlss-4-5-support.html#breadcrumb"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://anantawiki.app/news/ananta-dlss-4-5-support.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://anantawiki.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "News",
+            "item": "https://anantawiki.app/news/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "ANANTA Adding DLSS 4.5",
+            "item": "https://anantawiki.app/news/ananta-dlss-4-5-support.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="news.css">
+  <link rel="stylesheet" href="../assets/search/search.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7NM16BHMZB');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpqsyp4grl");
+  </script>
+</head>
+<body id="top">
+  <header>
+    <div class="container navbar">
+      <a href="../index.html" class="logo">ANANTA <span>WIKI</span></a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="../index.html#home">Home</a>
+        <a href="../characters/index.html">Characters</a>
+        <a href="../index.html#database">Database</a>
+        <a href="../index.html#guides">Guides</a>
+        <a href="index.html" class="active-link">News</a>
+      </nav>
+
+      <div class="nav-search-wrap" data-search-base="../">
+        <div class="nav-search">
+          <span class="nav-search-icon" aria-hidden="true">⌕</span>
+          <input id="header-search" type="search" placeholder="Search ANANTA Wiki..." aria-label="Search ANANTA Wiki" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+          <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="Clear search" hidden>✕</button>
+        </div>
+        <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="news-main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="index.html">News</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="current" aria-current="page">ANANTA Adding DLSS 4.5</span>
+      </nav>
+
+      <section class="news-hero">
+        <div class="news-hero-top">
+          <div class="news-hero-meta">
+            <span class="news-eyebrow">PC Technology</span>
+            <span class="status-pill">Officially Confirmed</span>
+          </div>
+          <span class="date-pill">Published August 27, 2026</span>
+        </div>
+        <h1>ANANTA Adding DLSS 4.5: What Super Resolution &amp; Dynamic Multi Frame Generation Mean for PC Players</h1>
+        <p class="news-intro">
+          Developer Naked Rain and publisher NetEase Games confirmed on August 27, 2026 that ANANTA is upgrading its previously announced DLSS 4 integration to NVIDIA DLSS 4.5 — bringing Super Resolution and Dynamic Multi Frame Generation to support ray-traced visuals across Nova City and Chongxiao.
+        </p>
+        <div class="quick-nav-links">
+          <a class="quick-pill" href="#sec-overview">Upgrade Summary</a>
+          <a class="quick-pill" href="#sec-world-impact">Open-World Visual Impact</a>
+          <a class="quick-pill" href="#sec-combat-traversal">Traversal &amp; Combat</a>
+          <a class="quick-pill" href="#sec-platform-notes">PC Launch Context</a>
+        </div>
+      </section>
+
+      <div class="news-layout">
+        <div class="news-article">
+          <article class="content-card" id="sec-overview">
+            <div class="content-card-head">
+              <h2>1. Upgrading From DLSS 4 to DLSS 4.5</h2>
+              <span class="badge-confirmed">Official Announcement</span>
+            </div>
+            <p>
+              Ahead of ANANTA's scheduled global launch on January 15, 2027, the official PC technical update announced that ANANTA is moving beyond its earlier DLSS 4 commitment directly to <strong>DLSS 4.5</strong>. Rather than offering a single upscaling toggle, the confirmed integration pairs two core capabilities: <strong>Super Resolution</strong> and <strong>Dynamic Multi Frame Generation</strong>.
+            </p>
+            <p>
+              In the official announcement, those technologies are explicitly tied to two player-facing goals: delivering higher frame rates and supporting improved ray-traced visuals. As cataloged in our <a class="inline-link" href="../mechanics/">Game Mechanics &amp; Tech Disclosures</a> database, DLSS 4.5 sits alongside ANANTA's Steam PC release plan (Steam App 4814120) as the clearest official signal yet regarding how Naked Rain is tuning modern GPU performance on desktop hardware.
+            </p>
+            <h3>Core Capabilities Highlighted</h3>
+            <ul class="fact-list">
+              <li><strong>Super Resolution:</strong> Reconstructs high-resolution image clarity from lower internal render resolutions while preserving sharp edges on dense urban architecture, signage, and character silhouettes.</li>
+              <li><strong>Dynamic Multi Frame Generation:</strong> Dynamically scales generated intermediate frames alongside GPU workload so fast camera sweeps maintain fluid pacing during demanding open-world sequences.</li>
+              <li><strong>Ray-Traced Visual Fidelity:</strong> Helps offset the computational cost of ray-traced lighting and reflective city materials without forcing players to choose strictly between crisp visuals and responsiveness.</li>
+            </ul>
+          </article>
+
+          <article class="content-card" id="sec-world-impact">
+            <div class="content-card-head">
+              <h2>2. Why Dense Urban Open Worlds Benefit Most</h2>
+              <span class="badge-confirmed">World &amp; Rendering</span>
+            </div>
+            <p>
+              Unlike sparse fantasy plains, ANANTA's announced world is built around packed modern metropolises. As documented across our <a class="inline-link" href="../locations/">Locations Database</a>, players will explore both the bustling towers and avenues of <strong>Nova City</strong> (including Downtown and the Veluxity Zone) and the scenic coastal and traditional districts of <strong>Chongxiao</strong> (including Lingyun City, Weilan Lake, Mingpu District, and Longqi Village).
+            </p>
+            <p>
+              Urban environments place heavy pressure on frame times for two reasons highlighted in ANANTA's official trailers and mechanics overview: first, reflective glass skyscrapers, wet asphalt streets, neon storefronts, and lakeside vistas create extensive opportunities for ray-traced reflections and global illumination; second, ANANTA builds depth vertically rather than merely horizontally. According to official disclosures covered in our <a class="inline-link" href="../guides/exploration-guide.html">Exploration Guide</a>, city buildings support three vertical layers of activity — <strong>rooftops</strong>, <strong>mid-level interiors</strong>, and <strong>ground floors</strong> — meaning geometry, lighting transitions, and NPC crowds continually stream in close proximity to the camera.
+            </p>
+            <p>
+              Dynamic Multi Frame Generation combined with Super Resolution is especially valuable when crossing thresholds between shaded street alleys, brightly lit interiors, and sweeping skyline vistas overlooking traffic lanes below.
+            </p>
+          </article>
+
+          <article class="content-card" id="sec-combat-traversal">
+            <div class="content-card-head">
+              <h2>3. Frame Pacing During 3C Traversal &amp; Street Combat</h2>
+              <span class="badge-confirmed">Gameplay Synergy</span>
+            </div>
+            <p>
+              High frame rates matter just as much for feel as they do for screenshots. Official previews following characters such as ACD task force leader <a class="inline-link" href="../characters/captain.html">Captain</a> emphasize fast transitions between on-foot movement, elevated <strong>3C swinging traversal</strong> between skyscrapers, and multi-vehicle navigation spanning cars, taxis, buses, subways, and helicopters. When swinging rapidly above Downtown traffic, abrupt frame drops immediately disrupt camera rhythm and spatial depth judgment.
+            </p>
+            <p>
+              The same requirement carries into street encounters. As outlined in our <a class="inline-link" href="../guides/combat-guide.html">Combat Guide</a>, ANANTA emphasizes dynamic environmental fighting — snatching golf clubs or trash bins off the sidewalk, disarming armed enemies mid-scuffle, and timing precise dodges, blocks, and counterattacks. Smooth frame delivery makes animations easier to read when multiple thugs, destructible props, and traffic hazards share the screen simultaneously.
+            </p>
+          </article>
+
+          <article class="content-card" id="sec-platform-notes">
+            <div class="content-card-head">
+              <h2>4. PC Readiness &amp; Verified Specification Status</h2>
+              <span class="badge-confirmed">Pre-Launch Scope</span>
+            </div>
+            <p>
+              While DLSS 4.5 support is officially confirmed ahead of launch, specific minimum and recommended PC hardware tiers — including CPU baselines, exact GPU model targets, RAM allocations, storage footprint, and quality presets — await formal publication from Naked Rain and NetEase Games. Similarly, while Steam lists ANANTA alongside PlayStation 5, App Store, and Google Play under the January 15, 2027 global launch window, DLSS 4.5 specifically applies to compatible NVIDIA GeForce RTX hardware on PC.
+            </p>
+            <p>
+              Players preparing ahead of release can track every confirmed system in the <a class="inline-link" href="../mechanics/">Mechanics Hub</a> or return to our <a class="inline-link" href="index.html">News Channel</a> as additional PC optimization notes and official specification sheets are published.
+            </p>
+            <div class="source-citation">
+              <strong>Reference Source:</strong>
+              <a href="https://www.anantagame.com/news/official/20260827/41397_1312458.html" target="_blank" rel="noopener noreferrer">Official ANANTA Website — "ANANTA Adding DLSS 4.5" (August 27, 2026) ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <aside class="news-sidebar">
+          <div class="sidebar-card">
+            <h3>Article Quick Facts</h3>
+            <ul class="fact-list">
+              <li><strong>Category:</strong> PC Technology</li>
+              <li><strong>Announced:</strong> August 27, 2026</li>
+              <li><strong>Confirmed Tech:</strong> NVIDIA DLSS 4.5</li>
+              <li><strong>Features:</strong> Super Resolution &amp; Dynamic Multi Frame Generation</li>
+              <li><strong>Visual Focus:</strong> Higher Frame Rates &amp; Ray-Traced Visuals</li>
+              <li><strong>Target Platform:</strong> Steam / PC (Compatible GPUs)</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related Wiki Pages</h3>
+            <ul class="sidebar-links">
+              <li><a href="../mechanics/">Mechanics &amp; Tech Disclosures <span aria-hidden="true">→</span></a></li>
+              <li><a href="../guides/exploration-guide.html">Exploration Guide <span aria-hidden="true">→</span></a></li>
+              <li><a href="../guides/combat-guide.html">Combat Guide <span aria-hidden="true">→</span></a></li>
+              <li><a href="../locations/">Locations Database <span aria-hidden="true">→</span></a></li>
+              <li><a href="index.html">All Official News <span aria-hidden="true">→</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <section class="related-section" aria-labelledby="related-news-heading">
+        <div class="related-head">
+          <h2 id="related-news-heading">More Official News Coverage</h2>
+          <a href="index.html">View All News →</a>
+        </div>
+        <div class="related-grid">
+          <a class="related-card" href="global-release-january-15-2027.html">
+            <span class="tag">Release · Aug 25, 2026</span>
+            <h3>Global Release — January 15, 2027</h3>
+            <p>Full breakdown of the launch date trailer, PS5/PC/mobile platforms, and dual-city adventure.</p>
+            <span class="go">Read Breakdown →</span>
+          </a>
+          <a class="related-card" href="gameplay-video-breakdown.html">
+            <span class="tag">Gameplay · Sep 25, 2025</span>
+            <h3>ANANTA | Gameplay Video</h3>
+            <p>Captain's first chaotic day in Nova City, Maniac Chaos traffic fights, and ACD duties.</p>
+            <span class="go">Read Breakdown →</span>
+          </a>
+          <a class="related-card" href="gameplay-trailer-analysis.html">
+            <span class="tag">Trailer · Sep 23, 2025</span>
+            <h3>ANANTA | Gameplay Trailer</h3>
+            <p>Playable squad roles, NCAA/DK9/Cat Express contracts, and interactive urban systems.</p>
+            <span class="go">Read Analysis →</span>
+          </a>
+        </div>
+      </section>
+
+      <div class="back-top-row">
+        <a class="back-link" href="index.html">← Back to News Channel</a>
+        <a class="back-link" href="#top">↑ Back to Top</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>ANANTA Wiki is an independent fan-made website.</p>
+      <p>Not affiliated with the official game developers.</p>
+      <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+      <nav class="footer-legal" aria-label="Site policies and contact">
+        <a href="../about/">About</a>
+        <span aria-hidden="true">·</span>
+        <a href="../privacy/">Privacy Policy</a>
+        <span aria-hidden="true">·</span>
+        <a href="../terms/">Terms of Service</a>
+        <span aria-hidden="true">·</span>
+        <a href="../contact/">Contact Us</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../assets/search/search.js" defer></script>
+</body>
+</html>
