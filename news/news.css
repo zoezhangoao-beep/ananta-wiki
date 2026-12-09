@@ -650,6 +650,28 @@ footer .footer-legal a:focus-visible {
   text-decoration-color: var(--gold);
 }
 
+/* Touch comfort for iPad & Mobile */
+@media (max-width: 1024px) {
+  nav.primary-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+  }
+
+  .quick-pill,
+  .back-link,
+  .sidebar-links a,
+  footer .footer-legal a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .sidebar-links a {
+    display: flex;
+  }
+}
+
 /* Navbar Collapse */
 @media (max-width: 900px) {
   .navbar {
@@ -735,6 +757,6 @@ footer .footer-legal a:focus-visible {
   footer .footer-legal a {
     display: inline-flex;
     align-items: center;
-    min-height: 36px;
+    min-height: 44px;
   }
 }
