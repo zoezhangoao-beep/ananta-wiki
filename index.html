@@ -1545,6 +1545,7 @@ h1 {
 #news .btn-gold {
   display: inline-flex;
   align-items: center;
+  min-height: 44px;
   gap: 6px;
   padding: 10px 18px;
   border-radius: 6px;
@@ -1576,7 +1577,8 @@ h1 {
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
 }
 
-#news .news-video-frame video {
+#news .news-video-frame video,
+#news .news-video-frame img {
   display: block;
   width: 100%;
   height: 100%;
@@ -2241,32 +2243,24 @@ footer .footer-notice .footer-contact a:focus-visible {
       <article class="news-featured">
         <div class="news-featured-body">
           <div class="news-meta">
-            <span class="news-tag">Featured Announcement</span>
-            <span class="news-date">August 25, 2026</span>
-            <span class="news-source">@ANANTA_Game YouTube · PlayStation Blog</span>
+            <span class="news-tag">Headline Briefing · Dec 8, 2026</span>
+            <span class="news-date">December 8, 2026</span>
+            <span class="news-source">PlayStation Blog · 8-Minute Overview</span>
           </div>
-          <h3>Global Release — January 15, 2027</h3>
-          <p>The official Launch Date Trailer confirms ANANTA launches globally on January 15, 2027 across PlayStation 5, Steam/PC, App Store, and Google Play, featuring adventures between Nova City and Chongxiao's Lingyun City.</p>
+          <h3>PS5 Pre-Orders Open &amp; 8-Minute Game Overview</h3>
+          <p>Confirms the January 15, 2027 (02:00 UTC) Free-to-Play launch across PS5, PC, iOS, and Android, opens the PlayStation Pre-Order Supply Pack with PS5 Pro Enhanced support, introduces female Captain Zhaozhao, and showcases Chongxiao, land/water/air vehicles, and squad switching.</p>
           <div class="news-featured-actions">
-            <a class="btn-gold" href="news/global-release-january-15-2027.html">Read Release Breakdown →</a>
+            <a class="btn-gold" href="news/ps5-8-minute-gameplay-overview.html">Read 8-Minute Overview →</a>
           </div>
         </div>
 
         <div class="news-featured-media">
           <div class="news-video-frame">
-            <video
-              controls
-              preload="none"
-              playsinline
-              poster="https://i.ytimg.com/vi/MM60juTPkSM/maxresdefault.jpg"
-              aria-label="ANANTA Launch Date Trailer (Global Release — January 15, 2027)">
-              <source src="https://www.anantagame.com/video/2026/0825/dea738c8efd2951edea9ff81123882f8.mp4" type="video/mp4">
-              Your browser does not support inline MP4 playback.
-            </video>
+            <img src="ananta_hero_background_preview.webp" alt="ANANTA PS5 Pre-Orders and 8-Minute Game Overview Trailer key artwork" loading="eager" fetchpriority="high" decoding="async">
           </div>
           <div class="news-video-fallback">
-            <span>Official Launch Date Trailer</span>
-            <a href="https://www.youtube.com/watch?v=MM60juTPkSM" target="_blank" rel="noopener noreferrer">Player unavailable? Watch on YouTube ↗</a>
+            <span>PS5 Pre-Order Supply Pack · Jan 15, 2027 (02:00 UTC)</span>
+            <a href="pre-registration/#sec-ps5-pack">View Supply Pack Details →</a>
           </div>
         </div>
       </article>
@@ -2285,6 +2279,19 @@ footer .footer-notice .footer-contact a:focus-visible {
           </div>
         </a>
 
+        <a class="card" href="news/global-release-january-15-2027.html">
+          <div class="news-card-top">
+            <span class="news-tag">LAUNCH REVEAL</span>
+            <span class="news-date">August 25, 2026</span>
+          </div>
+          <h3>Global Release — January 15, 2027</h3>
+          <p>The Launch Date Trailer confirms ANANTA launches globally on January 15, 2027 across PlayStation 5, Steam/PC, App Store, and Google Play, spanning adventures between Nova City and Chongxiao.</p>
+          <div class="news-cta">
+            <span>Read Release Breakdown →</span>
+            <span class="news-domain">ANANTA Wiki News</span>
+          </div>
+        </a>
+
         <a class="card" href="news/gameplay-video-breakdown.html">
           <div class="news-card-top">
             <span class="news-tag">GAMEPLAY</span>
@@ -2294,19 +2301,6 @@ footer .footer-notice .footer-contact a:focus-visible {
           <p>Follows the newly arrived task force captain through a chaotic first day in Nova City — from the company shutting down immediately upon reporting in to a viral Maniac Chaos traffic incident.</p>
           <div class="news-cta">
             <span>Read Video Breakdown →</span>
-            <span class="news-domain">ANANTA Wiki News</span>
-          </div>
-        </a>
-
-        <a class="card" href="news/gameplay-trailer-analysis.html">
-          <div class="news-card-top">
-            <span class="news-tag">TRAILER</span>
-            <span class="news-date">September 23, 2025</span>
-          </div>
-          <h3>ANANTA | Gameplay Trailer</h3>
-          <p>Introduces playable squad roles — including the department head, a well-to-do elite, and a hacker — carrying out missions for Nova City organizations such as NCAA, DK9, and Cat Express.</p>
-          <div class="news-cta">
-            <span>Read Trailer Analysis →</span>
             <span class="news-domain">ANANTA Wiki News</span>
           </div>
         </a>

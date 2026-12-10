@@ -1,644 +1,1185 @@
 [
-  {
-    "title": "ANANTA Characters Directory",
-    "category": "Characters",
-    "summary": "Explore the six officially confirmed ANANTA characters — Captain, Taffy, Richie, SHI YE, Yinglong, and Seymour — plus faction summaries.",
-    "url": "characters/index.html",
-    "keywords": ["roster", "factions", "confirmed characters", "profiles", "acd", "ncca", "lingyun"],
-    "rank": 1
-  },
-  {
-    "title": "Captain — Official Character Profile",
-    "category": "Characters",
-    "summary": "ACD task force leader in Nova City dealing with sudden company troubles, eccentric teammates, and urban chaos.",
-    "url": "characters/captain.html",
-    "keywords": ["acd", "task force captain", "protagonist", "traffic jam time to fly", "nova city", "leader"],
-    "rank": 1
-  },
-  {
-    "title": "Taffy — Official Character Profile",
-    "category": "Characters",
-    "summary": "ACD member and Yeet Squad founder who delivers bizarre cargo on her bike while aiming for a million-fan milestone.",
-    "url": "characters/taffy.html",
-    "keywords": ["acd", "yeet squad", "courier", "delivery", "bike", "cargo", "1m fans"],
-    "rank": 1
-  },
-  {
-    "title": "Richie — Official Character Profile",
-    "category": "Characters",
-    "summary": "Crime-fighter by day and moonlighter by night serving the ACD team; linked to NCCA and NCAA source notes.",
-    "url": "characters/richie.html",
-    "keywords": ["acd", "ncca", "ncaa", "crime fighter", "moonlight", "handgun", "officer"],
-    "rank": 1
-  },
-  {
-    "title": "SHI YE — Official Character Profile",
-    "category": "Characters",
-    "summary": "Old friend with plentiful ideas and tech at her disposal who handles cash and gets things done; affiliation TBC.",
-    "url": "characters/shi-ye.html",
-    "keywords": ["cash", "tech", "gadget", "contact", "shi ye", "tbc"],
-    "rank": 1
-  },
-  {
-    "title": "Yinglong (Wei Yinglong) — Official Character Profile",
-    "category": "Characters",
-    "summary": "21st Director of Lingyun managing the temple, protecting Longqi villagers from troublemakers, and watching her sister.",
-    "url": "characters/yinglong.html",
-    "keywords": ["wei yinglong", "lingyun", "21st director", "longqi", "temple", "matriarch"],
-    "rank": 1
-  },
-  {
-    "title": "Seymour — Official Character Profile",
-    "category": "Characters",
-    "summary": "Masked signal tracker operating from an RV who can locate anyone as long as there is a signal.",
-    "url": "characters/seymour.html",
-    "keywords": ["signal tracker", "rv", "mask", "hacker", "password", "tbc"],
-    "rank": 1
-  },
-  {
-    "title": "Character Faction Overview",
-    "category": "Characters",
-    "summary": "Breakdown of confirmed character affiliations across ACD Task Force, NCCA / NCAA, Lingyun / Longqi Temple, and TBC contacts.",
-    "url": "characters/index.html#factions",
-    "keywords": ["acd", "ncca", "ncaa", "lingyun", "longqi", "affiliations"],
-    "rank": 2
-  },
-  {
-    "title": "Characters Quick Reference Table",
-    "category": "Characters",
-    "summary": "Side-by-side summary of confirmed roles, affiliations, signature quotes, and unconfirmed stats for all six characters.",
-    "url": "characters/index.html#quick-reference",
-    "keywords": ["table", "comparison", "summary", "stats tbc", "rarity"],
-    "rank": 2
-  },
-  {
-    "title": "Missions & Quests Database",
-    "category": "Missions & Quests",
-    "summary": "Pre-launch reference covering story premises, named client organizations, urban roles, LSA & Vault Security lore, and TBC systems.",
-    "url": "missions/index.html",
-    "keywords": ["missions", "quests", "story", "contracts", "activities", "january 15 2027"],
-    "rank": 1
-  },
-  {
-    "title": "Nova City Arrival & ACD Crisis",
-    "category": "Missions & Quests",
-    "summary": "Captain's day-one premise leading a crumbling ACD task force after a viral Maniac Chaos traffic incident in Nova City.",
-    "url": "missions/#nova-arrival",
-    "keywords": ["nova city", "acd", "captain", "maniac chaos", "traffic jam", "opening", "story"],
-    "rank": 2
-  },
-  {
-    "title": "Dual-City Narrative Arc (Nova City & Chongxiao)",
-    "category": "Missions & Quests",
-    "summary": "Story premise contrasting newcomer life in Nova City with flying back to uncover hidden secrets in Chongxiao.",
-    "url": "missions/#dual-city-arc",
-    "keywords": ["nova city", "chongxiao", "two cities", "plane ticket", "story arc"],
-    "rank": 2
-  },
-  {
-    "title": "Team Standing & Social Media",
-    "category": "Missions & Quests",
-    "summary": "Gameplay theme pairing viral fame and social media clout with bolstering team reputation and Yeet Squad fan goals.",
-    "url": "missions/#social-reputation",
-    "keywords": ["social media", "influencer", "internet sensation", "yeet squad", "taffy", "reputation"],
-    "rank": 2
-  },
-  {
-    "title": "Named Client Organizations (NCAA / NCCA, DK9, Cat Express)",
-    "category": "Missions & Quests",
-    "summary": "Organizations issuing missions to the ACD, including the unresolved NCCA vs. NCAA spelling discrepancy.",
-    "url": "missions/#mission-clients",
-    "keywords": ["ncaa", "ncca", "dk9", "cat express", "clients", "organizations", "discrepancy"],
-    "rank": 2
-  },
-  {
-    "title": "Urban Roles & Mission Travel",
-    "category": "Missions & Quests",
-    "summary": "Playable roles (cop, hacker, delivery man, live-streamer, department head, elite, gang leader) and vehicle-assisted missions.",
-    "url": "missions/#playable-roles",
-    "keywords": ["cop", "ncca officer", "hacker", "delivery", "live-streamer", "gang leader", "vehicles"],
-    "rank": 2
-  },
-  {
-    "title": "Character Duties & Contacts",
-    "category": "Missions & Quests",
-    "summary": "Key work loops anchored in official bios across ACD Core (Captain, Taffy, Richie) and contacts (SHI YE, Seymour, Yinglong).",
-    "url": "missions/#character-duties",
-    "keywords": ["captain", "taffy", "richie", "seymour", "shi ye", "yinglong", "duties"],
-    "rank": 2
-  },
-  {
-    "title": "Lingjing Supervisory Agency (LSA) — Citizen Portal Cases",
-    "category": "Missions & Quests",
-    "summary": "Ten in-universe Chongxiao anomaly filings (Yanli Lane, Qijin Lane, Mingchun River, Yuntong vending machine) and talent certifications.",
-    "url": "missions/#lsa-portal-cases",
-    "keywords": ["lsa", "lingjing supervisory agency", "chongxiao", "citizen portal", "atypical talent", "lore"],
-    "rank": 2
-  },
-  {
-    "title": "Vault Security — Nova City Protection Contract Tiers",
-    "category": "Missions & Quests",
-    "summary": "In-universe private security service tiers (//A-1 Everyday Disturbances, //A-2 Personal Protection, //A-3 Lethal Threats); quest status TBC.",
-    "url": "missions/#vault-security-contracts",
-    "keywords": ["vault security", "vault dynamics group", "a-1", "a-2", "a-3", "contracts", "nova city"],
-    "rank": 2
-  },
-  {
-    "title": "Promenade & Crew Key Art",
-    "category": "Missions & Quests",
-    "summary": "Visual reference showing Captain and Taffy in a red convertible beside a film crew beneath an Aura Dynamics tower.",
-    "url": "missions/#visual-missions-keyart",
-    "keywords": ["key art", "convertible", "aura dynamics", "captain", "taffy", "cherry blossom"],
-    "rank": 2
-  },
-  {
-    "title": "24/7 City Life, Racing & Nightlife",
-    "category": "Missions & Quests",
-    "summary": "Hourly open-world activities featuring 3AM street racing, concert stages, nightlife, and on-demand livestreaming.",
-    "url": "missions/#activity-nightlife",
-    "keywords": ["3am street racing", "nightlife", "concert stage", "livestream", "24/7", "veluxity zone"],
-    "rank": 2
-  },
-  {
-    "title": "Stunts, Driving & Trailers",
-    "category": "Missions & Quests",
-    "summary": "Gameplay Trailer (7:20) and Gameplay Video (10:27) driving, Maniac Chaos, team switching, and KAZAMA stunt yard scenes.",
-    "url": "missions/#visual-trailer-vignettes",
-    "keywords": ["trailer", "kazama", "stunt yard", "maniac chaos", "team switching", "steam genre"],
-    "rank": 2
-  },
-  {
-    "title": "Unconfirmed Quest & Progression Systems",
-    "category": "Missions & Quests",
-    "summary": "Quest logs, main story chapters, daily commissions, co-op mission rules, XP/rewards, and Scope portal integration pending confirmation.",
-    "url": "missions/#unconfirmed-systems",
-    "keywords": ["quest log", "chapters", "commissions", "co-op", "rewards", "scope", "tbc"],
-    "rank": 2
-  },
-  {
-    "title": "ANANTA Game Mechanics Database",
-    "category": "Game Mechanics",
-    "summary": "Pre-launch systems reference covering 3C swinging traversal, vertical interiors, vehicles, combat, role switching, and platform disclosures.",
-    "url": "mechanics/index.html",
-    "keywords": ["game mechanics", "systems", "3c", "traversal", "combat", "roles", "dlss"],
-    "rank": 1
-  },
-  {
-    "title": "3C System & Swinging Traversal",
-    "category": "Game Mechanics",
-    "summary": "Ultra-free 3C (Character, Camera, Control) system letting players swing freely between buildings to reach destinations in sight.",
-    "url": "mechanics/#swinging-3c",
-    "keywords": ["3c", "character camera control", "swinging", "traversal", "grappling", "movement"],
-    "rank": 2
-  },
-  {
-    "title": "Three-Layer Vertical Interiors",
-    "category": "Game Mechanics",
-    "summary": "Accessible indoor and outdoor city architecture spanning three vertical layers: rooftops, mid-levels, and ground floors.",
-    "url": "mechanics/#vertical-interiors",
-    "keywords": ["vertical", "rooftops", "mid-levels", "ground floors", "interiors", "nova city", "captain"],
-    "rank": 2
-  },
-  {
-    "title": "Vehicles, Transit & Ocean Travel",
-    "category": "Game Mechanics",
-    "summary": "Subways, buses, cars, taxis, helicopters, bikes, and water navigation across maps and missions.",
-    "url": "mechanics/#vehicles-transit",
-    "keywords": ["vehicles", "cars", "taxis", "buses", "subways", "helicopters", "bikes", "rowboat", "ocean"],
-    "rank": 2
-  },
-  {
-    "title": "Interactive Terrain & Urban Props",
-    "category": "Game Mechanics",
-    "summary": "Dynamic environmental combat using city terrain and street objects such as golf clubs and trash bins as weapons.",
-    "url": "mechanics/#combat-terrain-props",
-    "keywords": ["environmental combat", "terrain", "props", "golf clubs", "trash bins", "improvised"],
-    "rank": 2
-  },
-  {
-    "title": "Enemy Disarming & Style Adaptation",
-    "category": "Game Mechanics",
-    "summary": "Combat mechanic allowing players to disarm enemies and wield their weapons mid-battle to adopt different combat styles.",
-    "url": "mechanics/#combat-disarming",
-    "keywords": ["disarm", "enemy weapons", "steal", "combat style", "adaptation"],
-    "rank": 2
-  },
-  {
-    "title": "Dodge, Block & Counterattack Defense",
-    "category": "Game Mechanics",
-    "summary": "Defensive combat mechanics emphasizing precise dodging and blocking to trigger counterattacks.",
-    "url": "mechanics/#combat-defense-counters",
-    "keywords": ["dodge", "block", "parry", "counterattack", "defense"],
-    "rank": 2
-  },
-  {
-    "title": "Seamless Role Switching",
-    "category": "Game Mechanics",
-    "summary": "Switch seamlessly between diverse urban roles — NCCA officer, hacker, delivery worker, live-streamer, elite, gang leader — with distinct stories.",
-    "url": "mechanics/#role-switching",
-    "keywords": ["role switching", "ncca", "ncaa", "hacker", "delivery", "live-streamer", "team switching"],
-    "rank": 2
-  },
-  {
-    "title": "Interactive Hotspots & Urban Impact",
-    "category": "Game Mechanics",
-    "summary": "Trigger map events such as petting cats in parks, gang clashes, and snooping on passersby's phones.",
-    "url": "mechanics/#city-hotspots",
-    "keywords": ["hotspots", "petting cats", "gang clashes", "phones", "sandbox", "nova city"],
-    "rank": 2
-  },
-  {
-    "title": "Lifelike NPCs & Whimsical Oddities",
-    "category": "Game Mechanics",
-    "summary": "Intelligent NPC behavior paired with chaotic urban oddities such as a toilet sprouting legs and sprinting down the road.",
-    "url": "mechanics/#npc-oddities",
-    "keywords": ["npc", "ai", "toilet", "chaotic", "whimsical", "oddities"],
-    "rank": 2
-  },
-  {
-    "title": "Social Media & 24/7 Livestreaming",
-    "category": "Game Mechanics",
-    "summary": "Social media mechanics for bolstering team standing alongside continuous 24/7 streamable city events.",
-    "url": "mechanics/#social-livestreaming",
-    "keywords": ["social media", "livestreaming", "24/7", "taffy", "yeet squad", "viral"],
-    "rank": 2
-  },
-  {
-    "title": "Promotional Traversal HUD",
-    "category": "Game Mechanics",
-    "summary": "Visual trailer HUD showing swinging via coiled black cables, a street minimap with N/M markers, and a top-right character timer.",
-    "url": "mechanics/#promotional-traversal-hud",
-    "keywords": ["hud", "minimap", "ui", "swinging cables", "taffy", "compass"],
-    "rank": 2
-  },
-  {
-    "title": "Online Modes, Store Disclosures & DLSS 4.5",
-    "category": "Game Mechanics",
-    "summary": "Steam App 4814120 tags (Single-player, MMO, Online Co-op, Cross-Platform Multiplayer, In-App Purchases) plus NVIDIA DLSS 4.5 support.",
-    "url": "mechanics/#store-disclosures-tech",
-    "keywords": ["mmo", "co-op", "multiplayer", "cross-platform", "dlss 4.5", "nvidia", "monetization"],
-    "rank": 2
-  },
-  {
-    "title": "Unconfirmed Mechanics & Progression Rules",
-    "category": "Game Mechanics",
-    "summary": "Keybinds, stamina cost, weapon durability, character unlocks, co-op limits, and PC/PS5 specs awaiting confirmation.",
-    "url": "mechanics/#unconfirmed-mechanics",
-    "keywords": ["controls", "keybinds", "stamina", "durability", "specs", "tbc"],
-    "rank": 2
-  },
-  {
-    "title": "Weapons & Combat Equipment Database",
-    "category": "Weapons",
-    "summary": "Pre-launch weapons reference covering urban prop weaponization, disarming, martial arts counters, visual firearms, and Vault Security gear.",
-    "url": "weapons/index.html",
-    "keywords": ["weapons", "combat equipment", "gear", "firearms", "props"],
-    "rank": 1
-  },
-  {
-    "title": "Urban Prop Weaponization",
-    "category": "Weapons",
-    "summary": "Using interactive city items like golf clubs and trash bins during fast-paced urban skirmishes.",
-    "url": "weapons/#urban-props",
-    "keywords": ["golf clubs", "trash bins", "props", "environmental weapons"],
-    "rank": 2
-  },
-  {
-    "title": "Disarming & Enemy Weapons",
-    "category": "Weapons",
-    "summary": "Taking defeated or engaged enemies' weapons mid-combat to experience varied combat styles.",
-    "url": "weapons/#disarming-weapons",
-    "keywords": ["disarming", "enemy weapons", "steal", "combat styles"],
-    "rank": 2
-  },
-  {
-    "title": "Unarmed Martial Arts & Counters",
-    "category": "Weapons",
-    "summary": "Close-quarters martial arts strikes combined with precise dodging and blocking to counterattack.",
-    "url": "weapons/#martial-arts-counters",
-    "keywords": ["martial arts", "unarmed", "fist", "dodge", "block", "counterattack"],
-    "rank": 2
-  },
-  {
-    "title": "NCCA-Marked Handgun & Gear",
-    "category": "Weapons",
-    "summary": "Promotional art depicting Richie with a blue-and-black sidearm stamped NCCA, forearm gear, and handcuffs (stats TBC).",
-    "url": "weapons/#visual-richie-handgun",
-    "keywords": ["ncca", "handgun", "sidearm", "richie", "handcuffs", "visual"],
-    "rank": 2
-  },
-  {
-    "title": "Scoped Long-Barrel Rifle",
-    "category": "Weapons",
-    "summary": "Official gallery scene depicting Richie aiming a scoped blue-and-orange long-barrel rifle from a helicopter.",
-    "url": "weapons/#visual-scoped-rifle",
-    "keywords": ["rifle", "scoped", "sniper", "helicopter", "richie", "acd"],
-    "rank": 2
-  },
-  {
-    "title": "\"Tame the Chaos\" Combat Props",
-    "category": "Weapons",
-    "summary": "Promotional artwork showing Captain throwing a tire with glowing blue hand energy against foes wielding improvised props.",
-    "url": "weapons/#visual-tame-chaos",
-    "keywords": ["tame the chaos", "captain", "tire", "blue energy", "combat props"],
-    "rank": 2
-  },
-  {
-    "title": "Vault Security — Flagship Contract //A-3 Combat Hardware",
-    "category": "Weapons",
-    "summary": "In-universe //A-3 Lethal Threats unit equipping 12 armed officers with heavy body armor, tactical comms, and armored vehicles.",
-    "url": "weapons/#vault-security-a3",
-    "keywords": ["vault security", "a-3", "lethal threats", "body armor", "tactical", "lore"],
-    "rank": 2
-  },
-  {
-    "title": "Unconfirmed Weapon Systems",
-    "category": "Weapons",
-    "summary": "Weapon catalog, rarities, ammo capacity, crafting, upgrades, and equip slots pending official confirmation.",
-    "url": "weapons/#unconfirmed-systems",
-    "keywords": ["weapon catalog", "rarity", "ammo", "upgrades", "tbc"],
-    "rank": 2
-  },
-  {
-    "title": "ANANTA Items & Resources Database",
-    "category": "Items",
-    "summary": "Currencies (Golvent, Jillion Vouchers, Yuntong), pre-registration cosmetics, LSA certifications, and verified worldbuilding objects.",
-    "url": "items/index.html",
-    "keywords": ["items", "resources", "currencies", "cosmetics", "rewards", "certifications"],
-    "rank": 1
-  },
-  {
-    "title": "Golvent",
-    "category": "Items",
-    "summary": "Confirmed currency mentioned in official promotional quotes (\"You owe me 500 Golvent. How would you like to pay?\").",
-    "url": "items/#golvent",
-    "keywords": ["golvent", "currency", "money", "500 golvent"],
-    "rank": 2
-  },
-  {
-    "title": "Jillion Vouchers",
-    "category": "Items",
-    "summary": "Official pre-registration milestone reward depicted as an iridescent voucher card; redemption rules TBC.",
-    "url": "items/#jillion-vouchers",
-    "keywords": ["jillion vouchers", "currency", "voucher", "pre-registration reward"],
-    "rank": 2
-  },
-  {
-    "title": "Yuntong",
-    "category": "Items",
-    "summary": "Confirmed currency in 1 Yuntong coin units referenced in LSA Case 836301910458 (buying a 3.5 Yuntong tea from a vending machine).",
-    "url": "items/#yuntong",
-    "keywords": ["yuntong", "coins", "tea", "vending machine", "currency", "lsa"],
-    "rank": 2
-  },
-  {
-    "title": "Clothing Dye",
-    "category": "Items",
-    "summary": "Outfit customization cosmetic item awarded at the 20,000,000 Pre-Registration tier (white dropper bottle icon).",
-    "url": "items/#clothing-dye",
-    "keywords": ["clothing dye", "cosmetic", "outfit", "pre-registration", "20000000"],
-    "rank": 2
-  },
-  {
-    "title": "Profile Card",
-    "category": "Items",
-    "summary": "Player profile cosmetic item awarded at the 25,000,000 Pre-Registration milestone (blue starry emblem card).",
-    "url": "items/#profile-card",
-    "keywords": ["profile card", "cosmetic", "emblem", "pre-registration", "25000000"],
-    "rank": 2
-  },
-  {
-    "title": "Character Outfit",
-    "category": "Items",
-    "summary": "Wearable outfit reward tied to the 35,000,000 Pre-Registration milestone (white-and-blue collared polo shirt).",
-    "url": "items/#character-outfit",
-    "keywords": ["character outfit", "polo shirt", "cosmetic", "wearable", "35000000"],
-    "rank": 2
-  },
-  {
-    "title": "Car Paint Selector",
-    "category": "Items",
-    "summary": "Four-slide vehicle livery customization reward tied to the 7,000,000 Social Media Followers milestone.",
-    "url": "items/#car-paint-selector",
-    "keywords": ["car paint", "livery", "vehicle customization", "followers milestone", "cosmetic"],
-    "rank": 2
-  },
-  {
-    "title": "Atypical Talent Certificate & Commemorative Version",
-    "category": "Items",
-    "summary": "Official LSA certification credentials issued after exam verification and pickup in Chongxiao worldbuilding lore.",
-    "url": "items/#atypical-talent-certificate",
-    "keywords": ["certificate", "atypical talent", "lsa", "exam", "valid id"],
-    "rank": 2
-  },
-  {
-    "title": "Limited-Edition Badges (LSA)",
-    "category": "Items",
-    "summary": "Portal lore collectibles redeemable with accumulated LSA Special Event community service hours.",
-    "url": "items/#limited-edition-badges",
-    "keywords": ["badges", "limited-edition", "lsa", "service hours", "collectible"],
-    "rank": 2
-  },
-  {
-    "title": "ACD Delivery Cargo / Merchandise",
-    "category": "Items",
-    "summary": "Bizarre cargo delivered by Taffy on her bike and merchandise referenced in official ACD dialogue.",
-    "url": "items/#bizarre-cargo",
-    "keywords": ["acd", "cargo", "merchandise", "taffy", "delivery"],
-    "rank": 2
-  },
-  {
-    "title": "Dream Garden Seasonal Menu",
-    "category": "Items",
-    "summary": "In-universe Dream Garden Sweet Spring Menu whipped up by Maid Aileen in promotional brand lore.",
-    "url": "items/#dream-garden-menu",
-    "keywords": ["dream garden", "sweet spring menu", "maid aileen", "food", "lore"],
-    "rank": 2
-  },
-  {
-    "title": "Buddy Paws Blind Bags & SnowPeak Goodies",
-    "category": "Items",
-    "summary": "Holiday-themed promotional collectibles referenced alongside exclusive Buddy Paws Christmas blind bags.",
-    "url": "items/#buddy-paws-blind-bags",
-    "keywords": ["buddy paws", "blind bags", "snowpeak", "christmas", "goodies"],
-    "rank": 2
-  },
-  {
-    "title": "Fubao Food Product Lines",
-    "category": "Items",
-    "summary": "Official FUBAO FOOD portal product mentions showcasing snack foods and beverages in worldbuilding lore.",
-    "url": "items/#fubao-food",
-    "keywords": ["fubao food", "snacks", "portal", "brand lore"],
-    "rank": 2
-  },
-  {
-    "title": "Verified Worldbuilding Objects & Props",
-    "category": "Items",
-    "summary": "Catalog of lore objects including 3.5 Yuntong tea, Infinite Cola, SNACK vending machine art, and Vault Security equipment.",
-    "url": "items/#worldbuilding-objects",
-    "keywords": ["infinite cola", "snack", "yuntong tea", "vending machine", "worldbuilding"],
-    "rank": 2
-  },
-  {
-    "title": "ANANTA Locations & Maps Database",
-    "category": "Locations",
-    "summary": "Explore confirmed cities (Nova City and Chongxiao), five showcased areas, notable landmarks, and map TBC notes.",
-    "url": "locations/index.html",
-    "keywords": ["locations", "maps", "cities", "districts", "landmarks", "nova city", "chongxiao"],
-    "rank": 1
-  },
-  {
-    "title": "Cities & Regions (Nova City & Chongxiao)",
-    "category": "Locations",
-    "summary": "Confirmed urban hubs Nova City (Downtown) and Chongxiao (Weilan Lake, Mingpu District), plus Lingyun regional references.",
-    "url": "locations/#cities",
-    "keywords": ["nova city", "chongxiao", "lingyun", "cities", "regions"],
-    "rank": 2
-  },
-  {
-    "title": "Downtown (Nova City)",
-    "category": "Locations",
-    "summary": "Confirmed Nova City district featuring a giant red Ferris wheel, skyscrapers, bustling avenues, Frank Forker, and Victor references.",
-    "url": "locations/#downtown",
-    "keywords": ["downtown", "nova city", "ferris wheel", "frank forker", "victor"],
-    "rank": 2
-  },
-  {
-    "title": "Weilan Lake",
-    "category": "Locations",
-    "summary": "Chongxiao lakeside area home to Bachong Pagoda, stone lanterns, Joy Cart Market, and wooden rowboat water traversal.",
-    "url": "locations/#weilan-lake",
-    "keywords": ["weilan lake", "bachong pagoda", "chongxiao", "lingyun", "joy cart market", "rowboat"],
-    "rank": 2
-  },
-  {
-    "title": "Mingpu District",
-    "category": "Locations",
-    "summary": "Riverside Lingyun district featuring Zenith Tower shadows, Chongxiao subway lines, and the Lingjing Supervisory Agency.",
-    "url": "locations/#mingpu-district",
-    "keywords": ["mingpu district", "zenith tower", "lingyun", "lsa", "chongxiao"],
-    "rank": 2
-  },
-  {
-    "title": "Longqi Village",
-    "category": "Locations",
-    "summary": "Traditional village protected by Yinglong alongside the unnamed temple she directs and Tie Shan's interactive callout.",
-    "url": "locations/#longqi-village",
-    "keywords": ["longqi village", "yinglong", "lingyun", "temple", "tie shan"],
-    "rank": 2
-  },
-  {
-    "title": "Veluxity Zone",
-    "category": "Locations",
-    "summary": "Industrial showcase area associated with Reign Construction / Reign Group, ParaBoar, concert stages, and the KAZAMA stunt yard.",
-    "url": "locations/#veluxity-zone",
-    "keywords": ["veluxity zone", "reign group", "paraboar", "stunt yard", "concert stage"],
-    "rank": 2
-  },
-  {
-    "title": "Landmarks & Notable Places Table",
-    "category": "Locations",
-    "summary": "Reference table covering Bachong Pagoda, Zenith Tower, Giant Red Ferris Wheel, LSA, Longqi temple, Reign Group, and portals.",
-    "url": "locations/#landmarks",
-    "keywords": ["bachong pagoda", "zenith tower", "ferris wheel", "aerie bank", "saturn entertainment"],
-    "rank": 2
-  },
-  {
-    "title": "Map Information & To Be Confirmed",
-    "category": "Locations",
-    "summary": "Confirms no official world map, district boundaries, coordinates, or subway route map has been published yet.",
-    "url": "locations/#map-tbc",
-    "keywords": ["world map", "minimap", "coordinates", "subway map", "tbc"],
-    "rank": 2
-  },
-  {
-    "title": "ANANTA Beginner's Guide",
-    "category": "Guides",
-    "summary": "Starter guide introducing Nova City, ACD, NCAA / DK9 / Cat Express mission groups, featured characters, and release info.",
-    "url": "guides/beginners-guide.html",
-    "keywords": ["beginner guide", "starter guide", "nova city", "acd", "ncaa", "platforms"],
-    "rank": 1
-  },
-  {
-    "title": "Confirmed Organizations & Playable Roles (Beginner's Guide)",
-    "category": "Guides",
-    "summary": "Overview of ACD, NCAA, DK9, Cat Express, and urban roles from cop and hacker to delivery worker and streamer.",
-    "url": "guides/beginners-guide.html#sec-2",
-    "keywords": ["organizations", "acd", "ncaa", "dk9", "cat express", "roles", "beginner"],
-    "rank": 2
-  },
-  {
-    "title": "ANANTA Combat Guide",
-    "category": "Guides",
-    "summary": "Overview of confirmed combat systems: environmental prop weapons (golf clubs, trash bins), disarming, and counters.",
-    "url": "guides/combat-guide.html",
-    "keywords": ["combat guide", "battle", "props", "disarming", "counters", "martial arts"],
-    "rank": 1
-  },
-  {
-    "title": "Dynamic Environmental Combat & Props (Combat Guide)",
-    "category": "Guides",
-    "summary": "How interactive city terrain and everyday street props become effective improvised battle tools.",
-    "url": "guides/combat-guide.html#sec-1",
-    "keywords": ["environmental combat", "golf clubs", "trash bins", "terrain", "props"],
-    "rank": 2
-  },
-  {
-    "title": "Disarming Enemies & Counterattacking (Combat Guide)",
-    "category": "Guides",
-    "summary": "Taking enemy weapons mid-battle alongside precise dodging and blocking for counterattacks.",
-    "url": "guides/combat-guide.html#sec-2",
-    "keywords": ["disarming", "dodge", "block", "counterattack", "combat guide"],
-    "rank": 2
-  },
-  {
-    "title": "ANANTA Exploration Guide",
-    "category": "Guides",
-    "summary": "Verified exploration details covering Nova City, Chongxiao, three vertical layers, 3C swinging traversal, and vehicles.",
-    "url": "guides/exploration-guide.html",
-    "keywords": ["exploration guide", "nova city", "chongxiao", "3c", "swinging", "vehicles"],
-    "rank": 1
-  },
-  {
-    "title": "Announced Cities & Vertical World Layers (Exploration Guide)",
-    "category": "Guides",
-    "summary": "Exploring Nova City and Chongxiao across accessible rooftops, mid-level interiors, and ground floors.",
-    "url": "guides/exploration-guide.html#sec-1",
-    "keywords": ["nova city", "chongxiao", "vertical layers", "rooftops", "interiors"],
-    "rank": 2
-  },
-  {
-    "title": "3C System & Swinging Traversal (Exploration Guide)",
-    "category": "Guides",
-    "summary": "How ANANTA's ultra-free 3C (Character, Camera, Control) architecture enables swinging traversal across the skyline.",
-    "url": "guides/exploration-guide.html#sec-2",
-    "keywords": ["3c", "swinging", "traversal", "skyline", "movement"],
-    "rank": 2
-  },
-  {
-    "title": "Official Vehicles & City Interactions (Exploration Guide)",
-    "category": "Guides",
-    "summary": "Cruising maps and completing missions with cars, taxis, buses, subways, helicopters, bikes, and boats.",
-    "url": "guides/exploration-guide.html#sec-3",
-    "keywords": ["vehicles", "cars", "taxis", "buses", "subways", "helicopters", "boats"],
-    "rank": 2
-  },
-  {
-    "title": "About ANANTA Wiki",
-    "category": "Site Information",
-    "summary": "Independent fan-made English reference covering ANANTA characters, database hubs, editorial verification standards, and contact information.",
-    "url": "about/",
-    "keywords": ["about", "editorial", "sources", "fan-made", "contact", "anantawiki"],
-    "rank": 2
-  },
-  {
+    {
+        "title":  "ANANTA Characters Directory",
+        "category":  "Characters",
+        "summary":  "Explore the six officially confirmed ANANTA characters — Captain, Taffy, Richie, SHI YE, Yinglong, and Seymour — plus faction summaries.",
+        "url":  "characters/index.html",
+        "keywords":  [
+                         "roster",
+                         "factions",
+                         "confirmed characters",
+                         "profiles",
+                         "acd",
+                         "ncca",
+                         "lingyun"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Captain / Zhaozhao — Official Character Profile",
+        "category":  "Characters",
+        "summary":  "Male Captain and female protagonist Zhaozhao rebuilding the Anti-Chaos Directorate (ACD) alongside Taffy through influencer progression, Chaos anomalies, and martial arts.",
+        "url":  "characters/captain.html",
+        "keywords":  [
+                         "acd",
+                         "anti-chaos directorate",
+                         "task force captain",
+                         "protagonist",
+                         "zhaozhao",
+                         "influencer",
+                         "traffic jam time to fly",
+                         "nova city",
+                         "chongxiao",
+                         "leader"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Taffy — Official Character Profile",
+        "category":  "Characters",
+        "summary":  "ACD member and Yeet Squad founder who delivers bizarre cargo on her bike while aiming for a million-fan milestone.",
+        "url":  "characters/taffy.html",
+        "keywords":  [
+                         "acd",
+                         "yeet squad",
+                         "courier",
+                         "delivery",
+                         "bike",
+                         "cargo",
+                         "1m fans"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Richie — Official Character Profile",
+        "category":  "Characters",
+        "summary":  "Crime-fighter by day and moonlighter by night serving the ACD team; linked to NCCA and NCAA source notes.",
+        "url":  "characters/richie.html",
+        "keywords":  [
+                         "acd",
+                         "ncca",
+                         "ncaa",
+                         "crime fighter",
+                         "moonlight",
+                         "handgun",
+                         "officer"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "SHI YE — Official Character Profile",
+        "category":  "Characters",
+        "summary":  "Old friend with plentiful ideas and tech at her disposal who handles cash and gets things done; affiliation TBC.",
+        "url":  "characters/shi-ye.html",
+        "keywords":  [
+                         "cash",
+                         "tech",
+                         "gadget",
+                         "contact",
+                         "shi ye",
+                         "tbc"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Yinglong (Wei Yinglong) — Official Character Profile",
+        "category":  "Characters",
+        "summary":  "21st Director of Lingyun managing the temple, protecting Longqi villagers from troublemakers, and watching her sister.",
+        "url":  "characters/yinglong.html",
+        "keywords":  [
+                         "wei yinglong",
+                         "lingyun",
+                         "21st director",
+                         "longqi",
+                         "temple",
+                         "matriarch"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Seymour — Official Character Profile",
+        "category":  "Characters",
+        "summary":  "Masked signal tracker operating from an RV who can locate anyone as long as there is a signal.",
+        "url":  "characters/seymour.html",
+        "keywords":  [
+                         "signal tracker",
+                         "rv",
+                         "mask",
+                         "hacker",
+                         "password",
+                         "tbc"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Character Faction Overview",
+        "category":  "Characters",
+        "summary":  "Breakdown of confirmed character affiliations across ACD Task Force, NCCA / NCAA, Lingyun / Longqi Temple, and TBC contacts.",
+        "url":  "characters/index.html#factions",
+        "keywords":  [
+                         "acd",
+                         "ncca",
+                         "ncaa",
+                         "lingyun",
+                         "longqi",
+                         "affiliations"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Characters Quick Reference Table",
+        "category":  "Characters",
+        "summary":  "Side-by-side summary of confirmed roles, affiliations, signature quotes, and unconfirmed stats for all six characters.",
+        "url":  "characters/index.html#quick-reference",
+        "keywords":  [
+                         "table",
+                         "comparison",
+                         "summary",
+                         "stats tbc",
+                         "rarity"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Missions \u0026 Quests Database",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Pre-launch reference covering story premises, named client organizations, urban roles, LSA \u0026 Vault Security lore, and TBC systems.",
+        "url":  "missions/index.html",
+        "keywords":  [
+                         "missions",
+                         "quests",
+                         "story",
+                         "contracts",
+                         "activities",
+                         "january 15 2027"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Nova City Arrival \u0026 ACD Crisis",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Captain\u0027s day-one premise leading a crumbling ACD task force after a viral Maniac Chaos traffic incident in Nova City.",
+        "url":  "missions/#nova-arrival",
+        "keywords":  [
+                         "nova city",
+                         "acd",
+                         "captain",
+                         "maniac chaos",
+                         "traffic jam",
+                         "opening",
+                         "story"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Dual-City Narrative Arc (Nova City \u0026 Chongxiao)",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Story premise contrasting newcomer life in Nova City with flying back to uncover hidden secrets in Chongxiao.",
+        "url":  "missions/#dual-city-arc",
+        "keywords":  [
+                         "nova city",
+                         "chongxiao",
+                         "two cities",
+                         "plane ticket",
+                         "story arc"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Team Standing \u0026 Social Media",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Gameplay theme pairing viral fame and social media clout with bolstering team reputation and Yeet Squad fan goals.",
+        "url":  "missions/#social-reputation",
+        "keywords":  [
+                         "social media",
+                         "influencer",
+                         "internet sensation",
+                         "yeet squad",
+                         "taffy",
+                         "reputation"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Named Client Organizations (NCAA / NCCA, DK9, Cat Express)",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Organizations issuing missions to the ACD, including the unresolved NCCA vs. NCAA spelling discrepancy.",
+        "url":  "missions/#mission-clients",
+        "keywords":  [
+                         "ncaa",
+                         "ncca",
+                         "dk9",
+                         "cat express",
+                         "clients",
+                         "organizations",
+                         "discrepancy"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Urban Roles \u0026 Mission Travel",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Playable roles (cop, hacker, delivery man, live-streamer, department head, elite, gang leader) and vehicle-assisted missions.",
+        "url":  "missions/#playable-roles",
+        "keywords":  [
+                         "cop",
+                         "ncca officer",
+                         "hacker",
+                         "delivery",
+                         "live-streamer",
+                         "gang leader",
+                         "vehicles"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Character Duties \u0026 Contacts",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Key work loops anchored in official bios across ACD Core (Captain, Taffy, Richie) and contacts (SHI YE, Seymour, Yinglong).",
+        "url":  "missions/#character-duties",
+        "keywords":  [
+                         "captain",
+                         "taffy",
+                         "richie",
+                         "seymour",
+                         "shi ye",
+                         "yinglong",
+                         "duties"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Lingjing Supervisory Agency (LSA) — Citizen Portal Cases",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Ten in-universe Chongxiao anomaly filings (Yanli Lane, Qijin Lane, Mingchun River, Yuntong vending machine) and talent certifications.",
+        "url":  "missions/#lsa-portal-cases",
+        "keywords":  [
+                         "lsa",
+                         "lingjing supervisory agency",
+                         "chongxiao",
+                         "citizen portal",
+                         "atypical talent",
+                         "lore"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Vault Security — Nova City Protection Contract Tiers",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "In-universe private security service tiers (//A-1 Everyday Disturbances, //A-2 Personal Protection, //A-3 Lethal Threats); quest status TBC.",
+        "url":  "missions/#vault-security-contracts",
+        "keywords":  [
+                         "vault security",
+                         "vault dynamics group",
+                         "a-1",
+                         "a-2",
+                         "a-3",
+                         "contracts",
+                         "nova city"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Promenade \u0026 Crew Key Art",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Visual reference showing Captain and Taffy in a red convertible beside a film crew beneath an Aura Dynamics tower.",
+        "url":  "missions/#visual-missions-keyart",
+        "keywords":  [
+                         "key art",
+                         "convertible",
+                         "aura dynamics",
+                         "captain",
+                         "taffy",
+                         "cherry blossom"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "24/7 City Life, Racing \u0026 Nightlife",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Hourly open-world activities featuring 3AM street racing, concert stages, nightlife, and on-demand livestreaming.",
+        "url":  "missions/#activity-nightlife",
+        "keywords":  [
+                         "3am street racing",
+                         "nightlife",
+                         "concert stage",
+                         "livestream",
+                         "24/7",
+                         "veluxity zone"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Stunts, Driving \u0026 Trailers",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Gameplay Trailer (7:20) and Gameplay Video (10:27) driving, Maniac Chaos, team switching, and KAZAMA stunt yard scenes.",
+        "url":  "missions/#visual-trailer-vignettes",
+        "keywords":  [
+                         "trailer",
+                         "kazama",
+                         "stunt yard",
+                         "maniac chaos",
+                         "team switching",
+                         "steam genre"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Unconfirmed Quest \u0026 Progression Systems",
+        "category":  "Missions \u0026 Quests",
+        "summary":  "Quest logs, main story chapters, daily commissions, co-op mission rules, XP/rewards, and Scope portal integration pending confirmation.",
+        "url":  "missions/#unconfirmed-systems",
+        "keywords":  [
+                         "quest log",
+                         "chapters",
+                         "commissions",
+                         "co-op",
+                         "rewards",
+                         "scope",
+                         "tbc"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "ANANTA Game Mechanics Database",
+        "category":  "Game Mechanics",
+        "summary":  "Pre-launch systems reference covering 3C swinging traversal, vertical interiors, vehicles, combat, role switching, and platform disclosures.",
+        "url":  "mechanics/index.html",
+        "keywords":  [
+                         "game mechanics",
+                         "systems",
+                         "3c",
+                         "traversal",
+                         "combat",
+                         "roles",
+                         "dlss"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "3C System \u0026 Swinging Traversal",
+        "category":  "Game Mechanics",
+        "summary":  "Ultra-free 3C (Character, Camera, Control) system letting players swing freely between buildings to reach destinations in sight.",
+        "url":  "mechanics/#swinging-3c",
+        "keywords":  [
+                         "3c",
+                         "character camera control",
+                         "swinging",
+                         "traversal",
+                         "grappling",
+                         "movement"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Three-Layer Vertical Interiors",
+        "category":  "Game Mechanics",
+        "summary":  "Accessible indoor and outdoor city architecture spanning three vertical layers: rooftops, mid-levels, and ground floors.",
+        "url":  "mechanics/#vertical-interiors",
+        "keywords":  [
+                         "vertical",
+                         "rooftops",
+                         "mid-levels",
+                         "ground floors",
+                         "interiors",
+                         "nova city",
+                         "captain"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Vehicles, Transit \u0026 Ocean Travel",
+        "category":  "Game Mechanics",
+        "summary":  "Subways, buses, cars, taxis, helicopters, bikes, and water navigation across maps and missions.",
+        "url":  "mechanics/#vehicles-transit",
+        "keywords":  [
+                         "vehicles",
+                         "cars",
+                         "taxis",
+                         "buses",
+                         "subways",
+                         "helicopters",
+                         "bikes",
+                         "rowboat",
+                         "ocean"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Interactive Terrain \u0026 Urban Props",
+        "category":  "Game Mechanics",
+        "summary":  "Dynamic environmental combat using city terrain and street objects such as golf clubs and trash bins as weapons.",
+        "url":  "mechanics/#combat-terrain-props",
+        "keywords":  [
+                         "environmental combat",
+                         "terrain",
+                         "props",
+                         "golf clubs",
+                         "trash bins",
+                         "improvised"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Enemy Disarming \u0026 Style Adaptation",
+        "category":  "Game Mechanics",
+        "summary":  "Combat mechanic allowing players to disarm enemies and wield their weapons mid-battle to adopt different combat styles.",
+        "url":  "mechanics/#combat-disarming",
+        "keywords":  [
+                         "disarm",
+                         "enemy weapons",
+                         "steal",
+                         "combat style",
+                         "adaptation"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Dodge, Block \u0026 Counterattack Defense",
+        "category":  "Game Mechanics",
+        "summary":  "Defensive combat mechanics emphasizing precise dodging and blocking to trigger counterattacks.",
+        "url":  "mechanics/#combat-defense-counters",
+        "keywords":  [
+                         "dodge",
+                         "block",
+                         "parry",
+                         "counterattack",
+                         "defense"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Seamless Role Switching",
+        "category":  "Game Mechanics",
+        "summary":  "Switch seamlessly between diverse urban roles — NCCA officer, hacker, delivery worker, live-streamer, elite, gang leader — with distinct stories.",
+        "url":  "mechanics/#role-switching",
+        "keywords":  [
+                         "role switching",
+                         "ncca",
+                         "ncaa",
+                         "hacker",
+                         "delivery",
+                         "live-streamer",
+                         "team switching"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Interactive Hotspots \u0026 Urban Impact",
+        "category":  "Game Mechanics",
+        "summary":  "Trigger map events such as petting cats in parks, gang clashes, and snooping on passersby\u0027s phones.",
+        "url":  "mechanics/#city-hotspots",
+        "keywords":  [
+                         "hotspots",
+                         "petting cats",
+                         "gang clashes",
+                         "phones",
+                         "sandbox",
+                         "nova city"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Lifelike NPCs \u0026 Whimsical Oddities",
+        "category":  "Game Mechanics",
+        "summary":  "Intelligent NPC behavior paired with chaotic urban oddities such as a toilet sprouting legs and sprinting down the road.",
+        "url":  "mechanics/#npc-oddities",
+        "keywords":  [
+                         "npc",
+                         "ai",
+                         "toilet",
+                         "chaotic",
+                         "whimsical",
+                         "oddities"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Social Media \u0026 24/7 Livestreaming",
+        "category":  "Game Mechanics",
+        "summary":  "Social media mechanics for bolstering team standing alongside continuous 24/7 streamable city events.",
+        "url":  "mechanics/#social-livestreaming",
+        "keywords":  [
+                         "social media",
+                         "livestreaming",
+                         "24/7",
+                         "taffy",
+                         "yeet squad",
+                         "viral"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Promotional Traversal HUD",
+        "category":  "Game Mechanics",
+        "summary":  "Visual trailer HUD showing swinging via coiled black cables, a street minimap with N/M markers, and a top-right character timer.",
+        "url":  "mechanics/#promotional-traversal-hud",
+        "keywords":  [
+                         "hud",
+                         "minimap",
+                         "ui",
+                         "swinging cables",
+                         "taffy",
+                         "compass"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Online Modes, Store Disclosures \u0026 DLSS 4.5",
+        "category":  "Game Mechanics",
+        "summary":  "Steam App 4814120 tags (Single-player, MMO, Online Co-op, Cross-Platform Multiplayer, In-App Purchases) plus NVIDIA DLSS 4.5 support.",
+        "url":  "mechanics/#store-disclosures-tech",
+        "keywords":  [
+                         "mmo",
+                         "co-op",
+                         "multiplayer",
+                         "cross-platform",
+                         "dlss 4.5",
+                         "nvidia",
+                         "monetization"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Unconfirmed Mechanics \u0026 Progression Rules",
+        "category":  "Game Mechanics",
+        "summary":  "Keybinds, stamina cost, weapon durability, character unlocks, co-op limits, and PC/PS5 specs awaiting confirmation.",
+        "url":  "mechanics/#unconfirmed-mechanics",
+        "keywords":  [
+                         "controls",
+                         "keybinds",
+                         "stamina",
+                         "durability",
+                         "specs",
+                         "tbc"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Weapons \u0026 Combat Equipment Database",
+        "category":  "Weapons",
+        "summary":  "Pre-launch weapons reference covering urban prop weaponization, disarming, martial arts counters, visual firearms, and Vault Security gear.",
+        "url":  "weapons/index.html",
+        "keywords":  [
+                         "weapons",
+                         "combat equipment",
+                         "gear",
+                         "firearms",
+                         "props"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Urban Prop Weaponization",
+        "category":  "Weapons",
+        "summary":  "Using interactive city items like golf clubs and trash bins during fast-paced urban skirmishes.",
+        "url":  "weapons/#urban-props",
+        "keywords":  [
+                         "golf clubs",
+                         "trash bins",
+                         "props",
+                         "environmental weapons"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Disarming \u0026 Enemy Weapons",
+        "category":  "Weapons",
+        "summary":  "Taking defeated or engaged enemies\u0027 weapons mid-combat to experience varied combat styles.",
+        "url":  "weapons/#disarming-weapons",
+        "keywords":  [
+                         "disarming",
+                         "enemy weapons",
+                         "steal",
+                         "combat styles"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Unarmed Martial Arts \u0026 Counters",
+        "category":  "Weapons",
+        "summary":  "Close-quarters martial arts strikes combined with precise dodging and blocking to counterattack.",
+        "url":  "weapons/#martial-arts-counters",
+        "keywords":  [
+                         "martial arts",
+                         "unarmed",
+                         "fist",
+                         "dodge",
+                         "block",
+                         "counterattack"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "NCCA-Marked Handgun \u0026 Gear",
+        "category":  "Weapons",
+        "summary":  "Promotional art depicting Richie with a blue-and-black sidearm stamped NCCA, forearm gear, and handcuffs (stats TBC).",
+        "url":  "weapons/#visual-richie-handgun",
+        "keywords":  [
+                         "ncca",
+                         "handgun",
+                         "sidearm",
+                         "richie",
+                         "handcuffs",
+                         "visual"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Scoped Long-Barrel Rifle",
+        "category":  "Weapons",
+        "summary":  "Official gallery scene depicting Richie aiming a scoped blue-and-orange long-barrel rifle from a helicopter.",
+        "url":  "weapons/#visual-scoped-rifle",
+        "keywords":  [
+                         "rifle",
+                         "scoped",
+                         "sniper",
+                         "helicopter",
+                         "richie",
+                         "acd"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "\"Tame the Chaos\" Combat Props",
+        "category":  "Weapons",
+        "summary":  "Promotional artwork showing Captain throwing a tire with glowing blue hand energy against foes wielding improvised props.",
+        "url":  "weapons/#visual-tame-chaos",
+        "keywords":  [
+                         "tame the chaos",
+                         "captain",
+                         "tire",
+                         "blue energy",
+                         "combat props"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Vault Security — Flagship Contract //A-3 Combat Hardware",
+        "category":  "Weapons",
+        "summary":  "In-universe //A-3 Lethal Threats unit equipping 12 armed officers with heavy body armor, tactical comms, and armored vehicles.",
+        "url":  "weapons/#vault-security-a3",
+        "keywords":  [
+                         "vault security",
+                         "a-3",
+                         "lethal threats",
+                         "body armor",
+                         "tactical",
+                         "lore"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Unconfirmed Weapon Systems",
+        "category":  "Weapons",
+        "summary":  "Weapon catalog, rarities, ammo capacity, crafting, upgrades, and equip slots pending official confirmation.",
+        "url":  "weapons/#unconfirmed-systems",
+        "keywords":  [
+                         "weapon catalog",
+                         "rarity",
+                         "ammo",
+                         "upgrades",
+                         "tbc"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "ANANTA Items \u0026 Resources Database",
+        "category":  "Items",
+        "summary":  "Currencies (Golvent, Jillion Vouchers, Yuntong), pre-registration cosmetics, LSA certifications, and verified worldbuilding objects.",
+        "url":  "items/index.html",
+        "keywords":  [
+                         "items",
+                         "resources",
+                         "currencies",
+                         "cosmetics",
+                         "rewards",
+                         "certifications"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Golvent",
+        "category":  "Items",
+        "summary":  "Confirmed currency mentioned in official promotional quotes (\"You owe me 500 Golvent. How would you like to pay?\").",
+        "url":  "items/#golvent",
+        "keywords":  [
+                         "golvent",
+                         "currency",
+                         "money",
+                         "500 golvent"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Jillion Vouchers",
+        "category":  "Items",
+        "summary":  "Official pre-registration milestone reward depicted as an iridescent voucher card; redemption rules TBC.",
+        "url":  "items/#jillion-vouchers",
+        "keywords":  [
+                         "jillion vouchers",
+                         "currency",
+                         "voucher",
+                         "pre-registration reward"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Yuntong",
+        "category":  "Items",
+        "summary":  "Confirmed currency in 1 Yuntong coin units referenced in LSA Case 836301910458 (buying a 3.5 Yuntong tea from a vending machine).",
+        "url":  "items/#yuntong",
+        "keywords":  [
+                         "yuntong",
+                         "coins",
+                         "tea",
+                         "vending machine",
+                         "currency",
+                         "lsa"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Clothing Dye",
+        "category":  "Items",
+        "summary":  "Outfit customization cosmetic item awarded at the 20,000,000 Pre-Registration tier (white dropper bottle icon).",
+        "url":  "items/#clothing-dye",
+        "keywords":  [
+                         "clothing dye",
+                         "cosmetic",
+                         "outfit",
+                         "pre-registration",
+                         "20000000"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Profile Card",
+        "category":  "Items",
+        "summary":  "Player profile cosmetic item awarded at the 25,000,000 Pre-Registration milestone (blue starry emblem card).",
+        "url":  "items/#profile-card",
+        "keywords":  [
+                         "profile card",
+                         "cosmetic",
+                         "emblem",
+                         "pre-registration",
+                         "25000000"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Character Outfit",
+        "category":  "Items",
+        "summary":  "Wearable outfit reward tied to the 35,000,000 Pre-Registration milestone (white-and-blue collared polo shirt).",
+        "url":  "items/#character-outfit",
+        "keywords":  [
+                         "character outfit",
+                         "polo shirt",
+                         "cosmetic",
+                         "wearable",
+                         "35000000"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Car Paint Selector",
+        "category":  "Items",
+        "summary":  "Four-slide vehicle livery customization reward tied to the 7,000,000 Social Media Followers milestone.",
+        "url":  "items/#car-paint-selector",
+        "keywords":  [
+                         "car paint",
+                         "livery",
+                         "vehicle customization",
+                         "followers milestone",
+                         "cosmetic"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Atypical Talent Certificate \u0026 Commemorative Version",
+        "category":  "Items",
+        "summary":  "Official LSA certification credentials issued after exam verification and pickup in Chongxiao worldbuilding lore.",
+        "url":  "items/#atypical-talent-certificate",
+        "keywords":  [
+                         "certificate",
+                         "atypical talent",
+                         "lsa",
+                         "exam",
+                         "valid id"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Limited-Edition Badges (LSA)",
+        "category":  "Items",
+        "summary":  "Portal lore collectibles redeemable with accumulated LSA Special Event community service hours.",
+        "url":  "items/#limited-edition-badges",
+        "keywords":  [
+                         "badges",
+                         "limited-edition",
+                         "lsa",
+                         "service hours",
+                         "collectible"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "ACD Delivery Cargo / Merchandise",
+        "category":  "Items",
+        "summary":  "Bizarre cargo delivered by Taffy on her bike and merchandise referenced in official ACD dialogue.",
+        "url":  "items/#bizarre-cargo",
+        "keywords":  [
+                         "acd",
+                         "cargo",
+                         "merchandise",
+                         "taffy",
+                         "delivery"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Dream Garden Seasonal Menu",
+        "category":  "Items",
+        "summary":  "In-universe Dream Garden Sweet Spring Menu whipped up by Maid Aileen in promotional brand lore.",
+        "url":  "items/#dream-garden-menu",
+        "keywords":  [
+                         "dream garden",
+                         "sweet spring menu",
+                         "maid aileen",
+                         "food",
+                         "lore"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Buddy Paws Blind Bags \u0026 SnowPeak Goodies",
+        "category":  "Items",
+        "summary":  "Holiday-themed promotional collectibles referenced alongside exclusive Buddy Paws Christmas blind bags.",
+        "url":  "items/#buddy-paws-blind-bags",
+        "keywords":  [
+                         "buddy paws",
+                         "blind bags",
+                         "snowpeak",
+                         "christmas",
+                         "goodies"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Fubao Food Product Lines",
+        "category":  "Items",
+        "summary":  "Official FUBAO FOOD portal product mentions showcasing snack foods and beverages in worldbuilding lore.",
+        "url":  "items/#fubao-food",
+        "keywords":  [
+                         "fubao food",
+                         "snacks",
+                         "portal",
+                         "brand lore"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Verified Worldbuilding Objects \u0026 Props",
+        "category":  "Items",
+        "summary":  "Catalog of lore objects including 3.5 Yuntong tea, Infinite Cola, SNACK vending machine art, and Vault Security equipment.",
+        "url":  "items/#worldbuilding-objects",
+        "keywords":  [
+                         "infinite cola",
+                         "snack",
+                         "yuntong tea",
+                         "vending machine",
+                         "worldbuilding"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "ANANTA Locations \u0026 Maps Database",
+        "category":  "Locations",
+        "summary":  "Explore confirmed cities (Nova City and Chongxiao), five showcased areas, notable landmarks, and map TBC notes.",
+        "url":  "locations/index.html",
+        "keywords":  [
+                         "locations",
+                         "maps",
+                         "cities",
+                         "districts",
+                         "landmarks",
+                         "nova city",
+                         "chongxiao"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Cities \u0026 Regions (Nova City \u0026 Chongxiao)",
+        "category":  "Locations",
+        "summary":  "Confirmed urban hubs Nova City (Downtown) and Chongxiao (Weilan Lake, Mingpu District), plus Lingyun regional references.",
+        "url":  "locations/#cities",
+        "keywords":  [
+                         "nova city",
+                         "chongxiao",
+                         "lingyun",
+                         "cities",
+                         "regions"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Downtown (Nova City)",
+        "category":  "Locations",
+        "summary":  "Confirmed Nova City district featuring a giant red Ferris wheel, skyscrapers, bustling avenues, Frank Forker, and Victor references.",
+        "url":  "locations/#downtown",
+        "keywords":  [
+                         "downtown",
+                         "nova city",
+                         "ferris wheel",
+                         "frank forker",
+                         "victor"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Weilan Lake",
+        "category":  "Locations",
+        "summary":  "Chongxiao lakeside area home to Bachong Pagoda, stone lanterns, Joy Cart Market, and wooden rowboat water traversal.",
+        "url":  "locations/#weilan-lake",
+        "keywords":  [
+                         "weilan lake",
+                         "bachong pagoda",
+                         "chongxiao",
+                         "lingyun",
+                         "joy cart market",
+                         "rowboat"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Mingpu District",
+        "category":  "Locations",
+        "summary":  "Riverside Lingyun district featuring Zenith Tower shadows, Chongxiao subway lines, and the Lingjing Supervisory Agency.",
+        "url":  "locations/#mingpu-district",
+        "keywords":  [
+                         "mingpu district",
+                         "zenith tower",
+                         "lingyun",
+                         "lsa",
+                         "chongxiao"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Longqi Village",
+        "category":  "Locations",
+        "summary":  "Traditional village protected by Yinglong alongside the unnamed temple she directs and Tie Shan\u0027s interactive callout.",
+        "url":  "locations/#longqi-village",
+        "keywords":  [
+                         "longqi village",
+                         "yinglong",
+                         "lingyun",
+                         "temple",
+                         "tie shan"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Veluxity Zone",
+        "category":  "Locations",
+        "summary":  "Industrial showcase area associated with Reign Construction / Reign Group, ParaBoar, concert stages, and the KAZAMA stunt yard.",
+        "url":  "locations/#veluxity-zone",
+        "keywords":  [
+                         "veluxity zone",
+                         "reign group",
+                         "paraboar",
+                         "stunt yard",
+                         "concert stage"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Landmarks \u0026 Notable Places Table",
+        "category":  "Locations",
+        "summary":  "Reference table covering Bachong Pagoda, Zenith Tower, Giant Red Ferris Wheel, LSA, Longqi temple, Reign Group, and portals.",
+        "url":  "locations/#landmarks",
+        "keywords":  [
+                         "bachong pagoda",
+                         "zenith tower",
+                         "ferris wheel",
+                         "aerie bank",
+                         "saturn entertainment"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Map Information \u0026 To Be Confirmed",
+        "category":  "Locations",
+        "summary":  "Confirms no official world map, district boundaries, coordinates, or subway route map has been published yet.",
+        "url":  "locations/#map-tbc",
+        "keywords":  [
+                         "world map",
+                         "minimap",
+                         "coordinates",
+                         "subway map",
+                         "tbc"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "ANANTA Beginner\u0027s Guide",
+        "category":  "Guides",
+        "summary":  "Starter guide introducing Nova City, ACD, NCAA / DK9 / Cat Express mission groups, featured characters, and release info.",
+        "url":  "guides/beginners-guide.html",
+        "keywords":  [
+                         "beginner guide",
+                         "starter guide",
+                         "nova city",
+                         "acd",
+                         "ncaa",
+                         "platforms"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Confirmed Organizations \u0026 Playable Roles (Beginner\u0027s Guide)",
+        "category":  "Guides",
+        "summary":  "Overview of ACD, NCAA, DK9, Cat Express, and urban roles from cop and hacker to delivery worker and streamer.",
+        "url":  "guides/beginners-guide.html#sec-2",
+        "keywords":  [
+                         "organizations",
+                         "acd",
+                         "ncaa",
+                         "dk9",
+                         "cat express",
+                         "roles",
+                         "beginner"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "ANANTA Combat Guide",
+        "category":  "Guides",
+        "summary":  "Overview of confirmed combat systems: environmental prop weapons (golf clubs, trash bins), disarming, and counters.",
+        "url":  "guides/combat-guide.html",
+        "keywords":  [
+                         "combat guide",
+                         "battle",
+                         "props",
+                         "disarming",
+                         "counters",
+                         "martial arts"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Dynamic Environmental Combat \u0026 Props (Combat Guide)",
+        "category":  "Guides",
+        "summary":  "How interactive city terrain and everyday street props become effective improvised battle tools.",
+        "url":  "guides/combat-guide.html#sec-1",
+        "keywords":  [
+                         "environmental combat",
+                         "golf clubs",
+                         "trash bins",
+                         "terrain",
+                         "props"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Disarming Enemies \u0026 Counterattacking (Combat Guide)",
+        "category":  "Guides",
+        "summary":  "Taking enemy weapons mid-battle alongside precise dodging and blocking for counterattacks.",
+        "url":  "guides/combat-guide.html#sec-2",
+        "keywords":  [
+                         "disarming",
+                         "dodge",
+                         "block",
+                         "counterattack",
+                         "combat guide"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "ANANTA Exploration Guide",
+        "category":  "Guides",
+        "summary":  "Verified exploration details covering Nova City, Chongxiao, three vertical layers, 3C swinging traversal, and vehicles.",
+        "url":  "guides/exploration-guide.html",
+        "keywords":  [
+                         "exploration guide",
+                         "nova city",
+                         "chongxiao",
+                         "3c",
+                         "swinging",
+                         "vehicles"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Announced Cities \u0026 Vertical World Layers (Exploration Guide)",
+        "category":  "Guides",
+        "summary":  "Exploring Nova City and Chongxiao across accessible rooftops, mid-level interiors, and ground floors.",
+        "url":  "guides/exploration-guide.html#sec-1",
+        "keywords":  [
+                         "nova city",
+                         "chongxiao",
+                         "vertical layers",
+                         "rooftops",
+                         "interiors"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "3C System \u0026 Swinging Traversal (Exploration Guide)",
+        "category":  "Guides",
+        "summary":  "How ANANTA\u0027s ultra-free 3C (Character, Camera, Control) architecture enables swinging traversal across the skyline.",
+        "url":  "guides/exploration-guide.html#sec-2",
+        "keywords":  [
+                         "3c",
+                         "swinging",
+                         "traversal",
+                         "skyline",
+                         "movement"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Official Vehicles \u0026 City Interactions (Exploration Guide)",
+        "category":  "Guides",
+        "summary":  "Cruising maps and completing missions with cars, taxis, buses, subways, helicopters, bikes, and boats.",
+        "url":  "guides/exploration-guide.html#sec-3",
+        "keywords":  [
+                         "vehicles",
+                         "cars",
+                         "taxis",
+                         "buses",
+                         "subways",
+                         "helicopters",
+                         "boats"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "About ANANTA Wiki",
+        "category":  "Site Information",
+        "summary":  "Independent fan-made English reference covering ANANTA characters, database hubs, editorial verification standards, and contact information.",
+        "url":  "about/",
+        "keywords":  [
+                         "about",
+                         "editorial",
+                         "sources",
+                         "fan-made",
+                         "contact",
+                         "anantawiki"
+                     ],
+        "rank":  2
+    },
+    {
         "title":  "ANANTA News \u0026 Feature Breakdowns",
         "category":  "News",
-        "summary":  "Official ANANTA news coverage, DLSS 4.5 technical breakdowns, trailer analyses, and the January 15, 2027 global launch briefing.",
+        "summary":  "Official ANANTA news coverage including the Dec 8, 2026 PS5 Pre-Orders \u0026 8-Minute Game Overview, DLSS 4.5, launch date, and gameplay analyses.",
         "url":  "news/index.html",
         "keywords":  [
                          "news",
                          "updates",
+                         "8-minute gameplay overview",
+                         "ps5 pre-order",
+                         "zhaozhao",
                          "dlss 4.5",
                          "launch date",
                          "gameplay video",
@@ -710,14 +1251,17 @@
                      ],
         "rank":  1
     },
-  {
+    {
         "title":  "ANANTA Release Date, Platforms \u0026 Launch Timeline",
         "category":  "Guides",
-        "summary":  "Confirmed January 15, 2027 global launch target across PS5, Steam/PC, iOS, and Android, plus full 2025–2027 milestone timeline.",
+        "summary":  "Confirmed January 15, 2027 (02:00 UTC) global Free-to-Play launch across PS5 (PS5 Pro Enhanced), Steam/PC, iOS, and Android, plus Dec 8, 2026 PS5 pre-orders and 2025–2027 timeline.",
         "url":  "release-date/",
         "keywords":  [
                          "release date",
                          "january 15 2027",
+                         "02:00 utc",
+                         "ps5 pro enhanced",
+                         "december 8 2026",
                          "launch date",
                          "timeline",
                          "ps5",
@@ -745,13 +1289,16 @@
         "rank":  1
     },
     {
-        "title":  "ANANTA Pre-Registration Guide \u0026 Milestone Tracker",
+        "title":  "ANANTA Pre-Registration Guide \u0026 PS5 Supply Pack",
         "category":  "Guides",
-        "summary":  "Step-by-step instructions to register on the official ANANTA portal, Steam wishlist, PlayStation Store, App Store, and Google Play.",
+        "summary":  "Step-by-step instructions to register on the official ANANTA portal, Steam, PS5 Store (Dec 8, 2026 PlayStation Pre-Order Supply Pack), App Store, and Google Play.",
         "url":  "pre-registration/",
         "keywords":  [
                          "pre-registration",
                          "pre register",
+                         "ps5 pre-order supply pack",
+                         "spotlight invitation",
+                         "golvent",
                          "wishlist",
                          "rewards",
                          "steam",
@@ -772,6 +1319,71 @@
                          "rewards",
                          "claim rewards",
                          "copy code"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "PS5 Pre-Orders Open \u0026 8-Minute Game Overview Trailer Breakdown",
+        "category":  "News",
+        "summary":  "December 8, 2026 PlayStation Blog briefing \u0026 8-Minute Gameplay Overview: Jan 15, 2027 (02:00 UTC) Free-to-Play launch, PS5 Pre-Order Supply Pack, PS5 Pro Enhanced, female Captain Zhaozhao, Chongxiao, land/water/air vehicles, and squad switching.",
+        "url":  "news/ps5-8-minute-gameplay-overview.html",
+        "keywords":  [
+                         "8-minute gameplay overview",
+                         "ps5 pre-order supply pack",
+                         "ps5 pro enhanced",
+                         "dualsense",
+                         "zhaozhao",
+                         "chongxiao",
+                         "02:00 utc",
+                         "january 15 2027",
+                         "spotlight invitation",
+                         "energy recharge brick",
+                         "whetstone",
+                         "golvent",
+                         "jet ski",
+                         "wingsuit",
+                         "gomoku",
+                         "eonbug",
+                         "influencer",
+                         "news"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "PS5 Pre-Order Supply Pack \u0026 Free-to-Play Details",
+        "category":  "Guides",
+        "summary":  "PlayStation Store Pre-Order Supply Pack opened Dec 8, 2026: Spotlight Invitation x2, Energy Recharge Brick x2, Advanced Combat Guide x5, Whetstone x5, and Golvent x100,000. Optional bundle for the Free-to-Play Jan 15, 2027 (02:00 UTC) launch.",
+        "url":  "pre-registration/#sec-ps5-pack",
+        "keywords":  [
+                         "ps5 pre-order supply pack",
+                         "playstation pre-order",
+                         "spotlight invitation",
+                         "energy recharge brick",
+                         "advanced combat guide",
+                         "whetstone",
+                         "golvent",
+                         "free to play",
+                         "ps5 pro enhanced"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Chongxiao — City Guide, Vehicles \u0026 Activities",
+        "category":  "Locations",
+        "summary":  "Second confirmed ANANTA city blending traditional historical landmarks with modern life, linked to SHI YE and Wei Yinglong, with Jet Skis, rowboats, Wingsuit, motorcycles, and Gomoku.",
+        "url":  "locations/#cities",
+        "keywords":  [
+                         "chongxiao",
+                         "lingyun",
+                         "shi ye",
+                         "yinglong",
+                         "bachong pagoda",
+                         "weilan lake",
+                         "mingpu district",
+                         "jet ski",
+                         "wingsuit",
+                         "gomoku",
+                         "tricycle"
                      ],
         "rank":  1
     }

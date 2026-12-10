@@ -916,10 +916,11 @@ footer .footer-top-link:focus-visible {
   nav.primary-nav a {
     display: inline-flex;
     align-items: center;
-    min-height: 38px;
+    min-height: 44px;
   }
 
   .quick-pill,
+  .back-link,
   .sidebar-links a,
   footer .footer-links a,
   footer .footer-legal a,

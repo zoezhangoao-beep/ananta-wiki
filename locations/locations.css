@@ -1296,6 +1296,9 @@ footer .footer-notice .footer-contact a:focus-visible {
 }
 
 @media (max-width: 1024px) {
+  nav.primary-nav a,
+  .quick-pill,
+  .back-link,
   footer .footer-links a,
   footer .footer-legal a,
   footer .footer-notice .footer-contact a,
