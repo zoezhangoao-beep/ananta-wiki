@@ -1386,5 +1386,23 @@
                          "tricycle"
                      ],
         "rank":  1
+    },
+    {
+        "title":  "ANANTA Guides \u0026 Launch Resources Hub",
+        "category":  "Guides",
+        "summary":  "Complete hub for ANANTA Beginner Guide, Combat Guide, Exploration Guide, Release Date \u0026 Countdown, System Requirements, Pre-Registration \u0026 Supply Pack, and Redeem Codes.",
+        "url":  "guides/index.html",
+        "keywords":  [
+                         "guides",
+                         "all guides",
+                         "beginners guide",
+                         "combat guide",
+                         "exploration guide",
+                         "release date",
+                         "system requirements",
+                         "pre-registration",
+                         "redeem codes"
+                     ],
+        "rank":  1
     }
 ]

@@ -53,7 +53,7 @@
     { label: 'Weapons', url: 'weapons/index.html' },
     { label: 'Items', url: 'items/index.html' },
     { label: 'Locations', url: 'locations/index.html' },
-    { label: 'Guides', url: 'guides/beginners-guide.html' }
+    { label: 'Guides', url: 'guides/index.html' }
   ];
 
   function resolveHref(relUrl) {
@@ -502,5 +502,90 @@
         });
       }
     } catch (e) {}
+  }
+
+  // Primary Nav Dropdown Menus (Click / Touch / Keyboard / Outside Close)
+  var dropdownItems = Array.prototype.slice.call(document.querySelectorAll('nav.primary-nav .nav-item.has-dropdown'));
+  if (dropdownItems.length) {
+    function setDropdownState(item, open) {
+      item.classList.toggle('is-open', !!open);
+      var toggle = item.querySelector('.nav-drop-toggle');
+      if (toggle) toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    function closeAllDropdowns(exceptItem) {
+      dropdownItems.forEach(function (item) {
+        if (item !== exceptItem) setDropdownState(item, false);
+      });
+    }
+
+    dropdownItems.forEach(function (item) {
+      var toggle = item.querySelector('.nav-drop-toggle');
+      var menu = item.querySelector('.nav-dropdown');
+      if (!toggle || !menu) return;
+
+      toggle.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var willOpen = !item.classList.contains('is-open');
+        closeAllDropdowns(item);
+        setDropdownState(item, willOpen);
+        if (willOpen && !panel.hidden) {
+          setExpanded(false);
+        }
+      });
+
+      item.addEventListener('mouseenter', function () {
+        if (window.innerWidth > 900 && window.matchMedia('(hover: hover)').matches) {
+          toggle.setAttribute('aria-expanded', 'true');
+        }
+      });
+
+      item.addEventListener('mouseleave', function () {
+        if (window.innerWidth > 900 && !item.classList.contains('is-open')) {
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      item.addEventListener('focusout', function () {
+        setTimeout(function () {
+          if (!item.contains(document.activeElement) && !item.classList.contains('is-open')) {
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        }, 0);
+      });
+
+      item.addEventListener('focusin', function () {
+        if (window.innerWidth > 900) {
+          toggle.setAttribute('aria-expanded', 'true');
+        }
+      });
+
+      item.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          var wasOpen = item.classList.contains('is-open') || item.contains(document.activeElement);
+          closeAllDropdowns(null);
+          if (wasOpen) {
+            e.preventDefault();
+            toggle.focus();
+          }
+        }
+      });
+    });
+
+    input.addEventListener('focus', function () {
+      closeAllDropdowns(null);
+    });
+
+    document.addEventListener('pointerdown', function (e) {
+      var insideAny = dropdownItems.some(function (item) { return item.contains(e.target); });
+      if (!insideAny) closeAllDropdowns(null);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeAllDropdowns(null);
+      }
+    });
   }
 })();
