@@ -397,13 +397,64 @@ nav.primary-nav a.active-link {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.48);
 }
 
-.news-video-frame video {
+.news-video-frame video,
+.news-video-frame iframe {
   display: block;
   width: 100%;
   height: 100%;
   border: 0;
   object-fit: cover;
   background: #0a0b0e;
+}
+
+.yt-facade {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #0a0b0e;
+  cursor: pointer;
+}
+
+.yt-facade img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.yt-facade-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 11, 14, 0.12) 0%, rgba(10, 11, 14, 0.45) 100%);
+  transition: background 0.2s ease;
+}
+
+.yt-facade:hover .yt-facade-overlay,
+.yt-facade:focus-visible .yt-facade-overlay {
+  background: linear-gradient(180deg, rgba(10, 11, 14, 0.05) 0%, rgba(10, 11, 14, 0.28) 100%);
+}
+
+.yt-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 48px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  transition: transform 0.2s ease;
+}
+
+.yt-facade:hover .yt-play-btn,
+.yt-facade:focus-visible .yt-play-btn {
+  transform: translate(-50%, -50%) scale(1.06);
 }
 
 .news-video-bar {
@@ -427,6 +478,7 @@ nav.primary-nav a.active-link {
   align-items: center;
   justify-content: center;
   gap: 6px;
+  min-height: 44px;
   padding: 8px 14px;
   border-radius: 6px;
   border: 1px solid rgba(216, 184, 121, 0.45);

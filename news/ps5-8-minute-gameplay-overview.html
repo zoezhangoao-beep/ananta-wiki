@@ -9,7 +9,6 @@
   <link rel="icon" href="../favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
-  <link rel="preload" as="image" href="../ananta_hero_background_preview.webp" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:title" content="PS5 Pre-Orders &amp; 8-Minute Game Overview Trailer Breakdown | ANANTA Wiki">
@@ -40,7 +39,10 @@
           "@type": "WebPage",
           "@id": "https://anantawiki.app/news/ps5-8-minute-gameplay-overview.html"
         },
-        "image": "https://anantawiki.app/ananta_hero_background_preview.webp",
+        "image": "https://i.ytimg.com/vi/VnFwQQD3z1U/maxresdefault.jpg",
+        "video": {
+          "@id": "https://anantawiki.app/news/ps5-8-minute-gameplay-overview.html#video"
+        },
         "author": {
           "@type": "Organization",
           "name": "ANANTA Wiki",
@@ -103,6 +105,19 @@
             }
           }
         ]
+      },
+      {
+        "@type": "VideoObject",
+        "@id": "https://anantawiki.app/news/ps5-8-minute-gameplay-overview.html#video",
+        "name": "ANANTA - 8-Minute Game Overview Trailer",
+        "description": "Official 8-minute gameplay overview trailer for ANANTA highlighting the January 15, 2027 (02:00 UTC) Free-to-Play global launch, PS5 Pre-Order Supply Pack, PS5 Pro Enhanced features, female Captain Zhaozhao, ACD influencer progression, Nova City and Chongxiao, land/water/air vehicles, martial arts combat, and real-time squad switching.",
+        "thumbnailUrl": [
+          "https://i.ytimg.com/vi/VnFwQQD3z1U/maxresdefault.jpg"
+        ],
+        "uploadDate": "2026-12-08",
+        "duration": "PT8M",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/VnFwQQD3z1U",
+        "contentUrl": "https://www.youtube.com/watch?v=VnFwQQD3z1U"
       },
       {
         "@type": "BreadcrumbList",
@@ -208,12 +223,21 @@
       <div class="news-layout">
         <div class="news-article">
           <article class="content-card news-video-embed">
-            <div class="news-card-media" style="margin-bottom: 0;">
-              <img src="../ananta_hero_background_preview.webp" alt="ANANTA key artwork showing Captain and teammates overlooking the urban skyline" loading="eager" fetchpriority="high" decoding="async">
+            <div class="news-video-frame">
+              <button type="button" class="yt-facade" id="yt-overview-facade" data-video-id="VnFwQQD3z1U" aria-label="Play ANANTA - 8-Minute Game Overview Trailer">
+                <img src="https://i.ytimg.com/vi/VnFwQQD3z1U/maxresdefault.jpg" alt="ANANTA - 8-Minute Game Overview Trailer official video thumbnail" loading="lazy" decoding="async">
+                <span class="yt-facade-overlay" aria-hidden="true"></span>
+                <span class="yt-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 68 48" width="68" height="48" focusable="false" aria-hidden="true">
+                    <path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#212121" fill-opacity="0.88"/>
+                    <path d="M45 24L27 14v20" fill="#d8b879"/>
+                  </svg>
+                </span>
+              </button>
             </div>
             <div class="news-video-bar">
-              <span class="news-video-caption">December 7–8, 2026 Briefing · Global Launch Confirmed: January 15, 2027 (02:00 UTC)</span>
-              <a class="news-yt-btn" href="../pre-registration/#sec-ps5-pack">View Supply Pack Details →</a>
+              <span class="news-video-caption">Official Video: ANANTA - 8-Minute Game Overview Trailer (Dec 8, 2026)</span>
+              <a class="news-yt-btn" href="https://www.youtube.com/watch?v=VnFwQQD3z1U" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
             </div>
           </article>
 
@@ -513,6 +537,23 @@
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var facade = document.getElementById('yt-overview-facade');
+      if (!facade) return;
+      facade.addEventListener('click', function () {
+        var videoId = facade.getAttribute('data-video-id');
+        if (!videoId) return;
+        var iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(videoId) + '?autoplay=1';
+        iframe.title = 'ANANTA - 8-Minute Game Overview Trailer';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.allowFullscreen = true;
+        facade.replaceWith(iframe);
+      });
+    })();
+  </script>
   <script src="../assets/search/search.js" defer></script>
 </body>
 </html>
