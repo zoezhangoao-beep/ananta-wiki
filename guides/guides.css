@@ -213,6 +213,7 @@ nav.primary-nav a.active-link {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  min-width: 0;
 }
 
 .content-card {
@@ -221,6 +222,7 @@ nav.primary-nav a.active-link {
   border: 1px solid var(--card-border);
   border-radius: 10px;
   padding: 24px;
+  min-width: 0;
 }
 
 .content-card-head {
@@ -792,4 +794,90 @@ footer .footer-top-link:focus-visible {
     align-items: center;
     min-height: 44px;
   }
+}
+
+/* Responsive Data Tables & FAQ Blocks */
+.table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid #2f313a;
+  border-radius: 8px;
+  background: #14151a;
+  margin: 12px 0;
+}
+
+.data-table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13.5px;
+}
+
+.data-table th {
+  background: #1b1d24;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 12px 14px;
+  border-bottom: 1px solid #30323a;
+  white-space: nowrap;
+}
+
+.data-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #252730;
+  color: #e4e5ea;
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table td strong {
+  color: #ffffff;
+}
+
+.faq-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.faq-entry {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #17181d;
+  border: 1px solid #2e3039;
+}
+
+.faq-entry h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.faq-entry p {
+  font-size: 13.5px;
+  color: #cfcfd4;
+  margin: 0;
+}
+
+.inline-link {
+  color: var(--gold);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(216, 184, 121, 0.45);
+  text-underline-offset: 3px;
+}
+
+.inline-link:hover {
+  color: #ebd097;
+  text-decoration-color: var(--gold);
 }
