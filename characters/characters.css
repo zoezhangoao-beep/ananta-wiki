@@ -669,6 +669,12 @@ nav.primary-nav a.active-link {
   color: #ffffff;
 }
 
+.content-card .sub-heading {
+  font-size: 16px;
+  color: #ffffff;
+  margin: 18px 0 8px;
+}
+
 .badge-confirmed {
   font-size: 10px;
   font-weight: 700;
@@ -717,6 +723,10 @@ nav.primary-nav a.active-link {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   margin-top: 8px;
+}
+
+.quote-row.is-two-col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .quote-chip {
@@ -821,6 +831,10 @@ nav.primary-nav a.active-link {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
   margin-top: 10px;
+}
+
+.gallery-grid.is-two-col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .gallery-card {
@@ -1334,7 +1348,9 @@ footer .footer-top-link {
   .char-grid,
   .faction-grid,
   .quote-row,
+  .quote-row.is-two-col,
   .gallery-grid,
+  .gallery-grid.is-two-col,
   .tbc-grid,
   .related-grid {
     grid-template-columns: 1fr;

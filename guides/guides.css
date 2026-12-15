@@ -881,3 +881,65 @@ footer .footer-top-link:focus-visible {
   color: #ebd097;
   text-decoration-color: var(--gold);
 }
+
+/* Scoped additions for Combat Guide */
+.guide-layout.is-sidebar-first .guide-sidebar {
+  min-width: 0;
+}
+
+.guide-figure {
+  margin: 14px 0 4px;
+  border: 1px solid #2f313a;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #14151a;
+}
+
+.guide-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.guide-figure figcaption {
+  padding: 10px 14px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+  border-top: 1px solid #252730;
+}
+
+.table-scroll-hint {
+  display: none;
+  margin-top: 8px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+@media (max-width: 768px) {
+  .guide-layout.is-sidebar-first .guide-sidebar {
+    order: -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .guide-layout.is-sidebar-first .table-scroll-hint {
+    display: block;
+  }
+
+  .guide-layout.is-sidebar-first .data-table {
+    min-width: 480px;
+    font-size: 13px;
+  }
+
+  .guide-layout.is-sidebar-first .data-table th,
+  .guide-layout.is-sidebar-first .data-table td {
+    padding: 10px 11px;
+  }
+
+  .guide-layout.is-sidebar-first .data-table th {
+    white-space: normal;
+  }
+}
