@@ -3,7 +3,7 @@
         "title":  "ANANTA Characters Directory",
         "category":  "Characters",
         "summary":  "Explore the six officially confirmed ANANTA characters — Captain, Taffy, Richie, SHI YE, Yinglong, and Seymour — plus faction summaries.",
-        "url":  "characters/index.html",
+        "url":  "characters/",
         "keywords":  [
                          "roster",
                          "factions",
@@ -115,7 +115,7 @@
         "title":  "Character Faction Overview",
         "category":  "Characters",
         "summary":  "Breakdown of confirmed character affiliations across ACD Task Force, NCCA / NCAA, Lingyun / Longqi Temple, and TBC contacts.",
-        "url":  "characters/index.html#factions",
+        "url":  "characters/#factions",
         "keywords":  [
                          "acd",
                          "ncca",
@@ -130,7 +130,7 @@
         "title":  "Characters Quick Reference Table",
         "category":  "Characters",
         "summary":  "Side-by-side summary of confirmed roles, affiliations, signature quotes, and unconfirmed stats for all six characters.",
-        "url":  "characters/index.html#quick-reference",
+        "url":  "characters/#quick-reference",
         "keywords":  [
                          "table",
                          "comparison",
@@ -144,7 +144,7 @@
         "title":  "Missions \u0026 Quests Database",
         "category":  "Missions \u0026 Quests",
         "summary":  "Pre-launch reference covering story premises, named client organizations, urban roles, LSA \u0026 Vault Security lore, and TBC systems.",
-        "url":  "missions/index.html",
+        "url":  "missions/",
         "keywords":  [
                          "missions",
                          "quests",
@@ -344,7 +344,7 @@
         "title":  "ANANTA Game Mechanics Database",
         "category":  "Game Mechanics",
         "summary":  "Pre-launch systems reference covering 3C swinging traversal, vertical interiors, vehicles, combat, role switching, and platform disclosures.",
-        "url":  "mechanics/index.html",
+        "url":  "mechanics/",
         "keywords":  [
                          "game mechanics",
                          "systems",
@@ -559,7 +559,7 @@
         "title":  "Weapons \u0026 Combat Equipment Database",
         "category":  "Weapons",
         "summary":  "Pre-launch weapons reference covering urban prop weaponization, disarming, martial arts counters, visual firearms, and Vault Security gear.",
-        "url":  "weapons/index.html",
+        "url":  "weapons/",
         "keywords":  [
                          "weapons",
                          "combat equipment",
@@ -687,7 +687,7 @@
         "title":  "ANANTA Items \u0026 Resources Database",
         "category":  "Items",
         "summary":  "Currencies (Golvent, Jillion Vouchers, Yuntong), pre-registration cosmetics, LSA certifications, and verified worldbuilding objects.",
-        "url":  "items/index.html",
+        "url":  "items/",
         "keywords":  [
                          "items",
                          "resources",
@@ -896,7 +896,7 @@
         "title":  "ANANTA Locations \u0026 Maps Database",
         "category":  "Locations",
         "summary":  "Explore confirmed cities (Nova City and Chongxiao), five showcased areas, notable landmarks, and map TBC notes.",
-        "url":  "locations/index.html",
+        "url":  "locations/",
         "keywords":  [
                          "locations",
                          "maps",
@@ -1173,7 +1173,7 @@
         "title":  "ANANTA News \u0026 Feature Breakdowns",
         "category":  "News",
         "summary":  "Official ANANTA news coverage including the Dec 8, 2026 PS5 Pre-Orders \u0026 8-Minute Game Overview, DLSS 4.5, launch date, and gameplay analyses.",
-        "url":  "news/index.html",
+        "url":  "news/",
         "keywords":  [
                          "news",
                          "updates",
@@ -1391,7 +1391,7 @@
         "title":  "ANANTA Guides \u0026 Launch Resources Hub",
         "category":  "Guides",
         "summary":  "Complete hub for ANANTA Beginner Guide, Combat Guide, Exploration Guide, Release Date \u0026 Countdown, System Requirements, Pre-Registration \u0026 Supply Pack, and Redeem Codes.",
-        "url":  "guides/index.html",
+        "url":  "guides/",
         "keywords":  [
                          "guides",
                          "all guides",

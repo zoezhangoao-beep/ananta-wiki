@@ -2153,7 +2153,7 @@ section#launch-overview {
   <div class="container navbar">
     <a href="#" class="logo">ANANTA <span>WIKI</span></a>
     <nav class="primary-nav" aria-label="Primary">
-      <a href="index.html">Home</a>
+      <a href="./">Home</a>
       <div class="nav-item has-dropdown">
         <a href="characters/" class="nav-link">Characters</a>
         <button type="button" class="nav-drop-toggle" aria-label="Toggle Characters menu" aria-haspopup="true" aria-expanded="false">▾</button>
@@ -2168,32 +2168,32 @@ section#launch-overview {
         </div>
       </div>
       <div class="nav-item has-dropdown">
-        <a href="index.html#database" class="nav-link">Database</a>
+        <a href="#database" class="nav-link">Database</a>
         <button type="button" class="nav-drop-toggle" aria-label="Toggle Database menu" aria-haspopup="true" aria-expanded="false">▾</button>
         <div class="nav-dropdown" role="menu" aria-label="Database submenu">
-          <a href="locations/index.html" role="menuitem">Locations &amp; Cities</a>
-          <a href="weapons/index.html" role="menuitem">Weapons &amp; Gear</a>
-          <a href="items/index.html" role="menuitem">Items &amp; Resources</a>
-          <a href="missions/index.html" role="menuitem">Missions &amp; Quests</a>
-          <a href="mechanics/index.html" role="menuitem">Core Mechanics</a>
+          <a href="locations/" role="menuitem">Locations &amp; Cities</a>
+          <a href="weapons/" role="menuitem">Weapons &amp; Gear</a>
+          <a href="items/" role="menuitem">Items &amp; Resources</a>
+          <a href="missions/" role="menuitem">Missions &amp; Quests</a>
+          <a href="mechanics/" role="menuitem">Core Mechanics</a>
         </div>
       </div>
       <div class="nav-item has-dropdown">
-        <a href="guides/index.html" class="nav-link">Guides</a>
+        <a href="guides/" class="nav-link">Guides</a>
         <button type="button" class="nav-drop-toggle" aria-label="Toggle Guides menu" aria-haspopup="true" aria-expanded="false">▾</button>
         <div class="nav-dropdown" role="menu" aria-label="Guides submenu">
-          <a href="guides/index.html" role="menuitem">All Guides</a>
+          <a href="guides/" role="menuitem">All Guides</a>
           <a href="guides/beginners-guide.html" role="menuitem">Beginner's Guide</a>
           <a href="guides/combat-guide.html" role="menuitem">Combat Guide</a>
           <a href="guides/exploration-guide.html" role="menuitem">Exploration Guide</a>
           <div class="nav-drop-divider" role="separator"></div>
-          <a href="release-date/index.html" role="menuitem">Release Date &amp; Countdown</a>
-          <a href="system-requirements/index.html" role="menuitem">System Requirements</a>
-          <a href="pre-registration/index.html" role="menuitem">Pre-Registration &amp; Rewards</a>
-          <a href="codes/index.html" role="menuitem">Redeem Codes</a>
+          <a href="release-date/" role="menuitem">Release Date &amp; Countdown</a>
+          <a href="system-requirements/" role="menuitem">System Requirements</a>
+          <a href="pre-registration/" role="menuitem">Pre-Registration &amp; Rewards</a>
+          <a href="codes/" role="menuitem">Redeem Codes</a>
         </div>
       </div>
-      <a href="news/index.html">News</a>
+      <a href="news/">News</a>
     </nav>
 
     <div class="nav-search-wrap" data-search-base="">
@@ -2740,31 +2740,44 @@ section#launch-overview {
   </div>
 </footer>
 <script>
-  const launchDate = new Date(2027, 0, 15, 0, 0, 0).getTime();
+  const launchDate = Date.parse('2027-01-15T02:00:00Z');
+  let countdownTimer = null;
 
-  function updateCountdown() {
-  const now = new Date().getTime();
-  const distance = launchDate - now;
-
-  if (distance <= 0) {
-    document.getElementById("countdown").textContent =
-      "ANANTA IS NOW AVAILABLE!";
-    return;
+  function stopCountdown() {
+    if (countdownTimer !== null) {
+      clearInterval(countdownTimer);
+      countdownTimer = null;
+    }
   }
 
-  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-  const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
-  const minutes = Math.floor((distance / (1000 * 60)) % 60);
-  const seconds = Math.floor((distance / 1000) % 60);
+  function updateCountdown() {
+    const now = Date.now();
+    const distance = launchDate - now;
 
-  document.getElementById("days").textContent = String(days).padStart(2, "0");
-  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
-  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
-  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
-}
+    if (distance <= 0) {
+      stopCountdown();
+      const countdownEl = document.getElementById("countdown");
+      if (countdownEl) {
+        countdownEl.textContent = "ANANTA IS NOW AVAILABLE!";
+      }
+      return false;
+    }
 
-  updateCountdown();
-  setInterval(updateCountdown, 1000);
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((distance / (1000 * 60)) % 60);
+    const seconds = Math.floor((distance / 1000) % 60);
+
+    document.getElementById("days").textContent = String(days).padStart(2, "0");
+    document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+    document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+    document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+    return true;
+  }
+
+  if (updateCountdown()) {
+    countdownTimer = setInterval(updateCountdown, 1000);
+  }
 </script>
 <script>
   document.querySelectorAll('#faq .faq-trigger').forEach(function (button) {

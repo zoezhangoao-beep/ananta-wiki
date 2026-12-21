@@ -47,13 +47,13 @@
   }
 
   var BROWSE_CATEGORIES = [
-    { label: 'Characters', url: 'characters/index.html' },
-    { label: 'Missions & Quests', url: 'missions/index.html' },
-    { label: 'Game Mechanics', url: 'mechanics/index.html' },
-    { label: 'Weapons', url: 'weapons/index.html' },
-    { label: 'Items', url: 'items/index.html' },
-    { label: 'Locations', url: 'locations/index.html' },
-    { label: 'Guides', url: 'guides/index.html' }
+    { label: 'Characters', url: 'characters/' },
+    { label: 'Missions & Quests', url: 'missions/' },
+    { label: 'Game Mechanics', url: 'mechanics/' },
+    { label: 'Weapons', url: 'weapons/' },
+    { label: 'Items', url: 'items/' },
+    { label: 'Locations', url: 'locations/' },
+    { label: 'Guides', url: 'guides/' }
   ];
 
   function resolveHref(relUrl) {
