@@ -69,15 +69,14 @@
     {
         "title":  "SHI YE — Official Character Profile",
         "category":  "Characters",
-        "summary":  "Old friend with plentiful ideas and tech at her disposal who handles cash and gets things done; affiliation TBC.",
+        "summary":  "Old friend with plentiful ideas and tech at her disposal who handles cash and gets things done.",
         "url":  "characters/shi-ye.html",
         "keywords":  [
                          "cash",
                          "tech",
                          "gadget",
                          "contact",
-                         "shi ye",
-                         "tbc"
+                         "shi ye"
                      ],
         "rank":  1
     },
@@ -106,15 +105,14 @@
                          "rv",
                          "mask",
                          "hacker",
-                         "password",
-                         "tbc"
+                         "password"
                      ],
         "rank":  1
     },
     {
         "title":  "Character Faction Overview",
         "category":  "Characters",
-        "summary":  "Breakdown of confirmed character affiliations across ACD Task Force, NCCA / NCAA, Lingyun / Longqi Temple, and TBC contacts.",
+        "summary":  "Breakdown of confirmed character affiliations across ACD Task Force, NCCA / NCAA, and Lingyun / Longqi Temple.",
         "url":  "characters/#factions",
         "keywords":  [
                          "acd",
@@ -129,13 +127,12 @@
     {
         "title":  "Characters Quick Reference Table",
         "category":  "Characters",
-        "summary":  "Side-by-side summary of confirmed roles, affiliations, signature quotes, and unconfirmed stats for all six characters.",
+        "summary":  "Side-by-side summary of confirmed roles, affiliations, and signature quotes for all six characters.",
         "url":  "characters/#quick-reference",
         "keywords":  [
                          "table",
                          "comparison",
                          "summary",
-                         "stats tbc",
                          "rarity"
                      ],
         "rank":  2
@@ -143,7 +140,7 @@
     {
         "title":  "Missions \u0026 Quests Database",
         "category":  "Missions \u0026 Quests",
-        "summary":  "Pre-launch reference covering story premises, named client organizations, urban roles, LSA \u0026 Vault Security lore, and TBC systems.",
+        "summary":  "Pre-launch reference covering story premises, named client organizations, urban roles, and LSA \u0026 Vault Security lore.",
         "url":  "missions/",
         "keywords":  [
                          "missions",
@@ -266,7 +263,7 @@
     {
         "title":  "Vault Security — Nova City Protection Contract Tiers",
         "category":  "Missions \u0026 Quests",
-        "summary":  "In-universe private security service tiers (//A-1 Everyday Disturbances, //A-2 Personal Protection, //A-3 Lethal Threats); quest status TBC.",
+        "summary":  "In-universe private security service tiers (//A-1 Everyday Disturbances, //A-2 Personal Protection, //A-3 Lethal Threats).",
         "url":  "missions/#vault-security-contracts",
         "keywords":  [
                          "vault security",
@@ -321,22 +318,6 @@
                          "maniac chaos",
                          "team switching",
                          "steam genre"
-                     ],
-        "rank":  2
-    },
-    {
-        "title":  "Unconfirmed Quest \u0026 Progression Systems",
-        "category":  "Missions \u0026 Quests",
-        "summary":  "Quest logs, main story chapters, daily commissions, co-op mission rules, XP/rewards, and Scope portal integration pending confirmation.",
-        "url":  "missions/#unconfirmed-systems",
-        "keywords":  [
-                         "quest log",
-                         "chapters",
-                         "commissions",
-                         "co-op",
-                         "rewards",
-                         "scope",
-                         "tbc"
                      ],
         "rank":  2
     },
@@ -541,21 +522,6 @@
         "rank":  2
     },
     {
-        "title":  "Unconfirmed Mechanics \u0026 Progression Rules",
-        "category":  "Game Mechanics",
-        "summary":  "Keybinds, stamina cost, weapon durability, character unlocks, co-op limits, and PC/PS5 specs awaiting confirmation.",
-        "url":  "mechanics/#unconfirmed-mechanics",
-        "keywords":  [
-                         "controls",
-                         "keybinds",
-                         "stamina",
-                         "durability",
-                         "specs",
-                         "tbc"
-                     ],
-        "rank":  2
-    },
-    {
         "title":  "Weapons \u0026 Combat Equipment Database",
         "category":  "Weapons",
         "summary":  "Pre-launch weapons reference covering urban prop weaponization, disarming, martial arts counters, visual firearms, and Vault Security gear.",
@@ -613,7 +579,7 @@
     {
         "title":  "NCCA-Marked Handgun \u0026 Gear",
         "category":  "Weapons",
-        "summary":  "Promotional art depicting Richie with a blue-and-black sidearm stamped NCCA, forearm gear, and handcuffs (stats TBC).",
+        "summary":  "Promotional art depicting Richie with a blue-and-black sidearm stamped NCCA, forearm gear, and handcuffs.",
         "url":  "weapons/#visual-richie-handgun",
         "keywords":  [
                          "ncca",
@@ -670,20 +636,6 @@
         "rank":  2
     },
     {
-        "title":  "Unconfirmed Weapon Systems",
-        "category":  "Weapons",
-        "summary":  "Weapon catalog, rarities, ammo capacity, crafting, upgrades, and equip slots pending official confirmation.",
-        "url":  "weapons/#unconfirmed-systems",
-        "keywords":  [
-                         "weapon catalog",
-                         "rarity",
-                         "ammo",
-                         "upgrades",
-                         "tbc"
-                     ],
-        "rank":  2
-    },
-    {
         "title":  "ANANTA Items \u0026 Resources Database",
         "category":  "Items",
         "summary":  "Currencies (Golvent, Jillion Vouchers, Yuntong), pre-registration cosmetics, LSA certifications, and verified worldbuilding objects.",
@@ -714,7 +666,7 @@
     {
         "title":  "Jillion Vouchers",
         "category":  "Items",
-        "summary":  "Official pre-registration milestone reward depicted as an iridescent voucher card; redemption rules TBC.",
+        "summary":  "Official pre-registration milestone reward depicted as an iridescent voucher card.",
         "url":  "items/#jillion-vouchers",
         "keywords":  [
                          "jillion vouchers",
@@ -895,7 +847,7 @@
     {
         "title":  "ANANTA Locations \u0026 Maps Database",
         "category":  "Locations",
-        "summary":  "Explore confirmed cities (Nova City and Chongxiao), five showcased areas, notable landmarks, and map TBC notes.",
+        "summary":  "Explore confirmed cities (Nova City and Chongxiao), five showcased areas, and notable landmarks.",
         "url":  "locations/",
         "keywords":  [
                          "locations",
@@ -1004,20 +956,6 @@
                          "ferris wheel",
                          "aerie bank",
                          "saturn entertainment"
-                     ],
-        "rank":  2
-    },
-    {
-        "title":  "Map Information \u0026 To Be Confirmed",
-        "category":  "Locations",
-        "summary":  "Confirms no official world map, district boundaries, coordinates, or subway route map has been published yet.",
-        "url":  "locations/#map-tbc",
-        "keywords":  [
-                         "world map",
-                         "minimap",
-                         "coordinates",
-                         "subway map",
-                         "tbc"
                      ],
         "rank":  2
     },
@@ -1331,7 +1269,6 @@
                          "8-minute gameplay overview",
                          "ps5 pre-order supply pack",
                          "ps5 pro enhanced",
-                         "dualsense",
                          "zhaozhao",
                          "chongxiao",
                          "02:00 utc",
