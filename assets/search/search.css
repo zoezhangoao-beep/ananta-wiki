@@ -550,3 +550,416 @@ header {
     font-size: 11px;
   }
 }
+
+/* =========================================================
+   Japanese Typography & Targeted Wrapping (Scoped to ja)
+   Zero impact on existing English (lang="en") styling.
+   No global overflow-wrap: anywhere on body.
+   ========================================================= */
+html:lang(ja) body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif;
+  line-height: 1.75;
+}
+
+html:lang(ja) h1,
+html:lang(ja) h2,
+html:lang(ja) h3 {
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+}
+
+html:lang(ja) .navbar nav.primary-nav > a,
+html:lang(ja) .navbar nav.primary-nav .nav-link {
+  font-size: 13.5px;
+  letter-spacing: 0.02em;
+}
+
+html:lang(ja) .nav-search-cat {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+html:lang(ja) .nav-search-desc,
+html:lang(ja) .nav-search-empty-sub {
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+html:lang(ja) .data-table th {
+  white-space: normal;
+  overflow-wrap: break-word;
+  line-height: 1.45;
+}
+
+html:lang(ja) .data-table td {
+  overflow-wrap: break-word;
+  line-height: 1.6;
+}
+
+html:lang(ja) .char-status,
+html:lang(ja) .item-qty,
+html:lang(ja) .reward-status-badge,
+html:lang(ja) .badge-reference,
+html:lang(ja) .status-tag-blue,
+html:lang(ja) .badge-confirmed {
+  white-space: normal;
+  text-align: center;
+  line-height: 1.35;
+}
+
+html:lang(ja) .related-card h3,
+html:lang(ja) .related-card h4,
+html:lang(ja) .related-card-title {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+/* Preserve continuous rendering for brand mark, codes, and identifiers */
+html:lang(ja) .logo,
+html:lang(ja) .code-token,
+html:lang(ja) code {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+@media (max-width: 900px) {
+  html:lang(ja) .navbar nav.primary-nav .nav-dropdown a {
+    white-space: normal;
+    line-height: 1.45;
+  }
+}
+
+@media (max-width: 640px) {
+  html:lang(ja) .news-tag {
+    white-space: normal;
+  }
+
+  html:lang(ja) .news-card-meta {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  html:lang(ja) .nav-search-item-top {
+    flex-wrap: wrap;
+  }
+}
+
+/* =========================================================
+   Reusable Multilingual Dropdown Selector (Phase 2B Infra)
+   Inactive unless .nav-lang-wrap markup is rendered.
+   ========================================================= */
+.nav-lang-wrap {
+  position: relative;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 7px 11px;
+  border: 1px solid #39383a;
+  border-radius: 6px;
+  background: #19191c;
+  color: #f4f3ef;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-lang-btn:hover,
+.nav-lang-btn:focus-visible,
+.nav-lang-wrap.is-open .nav-lang-btn {
+  border-color: var(--gold, #d8b879);
+  background: #202127;
+  color: #ffffff;
+}
+
+.nav-lang-btn:focus-visible {
+  outline: 2px solid var(--gold, #d8b879);
+  outline-offset: 2px;
+}
+
+.nav-lang-label-full {
+  display: inline;
+}
+
+.nav-lang-label-short {
+  display: none;
+}
+
+.nav-lang-globe {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  color: var(--gold, #d8b879);
+}
+
+.nav-lang-chevron {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  color: #9e9fa9;
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+
+.nav-lang-wrap.is-open .nav-lang-chevron {
+  transform: rotate(180deg);
+  color: var(--gold, #d8b879);
+}
+
+.nav-lang-menu[hidden] {
+  display: none !important;
+}
+
+.nav-lang-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  left: auto;
+  min-width: 224px;
+  max-width: calc(100vw - 24px);
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #39383a;
+  background: rgba(19, 20, 25, 0.98);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.78);
+  z-index: 130;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+}
+
+.nav-lang-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #dcdde2;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+a.nav-lang-option:hover,
+a.nav-lang-option:focus-visible {
+  background: rgba(216, 184, 121, 0.14);
+  color: var(--gold, #d8b879);
+  outline: none;
+}
+
+a.nav-lang-option:focus-visible {
+  box-shadow: inset 0 0 0 1px rgba(216, 184, 121, 0.75);
+}
+
+.nav-lang-option.is-active {
+  background: rgba(216, 184, 121, 0.12);
+  border-color: rgba(216, 184, 121, 0.35);
+  color: var(--gold, #d8b879);
+}
+
+.nav-lang-option.is-disabled,
+.nav-lang-option[aria-disabled="true"] {
+  color: #6d707b;
+  cursor: not-allowed;
+  user-select: none;
+  opacity: 0.85;
+}
+
+.nav-lang-check {
+  font-size: 12px;
+  color: var(--gold, #d8b879);
+  flex-shrink: 0;
+}
+
+/* iPad Landscape (1024x768) — preserve single-row desktop-style navbar */
+@media (min-width: 901px) and (max-width: 1120px) {
+  .navbar {
+    gap: 14px;
+  }
+
+  .navbar nav.primary-nav {
+    gap: 14px;
+  }
+
+  .navbar .nav-search-wrap {
+    flex: 0 1 180px;
+  }
+
+  .nav-lang-btn {
+    padding: 7px 9px;
+    font-size: 12.5px;
+  }
+}
+
+/* Touch target sizing for tablet & iPad Landscape (<=1024px) */
+@media (max-width: 1024px) {
+  .nav-lang-btn,
+  .nav-lang-option {
+    min-height: 44px;
+  }
+}
+
+/* iPad Portrait (768x1024, 834x1194) & Phones (<=900px):
+   Anchor menu directly below the entire sticky <header> (matching
+   .nav-search-panel and .nav-dropdown) so it NEVER occludes Search
+   or any primary navigation links (Home, Characters, News, etc.). */
+@media (max-width: 900px) {
+  .nav-lang-wrap {
+    position: static;
+  }
+
+  .nav-lang-menu {
+    position: absolute;
+    top: calc(100% + 1px);
+    right: 12px;
+    left: auto;
+    width: min(260px, calc(100vw - 24px));
+    min-width: 0;
+    max-width: calc(100vw - 24px);
+    max-height: min(68vh, 68dvh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+/* iPad Portrait (768x1024, 834x1194) — balanced tablet layout, not cramped phone stack */
+@media (min-width: 641px) and (max-width: 900px) {
+  .navbar:has(.nav-lang-wrap) .nav-search-wrap {
+    flex: 0 1 clamp(190px, 38vw, 260px);
+    margin-left: auto;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-lang-wrap {
+    order: 2;
+  }
+
+  .navbar:has(.nav-lang-wrap) nav.primary-nav {
+    order: 3;
+    width: 100%;
+  }
+}
+
+/* Phones (375x667, 390x844, 430x932):
+   Keep Search in its ORIGINAL Row 1 Header position beside Logo.
+   Compact language button uses short labels (ENG / 日本語 / 한국어 / 繁中)
+   to save horizontal space without moving or wrapping Search. */
+@media (max-width: 640px) {
+  .nav-lang-label-full {
+    display: none;
+  }
+
+  .nav-lang-label-short {
+    display: inline;
+  }
+
+  .navbar:has(.nav-lang-wrap) {
+    gap: 8px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .logo {
+    flex: 0 0 auto;
+    letter-spacing: 1px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-search-wrap {
+    flex: 0 1 clamp(110px, calc(100vw - 268px), 126px);
+    min-width: 96px;
+    max-width: 126px;
+    margin-inline: auto;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-search {
+    gap: 5px;
+    padding: 7px 7px 7px 9px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-search-icon {
+    font-size: 16px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-search input {
+    font-size: 12.5px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-lang-wrap {
+    flex: 0 0 auto;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-lang-btn {
+    padding: 0 7px;
+    gap: 4px;
+    font-size: 11.5px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-lang-globe {
+    width: 14px;
+    height: 14px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-lang-chevron {
+    width: 11px;
+    height: 11px;
+  }
+
+  .navbar:has(.nav-lang-wrap) nav.primary-nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: clamp(12px, 4vw, 24px);
+    padding-inline: 2px;
+  }
+
+  .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-item.has-dropdown {
+    gap: 0;
+  }
+
+  .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-drop-toggle {
+    min-width: 16px;
+    padding: 0 2px;
+  }
+
+  .nav-lang-menu {
+    left: 12px;
+    right: 12px;
+    width: auto;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .navbar:has(.nav-lang-wrap) {
+    gap: 6px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .logo {
+    font-size: 15.5px;
+    letter-spacing: 0.6px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-lang-btn {
+    padding: 0 6px;
+    gap: 3px;
+    font-size: 11px;
+  }
+}

@@ -7,8 +7,86 @@
   if (!wrap || !input || !panel) return;
 
   var basePath = wrap.getAttribute('data-search-base') || '';
-  var indexUrl = basePath + 'assets/search/search-index.json';
+  var rawLang = (wrap.getAttribute('data-lang') || document.documentElement.lang || 'en').toLowerCase();
+  var lang = rawLang.indexOf('ja') === 0 ? 'ja' : 'en';
+
+  // Strict language index isolation: EN never loads JA index, JA never loads EN index.
+  var explicitIndex = (wrap.getAttribute('data-search-index') || '').trim();
+  var indexUrl;
+  if (lang === 'ja') {
+    if (explicitIndex && !/(?:^|\/)search-index\.json$/i.test(explicitIndex)) {
+      indexUrl = explicitIndex;
+    } else {
+      indexUrl = '/assets/search/search-index-ja.json';
+    }
+  } else {
+    if (explicitIndex && !/(?:^|\/)search-index-ja\.json$/i.test(explicitIndex)) {
+      indexUrl = explicitIndex;
+    } else {
+      indexUrl = basePath + 'assets/search/search-index.json';
+    }
+  }
+
   var MAX_RESULTS = 8;
+
+  var UI_CONFIG = {
+    en: {
+      categories: [
+        { label: 'Characters', url: 'characters/' },
+        { label: 'Missions & Quests', url: 'missions/' },
+        { label: 'Game Mechanics', url: 'mechanics/' },
+        { label: 'Weapons', url: 'weapons/' },
+        { label: 'Items', url: 'items/' },
+        { label: 'Locations', url: 'locations/' },
+        { label: 'Guides', url: 'guides/' }
+      ],
+      errorTitle: 'Search index could not be loaded in this context.',
+      errorSub: 'Browse any Wiki section directly below:',
+      emptyPrefix: 'No Wiki entries matched ',
+      emptySuffix: '.',
+      emptySub: 'Try a character name (Captain, Taffy), city (Nova City, Weilan Lake), mechanic (3C), or browse a category:',
+      clearBtn: 'Clear Search',
+      countLabel: function (n, q) {
+        return ' matching ' + (n === 1 ? 'entry' : 'entries') + ' for "' + q + '"';
+      },
+      shownTop: function (max) { return 'Top ' + max + ' shown'; },
+      shownExact: function (n) { return n + ' shown'; },
+      footHtml: '<span><span class="nav-search-kbd">↑</span> <span class="nav-search-kbd">↓</span> Navigate · <span class="nav-search-kbd">Enter</span> Open</span><span><span class="nav-search-kbd">Esc</span> Close</span>'
+    },
+    ja: {
+      categories: [
+        { label: 'キャラ', url: 'characters/' },
+        { label: 'ミッション・クエスト', url: 'missions/' },
+        { label: 'ゲームシステム', url: 'mechanics/' },
+        { label: '武器', url: 'weapons/' },
+        { label: 'アイテム', url: 'items/' },
+        { label: 'マップ・都市', url: 'locations/' },
+        { label: '攻略ガイド', url: 'guides/' }
+      ],
+      errorTitle: '検索インデックスを読み込めませんでした。',
+      errorSub: '以下のカテゴリからWiki内を直接閲覧できます：',
+      emptyPrefix: '',
+      emptySuffix: ' に一致する項目は見つかりませんでした。',
+      emptySub: 'キャラ名（タフィー、時夜）、都市（新啓、重霄）、ガチャなどのキーワードでお試しください：',
+      clearBtn: '検索をクリア',
+      countLabel: function (n, q) {
+        return ' 件ヒット（「' + q + '」）';
+      },
+      shownTop: function (max) { return '上位 ' + max + ' 件を表示'; },
+      shownExact: function (n) { return n + ' 件を表示'; },
+      footHtml: '<span><span class="nav-search-kbd">↑</span> <span class="nav-search-kbd">↓</span> 選択 · <span class="nav-search-kbd">Enter</span> 開く</span><span><span class="nav-search-kbd">Esc</span> 閉じる</span>'
+    }
+  };
+  var ui = UI_CONFIG[lang];
+  var BROWSE_CATEGORIES = ui.categories;
+
+  function normalizeText(str) {
+    var s = String(str || '');
+    if (lang === 'ja' && typeof s.normalize === 'function') {
+      s = s.normalize('NFKC');
+    }
+    return s.toLowerCase();
+  }
 
   var indexCache = null;
   var indexPromise = null;
@@ -46,18 +124,10 @@
     }, 1200);
   }
 
-  var BROWSE_CATEGORIES = [
-    { label: 'Characters', url: 'characters/' },
-    { label: 'Missions & Quests', url: 'missions/' },
-    { label: 'Game Mechanics', url: 'mechanics/' },
-    { label: 'Weapons', url: 'weapons/' },
-    { label: 'Items', url: 'items/' },
-    { label: 'Locations', url: 'locations/' },
-    { label: 'Guides', url: 'guides/' }
-  ];
-
   function resolveHref(relUrl) {
-    return basePath + relUrl;
+    var u = String(relUrl || '');
+    if (/^(?:https?:)?\/\//i.test(u) || u.charAt(0) === '/') return u;
+    return basePath + u;
   }
 
   function loadIndex() {
@@ -82,13 +152,13 @@
             category: String(item.category || ''),
             summary: String(item.summary || ''),
             url: String(item.url),
-            keywords: kws.map(function (k) { return String(k).toLowerCase(); }),
+            keywords: kws.map(function (k) { return normalizeText(k); }),
             rank: typeof item.rank === 'number' ? item.rank : 2,
-            _titleL: String(item.title || '').toLowerCase(),
-            _catL: String(item.category || '').toLowerCase(),
-            _sumL: String(item.summary || '').toLowerCase(),
-            _kwL: kws.join(' ').toLowerCase(),
-            _haystack: [item.title, item.category, item.summary, kws.join(' ')].join(' ').toLowerCase()
+            _titleL: normalizeText(item.title || ''),
+            _catL: normalizeText(item.category || ''),
+            _sumL: normalizeText(item.summary || ''),
+            _kwL: normalizeText(kws.join(' ')),
+            _haystack: normalizeText([item.title, item.category, item.summary, kws.join(' ')].join(' '))
           });
         });
         indexCache = normalized;
@@ -142,7 +212,7 @@
 
   function findMatches(query) {
     if (!indexCache) return [];
-    var queryL = query.trim().toLowerCase();
+    var queryL = normalizeText(query).trim();
     if (!queryL) return [];
     var tokens = queryL.split(/\s+/).filter(Boolean);
     if (!tokens.length) return [];
@@ -157,7 +227,7 @@
     scored.sort(function (a, b) {
       if (b.score !== a.score) return b.score - a.score;
       if (a.item.rank !== b.item.rank) return a.item.rank - b.item.rank;
-      return a.item.title.localeCompare(b.item.title);
+      return a.item.title.localeCompare(b.item.title, lang);
     });
 
     return scored.map(function (s) { return s.item; });
@@ -274,10 +344,10 @@
       errBox.className = 'nav-search-empty';
       var errP = document.createElement('p');
       errP.className = 'nav-search-empty-title';
-      errP.textContent = 'Search index could not be loaded in this context.';
+      errP.textContent = ui.errorTitle;
       var errSub = document.createElement('p');
       errSub.className = 'nav-search-empty-sub';
-      errSub.textContent = 'Browse any Wiki section directly below:';
+      errSub.textContent = ui.errorSub;
       errBox.appendChild(errP);
       errBox.appendChild(errSub);
       errBox.appendChild(buildCategoryChips());
@@ -299,20 +369,20 @@
 
       var emptyTitle = document.createElement('p');
       emptyTitle.className = 'nav-search-empty-title';
-      emptyTitle.appendChild(document.createTextNode('No Wiki entries matched '));
+      if (ui.emptyPrefix) emptyTitle.appendChild(document.createTextNode(ui.emptyPrefix));
       var strongQ = document.createElement('strong');
-      strongQ.textContent = '"' + trimmed + '"';
+      strongQ.textContent = lang === 'ja' ? '「' + trimmed + '」' : '"' + trimmed + '"';
       emptyTitle.appendChild(strongQ);
-      emptyTitle.appendChild(document.createTextNode('.'));
+      emptyTitle.appendChild(document.createTextNode(ui.emptySuffix));
 
       var emptySub = document.createElement('p');
       emptySub.className = 'nav-search-empty-sub';
-      emptySub.textContent = 'Try a character name (Captain, Taffy), city (Nova City, Weilan Lake), mechanic (3C), or browse a category:';
+      emptySub.textContent = ui.emptySub;
 
       var resetBtn = document.createElement('button');
       resetBtn.type = 'button';
       resetBtn.className = 'nav-search-reset';
-      resetBtn.textContent = 'Clear Search';
+      resetBtn.textContent = ui.clearBtn;
       resetBtn.addEventListener('click', clearSearch);
 
       empty.appendChild(emptyTitle);
@@ -325,7 +395,7 @@
       return;
     }
 
-    var tokens = trimmed.toLowerCase().split(/\s+/).filter(Boolean);
+    var tokens = normalizeText(trimmed).split(/\s+/).filter(Boolean);
 
     var meta = document.createElement('div');
     meta.className = 'nav-search-meta';
@@ -333,11 +403,9 @@
     var countStrong = document.createElement('strong');
     countStrong.textContent = String(matches.length);
     leftMeta.appendChild(countStrong);
-    leftMeta.appendChild(document.createTextNode(
-      ' matching ' + (matches.length === 1 ? 'entry' : 'entries') + ' for "' + trimmed + '"'
-    ));
+    leftMeta.appendChild(document.createTextNode(ui.countLabel(matches.length, trimmed)));
     var rightMeta = document.createElement('span');
-    rightMeta.textContent = matches.length > MAX_RESULTS ? ('Top ' + MAX_RESULTS + ' shown') : (shown.length + ' shown');
+    rightMeta.textContent = matches.length > MAX_RESULTS ? ui.shownTop(MAX_RESULTS) : ui.shownExact(shown.length);
     meta.appendChild(leftMeta);
     meta.appendChild(rightMeta);
     panel.appendChild(meta);
@@ -390,7 +458,7 @@
 
     var foot = document.createElement('div');
     foot.className = 'nav-search-foot';
-    foot.innerHTML = '<span><span class="nav-search-kbd">↑</span> <span class="nav-search-kbd">↓</span> Navigate · <span class="nav-search-kbd">Enter</span> Open</span><span><span class="nav-search-kbd">Esc</span> Close</span>';
+    foot.innerHTML = ui.footHtml;
     panel.appendChild(foot);
 
     setExpanded(true);
@@ -506,6 +574,9 @@
 
   // Primary Nav Dropdown Menus (Click / Touch / Keyboard / Outside Close)
   var dropdownItems = Array.prototype.slice.call(document.querySelectorAll('nav.primary-nav .nav-item.has-dropdown'));
+  var closeLangMenuFn = function () {};
+  var dismissAllPrimaryFn = function () {};
+
   if (dropdownItems.length) {
     var hoverMedia = window.matchMedia('(hover: hover)');
 
@@ -543,6 +614,7 @@
         dismissDropdown(item);
       });
     }
+    dismissAllPrimaryFn = dismissAllDropdowns;
 
     dropdownItems.forEach(function (item) {
       var toggle = item.querySelector('.nav-drop-toggle');
@@ -555,8 +627,9 @@
         var willOpen = !item.classList.contains('is-open');
         closeAllDropdowns(item);
         setDropdownState(item, willOpen);
-        if (willOpen && !panel.hidden) {
-          setExpanded(false);
+        if (willOpen) {
+          closeLangMenuFn(false);
+          if (!panel.hidden) setExpanded(false);
         }
       });
 
@@ -604,6 +677,7 @@
 
     input.addEventListener('focus', function () {
       dismissAllDropdowns();
+      closeLangMenuFn(false);
     });
 
     document.addEventListener('pointerdown', function (e) {
@@ -616,5 +690,248 @@
         dismissAllDropdowns();
       }
     });
+  } else {
+    input.addEventListener('focus', function () {
+      closeLangMenuFn(false);
+    });
+  }
+
+  // =========================================================
+  // Reusable Multilingual Dropdown Controller (Phase 2B Infra)
+  // Inactive unless .nav-lang-wrap markup exists in header.
+  // Publication status (LANG_STATUS) and exact page mappings
+  // (PUBLISHED_PAIRS) are strictly independent.
+  // =========================================================
+  var SITE_ORIGIN = 'https://anantawiki.app';
+  var LANG_STATUS = {
+    en: { label: 'English', shortLabel: 'ENG', available: true, home: SITE_ORIGIN + '/' },
+    ja: { label: '日本語', shortLabel: '日本語', available: false, home: SITE_ORIGIN + '/ja/' },
+    ko: { label: '한국어', shortLabel: '한국어', available: false, home: null },
+    'zh-tw': { label: '繁體中文', shortLabel: '繁中', available: false, home: null }
+  };
+  var PUBLISHED_PAIRS = {
+    // Populate ONLY with genuinely live, indexable EN -> JA page pairs.
+  };
+
+  function normalizePathname(pathname) {
+    var p = String(pathname || '/').split('?')[0].split('#')[0];
+    if (!p || p.charAt(0) !== '/') p = '/' + p;
+    if (p === '/index.html') return '/';
+    if (p.slice(-11) === '/index.html') return p.slice(0, -10);
+    return p;
+  }
+
+  function resolveLanguageMenu(pathname, currentLang, statusOverride, pairsOverride) {
+    var status = statusOverride || LANG_STATUS;
+    var pairs = pairsOverride || PUBLISHED_PAIRS;
+    var cur = (String(currentLang || 'en').toLowerCase().indexOf('ja') === 0) ? 'ja' : 'en';
+    var normPath = normalizePathname(pathname);
+
+    var reversePairs = Object.create(null);
+    Object.keys(pairs).forEach(function (enPath) {
+      reversePairs[normalizePathname(pairs[enPath])] = normalizePathname(enPath);
+    });
+
+    var order = ['en', 'ja', 'ko', 'zh-tw'];
+    return order.map(function (code) {
+      var cfg = status[code] || { label: code, available: false, home: null };
+      var active = code === cur;
+
+      if (code === 'ko' || code === 'zh-tw') {
+        return { code: code, label: cfg.label, available: false, active: false, href: null };
+      }
+
+      if (code === 'en') {
+        if (cur === 'en') {
+          return { code: 'en', label: 'English', available: true, active: true, href: SITE_ORIGIN + normPath };
+        }
+        var enMatch = reversePairs[normPath];
+        if (enMatch) {
+          return { code: 'en', label: 'English', available: true, active: false, href: SITE_ORIGIN + enMatch };
+        }
+        // Safe explicit fallback — never guess or strip /ja blindly.
+        return { code: 'en', label: 'English Home', available: true, active: false, href: (cfg.home || SITE_ORIGIN + '/') };
+      }
+
+      // code === 'ja'
+      if (cur === 'ja') {
+        return { code: 'ja', label: '日本語', available: true, active: true, href: SITE_ORIGIN + normPath };
+      }
+      if (!cfg.available) {
+        return { code: 'ja', label: '日本語', available: false, active: false, href: null };
+      }
+      var jaMatch = pairs[normPath];
+      if (jaMatch) {
+        return { code: 'ja', label: '日本語', available: true, active: false, href: SITE_ORIGIN + normalizePathname(jaMatch) };
+      }
+      return { code: 'ja', label: '日本語トップ', available: true, active: false, href: (cfg.home || SITE_ORIGIN + '/ja/') };
+    });
+  }
+
+  // Expose read-only config/resolver for local verification harnesses (no side effects).
+  window.AnantaI18n = {
+    lang: lang,
+    searchIndexUrl: indexUrl,
+    getLangStatus: function () { return JSON.parse(JSON.stringify(LANG_STATUS)); },
+    getPublishedPairs: function () { return JSON.parse(JSON.stringify(PUBLISHED_PAIRS)); },
+    resolveLanguageMenu: resolveLanguageMenu
+  };
+
+  var langWrap = document.querySelector('.nav-lang-wrap');
+  if (langWrap) {
+    var langBtn = langWrap.querySelector('.nav-lang-btn');
+    var langMenu = langWrap.querySelector('.nav-lang-menu');
+    var langLabel = langWrap.querySelector('.nav-lang-label');
+    var activeLang = (langWrap.getAttribute('data-current-lang') || lang).toLowerCase().indexOf('ja') === 0 ? 'ja' : 'en';
+
+    if (langBtn && langMenu) {
+      if (langLabel) {
+        var curCfg = LANG_STATUS[activeLang] || LANG_STATUS.en;
+        langLabel.textContent = '';
+        var fullSpan = document.createElement('span');
+        fullSpan.className = 'nav-lang-label-full';
+        fullSpan.textContent = curCfg.label;
+        var shortSpan = document.createElement('span');
+        shortSpan.className = 'nav-lang-label-short';
+        shortSpan.setAttribute('aria-hidden', 'true');
+        shortSpan.textContent = curCfg.shortLabel || curCfg.label;
+        langLabel.appendChild(fullSpan);
+        langLabel.appendChild(shortSpan);
+      }
+
+      function renderLangMenu() {
+        var entries = resolveLanguageMenu(window.location.pathname, activeLang);
+        langMenu.textContent = '';
+        entries.forEach(function (entry) {
+          if (entry.available && entry.href) {
+            var a = document.createElement('a');
+            a.className = 'nav-lang-option' + (entry.active ? ' is-active' : '');
+            a.href = entry.href;
+            a.setAttribute('role', 'menuitem');
+            a.setAttribute('hreflang', entry.code === 'ja' ? 'ja-JP' : 'en');
+            if (entry.active) a.setAttribute('aria-current', 'page');
+
+            var txtSpan = document.createElement('span');
+            txtSpan.textContent = entry.label;
+            a.appendChild(txtSpan);
+
+            if (entry.active) {
+              var check = document.createElement('span');
+              check.className = 'nav-lang-check';
+              check.setAttribute('aria-hidden', 'true');
+              check.textContent = '✓';
+              a.appendChild(check);
+            }
+            langMenu.appendChild(a);
+          } else {
+            var disabledEl = document.createElement('span');
+            disabledEl.className = 'nav-lang-option is-disabled';
+            disabledEl.setAttribute('role', 'menuitem');
+            disabledEl.setAttribute('aria-disabled', 'true');
+            disabledEl.setAttribute('tabindex', '-1');
+            disabledEl.textContent = entry.label;
+            langMenu.appendChild(disabledEl);
+          }
+        });
+      }
+
+      function getEnabledLangItems() {
+        return Array.prototype.slice.call(
+          langMenu.querySelectorAll('a.nav-lang-option[role="menuitem"]:not([aria-disabled="true"])')
+        );
+      }
+
+      function setLangMenuOpen(open, restoreFocus) {
+        langWrap.classList.toggle('is-open', !!open);
+        langBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        langMenu.hidden = !open;
+        if (open) {
+          renderLangMenu();
+          dismissAllPrimaryFn();
+          if (!panel.hidden) setExpanded(false);
+        } else if (restoreFocus) {
+          langBtn.focus();
+        }
+      }
+
+      closeLangMenuFn = function (restoreFocus) {
+        if (!langMenu.hidden) setLangMenuOpen(false, !!restoreFocus);
+      };
+
+      langBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var willOpen = langMenu.hidden;
+        setLangMenuOpen(willOpen, false);
+        if (willOpen) {
+          var enabled = getEnabledLangItems();
+          if (enabled.length) enabled[0].focus();
+        }
+      });
+
+      langBtn.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+          e.preventDefault();
+          setLangMenuOpen(true, false);
+          var enabled = getEnabledLangItems();
+          if (enabled.length) {
+            enabled[e.key === 'ArrowUp' ? enabled.length - 1 : 0].focus();
+          }
+        } else if (e.key === 'Escape' && !langMenu.hidden) {
+          e.preventDefault();
+          e.stopPropagation();
+          setLangMenuOpen(false, true);
+        }
+      });
+
+      langMenu.addEventListener('keydown', function (e) {
+        var enabled = getEnabledLangItems();
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          e.stopPropagation();
+          setLangMenuOpen(false, true);
+          return;
+        }
+        if (!enabled.length) return;
+        var idx = enabled.indexOf(document.activeElement);
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          enabled[(idx + 1 + enabled.length) % enabled.length].focus();
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          enabled[(idx - 1 + enabled.length) % enabled.length].focus();
+        } else if (e.key === 'Home') {
+          e.preventDefault();
+          enabled[0].focus();
+        } else if (e.key === 'End') {
+          e.preventDefault();
+          enabled[enabled.length - 1].focus();
+        }
+      });
+
+      langMenu.addEventListener('click', function (e) {
+        var disabled = e.target.closest('[aria-disabled="true"]');
+        if (disabled) {
+          e.preventDefault();
+          e.stopPropagation();
+        }
+      });
+
+      langWrap.addEventListener('focusout', function () {
+        setTimeout(function () {
+          if (!langWrap.contains(document.activeElement) && !langMenu.hidden) {
+            setLangMenuOpen(false, false);
+          }
+        }, 0);
+      });
+
+      document.addEventListener('pointerdown', function (e) {
+        if (!langWrap.contains(e.target) && !langMenu.hidden) {
+          setLangMenuOpen(false, false);
+        }
+      });
+
+      renderLangMenu();
+    }
   }
 })();
