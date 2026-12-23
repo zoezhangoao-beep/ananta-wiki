@@ -459,9 +459,16 @@ header {
   background: #2f313b;
 }
 
+@media (min-width: 901px) and (hover: hover) {
+  .navbar nav.primary-nav .nav-item.has-dropdown:not(.is-dismissed):hover > .nav-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+}
+
 @media (min-width: 901px) {
-  .navbar nav.primary-nav .nav-item.has-dropdown:hover > .nav-dropdown,
-  .navbar nav.primary-nav .nav-item.has-dropdown:focus-within > .nav-dropdown,
   .navbar nav.primary-nav .nav-item.has-dropdown.is-open > .nav-dropdown {
     opacity: 1;
     visibility: visible;

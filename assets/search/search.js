@@ -507,15 +507,40 @@
   // Primary Nav Dropdown Menus (Click / Touch / Keyboard / Outside Close)
   var dropdownItems = Array.prototype.slice.call(document.querySelectorAll('nav.primary-nav .nav-item.has-dropdown'));
   if (dropdownItems.length) {
+    var hoverMedia = window.matchMedia('(hover: hover)');
+
+    function canHoverDesktop() {
+      return window.innerWidth > 900 && hoverMedia.matches;
+    }
+
     function setDropdownState(item, open) {
       item.classList.toggle('is-open', !!open);
+      if (open) item.classList.remove('is-dismissed');
       var toggle = item.querySelector('.nav-drop-toggle');
       if (toggle) toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    function dismissDropdown(item) {
+      var hovered = canHoverDesktop() && item.matches(':hover');
+      item.classList.remove('is-open');
+      if (hovered) {
+        item.classList.add('is-dismissed');
+      } else {
+        item.classList.remove('is-dismissed');
+      }
+      var toggle = item.querySelector('.nav-drop-toggle');
+      if (toggle) toggle.setAttribute('aria-expanded', 'false');
     }
 
     function closeAllDropdowns(exceptItem) {
       dropdownItems.forEach(function (item) {
         if (item !== exceptItem) setDropdownState(item, false);
+      });
+    }
+
+    function dismissAllDropdowns() {
+      dropdownItems.forEach(function (item) {
+        dismissDropdown(item);
       });
     }
 
@@ -536,37 +561,41 @@
       });
 
       item.addEventListener('mouseenter', function () {
-        if (window.innerWidth > 900 && window.matchMedia('(hover: hover)').matches) {
+        item.classList.remove('is-dismissed');
+        if (canHoverDesktop()) {
           toggle.setAttribute('aria-expanded', 'true');
         }
       });
 
       item.addEventListener('mouseleave', function () {
-        if (window.innerWidth > 900 && !item.classList.contains('is-open')) {
+        item.classList.remove('is-dismissed');
+        if (canHoverDesktop() && !item.classList.contains('is-open')) {
           toggle.setAttribute('aria-expanded', 'false');
         }
       });
 
       item.addEventListener('focusout', function () {
         setTimeout(function () {
-          if (!item.contains(document.activeElement) && !item.classList.contains('is-open')) {
-            toggle.setAttribute('aria-expanded', 'false');
+          if (!item.contains(document.activeElement)) {
+            var stillHovered = canHoverDesktop() && item.matches(':hover') && !item.classList.contains('is-dismissed');
+            item.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', stillHovered ? 'true' : 'false');
+            if (!item.matches(':hover')) {
+              item.classList.remove('is-dismissed');
+            }
           }
         }, 0);
       });
 
-      item.addEventListener('focusin', function () {
-        if (window.innerWidth > 900) {
-          toggle.setAttribute('aria-expanded', 'true');
-        }
-      });
-
       item.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
-          var wasOpen = item.classList.contains('is-open') || item.contains(document.activeElement);
-          closeAllDropdowns(null);
-          if (wasOpen) {
+          var isHoveredOpen = canHoverDesktop() && item.matches(':hover') && !item.classList.contains('is-dismissed');
+          var wasOpen = item.classList.contains('is-open') || toggle.getAttribute('aria-expanded') === 'true' || isHoveredOpen;
+          if (!wasOpen) return;
+          dismissDropdown(item);
+          if (item.contains(document.activeElement)) {
             e.preventDefault();
+            e.stopPropagation();
             toggle.focus();
           }
         }
@@ -574,7 +603,7 @@
     });
 
     input.addEventListener('focus', function () {
-      closeAllDropdowns(null);
+      dismissAllDropdowns();
     });
 
     document.addEventListener('pointerdown', function (e) {
@@ -584,7 +613,7 @@
 
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') {
-        closeAllDropdowns(null);
+        dismissAllDropdowns();
       }
     });
   }
