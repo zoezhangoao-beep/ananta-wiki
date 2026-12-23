@@ -200,7 +200,7 @@
     {
         "title":  "Named Client Organizations (NCAA / NCCA, DK9, Cat Express)",
         "category":  "Missions \u0026 Quests",
-        "summary":  "Organizations issuing missions to the ACD, including the unresolved NCCA vs. NCAA spelling discrepancy.",
+        "summary":  "Organizations issuing missions to the ACD, noting both published official English spellings: NCCA and NCAA.",
         "url":  "missions/#mission-clients",
         "keywords":  [
                          "ncaa",
@@ -209,7 +209,7 @@
                          "cat express",
                          "clients",
                          "organizations",
-                         "discrepancy"
+                         "spelling"
                      ],
         "rank":  2
     },
@@ -573,6 +573,21 @@
                          "dodge",
                          "block",
                          "counterattack"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Steel Pipe \u0026 Dumpster Throw",
+        "category":  "Weapons",
+        "summary":  "PlayStation.Blog (December 7, 2026) describes grabbing a steel pipe, stealing an enemy's weapon, and throwing foes into a dumpster during combat.",
+        "url":  "weapons/#steel-pipe-dumpster",
+        "keywords":  [
+                         "steel pipe",
+                         "dumpster",
+                         "improvised",
+                         "combat props",
+                         "steal weapon",
+                         "playstation blog"
                      ],
         "rank":  2
     },
@@ -1306,12 +1321,11 @@
     {
         "title":  "Dual-City Vehicles \u0026 Daily Activities (Nova City \u0026 Chongxiao)",
         "category":  "Locations",
-        "summary":  "Showcased land, water, and air vehicles (motorcycles, tricycles, Jet Skis, rowboats, Wingsuit), urban activities including Gomoku, and Chongxiao character links to SHI YE and Wei Yinglong.",
+        "summary":  "Showcased land, water, and air vehicles (motorcycles, tricycles, Jet Skis, rowboats, Wingsuit), urban activities including Gomoku, and Lingyun / Longqi character context for Wei Yinglong.",
         "url":  "locations/#city-traversal-activities",
         "keywords":  [
                          "chongxiao",
                          "lingyun",
-                         "shi ye",
                          "yinglong",
                          "bachong pagoda",
                          "weilan lake",
