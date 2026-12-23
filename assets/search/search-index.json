@@ -1280,7 +1280,6 @@
                          "jet ski",
                          "wingsuit",
                          "gomoku",
-                         "eonbug",
                          "influencer",
                          "news"
                      ],
@@ -1305,10 +1304,10 @@
         "rank":  1
     },
     {
-        "title":  "Chongxiao — City Guide, Vehicles \u0026 Activities",
+        "title":  "Dual-City Vehicles \u0026 Daily Activities (Nova City \u0026 Chongxiao)",
         "category":  "Locations",
-        "summary":  "Second confirmed ANANTA city blending traditional historical landmarks with modern life, linked to SHI YE and Wei Yinglong, with Jet Skis, rowboats, Wingsuit, motorcycles, and Gomoku.",
-        "url":  "locations/#cities",
+        "summary":  "Showcased land, water, and air vehicles (motorcycles, tricycles, Jet Skis, rowboats, Wingsuit), urban activities including Gomoku, and Chongxiao character links to SHI YE and Wei Yinglong.",
+        "url":  "locations/#city-traversal-activities",
         "keywords":  [
                          "chongxiao",
                          "lingyun",
@@ -1341,5 +1340,92 @@
                          "redeem codes"
                      ],
         "rank":  1
+    },
+    {
+        "title":  "ANANTA Factions \u0026 Organizations",
+        "category":  "Factions",
+        "summary":  "Official English overview of ANANTA organizations including ACD, NCCA (also written NCAA), Cat Express, Yeet Squad, DK9, Lingyun / Longqi Village, LSA, Vault Security, and Reign Construction.",
+        "url":  "factions/",
+        "keywords":  [
+                         "factions",
+                         "organizations",
+                         "acd",
+                         "anti-chaos directorate",
+                         "ncca",
+                         "ncaa",
+                         "cat express",
+                         "yeet squad",
+                         "dk9",
+                         "longqi",
+                         "lingyun",
+                         "lsa",
+                         "vault security",
+                         "reign construction",
+                         "reign group"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "NCCA — Nova City Crime Agency (NCCA / NCAA Note)",
+        "category":  "Factions",
+        "summary":  "Law-enforcement agency tied to Richie, noting both published official English spellings: NCCA and NCAA (September 23, 2025 Gameplay Trailer announcement).",
+        "url":  "factions/#ncca",
+        "keywords":  [
+                         "ncca",
+                         "ncaa",
+                         "nova city crime agency",
+                         "richie",
+                         "law enforcement",
+                         "officer"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "Reign Construction / Reign Group",
+        "category":  "Factions",
+        "summary":  "Official Veluxity Zone worldbuilding showcase reference identifying Reign Group as the largest conglomerate in Nova City across construction and real estate.",
+        "url":  "factions/#reign",
+        "keywords":  [
+                         "reign construction",
+                         "reign group",
+                         "nova city",
+                         "conglomerate",
+                         "veluxity zone"
+                     ],
+        "rank":  2
+    },
+    {
+        "title":  "ANANTA Worldview \u0026 Setting Overview",
+        "category":  "Worldview",
+        "summary":  "Official English world setting guide covering Nova City, Chongxiao, Lingyun wording, Chaos incidents, showcase legends, and in-universe portal boundaries.",
+        "url":  "worldview/",
+        "keywords":  [
+                         "worldview",
+                         "setting",
+                         "lore",
+                         "nova city",
+                         "chongxiao",
+                         "lingyun",
+                         "chaos",
+                         "maniac chaos",
+                         "lingjing",
+                         "atypical talent",
+                         "yuntong"
+                     ],
+        "rank":  1
+    },
+    {
+        "title":  "Two Cities, Two Adventures — Nova City, Chongxiao \u0026 Lingyun",
+        "category":  "Worldview",
+        "summary":  "Overview comparing Nova City and Chongxiao alongside exact official English wording for Lingyun without inventing an unannounced administrative hierarchy.",
+        "url":  "worldview/#sec-two-cities",
+        "keywords":  [
+                         "two cities",
+                         "nova city",
+                         "chongxiao",
+                         "lingyun",
+                         "hometown"
+                     ],
+        "rank":  2
     }
 ]

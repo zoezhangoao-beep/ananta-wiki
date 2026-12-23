@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore ANANTA's official world setting: Nova City, Chongxiao, Lingyun wording, Chaos incidents, and how in-universe portals fit alongside announced gameplay.">
+  <link rel="canonical" href="https://anantawiki.app/worldview/">
+  <title>ANANTA Worldview &amp; Setting Guide | ANANTA Wiki</title>
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <meta property="og:site_name" content="ANANTA Wiki">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ANANTA Worldview &amp; Setting Guide | ANANTA Wiki">
+  <meta property="og:description" content="Explore ANANTA's official world setting: Nova City, Chongxiao, Lingyun wording, Chaos incidents, and how in-universe portals fit alongside announced gameplay.">
+  <meta property="og:url" content="https://anantawiki.app/worldview/">
+  <meta property="og:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ANANTA Wiki - Game Database, Characters &amp; Guides">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ANANTA Worldview &amp; Setting Guide | ANANTA Wiki">
+  <meta name="twitter:description" content="Explore ANANTA's official world setting: Nova City, Chongxiao, Lingyun wording, Chaos incidents, and how in-universe portals fit alongside announced gameplay.">
+  <meta name="twitter:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="ANANTA Wiki - Game Database, Characters &amp; Guides">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://anantawiki.app/worldview/#webpage",
+        "url": "https://anantawiki.app/worldview/",
+        "name": "ANANTA Worldview & Setting Guide | ANANTA Wiki",
+        "description": "Explore ANANTA's official world setting: Nova City, Chongxiao, Lingyun wording, Chaos incidents, and how in-universe portals fit alongside announced gameplay.",
+        "isPartOf": {
+          "@id": "https://anantawiki.app/#website"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ANANTA Wiki",
+          "url": "https://anantawiki.app/"
+        },
+        "breadcrumb": {
+          "@id": "https://anantawiki.app/worldview/#breadcrumb"
+        },
+        "inLanguage": "en",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://anantawiki.app/assets/images/og-cover.jpg"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://anantawiki.app/worldview/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://anantawiki.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Game Database",
+            "item": "https://anantawiki.app/#database"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Worldview & Setting",
+            "item": "https://anantawiki.app/worldview/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://anantawiki.app/worldview/#faq",
+        "isPartOf": {
+          "@id": "https://anantawiki.app/worldview/#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are Chongxiao and Lingyun described in official English sources?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The December 7, 2026 PlayStation Blog post states 'In Chongxiao, you'll explore the city of Lingyun,' while anantagame.com/en/ describes Mingpu District as part of 'the unique riverside region that is Lingyun' and introduces Wei Yinglong as 'Lingyun's 21st Director.' Official English materials have not published a formal administrative boundary or chart explaining the exact hierarchy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Have official sources explained what causes Chaos in ANANTA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Official English announcements describe Chaos incidents and bizarre urban phenomena—such as a Maniac Chaos traffic jam, runaway toilets, berserk cars, and radio-emitting graffiti—without announcing an origin, energy system, or cosmology."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the legendary Lingjing inside Bachong Pagoda an announced gameplay mechanic?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Official website copy frames the Lingjing inside Bachong Pagoda as a rumor and notes sect-based entry restriction as showcase flavor. Official announcements have not stated whether it functions as a playable mechanic or dungeon."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../news/news.css">
+  <link rel="stylesheet" href="../assets/search/search.css">
+  <style>
+    .world-sticky-sidebar {
+      position: sticky;
+      top: 96px;
+    }
+
+    .mobile-toc {
+      display: none;
+      margin-bottom: 18px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: #17181d;
+      border: 1px solid var(--border);
+    }
+
+    .mobile-toc summary {
+      cursor: pointer;
+      color: var(--gold);
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      min-height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mobile-toc ul {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .mobile-toc a {
+      display: flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: #202229;
+      border: 1px solid #30323a;
+      font-size: 13px;
+      color: #ececef;
+    }
+
+    .source-tag {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.65px;
+      text-transform: uppercase;
+      white-space: nowrap;
+      background: rgba(216, 184, 121, 0.14);
+      border: 1px solid rgba(216, 184, 121, 0.42);
+      color: var(--gold);
+    }
+
+    .source-tag.is-portal {
+      background: rgba(153, 155, 165, 0.14);
+      border-color: rgba(216, 184, 121, 0.35);
+      color: #e6dfd0;
+    }
+
+    .source-tag.is-showcase {
+      background: rgba(216, 184, 121, 0.1);
+      border-style: dashed;
+      color: #ebd5a7;
+    }
+
+    .source-tag.is-editorial {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: #4a4d58;
+      color: #d6d7dc;
+    }
+
+    .dual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .mini-card {
+      padding: 16px 18px;
+      border-radius: 8px;
+      background: #141519;
+      border: 1px solid var(--card-border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .mini-card h3 {
+      font-size: 16px;
+      color: #f4f3ef;
+      margin: 0;
+    }
+
+    .mini-card p {
+      font-size: 13.5px;
+      color: #cfcfd4;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .mini-card .mini-link {
+      margin-top: auto;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    .hierarchy-note {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px dashed #4a4d58;
+      font-size: 13.5px;
+      color: #d6d7dc;
+      line-height: 1.65;
+    }
+
+    .hierarchy-note strong {
+      color: var(--gold);
+    }
+
+    .concept-stack {
+      display: grid;
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .concept-item {
+      padding: 16px 18px;
+      border-radius: 8px;
+      background: #141519;
+      border: 1px solid var(--card-border);
+    }
+
+    .concept-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .concept-head h3 {
+      font-size: 15.5px;
+      color: #f4f3ef;
+      margin: 0;
+    }
+
+    .concept-item p {
+      font-size: 13.5px;
+      color: #cfcfd4;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-entry {
+      padding: 16px 18px;
+      border-radius: 8px;
+      background: #141519;
+      border: 1px solid var(--card-border);
+    }
+
+    .faq-entry h3 {
+      font-size: 15.5px;
+      color: #f4f3ef;
+      margin: 0 0 6px;
+      line-height: 1.4;
+    }
+
+    .faq-entry p {
+      font-size: 13.5px;
+      color: #cfcfd4;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .references-list {
+      list-style: disc;
+      padding-left: 20px;
+      display: grid;
+      gap: 8px;
+      font-size: 13.5px;
+      color: #cfcfd4;
+      line-height: 1.55;
+      min-width: 0;
+    }
+
+    .references-list li,
+    .references-list a,
+    .references-list code,
+    .hierarchy-note code,
+    .faq-entry code,
+    .inline-link {
+      min-width: 0;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .references-list strong {
+      color: #ececef;
+    }
+
+    .references-list a,
+    .inline-link {
+      color: var(--gold);
+      text-decoration: underline;
+      text-decoration-color: rgba(216, 184, 121, 0.45);
+      text-underline-offset: 2px;
+    }
+
+    .references-list a:hover,
+    .inline-link:hover {
+      color: #f3deb3;
+      text-decoration-color: #f3deb3;
+    }
+
+    @media (max-width: 900px) {
+      .news-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .world-sticky-sidebar {
+        position: static;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .mobile-toc {
+        display: block;
+      }
+
+      .sidebar-toc-card {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .dual-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7NM16BHMZB');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpqsyp4grl");
+  </script>
+</head>
+<body id="top">
+  <header>
+    <div class="container navbar">
+      <a href="../" class="logo">ANANTA <span>WIKI</span></a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="../">Home</a>
+        <div class="nav-item has-dropdown">
+          <a href="../characters/" class="nav-link">Characters</a>
+          <button type="button" class="nav-drop-toggle" aria-label="Toggle Characters menu" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="Characters submenu">
+            <a href="../characters/" role="menuitem">All Characters</a>
+            <a href="../characters/captain.html" role="menuitem">Captain &amp; Zhaozhao</a>
+            <a href="../characters/taffy.html" role="menuitem">Taffy</a>
+            <a href="../characters/richie.html" role="menuitem">Richie</a>
+            <a href="../characters/shi-ye.html" role="menuitem">SHI YE</a>
+            <a href="../characters/yinglong.html" role="menuitem">Yinglong</a>
+            <a href="../characters/seymour.html" role="menuitem">Seymour</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="../#database" class="nav-link active-link">Database</a>
+          <button type="button" class="nav-drop-toggle" aria-label="Toggle Database menu" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="Database submenu">
+            <a href="../locations/" role="menuitem">Locations &amp; Cities</a>
+            <a href="../weapons/" role="menuitem">Weapons &amp; Gear</a>
+            <a href="../items/" role="menuitem">Items &amp; Resources</a>
+            <a href="../missions/" role="menuitem">Missions &amp; Quests</a>
+            <a href="../mechanics/" role="menuitem">Core Mechanics</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="../factions/" role="menuitem">Factions &amp; Organizations</a>
+            <a href="./" role="menuitem" class="is-current">Worldview &amp; Setting</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="../guides/" class="nav-link">Guides</a>
+          <button type="button" class="nav-drop-toggle" aria-label="Toggle Guides menu" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="Guides submenu">
+            <a href="../guides/" role="menuitem">All Guides</a>
+            <a href="../guides/beginners-guide.html" role="menuitem">Beginner's Guide</a>
+            <a href="../guides/combat-guide.html" role="menuitem">Combat Guide</a>
+            <a href="../guides/exploration-guide.html" role="menuitem">Exploration Guide</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="../release-date/" role="menuitem">Release Date &amp; Countdown</a>
+            <a href="../system-requirements/" role="menuitem">System Requirements</a>
+            <a href="../pre-registration/" role="menuitem">Pre-Registration &amp; Rewards</a>
+            <a href="../codes/" role="menuitem">Redeem Codes</a>
+          </div>
+        </div>
+        <a href="../news/">News</a>
+      </nav>
+
+      <div class="nav-search-wrap" data-search-base="../">
+        <div class="nav-search">
+          <span class="nav-search-icon" aria-hidden="true">⌕</span>
+          <input id="header-search" type="search" placeholder="Search ANANTA Wiki..." aria-label="Search ANANTA Wiki" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+          <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="Clear search" hidden>✕</button>
+        </div>
+        <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="news-main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">Home</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="../#database">Game Database</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="current" aria-current="page">Worldview &amp; Setting</span>
+      </nav>
+
+      <section class="news-hero">
+        <div class="news-hero-top">
+          <div class="news-hero-meta">
+            <span class="news-eyebrow">Game Database · World &amp; Setting</span>
+            <span class="status-pill">Pre-Launch Reference</span>
+          </div>
+          <span class="date-pill">Global Launch: January 15, 2027</span>
+        </div>
+        <h1>ANANTA Worldview &amp; Setting Overview</h1>
+        <p class="news-intro">
+          High-level guide to the world of <em>ANANTA</em> built strictly from official English announcements, character and location descriptions, official worldbuilding showcase content, and standalone in-universe portals. Each section distinguishes announced game information from portal lore and Wiki editorial summaries.
+        </p>
+        <div class="quick-nav-links">
+          <a class="quick-pill" href="#sec-premise">World Premise</a>
+          <a class="quick-pill" href="#sec-two-cities">Two Cities</a>
+          <a class="quick-pill" href="#sec-concepts">Key Concepts</a>
+          <a class="quick-pill" href="#sec-connections">How It Connects</a>
+          <a class="quick-pill" href="#sec-not-announced">Not Yet Announced</a>
+          <a class="quick-pill" href="#sec-faq">FAQ</a>
+        </div>
+      </section>
+
+      <details class="mobile-toc">
+        <summary>On This Page &amp; Quick Jumps</summary>
+        <ul>
+          <li><a href="#sec-premise">1. World Premise &amp; Tone</a></li>
+          <li><a href="#sec-two-cities">2. Two Cities, Two Adventures</a></li>
+          <li><a href="#sec-concepts">3. Key World Concepts</a></li>
+          <li><a href="#sec-connections">4. How Setting, Agencies &amp; Missions Connect</a></li>
+          <li><a href="#sec-not-announced">5. What Official Sources Have Not Announced Yet</a></li>
+          <li><a href="#sec-faq">6. Worldview FAQ</a></li>
+          <li><a href="#official-references">Official References</a></li>
+        </ul>
+      </details>
+
+      <div class="news-layout">
+        <div class="news-article">
+          <!-- Section 1 -->
+          <article class="content-card" id="sec-premise">
+            <div class="content-card-head">
+              <h2>1. World Premise &amp; Tone</h2>
+              <span class="source-tag">Announced Game Info</span>
+            </div>
+            <p>
+              <em>ANANTA</em> is a free-to-play Urban Open World RPG developed by Naked Rain and published by NetEase Games for PlayStation 5, PC, iOS, and Android, scheduled to launch on <strong>January 15, 2027</strong> (listed as <strong>02:00 UTC</strong> on the <a class="inline-link" href="https://store.playstation.com/en-us/concept/10009022/" target="_blank" rel="noopener noreferrer">PlayStation Store US listing ↗</a>).
+            </p>
+            <p>
+              Official English descriptions pair ordinary modern city routines—business districts, arcades, boutiques, street food, and nightlife—with sudden bizarre incidents and workplace comedy. Arriving as the new Captain (male <strong>Chenxiu</strong> or female protagonist <strong>Zhaozhao</strong>) of the Anti-Chaos Directorate (ACD), you find the agency facing closure, go viral online after handling a chaotic street incident, and build a crew to take on missions and raise your team's profile.
+            </p>
+            <div class="note-box">
+              <strong>Editorial Summary:</strong> Rather than framing anomalies solely as a hidden apocalypse, official English showcases present public disturbances, social media reactions, and everyday urban jobs operating side by side.
+            </div>
+          </article>
+
+          <!-- Section 2 -->
+          <article class="content-card" id="sec-two-cities">
+            <div class="content-card-head">
+              <h2>2. Two Cities, Two Adventures</h2>
+              <span class="source-tag">Announced Game Info</span>
+            </div>
+            <p>
+              Store listings frame the setting around the tagline <em>"Two Cities, Two Adventures"</em>: starting out as a newcomer in <strong>Nova City</strong> while returning via a plane ticket to familiar ground in <strong>Chongxiao</strong>, described on PlayStation.Blog as the Captain's hometown.
+            </p>
+
+            <div class="dual-grid">
+              <div class="mini-card">
+                <h3>Nova City</h3>
+                <p>
+                  Fast-moving modern metropolis where the ACD closure premise begins. Showcased districts include Downtown and the Veluxity Zone, alongside accessible three-layer architecture spanning rooftops, mid-levels, and ground floors.
+                </p>
+                <a class="mini-link" href="../locations/#cities">Explore Nova City in Locations →</a>
+              </div>
+              <div class="mini-card">
+                <h3>Chongxiao</h3>
+                <p>
+                  Companion city blending modern skylines with lakes, tea plantations, and traditional landmarks. PlayStation.Blog notes inspirations drawn from Shanghai and Hangzhou; associated areas include Weilan Lake, Mingpu District, and Longqi Village.
+                </p>
+                <a class="mini-link" href="../locations/#cities">Explore Chongxiao in Locations →</a>
+              </div>
+            </div>
+
+            <div class="hierarchy-note">
+              <strong>Official Wording on "Chongxiao" &amp; "Lingyun" (Wiki Editorial Summary):</strong>
+              Official English sources use <em>Lingyun</em> in two closely related ways: the December 7, 2026 PlayStation.Blog post writes <em>"In Chongxiao, you'll explore the city of Lingyun,"</em> while <code>anantagame.com/en/</code> describes Mingpu District as making up <em>"the unique riverside region that is Lingyun"</em> and introduces Wei Yinglong as <em>"Lingyun's 21st Director."</em> Official English materials have not published a formal administrative boundary or chart defining the exact hierarchy between Chongxiao and Lingyun.
+            </div>
+          </article>
+
+          <!-- Section 3 -->
+          <article class="content-card" id="sec-concepts">
+            <div class="content-card-head">
+              <h2>3. Key World Concepts</h2>
+              <span class="source-tag is-editorial">Categorized by Source Type</span>
+            </div>
+            <p>
+              To keep announced gameplay distinct from promotional lore, concepts currently mentioned in official English materials are grouped strictly by source type:
+            </p>
+
+            <div class="concept-stack">
+              <div class="concept-item">
+                <div class="concept-head">
+                  <h3>Chaos &amp; Maniac Chaos</h3>
+                  <span class="source-tag">Announced Game Info</span>
+                </div>
+                <p>
+                  Official announcements refer to <em>Chaos incidents</em> and a <em>Maniac Chaos</em> causing a highway traffic jam. PlayStation.Blog gives concrete examples of bizarre urban phenomena encountered in Nova City—such as runaway toilets, berserk cars, and radio-emitting graffiti—without announcing an origin, energy system, or underlying cosmology.
+                </p>
+              </div>
+
+              <div class="concept-item">
+                <div class="concept-head">
+                  <h3>Social Media &amp; Public Visibility</h3>
+                  <span class="source-tag">Announced Game Info</span>
+                </div>
+                <p>
+                  Official trailer and store descriptions highlight social media clout as a core theme: bolstering team reputation, going viral as the "Yeet Master," and working alongside teammates like Taffy (whose bio notes a one-million-fan perk goal for the Yeet Squad).
+                </p>
+              </div>
+
+              <div class="concept-item">
+                <div class="concept-head">
+                  <h3>Bachong Pagoda &amp; Lingjing Legend</h3>
+                  <span class="source-tag is-showcase">Worldbuilding Showcase</span>
+                </div>
+                <p>
+                  Official Weilan Lake showcase copy describes Bachong Pagoda as a Chongxiao landmark where <em>"the legendary Lingjing supposedly hiding inside"</em> draws martial arts trainees, adding that <em>"only those who have joined a sect may be granted entry."</em> This reads as in-world rumor and showcase flavor; official announcements have not established it as a playable dungeon rule or combat mechanic.
+                </p>
+              </div>
+
+              <div class="concept-item">
+                <div class="concept-head">
+                  <h3>Atypical Talent &amp; Yuntong</h3>
+                  <span class="source-tag is-portal">In-Universe Portal</span>
+                </div>
+                <p>
+                  The standalone Lingjing Supervisory Agency (LSA) portal presents Chongxiao citizen services—including atypical talent exams, Chaos affairs handling, and closed public case filings referencing <em>Yuntong</em> currency. These details belong to official in-universe worldbuilding portal material; full case entries remain indexed in <a class="inline-link" href="../missions/#lsa-portal-cases">Missions &amp; Quests</a> and <a class="inline-link" href="../items/#yuntong">Items &amp; Resources</a>.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 4 -->
+          <article class="content-card" id="sec-connections">
+            <div class="content-card-head">
+              <h2>4. How Setting, Agencies &amp; Missions Connect</h2>
+              <span class="source-tag is-editorial">Editorial Summary</span>
+            </div>
+            <p>
+              This page provides high-level context only. Use the companion database hubs below to explore deeper official details without duplicating their tables or galleries:
+            </p>
+            <div class="dual-grid">
+              <div class="mini-card">
+                <h3>Organizations &amp; Portals</h3>
+                <p>ACD, NCCA (with neutral NCAA spelling note), Cat Express, Yeet Squad, Longqi Village community, DK9, LSA, Vault Security, and Reign Construction / Reign Group.</p>
+                <a class="mini-link" href="../factions/">Open Factions &amp; Organizations →</a>
+              </div>
+              <div class="mini-card">
+                <h3>Characters &amp; Perspectives</h3>
+                <p>Profiles, official quotes, and artwork for Captain / Zhaozhao, Taffy, Richie, SHI YE, Yinglong, and Seymour.</p>
+                <a class="mini-link" href="../characters/">Open Characters Directory →</a>
+              </div>
+              <div class="mini-card">
+                <h3>Districts &amp; Landmarks</h3>
+                <p>Quoted official descriptions and galleries for Downtown, Weilan Lake, Mingpu District, Longqi Village, and Veluxity Zone.</p>
+                <a class="mini-link" href="../locations/">Open Locations &amp; Cities →</a>
+              </div>
+              <div class="mini-card">
+                <h3>Premises, Cases &amp; Systems</h3>
+                <p>Mission premises and LSA/Vault portal filings live in Missions; 3C traversal, verticality, and role-switching live in Mechanics.</p>
+                <a class="mini-link" href="../missions/">Open Missions →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 5 -->
+          <article class="content-card" id="sec-not-announced">
+            <div class="content-card-head">
+              <h2>5. What Official Sources Have Not Announced Yet</h2>
+              <span class="source-tag is-editorial">Scope Boundary</span>
+            </div>
+            <p>
+              Ahead of the January 15, 2027 global launch, official English materials have not announced the following worldbuilding details yet:
+            </p>
+            <ul class="fact-list">
+              <li><strong>Origins of Chaos:</strong> No source, mechanism, or energy framework explaining why Chaos incidents occur.</li>
+              <li><strong>Chongxiao &amp; Lingyun Administrative Structure:</strong> No official map boundary or formal chart defining how the two names relate administratively.</li>
+              <li><strong>Main Campaign Structure &amp; Endings:</strong> No chapter list, overarching antagonist identity, or timeline chronology.</li>
+              <li><strong>Unelaborated Organizations:</strong> No published role, location, or member details for DK9, and no broader organizational details for Cat Express or Yeet Squad beyond their brief official mentions.</li>
+              <li><strong>Portal-to-Gameplay Mapping:</strong> Whether LSA certifications, citizen portal cases, or Vault Security contract tiers appear directly as playable launch missions.</li>
+            </ul>
+          </article>
+
+          <!-- Section 6: FAQ -->
+          <article class="content-card" id="sec-faq">
+            <div class="content-card-head">
+              <h2>6. Worldview FAQ</h2>
+              <span class="source-tag is-editorial">Official Evidence Summary</span>
+            </div>
+            <div class="faq-list">
+              <div class="faq-entry">
+                <h3>How are Chongxiao and Lingyun described in official English sources?</h3>
+                <p>The December 7, 2026 PlayStation Blog post states <em>"In Chongxiao, you'll explore the city of Lingyun,"</em> while <code>anantagame.com/en/</code> describes Mingpu District as part of <em>"the unique riverside region that is Lingyun"</em> and introduces Wei Yinglong as <em>"Lingyun's 21st Director."</em> Official English materials have not published a formal administrative boundary or chart explaining the exact hierarchy.</p>
+              </div>
+              <div class="faq-entry">
+                <h3>Have official sources explained what causes Chaos in ANANTA?</h3>
+                <p>No. Official English announcements describe Chaos incidents and bizarre urban phenomena—such as a Maniac Chaos traffic jam, runaway toilets, berserk cars, and radio-emitting graffiti—without announcing an origin, energy system, or cosmology.</p>
+              </div>
+              <div class="faq-entry">
+                <h3>Is the legendary Lingjing inside Bachong Pagoda an announced gameplay mechanic?</h3>
+                <p>Official website copy frames the Lingjing inside Bachong Pagoda as a rumor and notes sect-based entry restriction as showcase flavor. Official announcements have not stated whether it functions as a playable mechanic or dungeon.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 7: Official References -->
+          <article class="content-card" id="official-references">
+            <div class="content-card-head">
+              <h2>Official References</h2>
+              <span class="source-tag">Primary English Sources</span>
+            </div>
+            <ul class="references-list">
+              <li><strong>Official ANANTA Global Website:</strong> <a href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">anantagame.com/en/ ↗</a> — Official character and location descriptions (Weilan Lake, Mingpu District, Longqi Village, Downtown, Veluxity Zone, Wei Yinglong) and worldbuilding showcase copy (Bachong Pagoda &amp; Lingjing legend).</li>
+              <li><strong>PlayStation.Blog (Published 2026-12-07):</strong> <a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">Ananta launches on PS5 January 15, 2027, new gameplay revealed ↗</a> — ACD premise, Chenxiu &amp; Zhaozhao, Yeet Master, Chongxiao &amp; Lingyun wording, Shanghai/Hangzhou inspirations, and Nova City phenomena.</li>
+              <li><strong>PlayStation Store (US):</strong> <a href="https://store.playstation.com/en-us/concept/10009022/" target="_blank" rel="noopener noreferrer">store.playstation.com/en-us/concept/10009022/ ↗</a> — January 15, 2027 at <code>02:00 UTC</code> release timing and <em>"Two Cities, Two Adventures"</em> copy.</li>
+              <li><strong>Steam Store (App 4814120):</strong> <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=english" target="_blank" rel="noopener noreferrer">store.steampowered.com/app/4814120/ANANTA/?l=english ↗</a> — Dual-city copy and January 15, 2027 release date.</li>
+              <li><strong>ANANTA | Gameplay Trailer (Published 2025-09-23):</strong> <a href="https://www.anantagame.com/news/banner/20250923/41405_1260743.html" target="_blank" rel="noopener noreferrer">anantagame.com/news/banner/20250923/41405_1260743.html ↗</a> — Team reputation &amp; social media premise.</li>
+              <li><strong>ANANTA | Gameplay Video (URL path 20250924 · Visible date 2025-09-25):</strong> <a href="https://www.anantagame.com/news/banner/20250924/41405_1261256.html" target="_blank" rel="noopener noreferrer">anantagame.com/news/banner/20250924/41405_1261256.html ↗</a> — Nova City arrival, company collapse, and Maniac Chaos traffic jam.</li>
+              <li><strong>ANANTA Game Overview Trailer (Published 2026-12-08):</strong> <a href="https://www.youtube.com/watch?v=VnFwQQD3z1U" target="_blank" rel="noopener noreferrer">YouTube (@Ananta_Game) ↗</a> — Description referencing <em>"Nova and Lingyun"</em>; Chapter 4 <code>Rebuilding the ACD</code> (3:33); auto-generated English captions at 2:21 and 5:17 referencing Lingyun/Chongxiao.</li>
+              <li><strong>Official In-Universe Worldbuilding Portals:</strong> <a href="https://www.anantagame.com/lsa/index.html" target="_blank" rel="noopener noreferrer">Lingjing Supervisory Agency (anantagame.com/lsa/) ↗</a> · <a href="https://www.anantagame.com/vaultsecurity/" target="_blank" rel="noopener noreferrer">Vault Security (anantagame.com/vaultsecurity/) ↗</a>.</li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="news-sidebar world-sticky-sidebar" aria-label="Worldview quick reference">
+          <div class="sidebar-card">
+            <h3>Setting Quick Facts</h3>
+            <ul class="fact-list">
+              <li><strong>Genre:</strong> Urban Open World RPG</li>
+              <li><strong>Developer:</strong> Naked Rain</li>
+              <li><strong>Publisher:</strong> NetEase Games</li>
+              <li><strong>Launch:</strong> Jan 15, 2027 <span style="color:#aeb1bc;">(02:00 UTC per PS Store US)</span></li>
+              <li><strong>Announced Cities:</strong> Nova City &amp; Chongxiao</li>
+              <li><strong>In-Universe Portals:</strong> LSA, Vault Security</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card sidebar-toc-card">
+            <h3>On This Page</h3>
+            <ul class="sidebar-links">
+              <li><a href="#sec-premise">World Premise <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#sec-two-cities">Two Cities <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#sec-concepts">Key Concepts <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#sec-connections">How It Connects <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#sec-not-announced">Not Yet Announced <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#official-references">Official References <span aria-hidden="true">↓</span></a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Explore Deeper</h3>
+            <ul class="sidebar-links">
+              <li><a href="../factions/">Factions &amp; Organizations <span aria-hidden="true">→</span></a></li>
+              <li><a href="../locations/">Locations &amp; Cities <span aria-hidden="true">→</span></a></li>
+              <li><a href="../characters/">Characters Directory <span aria-hidden="true">→</span></a></li>
+              <li><a href="../missions/">Missions &amp; Quests <span aria-hidden="true">→</span></a></li>
+              <li><a href="../mechanics/">Core Mechanics <span aria-hidden="true">→</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../" class="footer-logo">ANANTA <span>WIKI</span></a>
+          <div class="footer-notice">
+            <p><strong>ANANTA Wiki is an independent fan-made website.</strong></p>
+            <p>Not affiliated with the official game developers. All game assets, titles, and trademarks belong to their respective owners.</p>
+            <p class="footer-contact">Contact: <a href="mailto:contact@anantawiki.app">contact@anantawiki.app</a></p>
+          </div>
+        </div>
+
+        <nav aria-label="Footer navigation">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../#home">Home</a></li>
+            <li><a href="../characters/">Characters</a></li>
+            <li><a href="../#database">Database</a></li>
+            <li><a href="../#guides">Guides</a></li>
+            <li><a href="../news/">News</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Guides navigation">
+          <h3 class="footer-heading">Guides</h3>
+          <ul class="footer-links">
+            <li><a href="../guides/beginners-guide.html">Beginners Guide</a></li>
+            <li><a href="../guides/exploration-guide.html">Exploration Guide</a></li>
+            <li><a href="../guides/combat-guide.html">Combat Guide</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Launch resources">
+          <h3 class="footer-heading">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="../release-date/">Release Date</a></li>
+            <li><a href="../system-requirements/">System Requirements</a></li>
+            <li><a href="../pre-registration/">Pre-Registration</a></li>
+            <li><a href="../codes/">Redeem Codes</a></li>
+            <li><a href="../about/">About Us</a></li>
+            <li><a href="../contact/">Contact Us</a></li>
+            <li><a href="../privacy/">Privacy Policy</a></li>
+            <li><a href="../terms/">Terms of Service</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-meta">
+          <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+          <nav class="footer-legal" aria-label="Site policies and contact">
+            <a href="../about/">About</a>
+            <span aria-hidden="true">·</span>
+            <a href="../privacy/">Privacy Policy</a>
+            <span aria-hidden="true">·</span>
+            <a href="../terms/">Terms of Service</a>
+            <span aria-hidden="true">·</span>
+            <a href="../contact/">Contact Us</a>
+          </nav>
+        </div>
+        <a href="#top" class="footer-top-link">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/search/search.js" defer></script>
+</body>
+</html>
