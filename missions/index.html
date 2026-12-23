@@ -68,12 +68,69 @@
                                                      "item":  "https://anantawiki.app/missions/"
                                                  }
                                              ]
+                     },
+                     {
+                         "@type":  "FAQPage",
+                         "@id":  "https://anantawiki.app/missions/#faq",
+                         "isPartOf":  {
+                                          "@id":  "https://anantawiki.app/missions/#webpage"
+                                      },
+                         "mainEntity":  [
+          {
+              "@type":  "Question",
+              "name":  "What missions are officially confirmed for ANANTA?",
+              "acceptedAnswer":  {
+                                     "@type":  "Answer",
+                                     "text":  "PlayStation.Blog (December 7, 2026) confirms players will \"take on missions, resolve Chaos incidents, and recruit new companions\" while rebuilding the ACD. Official trailer coverage also describes completing client jobs for organizations including DK9 and Cat Express. Specific launch mission counts, chapter lists, schedules, and rewards have not been announced."
+                                 }
+          },
+          {
+              "@type":  "Question",
+              "name":  "Are Taffy, Richie, and Seymour activities confirmed as separate mission categories?",
+              "acceptedAnswer":  {
+                                     "@type":  "Answer",
+                                     "text":  "No. Official previews showcase character-specific activities — including Taffy's courier deliveries, Richie's patrol checks and arrests, and Seymour's surveillance and lock hacking — but official sources do not classify those individual activities as separate mission categories."
+                                 }
+          },
+          {
+              "@type":  "Question",
+              "name":  "Are Nova City and Chongxiao separate mission types?",
+              "acceptedAnswer":  {
+                                     "@type":  "Answer",
+                                     "text":  "No. Nova City and Chongxiao are the game's confirmed dual-city setting, described as starting fresh in Nova City and returning home to Chongxiao, rather than a mission category."
+                                 }
+          },
+          {
+              "@type":  "Question",
+              "name":  "Are LSA Citizen Portal cases or Vault Security contracts confirmed playable launch missions?",
+              "acceptedAnswer":  {
+                                     "@type":  "Answer",
+                                     "text":  "Official sources have not announced whether the LSA Citizen Portal filings or Vault Security contract tiers appear as playable launch missions. Both portals are cataloged strictly as in-universe worldbuilding references."
+                                 }
+          }
+      ]
                      }
                  ]
   }
   </script>
   <link rel="stylesheet" href="missions.css">
   <link rel="stylesheet" href="../assets/search/search.css">
+  <style>
+    .b1-panel { scroll-margin-top: 96px; margin: 22px 0 28px; padding: 24px; background: linear-gradient(145deg, #202024, #151518); border: 1px solid var(--card-border); border-radius: 10px; }
+    .b1-panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .b1-panel-head h2 { font-size: 20px; color: #ffffff; }
+    .b1-subhead { font-size: 14px; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 0.7px; margin: 18px 0 10px; }
+    .b1-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .b1-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .b1-faq-list { display: grid; gap: 14px; }
+    .b1-faq-entry { padding: 14px 16px; border-radius: 8px; background: #141519; border: 1px solid var(--border); }
+    .b1-faq-entry h3 { font-size: 15px; color: #ffffff; margin-bottom: 6px; }
+    .b1-faq-entry p { font-size: 13.5px; color: #d4d6dd; line-height: 1.65; }
+    .b1-panel-note { margin-top: 14px; font-size: 13px; color: #c6c6ca; line-height: 1.6; }
+    .b1-panel-note a { color: var(--gold); text-decoration: underline; }
+    @media (max-width: 900px) { .b1-grid-3 { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) { .b1-panel { padding: 18px 16px; } .b1-grid-2 { grid-template-columns: 1fr; } }
+  </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
   <script>
@@ -175,11 +232,61 @@
           Pre-launch reference built strictly from official ANANTA announcements, NetEase Games press coverage, Steam and PlayStation Store descriptions, and official worldbuilding portals ahead of global release (<strong>January 15, 2027</strong>). Text-confirmed story setups and role paths are kept separate from in-universe portal lore and visual trailer references.
         </p>
         <div class="quick-nav-links">
+          <a class="quick-pill" href="#mission-overview">Mission Context Overview</a>
           <a class="quick-pill" href="#story-premises">Confirmed Story &amp; Narrative Premises</a>
           <a class="quick-pill" href="#factions-roles">Faction Mission Clients &amp; Urban Roles</a>
           <a class="quick-pill" href="#agency-cases">Official Agency Cases &amp; Security Contracts</a>
           <a class="quick-pill" href="#activities-visuals">24/7 Urban Activities &amp; Visual References</a>
+          <a class="quick-pill" href="#sec-faq">Missions FAQ</a>
         </div>
+      </section>
+
+      <section class="b1-panel" id="mission-overview" aria-labelledby="mission-overview-heading">
+        <div class="b1-panel-head">
+          <h2 id="mission-overview-heading">Mission Context Overview</h2>
+          <span class="badge-lore">Separated by Evidence Type</span>
+        </div>
+
+        <h3 class="b1-subhead">A. Officially Announced Mission Context</h3>
+        <div class="b1-grid-2">
+          <div class="lore-cell">
+            <span class="lore-label">ACD Rebuilding &amp; Chaos Incidents</span>
+            <div class="lore-val">
+              PlayStation.Blog (December 7, 2026) describes rebuilding the ACD through the exact loop: <em>"Take on missions, resolve Chaos incidents, and recruit new companions."</em> Launch mission counts, chapter lists, schedules, and rewards have not been announced.
+            </div>
+          </div>
+          <div class="lore-cell">
+            <span class="lore-label">Organization Client Jobs</span>
+            <div class="lore-val">
+              Official trailer coverage describes carrying out missions for varying client organizations, explicitly naming <strong>DK9</strong> and <strong>Cat Express</strong> among examples. See <a href="../factions/">Factions &amp; Organizations →</a> for organization context and official English naming notes.
+            </div>
+          </div>
+        </div>
+
+        <h3 class="b1-subhead">B. Other Official Gameplay &amp; World Context</h3>
+        <div class="b1-grid-3">
+          <div class="lore-cell">
+            <span class="lore-label">Character Activities (Not Mission Categories)</span>
+            <div class="lore-val">
+              Official previews show distinct character activities — <strong>Taffy</strong> handling courier runs, <strong>Richie</strong> conducting patrol checks and arrests, and <strong>Seymour</strong> hacking cameras and electronic locks. Official sources do not classify these activities as separate mission categories.
+            </div>
+          </div>
+          <div class="lore-cell">
+            <span class="lore-label">Dual-City Setting (Not a Mission Type)</span>
+            <div class="lore-val">
+              <strong>Nova City</strong> and <strong>Chongxiao</strong> form ANANTA's confirmed two-city setting. This describes where the story takes place rather than a standalone mission type. Compare districts in <a href="../worldview/#sec-two-cities">Worldview &amp; Setting →</a>.
+            </div>
+          </div>
+          <div class="lore-cell">
+            <span class="lore-label">In-Universe Worldbuilding References</span>
+            <div class="lore-val">
+              The <strong>LSA Citizen Portal</strong> and <strong>Vault Security</strong> sites are official in-universe worldbuilding portals. Their playable mission status at launch has not been announced.
+            </div>
+          </div>
+        </div>
+        <p class="b1-panel-note">
+          New to ANANTA's core loop and systems? See the <a href="../guides/beginners-guide.html">Beginner's Guide →</a> for a concise pre-launch orientation.
+        </p>
       </section>
 
       <!-- Filter & Search Controls -->
@@ -329,7 +436,7 @@
             <p class="item-quote">"Carry out missions for varying organizations like the NCAA, DK9, Cat Express and more."</p>
             <p class="item-desc">Players operate under the <strong>ACD</strong> while completing jobs for partner organizations. Note an <strong>unresolved spelling discrepancy</strong>: Steam (<em>"NCCA officer"</em>) and <a href="../characters/richie.html">Richie</a>'s bio write <strong>NCCA</strong>, whereas the Sep 23, 2025 trailer post writes <strong>NCAA</strong>.</p>
             <ul class="item-meta-list">
-              <li><strong>Mission Clients Cited:</strong> NCAA (or NCCA), DK9, Cat Express</li>
+              <li><strong>Mission Clients Cited:</strong> DK9, Cat Express (see quote above and <a href="../factions/#ncca">Factions spelling note</a>)</li>
               <li><strong>Directory Overview:</strong> <a href="../factions/#ncca">Factions &amp; Organizations (NCCA / NCAA note) →</a></li>
             </ul>
             <div class="item-card-foot">
@@ -589,6 +696,32 @@
               </span>
             </div>
           </article>
+        </div>
+      </section>
+
+      <!-- Missions FAQ -->
+      <section class="b1-panel" id="sec-faq" aria-labelledby="missions-faq-heading">
+        <div class="b1-panel-head">
+          <h2 id="missions-faq-heading">4. Missions FAQ</h2>
+          <span class="status-chip is-confirmed">Fact Checked</span>
+        </div>
+        <div class="b1-faq-list">
+          <div class="b1-faq-entry">
+            <h3>What missions are officially confirmed for ANANTA?</h3>
+            <p>PlayStation.Blog (December 7, 2026) confirms players will "take on missions, resolve Chaos incidents, and recruit new companions" while rebuilding the ACD. Official trailer coverage also describes completing client jobs for organizations including DK9 and Cat Express. Specific launch mission counts, chapter lists, schedules, and rewards have not been announced.</p>
+          </div>
+          <div class="b1-faq-entry">
+            <h3>Are Taffy, Richie, and Seymour activities confirmed as separate mission categories?</h3>
+            <p>No. Official previews showcase character-specific activities — including Taffy's courier deliveries, Richie's patrol checks and arrests, and Seymour's surveillance and lock hacking — but official sources do not classify those individual activities as separate mission categories.</p>
+          </div>
+          <div class="b1-faq-entry">
+            <h3>Are Nova City and Chongxiao separate mission types?</h3>
+            <p>No. Nova City and Chongxiao are the game's confirmed dual-city setting, described as starting fresh in Nova City and returning home to Chongxiao, rather than a mission category.</p>
+          </div>
+          <div class="b1-faq-entry">
+            <h3>Are LSA Citizen Portal cases or Vault Security contracts confirmed playable launch missions?</h3>
+            <p>Official sources have not announced whether the LSA Citizen Portal filings or Vault Security contract tiers appear as playable launch missions. Both portals are cataloged strictly as in-universe worldbuilding references.</p>
+          </div>
         </div>
       </section>
 
