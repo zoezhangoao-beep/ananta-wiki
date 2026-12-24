@@ -1,5 +1,15 @@
 /* ANANTA Wiki — Global Header Search UI */
 
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
 .nav-search-wrap {
   position: relative;
   flex: 0 1 240px;
@@ -294,6 +304,22 @@
   outline: none;
 }
 
+@media (max-width: 900px), (hover: none) and (pointer: coarse) {
+  /* Prevent iOS Safari auto-zoom on focus (input AND placeholder must be >= 16px) */
+  .nav-search input,
+  .nav-search input:focus,
+  .nav-search input::placeholder {
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .nav-search input {
+    min-width: 0;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+}
+
 @media (max-width: 900px) {
   .nav-search-wrap {
     position: static;
@@ -306,16 +332,6 @@
     flex-shrink: 1;
     min-height: 40px;
     padding: 6px 9px 6px 11px;
-  }
-
-  /* Prevent iOS Safari auto-zoom on focus (requires >= 16px computed font-size) */
-  .nav-search input {
-    font-size: 16px;
-    line-height: 1.25;
-  }
-
-  .nav-search input::placeholder {
-    font-size: 12.5px;
   }
 
   .nav-search-panel {
@@ -923,14 +939,12 @@ a.nav-lang-option:focus-visible {
     font-size: 15px;
   }
 
-  /* Keep >= 16px to prevent iOS Safari focus zoom without disabling user zoom */
-  .navbar:has(.nav-lang-wrap) .nav-search input {
+  /* Keep >= 16px on input AND placeholder to prevent iOS Safari focus zoom */
+  .navbar:has(.nav-lang-wrap) .nav-search input,
+  .navbar:has(.nav-lang-wrap) .nav-search input:focus,
+  .navbar:has(.nav-lang-wrap) .nav-search input::placeholder {
     font-size: 16px;
     line-height: 1.25;
-  }
-
-  .navbar:has(.nav-lang-wrap) .nav-search input::placeholder {
-    font-size: 12px;
   }
 
   .navbar:has(.nav-lang-wrap) .nav-search-clear {

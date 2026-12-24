@@ -343,15 +343,34 @@
       .countdown-box span { font-size: 10.5px; letter-spacing: 0.4px; }
       .hero .button { max-width: 100%; padding: 12px 22px; }
     }
+    @media (max-width: 900px), (hover: none) and (pointer: coarse) {
+      #header-search,
+      #header-search:focus,
+      #header-search::placeholder {
+        font-size: 16px !important;
+        line-height: 1.25;
+      }
+    }
     @media (max-width: 640px) {
       .cards { grid-template-columns: 1fr; }
+      #launch-overview h2 { font-size: 20px; }
+      #launch-overview > .container > p { font-size: 13.5px !important; line-height: 1.68; margin-bottom: 14px !important; }
+      #launch-overview .table-scroll-hint { display: none; }
+      #launch-overview .table-wrap { overflow-x: hidden; }
+      #launch-overview .data-table { width: 100%; min-width: 0; table-layout: fixed; font-size: 14px; }
+      #launch-overview .data-table th,
+      #launch-overview .data-table td { padding: 10px 9px; line-height: 1.55; overflow-wrap: break-word; word-break: normal; }
+      #launch-overview .data-table th:first-child,
+      #launch-overview .data-table td:first-child { width: 34%; }
+      #launch-overview .data-table th:last-child,
+      #launch-overview .data-table td:last-child { width: 66%; }
       footer .footer-grid { grid-template-columns: 1fr; gap: 22px; }
       footer .footer-brand { grid-column: auto; }
       footer .footer-bottom { flex-direction: column-reverse; align-items: flex-start; }
       footer .footer-top-link { width: 100%; min-height: 44px; }
     }
   </style>
-  <link rel="stylesheet" href="/assets/search/search.css">
+  <link rel="stylesheet" href="/assets/search/search.css?v=20261224-2">
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
   </style>

@@ -2143,6 +2143,14 @@ section#launch-overview {
   text-decoration-color: rgba(216, 184, 121, 0.45);
   text-underline-offset: 3px;
 }
+@media (max-width: 900px), (hover: none) and (pointer: coarse) {
+  #header-search,
+  #header-search:focus,
+  #header-search::placeholder {
+    font-size: 16px !important;
+    line-height: 1.25;
+  }
+}
 @media (max-width: 768px) {
   .home-prep-grid {
     grid-template-columns: 1fr;
@@ -2151,8 +2159,39 @@ section#launch-overview {
     padding: 44px 0;
   }
 }
+@media (max-width: 640px) {
+  #launch-overview .overview-intro {
+    font-size: 13.5px;
+    line-height: 1.62;
+    margin-bottom: 14px;
+  }
+  #launch-overview .table-wrap {
+    overflow-x: hidden;
+  }
+  #launch-overview .data-table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+    font-size: 14px;
+  }
+  #launch-overview .data-table th,
+  #launch-overview .data-table td {
+    padding: 10px 9px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+  #launch-overview .data-table th:first-child,
+  #launch-overview .data-table td:first-child {
+    width: 35%;
+  }
+  #launch-overview .data-table th:last-child,
+  #launch-overview .data-table td:last-child {
+    width: 65%;
+  }
+}
   </style>
-  <link rel="stylesheet" href="assets/search/search.css">
+  <link rel="stylesheet" href="assets/search/search.css?v=20261224-2">
 </head>
 
 <body>
