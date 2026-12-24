@@ -324,12 +324,26 @@
       footer .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
       footer .footer-brand { grid-column: 1 / -1; }
     }
+    @media (max-width: 768px) {
+      .hero {
+        min-height: auto;
+        background:
+          linear-gradient(180deg, rgba(16,17,20,.88) 0%, rgba(16,17,20,.72) 52%, rgba(16,17,20,.86) 100%),
+          url("/ananta_hero_background_preview.webp") 68% center / cover no-repeat;
+      }
+      .hero-content { padding: 20px 20px 28px; max-width: 100%; width: 100%; }
+      .eyebrow { font-size: 11px; letter-spacing: 1.8px; margin-bottom: 8px; }
+      h1 { font-size: clamp(28px, 8vw, 48px); line-height: 1.2; margin-bottom: 10px; }
+      .hero p { font-size: 14px; line-height: 1.7; margin-bottom: 12px; max-width: 100%; }
+      .countdown-banner { width: 100%; padding: 4px 0 8px; }
+      .countdown-date { font-size: 16px; margin: 2px 0 8px; }
+      .countdown-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 8px 0 10px; }
+      .countdown-box { min-width: 0; padding: 9px 4px; }
+      .countdown-box strong { font-size: 21px; font-variant-numeric: tabular-nums; }
+      .countdown-box span { font-size: 10.5px; letter-spacing: 0.4px; }
+      .hero .button { max-width: 100%; padding: 12px 22px; }
+    }
     @media (max-width: 640px) {
-      .hero-content { padding: 48px 0; }
-      .countdown-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-      .countdown-box { min-width: 0; padding: 10px 4px; }
-      .countdown-box strong { font-size: 20px; }
-      .countdown-box span { font-size: 10px; }
       .cards { grid-template-columns: 1fr; }
       footer .footer-grid { grid-template-columns: 1fr; gap: 22px; }
       footer .footer-brand { grid-column: auto; }
@@ -340,7 +354,6 @@
   <link rel="stylesheet" href="/assets/search/search.css">
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
-    @media (max-width: 640px) { .navbar nav.primary-nav > a:first-child { margin-right: 4px; } }
   </style>
 </head>
 <body id="top">
@@ -425,7 +438,7 @@
       <div class="eyebrow">非公式データベース · 日本語版</div>
       <h1>無限大ANANTA<br>攻略Wiki</h1>
       <p>
-        都市型オープンワールドRPG『<span class="nw">無限大ANANTA</span>（<span class="nw">アナンタ</span>）』の非公式攻略データベース。公式発表に基づき、<span class="nw">新啓</span>・<span class="nw">重霄</span>の都市設定、登場キャラクター、ストーリー、<span class="nw">リリース</span>日程、初心者向けガイドをわかりやすくまとめています。
+        都市型オープンワールドRPG『<span class="nw">無限大ANANTA</span><span class="nw">（アナンタ）</span>』の非公式攻略データベース。公式発表に基づき、<span class="nw">新啓</span>・<span class="nw">重霄</span>の都市設定、登場キャラクター、<span class="nw">ストーリー</span>、<span class="nw">リリース</span>日程、初心者向けガイドをわかりやすくまとめています。
       </p>
       <div class="countdown-banner">
         <div class="countdown-title">全世界同時リリース予定</div>

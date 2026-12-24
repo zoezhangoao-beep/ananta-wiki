@@ -784,52 +784,55 @@ h1 {
 @media (max-width: 768px) {
 
   .hero {
-    min-height: 560px;
-    background-size: cover;
-    background-position: center, 72% center;
-    background-repeat: no-repeat;
+    min-height: auto;
+    background:
+      linear-gradient(180deg, rgba(16,17,20,.88) 0%, rgba(16,17,20,.70) 52%, rgba(16,17,20,.86) 100%),
+      url("ananta_hero_background_preview.webp") 70% center / cover no-repeat;
   }
 
   .hero-content {
-    padding: 22px 22px 44px;
+    padding: 20px 20px 28px;
     max-width: 100%;
     width: 100%;
   }
 
   .hero .eyebrow {
     font-size: clamp(10.5px, 2.8vw, 12px);
-    letter-spacing: clamp(1.6px, 0.48vw, 2.2px);
+    letter-spacing: clamp(1.5px, 0.45vw, 2.2px);
     line-height: 1.45;
-    margin-bottom: 14px;
+    margin-bottom: 8px;
     max-width: 100%;
   }
 
   .hero h1 {
-    font-size: clamp(36px, 9.5vw, 54px);
+    font-size: clamp(32px, 8.6vw, 52px);
     line-height: 1.08;
     letter-spacing: -1px;
-    margin-bottom: 18px;
+    margin-bottom: 10px;
   }
 
   .hero p {
     max-width: 46ch;
-    font-size: 15px;
-    line-height: 1.75;
-    margin-bottom: 24px;
+    font-size: 14px;
+    line-height: 1.65;
+    margin-bottom: 14px;
   }
 
   .hero .button {
-    margin-top: 4px;
+    max-width: 100%;
+    padding: 12px 24px;
+    margin-top: 2px;
   }
 
   .countdown-banner {
     width: 100%;
     box-sizing: border-box;
-    padding: 12px 0;
+    padding: 4px 0 8px;
   }
 
   .countdown-date {
-    font-size: 20px;
+    font-size: 17px;
+    margin: 2px 0 8px;
   }
 
   .countdown-grid {
@@ -839,7 +842,7 @@ h1 {
     max-width: 100%;
     box-sizing: border-box;
     gap: 8px;
-    margin: 25px 0 20px;
+    margin: 8px 0 10px;
   }
 
   .countdown-box {
@@ -847,16 +850,17 @@ h1 {
     width: 100%;
     min-width: 0;
     box-sizing: border-box;
-    padding: 12px 2px;
+    padding: 10px 4px;
   }
 
   .countdown-box strong {
-    font-size: 20px;
+    font-size: 22px;
+    font-variant-numeric: tabular-nums;
   }
 
   .countdown-box span {
-    font-size: 9px;
-    letter-spacing: 0;
+    font-size: 10px;
+    letter-spacing: 0.3px;
   }
 }
 
@@ -866,19 +870,19 @@ h1 {
   }
 
   .countdown-grid {
-    gap: 5px;
+    gap: 6px;
   }
 
   .countdown-box {
-    padding: 10px 1px;
+    padding: 9px 2px;
   }
 
   .countdown-box strong {
-    font-size: 18px;
+    font-size: 20px;
   }
 
   .countdown-box span {
-    font-size: 8px;
+    font-size: 9.5px;
   }
 }
 

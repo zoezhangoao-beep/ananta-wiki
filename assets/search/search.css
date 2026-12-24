@@ -301,8 +301,21 @@
   }
 
   .nav-search {
+    width: 100%;
+    min-width: 0;
+    flex-shrink: 1;
     min-height: 40px;
-    padding: 7px 9px 7px 11px;
+    padding: 6px 9px 6px 11px;
+  }
+
+  /* Prevent iOS Safari auto-zoom on focus (requires >= 16px computed font-size) */
+  .nav-search input {
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .nav-search input::placeholder {
+    font-size: 12.5px;
   }
 
   .nav-search-panel {
@@ -311,6 +324,8 @@
     left: 12px;
     right: 12px;
     width: auto;
+    max-width: calc(100vw - 24px);
+    box-sizing: border-box;
     max-height: min(70vh, 70dvh);
   }
 }
@@ -878,32 +893,50 @@ a.nav-lang-option:focus-visible {
   }
 
   .navbar:has(.nav-lang-wrap) {
+    width: min(1160px, calc(100% - 28px));
     gap: 8px;
   }
 
   .navbar:has(.nav-lang-wrap) .logo {
     flex: 0 0 auto;
-    letter-spacing: 1px;
+    font-size: clamp(14.5px, 4.1vw, 17px);
+    letter-spacing: 0.4px;
   }
 
   .navbar:has(.nav-lang-wrap) .nav-search-wrap {
-    flex: 0 1 clamp(110px, calc(100vw - 268px), 126px);
-    min-width: 96px;
-    max-width: 126px;
-    margin-inline: auto;
+    flex: 1 1 0%;
+    min-width: 0;
+    max-width: 210px;
+    margin-inline: 0;
   }
 
   .navbar:has(.nav-lang-wrap) .nav-search {
+    width: 100%;
+    min-width: 0;
+    flex-shrink: 1;
     gap: 5px;
-    padding: 7px 7px 7px 9px;
+    min-height: 40px;
+    padding: 6px 8px 6px 9px;
   }
 
   .navbar:has(.nav-lang-wrap) .nav-search-icon {
-    font-size: 16px;
+    font-size: 15px;
   }
 
+  /* Keep >= 16px to prevent iOS Safari focus zoom without disabling user zoom */
   .navbar:has(.nav-lang-wrap) .nav-search input {
-    font-size: 12.5px;
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-search input::placeholder {
+    font-size: 12px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-search-clear {
+    width: 20px;
+    height: 20px;
+    font-size: 11px;
   }
 
   .navbar:has(.nav-lang-wrap) .nav-lang-wrap {
@@ -911,7 +944,7 @@ a.nav-lang-option:focus-visible {
   }
 
   .navbar:has(.nav-lang-wrap) .nav-lang-btn {
-    padding: 0 7px;
+    padding: 0 8px;
     gap: 4px;
     font-size: 11.5px;
   }
@@ -930,8 +963,8 @@ a.nav-lang-option:focus-visible {
     order: 3;
     width: 100%;
     justify-content: center;
-    gap: clamp(12px, 4vw, 24px);
-    padding-inline: 2px;
+    gap: clamp(10px, 3.4vw, 22px);
+    padding-inline: 0;
   }
 
   .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-item.has-dropdown {
@@ -974,8 +1007,12 @@ a.nav-lang-option:focus-visible {
   }
 
   .navbar:has(.nav-lang-wrap) .logo {
-    font-size: 15.5px;
-    letter-spacing: 0.6px;
+    font-size: 14.5px;
+    letter-spacing: 0.4px;
+  }
+
+  .navbar:has(.nav-lang-wrap) .nav-search {
+    padding: 6px 6px 6px 8px;
   }
 
   .navbar:has(.nav-lang-wrap) .nav-lang-btn {
@@ -984,8 +1021,12 @@ a.nav-lang-option:focus-visible {
     font-size: 11px;
   }
 
+  .navbar:has(.nav-lang-wrap) nav.primary-nav {
+    gap: clamp(8px, 2.8vw, 14px);
+  }
+
   html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav {
-    gap: 7px;
+    gap: 8px;
   }
 
   html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav > a,
