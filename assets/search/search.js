@@ -55,19 +55,16 @@
     },
     ja: {
       categories: [
-        { label: 'キャラ', url: 'characters/' },
-        { label: 'ミッション・クエスト', url: 'missions/' },
-        { label: 'ゲームシステム', url: 'mechanics/' },
-        { label: '武器', url: 'weapons/' },
-        { label: 'アイテム', url: 'items/' },
-        { label: 'マップ・都市', url: 'locations/' },
-        { label: '攻略ガイド', url: 'guides/' }
+        { label: 'キャラ一覧', url: 'characters/' },
+        { label: '世界観・ストーリー', url: 'worldview/' },
+        { label: '初心者ガイド', url: 'guides/beginners-guide.html' },
+        { label: 'リリース日', url: 'release-date/' }
       ],
       errorTitle: '検索インデックスを読み込めませんでした。',
       errorSub: '以下のカテゴリからWiki内を直接閲覧できます：',
       emptyPrefix: '',
       emptySuffix: ' に一致する項目は見つかりませんでした。',
-      emptySub: 'キャラ名（タフィー、時夜）、都市（新啓、重霄）、ガチャなどのキーワードでお試しください：',
+      emptySub: 'キャラ名（Taffy、SHIYE）、都市（新啓、重霄）、ガチャなどのキーワードでお試しください：',
       clearBtn: '検索をクリア',
       countLabel: function (n, q) {
         return ' 件ヒット（「' + q + '」）';
@@ -705,12 +702,18 @@
   var SITE_ORIGIN = 'https://anantawiki.app';
   var LANG_STATUS = {
     en: { label: 'English', shortLabel: 'ENG', available: true, home: SITE_ORIGIN + '/' },
-    ja: { label: '日本語', shortLabel: '日本語', available: false, home: SITE_ORIGIN + '/ja/' },
+    ja: { label: '日本語', shortLabel: '日本語', available: true, home: SITE_ORIGIN + '/ja/' },
     ko: { label: '한국어', shortLabel: '한국어', available: false, home: null },
     'zh-tw': { label: '繁體中文', shortLabel: '繁中', available: false, home: null }
   };
   var PUBLISHED_PAIRS = {
-    // Populate ONLY with genuinely live, indexable EN -> JA page pairs.
+    '/': '/ja/',
+    '/characters/': '/ja/characters/',
+    '/characters/shi-ye.html': '/ja/characters/shi-ye.html',
+    '/characters/taffy.html': '/ja/characters/taffy.html',
+    '/release-date/': '/ja/release-date/',
+    '/worldview/': '/ja/worldview/',
+    '/guides/beginners-guide.html': '/ja/guides/beginners-guide.html'
   };
 
   function normalizePathname(pathname) {

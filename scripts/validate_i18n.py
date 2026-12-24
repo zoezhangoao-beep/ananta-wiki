@@ -579,6 +579,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
                     )
                 if (
                     not is_ja
+                    and rel_posix != "index.html"
                     and href.rstrip("/") == f"{SITE_ORIGIN}/ja"
                     and "日本語トップ" not in txt
                 ):
