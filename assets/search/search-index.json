@@ -1441,5 +1441,44 @@
                          "hometown"
                      ],
         "rank":  2
+    },
+    {
+        "title": "ANANTA Download & Official Store Links (PC, PS5, Mobile)",
+        "category": "Guides",
+        "summary": "Official storefront links for Steam (Wishlist), PlayStation 5 (Wishlist & optional Supply Pack Pre-Order), iOS App Store (Pre-Order), Android Google Play (Pre-Register), and Google Play Games (PC). Global launch: Jan 15, 2027.",
+        "url": "download/",
+        "keywords": [
+            "download",
+            "steam",
+            "ps5",
+            "playstation",
+            "ios",
+            "app store",
+            "android",
+            "google play",
+            "google play games pc",
+            "netease pc client",
+            "wishlist",
+            "pre-order",
+            "pre-register",
+            "store links"
+        ],
+        "rank": 1
+    },
+    {
+        "title": "Wishlist vs. Pre-Order vs. Pre-Register vs. Download Status",
+        "category": "Guides",
+        "summary": "Clear breakdown of pre-launch store labels across Steam, PS5, iOS App Store, and Google Play ahead of the January 15, 2027 (02:00 UTC) global release.",
+        "url": "download/#sec-status",
+        "keywords": [
+            "download status",
+            "wishlist",
+            "pre-order",
+            "pre-register",
+            "1.4 gb",
+            "supply pack price",
+            "region"
+        ],
+        "rank": 2
     }
 ]

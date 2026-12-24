@@ -1141,3 +1141,461 @@ footer .footer-notice .footer-contact a:focus-visible {
     min-height: 44px;
   }
 }
+
+/* Compact Quick Store Strip (mirrors reference top 2x2 tiles) */
+.dl-quick-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.dl-quick-tile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background: linear-gradient(155deg, #1b1d23 0%, #14151a 100%);
+  border: 1px solid var(--card-border);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.dl-quick-tile:hover,
+.dl-quick-tile:focus-visible {
+  border-color: var(--gold);
+  transform: translateY(-1px);
+}
+
+.dl-quick-tile-icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(216, 184, 121, 0.12);
+  border: 1px solid rgba(216, 184, 121, 0.34);
+  color: var(--gold);
+}
+
+.dl-quick-tile-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.dl-quick-tile-text strong {
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+.dl-quick-tile-text span {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+.dl-quick-tile-arrow {
+  margin-left: auto;
+  flex-shrink: 0;
+  font-size: 14px;
+  color: #9da0ad;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.dl-quick-tile:hover .dl-quick-tile-arrow {
+  color: var(--gold);
+  transform: translate(1px, -1px);
+}
+
+.dl-hero-meta {
+  margin-top: 12px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.dl-toc-num {
+  display: inline-block;
+  min-width: 22px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 11.5px;
+  color: var(--gold);
+  opacity: 0.9;
+}
+
+.dl-sidebar-toc a {
+  justify-content: flex-start;
+  gap: 6px;
+}
+
+/* Download Page Platform Cards & Status System */
+.dl-layout {
+  display: grid;
+  gap: 24px;
+}
+
+.dl-status-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  margin-top: 16px;
+  padding: 13px 16px;
+  border-radius: 8px;
+  background: rgba(216, 184, 121, 0.08);
+  border: 1px solid rgba(216, 184, 121, 0.34);
+  font-size: 13.5px;
+  color: #e8e1d1;
+  line-height: 1.55;
+}
+
+.dl-status-banner strong {
+  color: var(--gold);
+}
+
+.dl-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.dl-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  border-radius: 10px;
+  background: linear-gradient(155deg, #1d1f25 0%, #14151a 100%);
+  border: 1px solid var(--card-border);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.dl-card:hover {
+  border-color: rgba(216, 184, 121, 0.58);
+  transform: translateY(-2px);
+}
+
+.dl-card.is-unavailable {
+  background: #15161b;
+  border-style: dashed;
+  border-color: #3a3d47;
+}
+
+.dl-card.is-unavailable:hover {
+  border-color: #4a4e5a;
+  transform: none;
+}
+
+.dl-card-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.dl-platform-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.dl-icon-wrap {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(216, 184, 121, 0.1);
+  border: 1px solid rgba(216, 184, 121, 0.28);
+  color: var(--gold);
+}
+
+.dl-card.is-unavailable .dl-icon-wrap {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: #363942;
+  color: #8b8f9c;
+}
+
+.dl-platform-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #ffffff;
+}
+
+.dl-platform-sub {
+  display: block;
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.dl-badge {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 4px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  line-height: 1.3;
+  text-align: center;
+  white-space: normal;
+}
+
+.data-table .dl-badge {
+  white-space: nowrap;
+}
+
+.landing-layout #sec-status .data-table th:first-child,
+.landing-layout #sec-status .data-table td:first-child {
+  min-width: 148px;
+}
+
+.landing-layout #sec-status .data-table th:last-child,
+.landing-layout #sec-status .data-table td:last-child {
+  white-space: nowrap;
+}
+
+.dl-badge-wishlist {
+  background: rgba(124, 157, 219, 0.14);
+  border: 1px solid rgba(124, 157, 219, 0.42);
+  color: #bfd4fa;
+}
+
+.dl-badge-preorder {
+  background: rgba(216, 184, 121, 0.15);
+  border: 1px solid rgba(216, 184, 121, 0.46);
+  color: var(--gold);
+}
+
+.dl-badge-preregister {
+  background: rgba(89, 185, 149, 0.14);
+  border: 1px solid rgba(89, 185, 149, 0.42);
+  color: #9de2c8;
+}
+
+.dl-badge-unavailable {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #414550;
+  color: #b4b7c2;
+}
+
+.dl-card-desc {
+  font-size: 13.5px;
+  color: #cfd1d8;
+  line-height: 1.6;
+}
+
+.dl-facts {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #121318;
+  border: 1px solid #2b2d35;
+  font-size: 12.8px;
+  color: #c8cbd4;
+  line-height: 1.5;
+}
+
+.dl-facts strong {
+  color: #f3f1eb;
+}
+
+.dl-card-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.dl-btn-gold {
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  color: #121215;
+}
+
+.dl-btn-gold:hover,
+.dl-btn-gold:focus-visible {
+  background: #e5c787;
+  border-color: #e5c787;
+}
+
+.dl-btn-outline {
+  background: rgba(216, 184, 121, 0.08);
+  border: 1px solid rgba(216, 184, 121, 0.42);
+  color: var(--gold);
+}
+
+.dl-btn-outline:hover,
+.dl-btn-outline:focus-visible {
+  background: rgba(216, 184, 121, 0.18);
+  border-color: var(--gold);
+}
+
+.dl-btn-disabled {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid #383b44;
+  color: #9397a4;
+  cursor: not-allowed;
+}
+
+.dl-secondary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.dl-secondary-grid .dl-card {
+  padding: 18px;
+  gap: 12px;
+}
+
+.dl-related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.dl-related-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #14151a;
+  border: 1px solid var(--border);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.dl-related-card:hover,
+.dl-related-card:focus-visible {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.dl-related-card h3 {
+  font-size: 14.5px;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.dl-related-card p {
+  font-size: 12.8px;
+  color: #b4b7c2;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.dl-related-arrow {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.dl-official-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #141519;
+  border: 1px solid var(--border);
+  font-size: 13px;
+  color: #c8cbd4;
+}
+
+.dl-official-bar a {
+  color: var(--gold);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Japanese typography adjustments for Download page */
+html:lang(ja) .dl-badge {
+  white-space: normal;
+  font-size: 11px;
+  letter-spacing: 0.2px;
+}
+
+html:lang(ja) .dl-card-desc,
+html:lang(ja) .dl-facts,
+html:lang(ja) .dl-related-card p {
+  line-height: 1.65;
+}
+
+html:lang(ja) .dl-btn {
+  white-space: normal;
+  line-height: 1.4;
+}
+
+@media (max-width: 1024px) {
+  .dl-related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .dl-card-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 720px) {
+  .dl-quick-strip,
+  .dl-grid,
+  .dl-secondary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .dl-related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dl-card {
+    padding: 16px;
+  }
+}

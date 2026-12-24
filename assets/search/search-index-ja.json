@@ -311,9 +311,9 @@
     "rank": 2
   },
   {
-    "title": "YINGLONG — キャラクタープロフィール（凌雲・龍栖村）",
+    "title": "魏瓔瓏（ウェイエイリュウ） — キャラクタープロフィール（凌雲・龍栖村）",
     "category": "キャラ",
-    "summary": "重霄の龍栖村（りゅうせいそん）を守る凌雲第21代ディレクター。公式紹介文、地域とのつながり、ギャラリー、FAQを収録。",
+    "summary": "虎侍禅院（こじぜんいん）と龍栖村（りゅうせいそん）を守る凌雲市第21代局長。公式紹介文、地域とのつながり、ギャラリー、FAQを収録。",
     "url": "characters/yinglong.html",
     "keywords": [
       "yinglong",
@@ -326,14 +326,19 @@
       "重霄",
       "ちょうしょう",
       "21st director",
-      "第21代"
+      "第21代",
+      "魏瓔瓏",
+      "ウェイエイリュウ",
+      "虎侍禅院",
+      "YINGLONG",
+      "Wei Yinglong"
     ],
     "rank": 1
   },
   {
-    "title": "YINGLONG — 読み方・プレイアブル・凌雲FAQ",
+    "title": "魏瓔瓏（ウェイエイリュウ） — 読み方・プレイアブル・凌雲FAQ",
     "category": "キャラ",
-    "summary": "YINGLONGの公式表記状況、凌雲・龍栖村での立場、プレイアブル可否と担当声優（CV）に関するFAQ。",
+    "summary": "魏瓔瓏（ウェイエイリュウ）の公式表記・虎侍禅院、凌雲市第21代局長としての立場、プレイアブル可否と声優に関するFAQ。",
     "url": "characters/yinglong.html#sec-faq",
     "keywords": [
       "yinglong",
@@ -344,7 +349,11 @@
       "プレイアブル",
       "声優",
       "cv",
-      "faq"
+      "faq",
+      "魏瓔瓏",
+      "ウェイエイリュウ",
+      "虎侍禅院",
+      "YINGLONG"
     ],
     "rank": 2
   },
@@ -631,9 +640,9 @@
     "rank": 2
   },
   {
-    "title": "龍栖村（りゅうせいそん） — YINGLONG・凌雲の守護地",
+    "title": "龍栖村（りゅうせいそん） — 魏瓔瓏（ウェイエイリュウ）・凌雲の守護地",
     "category": "マップ・都市",
-    "summary": "凌雲第21代ディレクターのYINGLONGが人々や廟を守る重霄の地域。",
+    "summary": "凌雲市第21代局長の魏瓔瓏（ウェイエイリュウ）が人々や虎侍禅院を守る重霄の地域。",
     "url": "locations/#longqi-village",
     "keywords": [
       "龍栖村",
@@ -642,7 +651,10 @@
       "yinglong",
       "瓔瓏",
       "凌雲",
-      "廟"
+      "廟",
+      "魏瓔瓏",
+      "ウェイエイリュウ",
+      "虎侍禅院"
     ],
     "rank": 2
   },
@@ -1354,5 +1366,48 @@
       "要望"
     ],
     "rank": 1
+  },
+  {
+    "title": "無限大ANANTA ダウンロード・公式ストア一覧（PC・PS5・スマホ）",
+    "category": "攻略ガイド",
+    "summary": "Steam（ウィッシュリスト）、PS5（欲しいリスト／任意プレオーダー ¥1,580税込）、iOS App Store『無限大』（予約注文）、Google Play・Google Play Games PC（事前登録）の公式リンクまとめ。2027年1月15日配信予定。",
+    "url": "download/",
+    "keywords": [
+      "download",
+      "ダウンロード",
+      "steam",
+      "ps5",
+      "playstation",
+      "ios",
+      "app store",
+      "android",
+      "google play",
+      "google play games pc",
+      "pc版",
+      "事前登録",
+      "予約注文",
+      "ウィッシュリスト",
+      "無限大",
+      "公式ストア"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "ウィッシュリスト・予約注文・事前登録・ダウンロードの違い",
+    "category": "攻略ガイド",
+    "summary": "各公式ストアのラベルの違いや、日本版PS Store価格（¥1,580税込）・日本版App Storeサイズ表示（最大1.4 GB）の注記まとめ。",
+    "url": "download/#sec-status",
+    "keywords": [
+      "ダウンロード開始",
+      "いつ",
+      "ウィッシュリスト",
+      "予約注文",
+      "プレオーダー",
+      "事前登録",
+      "1.4gb",
+      "容量",
+      "1580円"
+    ],
+    "rank": 2
   }
 ]

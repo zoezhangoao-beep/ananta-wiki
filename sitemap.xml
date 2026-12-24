@@ -188,6 +188,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/codes/"/>
   </url>
   <url>
+    <loc>https://anantawiki.app/download/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/download/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/download/"/>
+  </url>
+  <url>
     <loc>https://anantawiki.app/factions/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/factions/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/factions/"/>
@@ -372,6 +378,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/codes/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/codes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/codes/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/download/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/download/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/download/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/ja/factions/</loc>
