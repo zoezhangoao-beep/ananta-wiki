@@ -55,10 +55,13 @@
     },
     ja: {
       categories: [
-        { label: 'キャラ一覧', url: 'characters/' },
-        { label: '世界観・ストーリー', url: 'worldview/' },
-        { label: '初心者ガイド', url: 'guides/beginners-guide.html' },
-        { label: 'リリース日', url: 'release-date/' }
+        { label: 'キャラ', url: 'characters/' },
+        { label: 'ミッション・依頼', url: 'missions/' },
+        { label: 'ゲームシステム', url: 'mechanics/' },
+        { label: '武器・装備', url: 'weapons/' },
+        { label: 'アイテム・通貨', url: 'items/' },
+        { label: 'マップ・都市', url: 'locations/' },
+        { label: '攻略ガイド', url: 'guides/' }
       ],
       errorTitle: '検索インデックスを読み込めませんでした。',
       errorSub: '以下のカテゴリからWiki内を直接閲覧できます：',
@@ -709,11 +712,35 @@
   var PUBLISHED_PAIRS = {
     '/': '/ja/',
     '/characters/': '/ja/characters/',
+    '/characters/captain.html': '/ja/characters/captain.html',
+    '/characters/richie.html': '/ja/characters/richie.html',
+    '/characters/seymour.html': '/ja/characters/seymour.html',
     '/characters/shi-ye.html': '/ja/characters/shi-ye.html',
     '/characters/taffy.html': '/ja/characters/taffy.html',
-    '/release-date/': '/ja/release-date/',
+    '/characters/yinglong.html': '/ja/characters/yinglong.html',
+    '/guides/': '/ja/guides/',
+    '/guides/beginners-guide.html': '/ja/guides/beginners-guide.html',
+    '/guides/combat-guide.html': '/ja/guides/combat-guide.html',
+    '/guides/exploration-guide.html': '/ja/guides/exploration-guide.html',
+    '/locations/': '/ja/locations/',
+    '/weapons/': '/ja/weapons/',
+    '/items/': '/ja/items/',
+    '/missions/': '/ja/missions/',
+    '/mechanics/': '/ja/mechanics/',
+    '/factions/': '/ja/factions/',
     '/worldview/': '/ja/worldview/',
-    '/guides/beginners-guide.html': '/ja/guides/beginners-guide.html'
+    '/release-date/': '/ja/release-date/',
+    '/system-requirements/': '/ja/system-requirements/',
+    '/pre-registration/': '/ja/pre-registration/',
+    '/codes/': '/ja/codes/',
+    '/news/': '/ja/news/',
+    '/news/ps5-8-minute-gameplay-overview.html': '/ja/news/ps5-8-minute-gameplay-overview.html',
+    '/news/ananta-dlss-4-5-support.html': '/ja/news/ananta-dlss-4-5-support.html',
+    '/news/global-release-january-15-2027.html': '/ja/news/global-release-january-15-2027.html',
+    '/news/gameplay-video-breakdown.html': '/ja/news/gameplay-video-breakdown.html',
+    '/news/gameplay-trailer-analysis.html': '/ja/news/gameplay-trailer-analysis.html',
+    '/about/': '/ja/about/',
+    '/contact/': '/ja/contact/'
   };
 
   function normalizePathname(pathname) {

@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="『無限大ANANTA』の戦闘システムガイド。公式映像で確認できる格闘アクションや環境オブジェクト活用、武器奪取、回避・カウンター、NPCへの攻撃可否に関する発表状況をまとめています。">
+  <link rel="canonical" href="https://anantawiki.app/ja/guides/combat-guide.html">
+  <link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/combat-guide.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/combat-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://anantawiki.app/guides/combat-guide.html">
+  <title>無限大ANANTA 戦闘システム解説｜格闘アクション・カウンター・敵情報</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:site_name" content="ANANTA Wiki">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="無限大ANANTA 戦闘システム解説｜格闘アクション・カウンター・敵情報">
+  <meta property="og:description" content="『無限大ANANTA』の戦闘システムガイド。公式映像で確認できる格闘アクションや環境オブジェクト活用、武器奪取、回避・カウンター、NPCへの攻撃可否に関する発表状況をまとめています。">
+  <meta property="og:url" content="https://anantawiki.app/ja/guides/combat-guide.html">
+  <meta property="og:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="無限大ANANTA 戦闘システム解説">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="無限大ANANTA 戦闘システム解説｜格闘アクション・カウンター・敵情報">
+  <meta name="twitter:description" content="『無限大ANANTA』の戦闘システムガイド。公式映像で確認できる格闘アクションや環境オブジェクト活用、武器奪取、回避・カウンター、NPCへの攻撃可否に関する発表状況をまとめています。">
+  <meta name="twitter:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="無限大ANANTA 戦闘システム解説">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://anantawiki.app/ja/guides/combat-guide.html#article",
+        "headline": "無限大ANANTA 戦闘システム解説｜格闘アクション・カウンター・敵情報",
+        "description": "『無限大ANANTA』の戦闘システムガイド。公式映像で確認できる格闘アクションや環境オブジェクト活用、武器奪取、回避・カウンター、NPCへの攻撃可否に関する発表状況をまとめています。",
+        "dateModified": "2026-12-24",
+        "url": "https://anantawiki.app/ja/guides/combat-guide.html",
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://anantawiki.app/ja/guides/combat-guide.html" },
+        "image": [
+          "https://anantawiki.app/assets/images/weapons/steam-ss-2969f29a.webp",
+          "https://anantawiki.app/assets/images/weapons/steam-ss-51b598f3.webp",
+          "https://anantawiki.app/assets/images/og-cover.jpg"
+        ],
+        "author": { "@type": "Organization", "name": "ANANTA Wiki", "url": "https://anantawiki.app/" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ANANTA Wiki",
+          "url": "https://anantawiki.app/",
+          "logo": { "@type": "ImageObject", "url": "https://anantawiki.app/apple-touch-icon.png" }
+        },
+        "isPartOf": { "@id": "https://anantawiki.app/ja/#website" },
+        "breadcrumb": { "@id": "https://anantawiki.app/ja/guides/combat-guide.html#breadcrumb" },
+        "inLanguage": "ja-JP"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://anantawiki.app/ja/guides/combat-guide.html#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "トップ", "item": "https://anantawiki.app/ja/" },
+          { "@type": "ListItem", "position": 2, "name": "攻略ガイド一覧", "item": "https://anantawiki.app/ja/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "戦闘システム", "item": "https://anantawiki.app/ja/guides/combat-guide.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://anantawiki.app/ja/guides/combat-guide.html#faq",
+        "isPartOf": { "@id": "https://anantawiki.app/ja/guides/combat-guide.html" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "一般市民やNPCを攻撃・撃破することはできますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "一般市民への攻撃・撃破の可否については、現時点では公式から発表されていません。公式発表があり次第、情報を更新します。公式映像で示されているのは敵対ターゲットとの戦闘、武器奪取、リキ（NCCA）の取り締まり、猫をなでる等の日常的な街の交流です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "どんな戦闘スタイルや武器が確認されていますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "格闘アクション、重霄に隠れ住む達人から学ぶ流派の切り替え、銃器、敵の武器奪取、そしてゴルフクラブ・ゴミ箱・鉄パイプなど環境オブジェクトを活用したアクションが公式に紹介されています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "戦闘中に敵の武器を奪って使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。NetEase Gamesの公式発表およびPlayStation.Blogで、敵の武装を解除（奪取）してその場で奪った武器を使って戦闘スタイルを変えられることが紹介されています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "戦闘における各キャラクターの役割切り替えは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ミッションに応じてキャプテン（辰宿・昭昭）、Taffy（タフィー／バイク追跡）、リキ（NCCA巡察・逮捕）、セモア（監視カメラ・電子ロックのハッキング）といった役割を切り替える場面が公開されています。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/guides/guides.css">
+  <link rel="stylesheet" href="/assets/search/search.css">
+  <style>
+    .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
+    .nav-upcoming-item { display: block; padding: 9px 14px; font-size: 13px; color: #9699a6; cursor: default; white-space: nowrap; }
+    .nav-upcoming-item small { font-size: 11px; color: #7e818e; margin-left: 4px; }
+    @media (max-width: 640px) { .navbar nav.primary-nav > a:first-child { margin-right: 4px; } }
+    #sec-npc-answer { margin-bottom: 24px; }
+    #sec-npc-answer .ev-chip { display: inline-block; padding: 3px 8px; border-radius: 4px; font-size: 10.5px; font-weight: 700; white-space: nowrap; }
+    #sec-npc-answer .ev-shown { background: rgba(114, 189, 255, 0.14); border: 1px solid rgba(114, 189, 255, 0.42); color: #8fd0ff; }
+    #sec-npc-answer .ev-confirmed { background: rgba(216, 184, 121, 0.14); border: 1px solid rgba(216, 184, 121, 0.42); color: var(--gold); }
+    #sec-npc-answer .ev-not { background: rgba(153, 155, 165, 0.14); border: 1px solid rgba(153, 155, 165, 0.38); color: #c8cad2; }
+    #sec-npc-answer .ev-inf { background: rgba(232, 132, 114, 0.14); border: 1px solid rgba(232, 132, 114, 0.42); color: #f1a798; }
+    .table-scroll-hint { display: none; font-size: 11.5px; color: #9b9ea9; margin: 0 0 6px; text-align: right; }
+    @media (max-width: 768px) { .table-scroll-hint { display: block; } }
+    @media (max-width: 640px) {
+      #sec-npc-answer .data-table { min-width: 540px; font-size: 13px; }
+      #sec-npc-answer .data-table th, #sec-npc-answer .data-table td { padding: 10px 11px; }
+    }
+    footer .footer-links span.footer-upcoming { display: inline-flex; align-items: center; min-height: 36px; padding: 3px 0; font-size: 13px; color: #7f828e; }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7NM16BHMZB');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpqsyp4grl");
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="/ja/" class="logo">ANANTA <span>WIKI</span></a>
+      <nav class="primary-nav" aria-label="メインナビゲーション">
+        <a href="/ja/">トップ</a>
+        <div class="nav-item has-dropdown">
+          <a href="/ja/characters/" class="nav-link">キャラ</a>
+          <button type="button" class="nav-drop-toggle" aria-label="キャラメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="キャラサブメニュー">
+            <a href="/ja/characters/" role="menuitem">キャラ一覧</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ja/characters/captain.html" role="menuitem">キャプテン（辰宿・昭昭）</a>
+            <a href="/ja/characters/taffy.html" role="menuitem">Taffy（タフィー）</a>
+            <a href="/ja/characters/richie.html" role="menuitem">リキ</a>
+            <a href="/ja/characters/shi-ye.html" role="menuitem">SHIYE</a>
+            <a href="/ja/characters/yinglong.html" role="menuitem">YINGLONG</a>
+            <a href="/ja/characters/seymour.html" role="menuitem">セモア</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ja/locations/" class="nav-link">データベース</a>
+          <button type="button" class="nav-drop-toggle" aria-label="データベースメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="データベースサブメニュー">
+            <a href="/ja/locations/" role="menuitem">マップ・都市</a>
+            <a href="/ja/weapons/" role="menuitem">武器・装備</a>
+            <a href="/ja/items/" role="menuitem">アイテム・通貨</a>
+            <a href="/ja/missions/" role="menuitem">ミッション・依頼</a>
+            <a href="/ja/mechanics/" role="menuitem">ゲームシステム</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ja/factions/" role="menuitem">組織・勢力</a>
+            <a href="/ja/worldview/" role="menuitem">世界観・ストーリー</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ja/guides/" class="nav-link active-link">ガイド</a>
+          <button type="button" class="nav-drop-toggle" aria-label="ガイドメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="ガイドサブメニュー">
+            <a href="/ja/guides/" role="menuitem">攻略ガイド一覧</a>
+            <a href="/ja/guides/beginners-guide.html" role="menuitem">初心者ガイド</a>
+            <a href="/ja/guides/combat-guide.html" role="menuitem" class="is-current" aria-current="page">戦闘システム</a>
+            <a href="/ja/guides/exploration-guide.html" role="menuitem">探索・移動手段</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ja/release-date/" role="menuitem">リリース日・配信時間</a>
+            <a href="/ja/system-requirements/" role="menuitem">推奨スペック・容量</a>
+            <a href="/ja/pre-registration/" role="menuitem">事前登録・特典</a>
+            <a href="/ja/codes/" role="menuitem">交換コード</a>
+          </div>
+        </div>
+        <a href="/ja/news/">ニュース</a>
+      </nav>
+
+      <div class="nav-search-wrap" data-lang="ja" data-search-base="/ja/" data-search-index="/assets/search/search-index-ja.json">
+        <div class="nav-search">
+          <span class="nav-search-icon" aria-hidden="true">⌕</span>
+          <input id="header-search" type="search" placeholder="Wikiを検索..." aria-label="ANANTA Wikiを検索" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+          <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="検索をクリア" hidden>✕</button>
+        </div>
+        <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="検索結果" hidden></div>
+      </div>
+      <div class="nav-lang-wrap" data-current-lang="ja">
+        <button type="button" class="nav-lang-btn" aria-label="言語を選択" aria-haspopup="menu" aria-expanded="false" aria-controls="nav-lang-menu">
+          <svg class="nav-lang-globe" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          <span class="nav-lang-label"><span class="nav-lang-label-full">日本語</span><span class="nav-lang-label-short" aria-hidden="true">日本語</span></span>
+          <svg class="nav-lang-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        <div class="nav-lang-menu" id="nav-lang-menu" role="menu" aria-label="利用可能な言語" hidden>
+          <a class="nav-lang-option" href="https://anantawiki.app/guides/combat-guide.html" role="menuitem" hreflang="en"><span>English</span></a>
+          <a class="nav-lang-option is-active" href="https://anantawiki.app/ja/guides/combat-guide.html" role="menuitem" hreflang="ja-JP" aria-current="page"><span>日本語</span><span class="nav-lang-check" aria-hidden="true">✓</span></a>
+          <span class="nav-lang-option is-disabled" role="menuitem" aria-disabled="true" tabindex="-1">한국어</span>
+          <span class="nav-lang-option is-disabled" role="menuitem" aria-disabled="true" tabindex="-1">繁體中文</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="guide-main" id="top">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="/ja/">トップ</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="/ja/guides/">攻略ガイド一覧</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="current" aria-current="page">戦闘システム</span>
+      </nav>
+
+      <section class="guide-hero">
+        <div class="guide-hero-top">
+          <span class="guide-eyebrow">バトル解説</span>
+          <span class="status-pill">リリース前まとめ</span>
+        </div>
+        <h1>無限大ANANTA 戦闘システムガイド</h1>
+        <p class="guide-intro">
+          公式発表・PlayStation.Blog・ゲームプレイ映像から分かる『無限大ANANTA』の格闘アクション、環境オブジェクト活用、カウンター・回避、敵勢力、NPCとの交流ルールを整理しています。武器種や銃器の詳細は<a class="inline-link" href="/ja/weapons/">武器・装備一覧</a>もご覧ください。
+        </p>
+        <div class="quick-nav-links">
+          <a class="quick-pill" href="#sec-npc-answer">NPCへの攻撃可否</a>
+          <a class="quick-pill" href="#sec-1">格闘・環境アイテム</a>
+          <a class="quick-pill" href="#sec-2">武器奪取・カウンター・操作</a>
+          <a class="quick-pill" href="#sec-npc">NPC・巡察要素</a>
+          <a class="quick-pill" href="#sec-3">敵勢力・役割切り替え</a>
+          <a class="quick-pill" href="#sec-5">FAQ</a>
+        </div>
+      </section>
+
+      <section class="content-card" id="sec-npc-answer" aria-labelledby="npc-answer-heading">
+        <div class="content-card-head">
+          <h2 id="npc-answer-heading">結論：一般市民やNPCを攻撃・撃破できる？</h2>
+          <span class="badge-tbc">公式案内なし</span>
+        </div>
+        <p>
+          一般市民を自由に攻撃・撃破できるかどうかについては、<strong>現時点では公式から発表されていません。公式発表があり次第、情報を更新します。</strong>公開映像では、敵対勢力との戦闘・武器奪取・リキ（NCCA）による職務質問と逮捕・猫をなでる等の日常的な街の交流が紹介されています。
+        </p>
+        <p class="table-scroll-hint">※表は横にスクロールできます</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>項目</th>
+                <th>情報の状態</th>
+                <th>公式ソースで分かる範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>敵対ターゲットとの戦闘</strong></td>
+                <td><span class="ev-chip ev-shown">映像公開済み</span></td>
+                <td>敵対する相手に対する格闘・銃器・環境アイテム活用アクションが公開されています。</td>
+              </tr>
+              <tr>
+                <td><strong>敵からの武器奪取</strong></td>
+                <td><span class="ev-chip ev-confirmed">公式紹介済み</span></td>
+                <td>NetEase Games公式発表（2025-09-22）とPlayStation.Blog（2026-12-07）で明記。</td>
+              </tr>
+              <tr>
+                <td><strong>リキ（NCCA）の巡察・逮捕</strong></td>
+                <td><span class="ev-chip ev-shown">映像公開済み</span></td>
+                <td>身分確認や容疑者の逮捕を行う法執行シーンが紹介されています。</td>
+              </tr>
+              <tr>
+                <td><strong>猫との交流・スマホ確認</strong></td>
+                <td><span class="ev-chip ev-shown">映像公開済み</span></td>
+                <td>非戦闘の都市生活・街頭インタラクションとして紹介されています。</td>
+              </tr>
+              <tr>
+                <td><strong>一般市民への攻撃・撃破</strong></td>
+                <td><span class="ev-chip ev-not">公式発表なし</span></td>
+                <td>一般市民を攻撃・負傷・撃破できるルールは公表されていません。</td>
+              </tr>
+              <tr>
+                <td><strong>敵戦闘ルールの市民への適用</strong></td>
+                <td><span class="ev-chip ev-inf">推測注意</span></td>
+                <td>敵対戦の映像から一般市民への仕様を断定することはできません。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="source-citation">
+          <strong>出典：</strong>
+          <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase Games公式発表（2025-09-22） ↗</a> ·
+          <a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">PlayStation.Blog（2026-12-07） ↗</a>
+        </div>
+      </section>
+
+      <div class="guide-layout is-sidebar-first">
+        <div class="guide-article">
+          <article class="content-card" id="sec-1">
+            <div class="content-card-head">
+              <h2>1. 格闘アクション・秘伝の流派・環境オブジェクト</h2>
+              <span class="badge-confirmed">公式情報</span>
+            </div>
+            <p>
+              『無限大ANANTA』の戦闘は、カンフー映画のような躍動感ある格闘アクションに都市の物理オブジェクトを融合させたスタイルが特徴です。
+            </p>
+            <h3>1.1 即席アイテム武器と重霄の達人流派</h3>
+            <p>
+              路地や店舗、建設現場での戦闘では、周囲にある日用品がそのまま武器になります。公式発表では<strong>ゴルフクラブ</strong>、<strong>ゴミ箱</strong>、<strong>鉄パイプ</strong>の使用や、<strong>敵を大型ゴミ箱（ダンプスター）に放り込む</strong>アクションが紹介されています。また<a class="inline-link" href="/ja/locations/#chongxiao">重霄（ちょうしょう）</a>では隠れ住む格闘の達人から秘伝の流派を学び、戦闘中に切り替えることができます。
+            </p>
+            <h3>1.2 立体的な街並みを活かした乱戦</h3>
+            <p>
+              戦闘は平坦なアリーナではなく、通り・室内・屋上の足場など高低差のある都市空間でシームレスに発生します。各種武器カテゴリーは<a class="inline-link" href="/ja/weapons/">武器・装備データベース</a>で整理しています。
+            </p>
+            <p class="table-scroll-hint">※表は横にスクロールできます</p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>戦闘アクション</th>
+                    <th>公式で確認された特徴</th>
+                    <th>活かしやすい場面</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>素手格闘・秘伝流派</strong></td>
+                    <td>連続打撃・蹴りと、重霄で習得する切り替え可能な流派</td>
+                    <td>狭い路地や室内での近距離戦</td>
+                  </tr>
+                  <tr>
+                    <td><strong>街の即席アイテム（鉄パイプ・ゴルフクラブ）</strong></td>
+                    <td>戦闘エリアに置かれたオブジェクトを拾って使用</td>
+                    <td>複数体の敵への牽制や怯ませ</td>
+                  </tr>
+                  <tr>
+                    <td><strong>奪取した敵の銃器</strong></td>
+                    <td>武装した敵から武器を奪って即座に反撃</td>
+                    <td>遠距離の脅威やスタイル変更</td>
+                  </tr>
+                  <tr>
+                    <td><strong>重量オブジェクト・大型ゴミ箱</strong></td>
+                    <td>ゴミ箱を投げる／敵をゴミ箱に放り込む</td>
+                    <td>囲まれた際の集団コントロール</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="guide-figure">
+              <img src="/assets/images/weapons/steam-ss-2969f29a.webp" alt="屋上の建設現場でゴルフクラブを振るうキャプテン" width="1280" height="720" loading="lazy" decoding="async">
+              <figcaption>公式Steamスクリーンショット：建設現場の屋上でゴルフクラブを活用する戦闘シーン。</figcaption>
+            </figure>
+            <div class="source-citation">
+              <strong>出典：</strong>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase Games公式発表 ↗</a> ·
+              <a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">PlayStation.Blog（2026-12-07） ↗</a>
+            </div>
+          </article>
+
+          <article class="content-card" id="sec-2">
+            <div class="content-card-head">
+              <h2>2. 武器奪取・回避・カウンターと戦闘操作</h2>
+              <span class="badge-confirmed">公式情報</span>
+            </div>
+            <ul class="fact-list">
+              <li><strong>武装解除・武器奪取：</strong>装備した武器だけでなく、敵対ターゲットから武器を奪い取ってその場で振るうことが可能です。</li>
+              <li><strong>回避・防御・カウンター：</strong>敵の動きを見極め、タイミングよく<strong>回避</strong>や<strong>防御</strong>を行い、<strong>カウンター攻撃</strong>で反撃する流れが紹介されています。</li>
+              <li><strong>格闘と銃器の切り替え：</strong>近接の格闘コンボから、距離を取られた際の銃撃やオブジェクト投擲へ滑らかに移行する戦闘描写が確認されています。</li>
+            </ul>
+            <h3>2.1 コントローラー機能・キー配置の公開状況</h3>
+            <p>
+              PlayStation StoreではPS5版について<strong>振動機能およびトリガーエフェクト必須</strong>と記載されています。PC・PS5・スマホそれぞれの正式なキー配置やボタン割り当て、タッチ操作レイアウトは現時点では公式発表なしです。
+            </p>
+            <figure class="guide-figure">
+              <img src="/assets/images/weapons/steam-ss-51b598f3.webp" alt="素手の格闘戦で相手の攻撃を受け止めるキャプテン" width="1280" height="720" loading="lazy" decoding="async">
+              <figcaption>公式Steamスクリーンショット：近接格闘における防御・カウンターの場面。</figcaption>
+            </figure>
+            <div class="source-citation">
+              <strong>出典：</strong>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase Games公式発表（2025-09-22） ↗</a>
+            </div>
+          </article>
+
+          <article class="content-card" id="sec-npc">
+            <div class="content-card-head">
+              <h2>3. NPCとの交流と法執行（警察・巡察）</h2>
+              <span class="badge-confirmed">公式プレビュー</span>
+            </div>
+            <ul class="fact-list">
+              <li><strong>街のNPCとアクティビティ：</strong>都市の各エリアでNPCが自然に活動し、公園で猫をなでる、通行人のスマホを覗く、無謀なストリートレースといった多様な都市イベントが紹介されています。</li>
+              <li><strong>NCCA巡察・逮捕（リキ）：</strong>公式プレビューでは<a class="inline-link" href="/ja/characters/richie.html">リキ</a>が容疑者の身分を確認し逮捕する場面（「あんた……逮捕する！」）が描かれています。警察・犯罪周りの全体像は<a class="inline-link" href="/ja/mechanics/">ゲームシステム一覧</a>もご覧ください。</li>
+            </ul>
+            <div class="source-citation">
+              <strong>出典：</strong>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase公式発表 ↗</a> ·
+              <a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">PlayStation.Blog（2026-12-07） ↗</a>
+            </div>
+          </article>
+
+          <article class="content-card" id="sec-3">
+            <div class="content-card-head">
+              <h2>4. 公開されている敵対脅威と役割切り替え</h2>
+              <span class="badge-confirmed">公式情報</span>
+            </div>
+            <ul class="fact-list">
+              <li><strong>カオス異常現象（Maniac Chaos等）：</strong>ACDが対処する都市異常。2025年9月公開映像では道路上での混乱シーンが注目を集めました。</li>
+              <li><strong>ストリートギャング：</strong>キャプテンの公式紹介文に「ロックンロール狂いのギャング」、NetEaseの概要に「ギャングの抗争」が挙げられています。</li>
+              <li><strong>武装した敵・悪党：</strong>武器奪取の対象となる武装敵や、リキの紹介文に登場する悪党など。なお「Vault Security」等の設定資料は<a class="inline-link" href="/ja/weapons/#agency-lore">武器・組織ロア項目</a>で世界観情報として整理しています。</li>
+            </ul>
+
+            <h3>4.1 チーム内の役割切り替え</h3>
+            <p class="table-scroll-hint">※表は横にスクロールできます</p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>キャラクター</th>
+                    <th>戦闘・任務での役割</th>
+                    <th>映像で確認できる手段</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong><a class="inline-link" href="/ja/characters/captain.html">キャプテン（辰宿・昭昭）</a></strong></td>
+                    <td>カオス異常解決、近接・遠距離の総合アクション</td>
+                    <td>格闘、スイング移動、環境アイテム</td>
+                  </tr>
+                  <tr>
+                    <td><strong><a class="inline-link" href="/ja/characters/taffy.html">Taffy（タフィー）</a></strong></td>
+                    <td>藍猫運輸（Cat Express）の配達・移動対象追跡</td>
+                    <td>自転車・バイク移動、街頭アクションカット</td>
+                  </tr>
+                  <tr>
+                    <td><strong><a class="inline-link" href="/ja/characters/richie.html">リキ</a>（NCCA）</strong></td>
+                    <td>身分確認、逮捕、昼の治安維持</td>
+                    <td>公式ポートレート上のハンドガン描写</td>
+                  </tr>
+                  <tr>
+                    <td><strong><a class="inline-link" href="/ja/characters/seymour.html">セモア</a></strong></td>
+                    <td>監視カメラや電子ロックのハッキング潜入</td>
+                    <td>ハッキング端末・信号追跡</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="content-card" id="sec-5">
+            <div class="content-card-head">
+              <h2>5. 戦闘・NPC よくある質問（FAQ）</h2>
+              <span class="badge-confirmed">公式根拠ベース</span>
+            </div>
+            <div class="faq-list">
+              <div class="faq-entry">
+                <h3>一般市民やNPCを攻撃・撃破することはできますか？</h3>
+                <p>一般市民への攻撃・撃破の可否については、現時点では公式発表なしです。公式映像で示されているのは敵対ターゲットとの戦闘、武器奪取、リキ（NCCA）の取り締まり、猫をなでる等の日常的な街の交流です。</p>
+              </div>
+              <div class="faq-entry">
+                <h3>どんな戦闘スタイルや武器が確認されていますか？</h3>
+                <p>格闘アクション、重霄に隠れ住む達人から学ぶ流派の切り替え、銃器、敵の武器奪取、そしてゴルフクラブ・ゴミ箱・鉄パイプなど環境オブジェクトを活用したアクションが公式に紹介されています。</p>
+              </div>
+              <div class="faq-entry">
+                <h3>戦闘中に敵の武器を奪って使えますか？</h3>
+                <p>はい。NetEase Gamesの公式発表およびPlayStation.Blogで、敵の武装を解除（奪取）してその場で奪った武器を使って戦闘スタイルを変えられることが紹介されています。</p>
+              </div>
+              <div class="faq-entry">
+                <h3>戦闘における各キャラクターの役割切り替えは？</h3>
+                <p>ミッションに応じてキャプテン（辰宿・昭昭）、Taffy（タフィー）、リキ（NCCA）、セモア（ハッキング）といった役割を切り替える場面が公開されています。</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="guide-sidebar">
+          <div class="sidebar-card">
+            <h3>ポイントまとめ</h3>
+            <ul class="fact-list">
+              <li><strong>戦闘の基礎：</strong>格闘・秘伝流派・銃器</li>
+              <li><strong>即席アイテム：</strong>ゴルフクラブ・ゴミ箱・鉄パイプ</li>
+              <li><strong>戦術アクション：</strong>武器奪取・回避・防御・カウンター</li>
+              <li><strong>法執行プレイ：</strong>リキ（NCCA）の巡察・逮捕</li>
+              <li><strong>PS5対応仕様：</strong>PS5 Pro Enhanced・振動＆トリガー必須</li>
+            </ul>
+          </div>
+          <div class="sidebar-card">
+            <h3>関連ページ</h3>
+            <ul class="sidebar-links">
+              <li><a href="/ja/weapons/">武器・装備一覧 <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ja/mechanics/">ゲームシステム一覧 <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ja/characters/richie.html">リキ（NCCA） <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ja/characters/seymour.html">セモア（ハッカー） <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ja/guides/">攻略ガイド一覧 <span aria-hidden="true">→</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <section class="related-section" aria-labelledby="related-heading">
+        <div class="related-head">
+          <h2 id="related-heading">関連ガイド</h2>
+          <a href="/ja/guides/">攻略ガイド一覧へ →</a>
+        </div>
+        <div class="related-grid">
+          <a class="related-card" href="/ja/guides/beginners-guide.html">
+            <span class="tag">入門ガイド</span>
+            <h3>初心者ガイド</h3>
+            <p>始め方、リセマラ・課金要素、ACDや主要キャラの基礎を確認。</p>
+            <span class="go">初心者ガイドを読む →</span>
+          </a>
+          <a class="related-card" href="/ja/guides/exploration-guide.html">
+            <span class="tag">移動・乗り物</span>
+            <h3>探索・移動手段ガイド</h3>
+            <p>スイング移動や3層構造、車・バイクなどの移動手段をチェック。</p>
+            <span class="go">探索ガイドを見る →</span>
+          </a>
+        </div>
+      </section>
+
+      <div class="back-top-row">
+        <a class="back-link" href="/ja/guides/">← 攻略ガイド一覧へ戻る</a>
+        <a class="back-link" href="/ja/">← トップページへ</a>
+        <a class="back-link" href="#top">↑ ページ先頭へ</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ja/" class="footer-logo">ANANTA <span>WIKI</span></a>
+          <div class="footer-notice">
+            <p><strong>ANANTA Wikiは非公式のファン攻略サイトです。</strong></p>
+            <p>公式ゲーム開発元・パブリッシャーとは提携していません。ゲーム内の画像・名称・商標は各権利者に帰属します。</p>
+            <p class="footer-contact">お問い合わせ：<a href="mailto:contact@anantawiki.app">contact@anantawiki.app</a></p>
+          </div>
+        </div>
+        <nav aria-label="フッターナビゲーション">
+          <h3 class="footer-heading">ナビゲーション</h3>
+          <ul class="footer-links">
+            <li><a href="/ja/">トップ</a></li>
+            <li><a href="/ja/characters/">キャラ一覧</a></li>
+            <li><a href="/ja/locations/">マップ・都市</a></li>
+            <li><a href="/ja/news/">ニュース</a></li>
+            <li><a href="/ja/release-date/">リリース日・配信時間</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="ガイド・準備">
+          <h3 class="footer-heading">ガイド・準備</h3>
+          <ul class="footer-links">
+            <li><a href="/ja/guides/beginners-guide.html">初心者ガイド</a></li>
+            <li><a href="/ja/system-requirements/">推奨スペック・容量</a></li>
+            <li><a href="/ja/pre-registration/">事前登録・特典</a></li>
+            <li><a href="/ja/codes/">交換コード</a></li>
+            <li><a href="/ja/items/">アイテム・通貨</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="サイト情報">
+          <h3 class="footer-heading">サイト情報</h3>
+          <ul class="footer-links">
+            <li><a href="/ja/about/">当サイトについて</a></li>
+            <li><a href="/ja/contact/">お問い合わせ</a></li>
+            <li><span class="footer-upcoming">プライバシーポリシー（準備中）</span></li>
+            <li><span class="footer-upcoming">利用規約（準備中）</span></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+        <a href="#top" class="footer-top-link">ページ先頭へ ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/search/search.js" defer></script>
+</body>
+</html>

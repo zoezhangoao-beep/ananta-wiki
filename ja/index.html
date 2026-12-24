@@ -16,6 +16,7 @@
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:title" content="無限大ANANTA 攻略Wiki｜キャラ・都市・リリース日・最新情報">
   <meta property="og:description" content="『無限大ANANTA（アナンタ）』の非公式攻略Wiki。新啓・重霄の都市情報、公式キャラ、2027年1月15日リリース予定、ストーリー、初心者向けガイドを公式発表ベースでまとめています。">
   <meta property="og:url" content="https://anantawiki.app/ja/">
@@ -347,51 +348,52 @@
   <div class="container navbar">
     <a href="/ja/" class="logo">ANANTA <span>WIKI</span></a>
     <nav class="primary-nav" aria-label="メインナビゲーション">
-      <a href="/ja/" aria-current="page">トップ</a>
-      <div class="nav-item has-dropdown">
-        <a href="/ja/characters/" class="nav-link">キャラ</a>
-        <button type="button" class="nav-drop-toggle" aria-label="キャラメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
-        <div class="nav-dropdown" role="menu" aria-label="キャラサブメニュー">
-          <a href="/ja/characters/" role="menuitem">キャラ一覧</a>
-          <a href="/ja/characters/taffy.html" role="menuitem">Taffy（タフィー）</a>
-          <a href="/ja/characters/shi-ye.html" role="menuitem">SHIYE</a>
-          <div class="nav-drop-divider" role="separator"></div>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">キャプテン（辰宿・昭昭）<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">リキ<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">YINGLONG<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">セモア<small>順次公開予定</small></span>
+        <a href="/ja/" class="active-link" aria-current="page">トップ</a>
+        <div class="nav-item has-dropdown">
+          <a href="/ja/characters/" class="nav-link">キャラ</a>
+          <button type="button" class="nav-drop-toggle" aria-label="キャラメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="キャラサブメニュー">
+            <a href="/ja/characters/" role="menuitem">キャラ一覧</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ja/characters/captain.html" role="menuitem">キャプテン（辰宿・昭昭）</a>
+            <a href="/ja/characters/taffy.html" role="menuitem">Taffy（タフィー）</a>
+            <a href="/ja/characters/richie.html" role="menuitem">リキ</a>
+            <a href="/ja/characters/shi-ye.html" role="menuitem">SHIYE</a>
+            <a href="/ja/characters/yinglong.html" role="menuitem">YINGLONG</a>
+            <a href="/ja/characters/seymour.html" role="menuitem">セモア</a>
+          </div>
         </div>
-      </div>
-      <div class="nav-item has-dropdown">
-        <a href="/ja/worldview/" class="nav-link">世界観</a>
-        <button type="button" class="nav-drop-toggle" aria-label="データベースメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
-        <div class="nav-dropdown" role="menu" aria-label="データベースサブメニュー">
-          <a href="/ja/worldview/" role="menuitem">世界観・ストーリー</a>
-          <div class="nav-drop-divider" role="separator"></div>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">マップ・都市<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">武器・装備<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">アイテム・通貨<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">ミッション・依頼<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">ゲームシステム<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">組織・勢力<small>順次公開予定</small></span>
+        <div class="nav-item has-dropdown">
+          <a href="/ja/locations/" class="nav-link">データベース</a>
+          <button type="button" class="nav-drop-toggle" aria-label="データベースメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="データベースサブメニュー">
+            <a href="/ja/locations/" role="menuitem">マップ・都市</a>
+            <a href="/ja/weapons/" role="menuitem">武器・装備</a>
+            <a href="/ja/items/" role="menuitem">アイテム・通貨</a>
+            <a href="/ja/missions/" role="menuitem">ミッション・依頼</a>
+            <a href="/ja/mechanics/" role="menuitem">ゲームシステム</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ja/factions/" role="menuitem">組織・勢力</a>
+            <a href="/ja/worldview/" role="menuitem">世界観・ストーリー</a>
+          </div>
         </div>
-      </div>
-      <div class="nav-item has-dropdown">
-        <a href="/ja/guides/beginners-guide.html" class="nav-link">ガイド</a>
-        <button type="button" class="nav-drop-toggle" aria-label="ガイドメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
-        <div class="nav-dropdown" role="menu" aria-label="ガイドサブメニュー">
-          <a href="/ja/guides/beginners-guide.html" role="menuitem">初心者ガイド</a>
-          <a href="/ja/release-date/" role="menuitem">リリース日・配信時間</a>
-          <div class="nav-drop-divider" role="separator"></div>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">戦闘システム<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">探索・移動手段<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">推奨スペック<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">事前登録・特典<small>順次公開予定</small></span>
-          <span class="nav-upcoming-item" role="menuitem" aria-disabled="true">交換コード<small>順次公開予定</small></span>
+        <div class="nav-item has-dropdown">
+          <a href="/ja/guides/" class="nav-link">ガイド</a>
+          <button type="button" class="nav-drop-toggle" aria-label="ガイドメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="ガイドサブメニュー">
+            <a href="/ja/guides/" role="menuitem">攻略ガイド一覧</a>
+            <a href="/ja/guides/beginners-guide.html" role="menuitem">初心者ガイド</a>
+            <a href="/ja/guides/combat-guide.html" role="menuitem">戦闘システム</a>
+            <a href="/ja/guides/exploration-guide.html" role="menuitem">探索・移動手段</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ja/release-date/" role="menuitem">リリース日・配信時間</a>
+            <a href="/ja/system-requirements/" role="menuitem">推奨スペック・容量</a>
+            <a href="/ja/pre-registration/" role="menuitem">事前登録・特典</a>
+            <a href="/ja/codes/" role="menuitem">交換コード</a>
+          </div>
         </div>
-      </div>
-      <a href="/ja/release-date/">リリース日</a>
-    </nav>
+        <a href="/ja/news/">ニュース</a>
+      </nav>
 
     <div class="nav-search-wrap" data-lang="ja" data-search-base="/ja/" data-search-index="/assets/search/search-index-ja.json">
       <div class="nav-search">
@@ -476,16 +478,16 @@
           <div class="card-cta"><span>SHIYEのプロフィール →</span></div>
         </a>
 
-        <article class="card is-upcoming">
+        <a class="card" href="/ja/characters/captain.html">
           <div class="character-media">
             <img src="/images/characters/captain.webp" alt="無限大ANANTA キャプテン（辰宿・昭昭）公式アートワーク" loading="lazy" width="800" height="500">
             <span class="character-role-badge">ACD · 辰宿 / 昭昭</span>
           </div>
           <h3 class="character-name">キャプテン（辰宿・昭昭）</h3>
           <p class="character-tagline">「渋滞？なら飛ぶまでだ」</p>
-          <p class="character-desc">カオス対策局（ACD）の再建を担う男性キャプテン・辰宿と女性主人公・昭昭。個別詳細ページは順次公開予定。</p>
-          <span class="upcoming-badge">個別ページ順次公開予定</span>
-        </article>
+          <p class="character-desc">カオス対策局（ACD）の再建を担う男性キャプテン・辰宿と女性主人公・昭昭。公式プロフィール・役割を収録。</p>
+          <div class="card-cta"><span>キャプテンのプロフィール →</span></div>
+        </a>
       </div>
 
       <div class="section-footer-center">
@@ -516,33 +518,33 @@
           <div class="card-cta"><span>世界観ページへ →</span></div>
         </a>
 
-        <article class="card is-upcoming">
+        <a class="card" href="/ja/weapons/">
           <img class="database-image" src="/database-weapons.webp" alt="無限大ANANTA 武器・装備" loading="lazy" width="800" height="450">
           <h3>武器・装備</h3>
           <p>銃器や環境アイテム活用、装備関連の公式情報まとめ。</p>
-          <span class="upcoming-badge">順次公開予定</span>
-        </article>
+          <div class="card-cta"><span>武器・装備一覧へ →</span></div>
+        </a>
 
-        <article class="card is-upcoming">
+        <a class="card" href="/ja/items/">
           <img class="database-image" src="/database-items.webp" alt="無限大ANANTA アイテム・通貨" loading="lazy" width="800" height="450">
           <h3>アイテム・通貨</h3>
           <p>ハブリットコインや事前登録報酬、衣装・育成素材データベース。</p>
-          <span class="upcoming-badge">順次公開予定</span>
-        </article>
+          <div class="card-cta"><span>アイテム・通貨一覧へ →</span></div>
+        </a>
 
-        <article class="card is-upcoming">
+        <a class="card" href="/ja/missions/">
           <img class="database-image" src="/database-missions.webp" alt="無限大ANANTA ミッション・依頼" loading="lazy" width="800" height="450">
           <h3>ミッション・依頼</h3>
           <p>ストーリー任務、職業ベースの都市ミッションや依頼一覧。</p>
-          <span class="upcoming-badge">順次公開予定</span>
-        </article>
+          <div class="card-cta"><span>ミッション・依頼一覧へ →</span></div>
+        </a>
 
-        <article class="card is-upcoming">
+        <a class="card" href="/ja/mechanics/">
           <img class="database-image" src="/database-mechanics.webp" alt="無限大ANANTA ゲームシステム" loading="lazy" width="800" height="450">
           <h3>ゲームシステム</h3>
           <p>3C移動、役割切り替え、NPC交流・都市生活要素まとめ。</p>
-          <span class="upcoming-badge">順次公開予定</span>
-        </article>
+          <div class="card-cta"><span>ゲームシステム一覧へ →</span></div>
+        </a>
       </div>
     </div>
   </section>
@@ -570,10 +572,10 @@
           <div class="card-cta"><span>初心者ガイドを読む →</span></div>
         </a>
 
-        <article class="card is-upcoming">
+        <a class="card" href="/ja/guides/exploration-guide.html">
           <div class="guide-card-top">
             <div class="guide-icon" aria-hidden="true">◈</div>
-            <span class="guide-tag">順次公開予定</span>
+            <span class="guide-tag">探索ガイド</span>
           </div>
           <h3>探索・移動手段ガイド</h3>
           <p>新啓・重霄の立体構造、スイング移動、車・バイクなどの乗り物情報。</p>
@@ -582,13 +584,13 @@
             <li>屋上・中層・地上の3層マップ構造</li>
             <li>陸・水・空の公式確認済みビークル</li>
           </ul>
-          <span class="upcoming-badge">順次公開予定</span>
-        </article>
+          <div class="card-cta"><span>探索・移動手段を読む →</span></div>
+        </a>
 
-        <article class="card is-upcoming">
+        <a class="card" href="/ja/guides/combat-guide.html">
           <div class="guide-card-top">
             <div class="guide-icon" aria-hidden="true">✦</div>
-            <span class="guide-tag">順次公開予定</span>
+            <span class="guide-tag">戦闘ガイド</span>
           </div>
           <h3>戦闘システムガイド</h3>
           <p>格闘アクション、環境アイテム活用、敵の武器奪取や回避・カウンター要素。</p>
@@ -597,15 +599,15 @@
             <li>武器奪取と銃器アクション</li>
             <li>回避・ブロック・カウンターの基本</li>
           </ul>
-          <span class="upcoming-badge">順次公開予定</span>
-        </article>
+          <div class="card-cta"><span>戦闘システムを読む →</span></div>
+        </a>
       </div>
 
       <div class="guides-resource-strip" aria-label="リリース準備リソース">
         <a class="guides-resource-link" href="/ja/release-date/">リリース日・配信時間 →</a>
-        <span class="guides-resource-upcoming">推奨スペック（順次公開予定）</span>
-        <span class="guides-resource-upcoming">事前登録・特典（順次公開予定）</span>
-        <span class="guides-resource-upcoming">交換コード（順次公開予定）</span>
+        <a class="guides-resource-link" href="/ja/system-requirements/">推奨スペック・容量 →</a>
+        <a class="guides-resource-link" href="/ja/pre-registration/">事前登録・特典 →</a>
+        <a class="guides-resource-link" href="/ja/codes/">交換コード →</a>
       </div>
     </div>
   </section>
@@ -789,59 +791,52 @@
 </main>
 
 <footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="/ja/" class="footer-logo">ANANTA <span>WIKI</span></a>
-        <div class="footer-notice">
-          <p><strong>ANANTA Wikiは非公式のファン攻略サイトです。</strong></p>
-          <p>公式ゲーム開発元・パブリッシャーとは提携していません。ゲーム内の画像・名称・商標は各権利者に帰属します。</p>
-          <p class="footer-contact">お問い合わせ：<a href="mailto:contact@anantawiki.app">contact@anantawiki.app</a></p>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ja/" class="footer-logo">ANANTA <span>WIKI</span></a>
+          <div class="footer-notice">
+            <p><strong>ANANTA Wikiは非公式のファン攻略サイトです。</strong></p>
+            <p>公式ゲーム開発元・パブリッシャーとは提携していません。ゲーム内の画像・名称・商標は各権利者に帰属します。</p>
+            <p class="footer-contact">お問い合わせ：<a href="mailto:contact@anantawiki.app">contact@anantawiki.app</a></p>
+          </div>
         </div>
+        <nav aria-label="フッターナビゲーション">
+          <h3 class="footer-heading">ナビゲーション</h3>
+          <ul class="footer-links">
+            <li><a href="/ja/">トップ</a></li>
+            <li><a href="/ja/characters/">キャラ一覧</a></li>
+            <li><a href="/ja/locations/">マップ・都市</a></li>
+            <li><a href="/ja/news/">ニュース</a></li>
+            <li><a href="/ja/release-date/">リリース日・配信時間</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="ガイド・準備">
+          <h3 class="footer-heading">ガイド・準備</h3>
+          <ul class="footer-links">
+            <li><a href="/ja/guides/beginners-guide.html">初心者ガイド</a></li>
+            <li><a href="/ja/system-requirements/">推奨スペック・容量</a></li>
+            <li><a href="/ja/pre-registration/">事前登録・特典</a></li>
+            <li><a href="/ja/codes/">交換コード</a></li>
+            <li><a href="/ja/items/">アイテム・通貨</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="サイト情報">
+          <h3 class="footer-heading">サイト情報</h3>
+          <ul class="footer-links">
+            <li><a href="/ja/about/">当サイトについて</a></li>
+            <li><a href="/ja/contact/">お問い合わせ</a></li>
+            <li><span class="footer-upcoming">プライバシーポリシー（準備中）</span></li>
+            <li><span class="footer-upcoming">利用規約（準備中）</span></li>
+          </ul>
+        </nav>
       </div>
-
-      <nav aria-label="フッターナビゲーション">
-        <h3 class="footer-heading">ナビゲーション</h3>
-        <ul class="footer-links">
-          <li><a href="/ja/">トップ</a></li>
-          <li><a href="/ja/characters/">キャラ一覧</a></li>
-          <li><a href="/ja/worldview/">世界観・ストーリー</a></li>
-          <li><a href="/ja/guides/beginners-guide.html">初心者ガイド</a></li>
-          <li><a href="/ja/release-date/">リリース日・配信時間</a></li>
-        </ul>
-      </nav>
-
-      <nav aria-label="公開中キャラクター">
-        <h3 class="footer-heading">キャラクター</h3>
-        <ul class="footer-links">
-          <li><a href="/ja/characters/taffy.html">Taffy（タフィー）</a></li>
-          <li><a href="/ja/characters/shi-ye.html">SHIYE</a></li>
-          <li><span class="footer-upcoming">キャプテン（順次公開予定）</span></li>
-          <li><span class="footer-upcoming">リキ（順次公開予定）</span></li>
-          <li><span class="footer-upcoming">YINGLONG（順次公開予定）</span></li>
-          <li><span class="footer-upcoming">セモア（順次公開予定）</span></li>
-        </ul>
-      </nav>
-
-      <nav aria-label="順次公開リソース">
-        <h3 class="footer-heading">今後の公開予定</h3>
-        <ul class="footer-links">
-          <li><span class="footer-upcoming">マップ・都市（順次公開予定）</span></li>
-          <li><span class="footer-upcoming">戦闘システム（順次公開予定）</span></li>
-          <li><span class="footer-upcoming">推奨スペック（順次公開予定）</span></li>
-          <li><span class="footer-upcoming">事前登録・特典（順次公開予定）</span></li>
-          <li><span class="footer-upcoming">交換コード（順次公開予定）</span></li>
-          <li><span class="footer-upcoming">運営情報・お問い合わせ（順次公開予定）</span></li>
-        </ul>
-      </nav>
+      <div class="footer-bottom">
+        <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+        <a href="#top" class="footer-top-link">ページ先頭へ ↑</a>
+      </div>
     </div>
-
-    <div class="footer-bottom">
-      <p>© 2026 ANANTA Wiki. All rights reserved.</p>
-      <a href="#top" class="footer-top-link">ページ先頭へ ↑</a>
-    </div>
-  </div>
-</footer>
+  </footer>
 
 <script>
   const launchDate = Date.parse('2027-01-15T02:00:00Z');

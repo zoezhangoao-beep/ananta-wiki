@@ -15,6 +15,9 @@
   </url>
   <url>
     <loc>https://anantawiki.app/characters/captain.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/captain.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/captain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/captain.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/characters/taffy.html</loc>
@@ -24,6 +27,9 @@
   </url>
   <url>
     <loc>https://anantawiki.app/characters/richie.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/richie.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/richie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/richie.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/characters/shi-ye.html</loc>
@@ -33,12 +39,21 @@
   </url>
   <url>
     <loc>https://anantawiki.app/characters/yinglong.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/yinglong.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/yinglong.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/yinglong.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/characters/seymour.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/seymour.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/seymour.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/seymour.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/guides/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/guides/beginners-guide.html</loc>
@@ -48,27 +63,51 @@
   </url>
   <url>
     <loc>https://anantawiki.app/guides/exploration-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/exploration-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/exploration-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/guides/exploration-guide.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/guides/combat-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/combat-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/combat-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/guides/combat-guide.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/locations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/locations/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/locations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/locations/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/weapons/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/weapons/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/weapons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/weapons/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/items/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/items/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/items/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/items/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/missions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/missions/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/missions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/missions/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/mechanics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/mechanics/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/mechanics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/mechanics/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/about/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/privacy/</loc>
@@ -78,24 +117,45 @@
   </url>
   <url>
     <loc>https://anantawiki.app/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/contact/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/news/ps5-8-minute-gameplay-overview.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/ps5-8-minute-gameplay-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/ps5-8-minute-gameplay-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/ps5-8-minute-gameplay-overview.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/news/ananta-dlss-4-5-support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/news/global-release-january-15-2027.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/global-release-january-15-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/global-release-january-15-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/global-release-january-15-2027.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/news/gameplay-video-breakdown.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/gameplay-video-breakdown.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/gameplay-video-breakdown.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/gameplay-video-breakdown.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/news/gameplay-trailer-analysis.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/gameplay-trailer-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/gameplay-trailer-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/gameplay-trailer-analysis.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/release-date/</loc>
@@ -105,15 +165,27 @@
   </url>
   <url>
     <loc>https://anantawiki.app/system-requirements/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/system-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/system-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/system-requirements/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/pre-registration/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/pre-registration/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/pre-registration/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/pre-registration/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/codes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/codes/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/codes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/codes/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/factions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/factions/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/factions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/factions/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/worldview/</loc>
@@ -134,10 +206,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/"/>
   </url>
   <url>
-    <loc>https://anantawiki.app/ja/characters/shi-ye.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/shi-ye.html"/>
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/shi-ye.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/shi-ye.html"/>
+    <loc>https://anantawiki.app/ja/characters/captain.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/captain.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/captain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/captain.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/ja/characters/taffy.html</loc>
@@ -146,21 +218,165 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/taffy.html"/>
   </url>
   <url>
-    <loc>https://anantawiki.app/ja/release-date/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/release-date/"/>
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/release-date/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/release-date/"/>
+    <loc>https://anantawiki.app/ja/characters/richie.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/richie.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/richie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/richie.html"/>
   </url>
   <url>
-    <loc>https://anantawiki.app/ja/worldview/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/worldview/"/>
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/worldview/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/worldview/"/>
+    <loc>https://anantawiki.app/ja/characters/shi-ye.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/shi-ye.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/shi-ye.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/shi-ye.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/yinglong.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/yinglong.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/yinglong.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/yinglong.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/seymour.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/seymour.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/seymour.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/seymour.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/guides/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/ja/guides/beginners-guide.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/beginners-guide.html"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/beginners-guide.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/guides/beginners-guide.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/guides/exploration-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/exploration-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/exploration-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/guides/exploration-guide.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/guides/combat-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/combat-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/combat-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/guides/combat-guide.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/locations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/locations/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/locations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/locations/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/weapons/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/weapons/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/weapons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/weapons/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/items/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/items/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/items/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/items/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/missions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/missions/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/missions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/missions/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/mechanics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/mechanics/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/mechanics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/mechanics/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/about/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/contact/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/news/ps5-8-minute-gameplay-overview.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/ps5-8-minute-gameplay-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/ps5-8-minute-gameplay-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/ps5-8-minute-gameplay-overview.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/news/global-release-january-15-2027.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/global-release-january-15-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/global-release-january-15-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/global-release-january-15-2027.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/news/gameplay-video-breakdown.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/gameplay-video-breakdown.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/gameplay-video-breakdown.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/gameplay-video-breakdown.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/news/gameplay-trailer-analysis.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/news/gameplay-trailer-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/gameplay-trailer-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/gameplay-trailer-analysis.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/release-date/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/release-date/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/release-date/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/release-date/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/system-requirements/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/system-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/system-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/system-requirements/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/pre-registration/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/pre-registration/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/pre-registration/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/pre-registration/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/codes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/codes/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/codes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/codes/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/factions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/factions/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/factions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/factions/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/worldview/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/worldview/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/worldview/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/worldview/"/>
   </url>
 </urlset>

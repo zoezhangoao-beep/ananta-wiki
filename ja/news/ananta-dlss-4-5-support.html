@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="『無限大ANANTA』PC版のNVIDIA DLSS 4.5対応発表を解説。スーパー解像度、ダイナミック マルチフレーム生成、レイトレーシング表現への効果と、現時点でのPC推奨スペック公開状況を紹介します。">
+  <link rel="canonical" href="https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html">
+  <link rel="alternate" hreflang="en" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html">
+  <link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html">
+  <title>無限大ANANTAがDLSS 4.5対応｜スーパー解像度・マルチフレーム生成解説</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:site_name" content="ANANTA Wiki">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="無限大ANANTAがDLSS 4.5対応｜スーパー解像度・マルチフレーム生成解説">
+  <meta property="og:description" content="『無限大ANANTA』PC版のNVIDIA DLSS 4.5対応発表を解説。スーパー解像度、ダイナミック マルチフレーム生成、レイトレーシング表現への効果と、現時点でのPC推奨スペック公開状況を紹介します。">
+  <meta property="og:url" content="https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html">
+  <meta property="og:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="無限大ANANTA DLSS 4.5対応解説">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="無限大ANANTAがDLSS 4.5対応｜スーパー解像度・マルチフレーム生成解説">
+  <meta name="twitter:description" content="『無限大ANANTA』PC版のNVIDIA DLSS 4.5対応発表を解説。スーパー解像度、ダイナミック マルチフレーム生成、レイトレーシング表現への効果と、現時点でのPC推奨スペック公開状況を紹介します。">
+  <meta name="twitter:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="無限大ANANTA DLSS 4.5対応解説">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "NewsArticle",
+        "@id": "https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html#article",
+        "headline": "無限大ANANTAがDLSS 4.5対応｜スーパー解像度・マルチフレーム生成解説",
+        "description": "『無限大ANANTA』PC版のNVIDIA DLSS 4.5対応発表を解説。スーパー解像度、ダイナミック マルチフレーム生成、レイトレーシング表現への効果と、現時点でのPC推奨スペック公開状況を紹介します。",
+        "datePublished": "2026-08-27",
+        "dateModified": "2026-08-27",
+        "url": "https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html",
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html" },
+        "image": "https://anantawiki.app/assets/images/og-cover.jpg",
+        "author": { "@type": "Organization", "name": "ANANTA Wiki", "url": "https://anantawiki.app/ja/" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ANANTA Wiki",
+          "url": "https://anantawiki.app/ja/",
+          "logo": { "@type": "ImageObject", "url": "https://anantawiki.app/apple-touch-icon.png" }
+        },
+        "isPartOf": { "@id": "https://anantawiki.app/ja/#website" },
+        "breadcrumb": { "@id": "https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html#breadcrumb" },
+        "inLanguage": "ja-JP"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "トップ", "item": "https://anantawiki.app/ja/" },
+          { "@type": "ListItem", "position": 2, "name": "ニュース", "item": "https://anantawiki.app/ja/news/" },
+          { "@type": "ListItem", "position": 3, "name": "DLSS 4.5対応", "item": "https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/news/news.css">
+  <link rel="stylesheet" href="/assets/search/search.css">
+  <style>
+    .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
+    .nav-upcoming-item { display: block; padding: 9px 14px; font-size: 13px; color: #9699a6; cursor: default; white-space: nowrap; }
+    .nav-upcoming-item small { font-size: 11px; color: #7e818e; margin-left: 4px; }
+    @media (max-width: 640px) { .navbar nav.primary-nav > a:first-child { margin-right: 4px; } }
+    .table-scroll-hint { display: none; font-size: 11.5px; color: #9b9ea9; margin: 0 0 6px; text-align: right; }
+    @media (max-width: 768px) { .table-scroll-hint { display: block; } }
+    footer .footer-links span.footer-upcoming { display: inline-flex; align-items: center; min-height: 36px; padding: 3px 0; font-size: 13px; color: #7f828e; }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7NM16BHMZB');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpqsyp4grl");
+  </script>
+</head>
+<body id="top">
+  <header>
+    <div class="container navbar">
+      <a href="/ja/" class="logo">ANANTA <span>WIKI</span></a>
+      <nav class="primary-nav" aria-label="メインナビゲーション">
+        <a href="/ja/">トップ</a>
+        <div class="nav-item has-dropdown">
+          <a href="/ja/characters/" class="nav-link">キャラ</a>
+          <button type="button" class="nav-drop-toggle" aria-label="キャラメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="キャラサブメニュー">
+            <a href="/ja/characters/" role="menuitem">キャラ一覧</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ja/characters/captain.html" role="menuitem">キャプテン（辰宿・昭昭）</a>
+            <a href="/ja/characters/taffy.html" role="menuitem">Taffy（タフィー）</a>
+            <a href="/ja/characters/richie.html" role="menuitem">リキ</a>
+            <a href="/ja/characters/shi-ye.html" role="menuitem">SHIYE</a>
+            <a href="/ja/characters/yinglong.html" role="menuitem">YINGLONG</a>
+            <a href="/ja/characters/seymour.html" role="menuitem">セモア</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ja/locations/" class="nav-link">データベース</a>
+          <button type="button" class="nav-drop-toggle" aria-label="データベースメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="データベースサブメニュー">
+            <a href="/ja/locations/" role="menuitem">マップ・都市</a>
+            <a href="/ja/weapons/" role="menuitem">武器・装備</a>
+            <a href="/ja/items/" role="menuitem">アイテム・通貨</a>
+            <a href="/ja/missions/" role="menuitem">ミッション・依頼</a>
+            <a href="/ja/mechanics/" role="menuitem">ゲームシステム</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ja/factions/" role="menuitem">組織・勢力</a>
+            <a href="/ja/worldview/" role="menuitem">世界観・ストーリー</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ja/guides/" class="nav-link">ガイド</a>
+          <button type="button" class="nav-drop-toggle" aria-label="ガイドメニューを開閉" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="ガイドサブメニュー">
+            <a href="/ja/guides/" role="menuitem">攻略ガイド一覧</a>
+            <a href="/ja/guides/beginners-guide.html" role="menuitem">初心者ガイド</a>
+            <a href="/ja/guides/combat-guide.html" role="menuitem">戦闘システム</a>
+            <a href="/ja/guides/exploration-guide.html" role="menuitem">探索・移動手段</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ja/release-date/" role="menuitem">リリース日・配信時間</a>
+            <a href="/ja/system-requirements/" role="menuitem">推奨スペック・容量</a>
+            <a href="/ja/pre-registration/" role="menuitem">事前登録・特典</a>
+            <a href="/ja/codes/" role="menuitem">交換コード</a>
+          </div>
+        </div>
+        <a href="/ja/news/" class="active-link">ニュース</a>
+      </nav>
+
+      <div class="nav-search-wrap" data-lang="ja" data-search-base="/ja/" data-search-index="/assets/search/search-index-ja.json">
+        <div class="nav-search">
+          <span class="nav-search-icon" aria-hidden="true">⌕</span>
+          <input id="header-search" type="search" placeholder="Wikiを検索..." aria-label="ANANTA Wikiを検索" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+          <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="検索をクリア" hidden>✕</button>
+        </div>
+        <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="検索結果" hidden></div>
+      </div>
+      <div class="nav-lang-wrap" data-current-lang="ja">
+        <button type="button" class="nav-lang-btn" aria-label="言語を選択" aria-haspopup="menu" aria-expanded="false" aria-controls="nav-lang-menu">
+          <svg class="nav-lang-globe" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          <span class="nav-lang-label"><span class="nav-lang-label-full">日本語</span><span class="nav-lang-label-short" aria-hidden="true">日本語</span></span>
+          <svg class="nav-lang-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        <div class="nav-lang-menu" id="nav-lang-menu" role="menu" aria-label="利用可能な言語" hidden>
+          <a class="nav-lang-option" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html" role="menuitem" hreflang="en"><span>English</span></a>
+          <a class="nav-lang-option is-active" href="https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html" role="menuitem" hreflang="ja-JP" aria-current="page"><span>日本語</span><span class="nav-lang-check" aria-hidden="true">✓</span></a>
+          <span class="nav-lang-option is-disabled" role="menuitem" aria-disabled="true" tabindex="-1">한국어</span>
+          <span class="nav-lang-option is-disabled" role="menuitem" aria-disabled="true" tabindex="-1">繁體中文</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="news-main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="/ja/">トップ</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="/ja/news/">ニュース</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="current" aria-current="page">DLSS 4.5対応</span>
+      </nav>
+
+      <section class="news-hero">
+        <div class="news-hero-top">
+          <div class="news-hero-meta">
+            <span class="news-eyebrow">PC技術</span>
+            <span class="status-pill">公式発表記録</span>
+          </div>
+          <span class="date-pill">2026年8月27日 公開</span>
+        </div>
+        <h1>無限大ANANTAがDLSS 4.5対応｜スーパー解像度・マルチフレーム生成解説</h1>
+        <p class="news-intro">
+          2026年8月27日、Naked RainとNetEase Gamesは、これまで発表されていたDLSS 4対応を<strong>NVIDIA DLSS 4.5</strong>へアップグレードすることを発表しました。<strong>スーパー解像度</strong>と<strong>ダイナミック マルチフレーム生成</strong>を組み合わせ、新啓や重霄のレイトレーシング描画を支えます。
+        </p>
+        <div class="quick-nav-links">
+          <a class="quick-pill" href="#sec-overview">アップグレード概要</a>
+          <a class="quick-pill" href="#sec-world-impact">都市オープンワールドへの効果</a>
+          <a class="quick-pill" href="#sec-combat-traversal">移動・戦闘との相性</a>
+          <a class="quick-pill" href="#sec-platform-notes">PCスペック状況</a>
+        </div>
+      </section>
+
+      <div class="news-layout">
+        <div class="news-article">
+          <article class="content-card" id="sec-overview">
+            <div class="content-card-head">
+              <h2>1. DLSS 4からDLSS 4.5へのアップグレード</h2>
+              <span class="badge-confirmed">公式発表</span>
+            </div>
+            <p>
+              2027年1月15日（金）の全世界同時リリースに向けたPC版技術発表として、従来のDLSS 4対応予定から直接<strong>DLSS 4.5</strong>へ引き上げられることが明らかになりました。対応機能として<strong>スーパー解像度</strong>と<strong>ダイナミック マルチフレーム生成</strong>の2本柱が挙げられています。
+            </p>
+            <p>
+              公式発表では、これら2技術は「フレームレートの向上」と「レイトレーシング表現の強化」を目的に掲げています。Steam版（App 4814120）を含むPC展開における描画最適化の方針が明確に示された形で、関連する仕様は<a class="inline-link" href="/ja/mechanics/">ゲームシステム一覧</a>でも整理しています。
+            </p>
+            <h3>注目される主要機能</h3>
+            <ul class="fact-list">
+              <li><strong>スーパー解像度：</strong>内部レンダリング解像度を抑えながら高解像度映像を再構成し、高層ビルや看板、キャラクターの輪郭の鮮明さを保ちます。</li>
+              <li><strong>ダイナミック マルチフレーム生成：</strong>GPU負荷に応じて生成する中間フレーム数を動的に調整し、高速なカメラ移動や負荷の大きいシーンでも滑らかな描画リズムを維持します。</li>
+              <li><strong>レイトレーシング描画への寄与：</strong>ライティングや都市表面の反射といったレイトレーシング処理の負荷を軽減し、画質と操作レスポンスの両立を支援します。</li>
+            </ul>
+          </article>
+
+          <article class="content-card" id="sec-world-impact">
+            <div class="content-card-head">
+              <h2>2. 密集した現代都市オープンワールドとの相性</h2>
+              <span class="badge-confirmed">都市・描画</span>
+            </div>
+            <p>
+              『無限大ANANTA』の舞台は広大な草原ではなく、密度の高い現代都市と伝統街区です。<a class="inline-link" href="/ja/locations/">マップ・都市データベース</a>にある通り、<strong>新啓（しんけい）</strong>（城中区・夕速区など）の高層ビル街や、<strong>重霄（ちょうしょう）</strong>（凌雲・未瀾湖・明浦区・龍栖村）の水辺・歴史的ランドマークが収録されています。
+            </p>
+            <p>
+              ガラス張りの高層ビル、雨に濡れたアスファルト、ネオンサイン、湖面の反射はレイトレーシング負荷が高くなりやすい要素です。さらに<a class="inline-link" href="/ja/guides/exploration-guide.html">探索・移動手段ガイド</a>でも紹介している通り、建物は<strong>屋上・中層室内・地上階</strong>の3層構造でシームレスに移動できるため、オブジェクトや照明・NPCがカメラの至近距離で絶えず読み込まれます。
+            </p>
+            <p>
+              薄暗い路地から明るい室内、さらには交通量の多い大通りを見下ろすスカイラインへと切り替わる場面で、スーパー解像度とダイナミック マルチフレーム生成の組み合わせが大きな効果を発揮します。
+            </p>
+          </article>
+
+          <article class="content-card" id="sec-combat-traversal">
+            <div class="content-card-head">
+              <h2>3. 3Cスイング移動・街頭戦闘におけるフレーム安定性</h2>
+              <span class="badge-confirmed">プレイ体験</span>
+            </div>
+            <p>
+              高フレームレートは映像美だけでなく操作感にも直結します。<a class="inline-link" href="/ja/characters/captain.html">キャプテン</a>の映像などで示されている通り、徒歩からビルの間を飛び移る<strong>3Cスイング移動</strong>、さらには車・タクシー・バス・地下鉄・ヘリなどの乗り物移動へ素早く切り替わる際、フレーム落ちが起きると空間把握やカメラのテンポが崩れやすくなります。
+            </p>
+            <p>
+              <a class="inline-link" href="/ja/guides/combat-guide.html">戦闘システムガイド</a>で紹介している街頭バトルでも同様です。ゴルフクラブやゴミ箱などの環境物を拾って戦うアクションや武装解除、回避・ブロック・カウンターのタイミング判断は、複数の敵や破壊オブジェクト・通行車両が同時に動く中で安定した描画があるほど見極めやすくなります。
+            </p>
+          </article>
+
+          <article class="content-card" id="sec-platform-notes">
+            <div class="content-card-head">
+              <h2>4. PC動作環境・推奨スペックの公開状況</h2>
+              <span class="badge-confirmed">発売前情報</span>
+            </div>
+            <p>
+              DLSS 4.5対応自体は公式発表されていますが、具体的な最低・推奨スペック（CPU・GPU型番・メモリ・ストレージ容量・画質プリセット等）については、現時点では公式から発表されていません。公式発表があり次第、<a class="inline-link" href="/ja/system-requirements/">推奨スペック・容量ページ</a>にて情報を更新します。なお、DLSS 4.5はPC版の対応NVIDIA GeForce RTX環境向け機能です。
+            </p>
+            <div class="source-citation">
+              <strong>出典：</strong>
+              <a href="https://www.anantagame.com/news/official/20260827/41397_1312458.html" target="_blank" rel="noopener noreferrer">ANANTA 公式サイト「ANANTA Adding DLSS 4.5」（2026年8月27日）↗</a>
+            </div>
+          </article>
+        </div>
+
+        <aside class="news-sidebar">
+          <div class="sidebar-card">
+            <h3>記事の要点</h3>
+            <ul class="fact-list">
+              <li><strong>カテゴリ：</strong>PC技術</li>
+              <li><strong>発表日：</strong>2026年8月27日</li>
+              <li><strong>対応技術：</strong>NVIDIA DLSS 4.5</li>
+              <li><strong>主な機能：</strong>スーパー解像度・ダイナミック マルチフレーム生成</li>
+              <li><strong>目的：</strong>高フレームレート・レイトレーシング表現強化</li>
+              <li><strong>対象環境：</strong>Steam / PC（対応GPU）</li>
+            </ul>
+          </div>
+          <div class="sidebar-card">
+            <h3>関連ページ</h3>
+            <ul class="sidebar-links">
+              <li><a href="/ja/system-requirements/">推奨スペック・容量 <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ja/mechanics/">ゲームシステム一覧 <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ja/guides/exploration-guide.html">探索・移動手段ガイド <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ja/guides/combat-guide.html">戦闘システムガイド <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ja/news/">ニュース一覧 <span aria-hidden="true">→</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <section class="related-section" aria-labelledby="related-news-heading">
+        <div class="related-head">
+          <h2 id="related-news-heading">その他の公式ニュース解説</h2>
+          <a href="/ja/news/">ニュース一覧へ →</a>
+        </div>
+        <div class="related-grid">
+          <a class="related-card" href="/ja/news/ps5-8-minute-gameplay-overview.html">
+            <span class="tag">PS5・映像 · 2026年12月8日</span>
+            <h3>PS5予約開始と8分紹介映像</h3>
+            <p>02:00 UTC配信、プレオーダー特典パック、昭昭、重霄のまとめ。</p>
+            <span class="go">記事を読む →</span>
+          </a>
+          <a class="related-card" href="/ja/news/global-release-january-15-2027.html">
+            <span class="tag">発表記録 · 2026年8月25日</span>
+            <h3>2027年1月15日リリース決定</h3>
+            <p>PS5・Steam/PC・iOS・Android全世界同時配信の公式発表記録。</p>
+            <span class="go">記事を読む →</span>
+          </a>
+          <a class="related-card" href="/ja/news/gameplay-video-breakdown.html">
+            <span class="tag">映像 · 2025年9月25日</span>
+            <h3>10分ゲームプレイ映像解説</h3>
+            <p>新啓着任初日のオフィス危機、幹線道路の騒動、環境活用バトル。</p>
+            <span class="go">記事を読む →</span>
+          </a>
+        </div>
+      </section>
+
+      <div class="back-top-row">
+        <a class="back-link" href="/ja/news/">← ニュース一覧へ戻る</a>
+        <a class="back-link" href="#top">↑ ページ先頭へ</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ja/" class="footer-logo">ANANTA <span>WIKI</span></a>
+          <div class="footer-notice">
+            <p><strong>ANANTA Wikiは非公式のファン攻略サイトです。</strong></p>
+            <p>公式ゲーム開発元・パブリッシャーとは提携していません。ゲーム内の画像・名称・商標は各権利者に帰属します。</p>
+            <p class="footer-contact">お問い合わせ：<a href="mailto:contact@anantawiki.app">contact@anantawiki.app</a></p>
+          </div>
+        </div>
+        <nav aria-label="フッターナビゲーション">
+          <h3 class="footer-heading">ナビゲーション</h3>
+          <ul class="footer-links">
+            <li><a href="/ja/">トップ</a></li>
+            <li><a href="/ja/characters/">キャラ一覧</a></li>
+            <li><a href="/ja/locations/">マップ・都市</a></li>
+            <li><a href="/ja/news/">ニュース</a></li>
+            <li><a href="/ja/release-date/">リリース日・配信時間</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="ガイド・準備">
+          <h3 class="footer-heading">ガイド・準備</h3>
+          <ul class="footer-links">
+            <li><a href="/ja/guides/beginners-guide.html">初心者ガイド</a></li>
+            <li><a href="/ja/system-requirements/">推奨スペック・容量</a></li>
+            <li><a href="/ja/pre-registration/">事前登録・特典</a></li>
+            <li><a href="/ja/codes/">交換コード</a></li>
+            <li><a href="/ja/items/">アイテム・通貨</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="サイト情報">
+          <h3 class="footer-heading">サイト情報</h3>
+          <ul class="footer-links">
+            <li><a href="/ja/about/">当サイトについて</a></li>
+            <li><a href="/ja/contact/">お問い合わせ</a></li>
+            <li><span class="footer-upcoming">プライバシーポリシー（準備中）</span></li>
+            <li><span class="footer-upcoming">利用規約（準備中）</span></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+        <a href="#top" class="footer-top-link">ページ先頭へ ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/search/search.js" defer></script>
+</body>
+</html>
