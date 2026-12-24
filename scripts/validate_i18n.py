@@ -25,15 +25,9 @@ SITE_ORIGIN = "https://anantawiki.app"
 EXCLUDED_DIRS = {".git", ".github", "docs", "scripts", "node_modules"}
 EXCLUDED_HTML_FILES = {"404.html"}
 
-# Legally deferred Japanese pages (must not be referenced by hreflang/sitemap or published yet).
-DEFERRED_JA_URLS = {
-    f"{SITE_ORIGIN}/ja/privacy/",
-    f"{SITE_ORIGIN}/ja/terms/",
-}
-DEFERRED_JA_PATHS = {
-    "ja/privacy/index.html",
-    "ja/terms/index.html",
-}
+# Japanese Privacy Policy and Terms of Service were approved and published (33/33 parity).
+DEFERRED_JA_URLS: set[str] = set()
+DEFERRED_JA_PATHS: set[str] = set()
 
 REQUIRED_SEARCH_KEYS = {"title", "category", "summary", "url", "keywords", "rank"}
 UNRELEASED_LANG_SLUGS = ("/ko/", "/zh-tw/")

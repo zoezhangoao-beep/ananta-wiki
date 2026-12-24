@@ -111,9 +111,15 @@
   </url>
   <url>
     <loc>https://anantawiki.app/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/privacy/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/terms/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/contact/</loc>
@@ -378,5 +384,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/worldview/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/worldview/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/worldview/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/privacy/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/terms/"/>
   </url>
 </urlset>

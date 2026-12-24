@@ -740,7 +740,9 @@
     '/news/gameplay-video-breakdown.html': '/ja/news/gameplay-video-breakdown.html',
     '/news/gameplay-trailer-analysis.html': '/ja/news/gameplay-trailer-analysis.html',
     '/about/': '/ja/about/',
-    '/contact/': '/ja/contact/'
+    '/contact/': '/ja/contact/',
+    '/privacy/': '/ja/privacy/',
+    '/terms/': '/ja/terms/'
   };
 
   function normalizePathname(pathname) {
