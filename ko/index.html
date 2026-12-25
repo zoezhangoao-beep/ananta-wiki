@@ -384,6 +384,14 @@
   <link rel="stylesheet" href="/assets/search/search.css?v=20261224-2">
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
+    @media (max-width: 640px) {
+      html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav {
+        gap: clamp(16px, 5vw, 24px);
+      }
+      html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav > a:first-child {
+        margin-right: 4px;
+      }
+    }
   </style>
 </head>
 <body id="top">
