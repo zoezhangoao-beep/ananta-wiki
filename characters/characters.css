@@ -883,13 +883,13 @@ nav.primary-nav a.active-link {
   background: #17181d;
   border: 1px solid var(--border);
   border-radius: 10px;
-  overflow: hidden;
+  overflow-x: auto;
 }
 
 .quick-ref-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 13.5px;
+  font-size: 13px;
 }
 
 .quick-ref-table thead th {
@@ -897,19 +897,25 @@ nav.primary-nav a.active-link {
   color: var(--gold);
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 1.2px;
+  letter-spacing: 1px;
   text-transform: uppercase;
   text-align: left;
-  padding: 13px 16px;
+  padding: 12px 13px;
   border-bottom: 1px solid var(--border);
+  white-space: nowrap;
 }
 
 .quick-ref-table tbody td {
-  padding: 13px 16px;
+  padding: 12px 13px;
   color: #d6d7dc;
   border-bottom: 1px solid rgba(48, 50, 58, 0.65);
-  vertical-align: top;
-  line-height: 1.55;
+  vertical-align: middle;
+  line-height: 1.5;
+}
+
+.quick-ref-table th:nth-child(2),
+.quick-ref-table td:nth-child(2) {
+  white-space: nowrap;
 }
 
 .quick-ref-table tbody tr:last-child td {
