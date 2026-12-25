@@ -410,9 +410,10 @@ nav.primary-nav a.active-link {
 
 .char-head {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 6px 10px;
   margin-bottom: 8px;
 }
 
@@ -429,6 +430,124 @@ nav.primary-nav a.active-link {
   text-transform: uppercase;
   color: var(--gold);
   white-space: nowrap;
+}
+
+/* Unified Playable Character Gold Badge */
+.playable-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 5px;
+  background: linear-gradient(135deg, #ebd090, #c89f52);
+  color: #14120b;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  line-height: 1.25;
+  white-space: nowrap;
+  box-shadow: 0 2px 10px rgba(216, 184, 121, 0.3);
+}
+
+.playable-badge::before {
+  content: "★";
+  font-size: 10px;
+  line-height: 1;
+}
+
+:lang(ja) .playable-badge {
+  letter-spacing: 0.2px;
+  text-transform: none;
+}
+
+.char-card .playable-badge {
+  padding: 3px 8px;
+  font-size: 9.5px;
+  letter-spacing: 0.45px;
+}
+
+.char-media .playable-badge {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  z-index: 2;
+  max-width: calc(100% - 24px);
+}
+
+:lang(ja) .char-card .playable-badge {
+  letter-spacing: 0.1px;
+  font-size: 9.5px;
+}
+
+/* Keep faction tag cleanly separated in top-left so bottom-right playable badge never collides or truncates */
+.char-media:has(.playable-badge) .char-badge {
+  top: 10px;
+  bottom: auto;
+  left: 10px;
+  max-width: calc(100% - 20px);
+}
+
+@media (max-width: 1024px) and (min-width: 641px) {
+  .char-card {
+    padding: 15px;
+  }
+
+  .char-media {
+    aspect-ratio: 6 / 5;
+    margin-bottom: 12px;
+  }
+
+  .char-media img {
+    object-fit: cover;
+    object-position: center 18%;
+  }
+
+  .char-media .playable-badge {
+    right: 7px;
+    bottom: 7px;
+    padding: 2px 6px;
+    font-size: 8.5px;
+    letter-spacing: 0.2px;
+    line-height: 1.2;
+    gap: 3px;
+    border-radius: 4px;
+  }
+
+  .char-media .playable-badge::before {
+    font-size: 8.5px;
+  }
+
+  :lang(ja) .char-media .playable-badge {
+    font-size: 8.5px;
+    letter-spacing: 0.05px;
+  }
+
+  .char-media:has(.playable-badge) .char-badge {
+    top: 7px;
+    left: 7px;
+    font-size: 8.5px;
+    padding: 2px 6px;
+    letter-spacing: 0.45px;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 640px) {
+  .char-media .playable-badge {
+    right: 10px;
+    bottom: 10px;
+  }
+}
+
+.profile-row .playable-badge {
+  padding: 3px 8px;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+}
+
+:lang(ja) .profile-row .playable-badge {
+  letter-spacing: 0.1px;
 }
 
 .char-tagline {
@@ -879,18 +998,24 @@ nav.primary-nav a.active-link {
 }
 
 .sidebar-card {
-  background: #17181d;
-  border: 1px solid var(--border);
+  background: linear-gradient(145deg, #202024, #151518);
+  border: 1px solid var(--card-border);
   border-radius: 10px;
-  padding: 18px;
+  padding: 20px;
 }
 
 .sidebar-card h3 {
-  font-size: 13.5px;
+  font-size: 12px;
+  font-weight: 700;
   color: var(--gold);
   text-transform: uppercase;
   letter-spacing: 1px;
-  margin-bottom: 12px;
+  margin: 0 0 12px;
+}
+
+.sidebar-card .portrait-frame + h3,
+.sidebar-card .portrait-caption + h3 {
+  margin-top: 18px;
 }
 
 .portrait-frame {
@@ -914,7 +1039,7 @@ nav.primary-nav a.active-link {
 .portrait-caption {
   font-size: 11.5px;
   color: var(--muted);
-  margin-bottom: 14px;
+  margin-bottom: 0;
 }
 
 .profile-table {
@@ -926,20 +1051,32 @@ nav.primary-nav a.active-link {
 .profile-row {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: flex-start;
   gap: 12px;
-  padding: 9px 0;
+  padding: 10px 0;
   border-bottom: 1px solid rgba(48, 50, 58, 0.65);
   font-size: 13px;
+  line-height: 1.5;
+}
+
+.profile-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 2px;
 }
 
 .profile-row span.k {
   color: var(--muted);
+  flex: 0 0 38%;
+  max-width: 126px;
 }
 
 .profile-row strong.v {
-  color: #ffffff;
+  color: #f4f3ef;
+  font-weight: 600;
   text-align: right;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .profile-row strong.v.tbc {
@@ -1685,22 +1822,6 @@ footer .footer-notice .footer-contact a:focus-visible {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid #454854;
   color: #bfc3cf;
-}
-
-.expansion-note {
-  margin: 0 0 18px;
-  padding: 13px 16px;
-  border-radius: 8px;
-  background: #141519;
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--gold);
-  font-size: 13.5px;
-  color: #cfd1d8;
-  line-height: 1.65;
-}
-
-.expansion-note strong {
-  color: var(--gold);
 }
 
 /* Wave 1 Official Character Card Artwork (reuses .char-card / .related-card) */
