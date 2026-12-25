@@ -571,15 +571,28 @@ nav.primary-nav a.active-link {
 .char-cta {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+  justify-content: flex-start;
   width: 100%;
   margin-top: auto;
   padding-top: 12px;
   border-top: 1px solid var(--border);
   font-size: 13px;
   font-weight: 700;
+  line-height: 1.35;
   color: var(--gold);
+}
+
+@media (max-width: 1024px) and (min-width: 641px) {
+  .char-cta {
+    display: block;
+    font-size: 12.5px;
+    padding-top: 11px;
+    min-height: 30px;
+  }
+
+  .char-cta > span {
+    display: block;
+  }
 }
 
 .char-cta .cta-note {

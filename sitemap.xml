@@ -86,6 +86,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/mechanika.html"/>
   </url>
   <url>
+    <loc>https://anantawiki.app/characters/mimiko.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/mimiko.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/mimiko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/mimiko.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/characters/lykaia.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/lykaia.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/lykaia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/lykaia.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/characters/bai-jing.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/bai-jing.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/bai-jing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/bai-jing.html"/>
+  </url>
+  <url>
     <loc>https://anantawiki.app/guides/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/"/>
@@ -324,6 +342,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/mechanika.html"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/mechanika.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/mechanika.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/mimiko.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/mimiko.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/mimiko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/mimiko.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/lykaia.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/lykaia.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/lykaia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/lykaia.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/bai-jing.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/bai-jing.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/bai-jing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/bai-jing.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/ja/guides/</loc>

@@ -1567,5 +1567,49 @@
             "nova city"
         ],
         "rank": 1
+    },
+    {
+        "title": "Mimiko — ANANTA Character Profile",
+        "category": "Characters",
+        "summary": "19-year-old Nova City gaming and IRL streamer connected with Ringo, Taffy, and the Captain.",
+        "url": "characters/mimiko.html",
+        "keywords": [
+            "mimiko",
+            "streamer",
+            "irl",
+            "nova city",
+            "ringo",
+            "taffy"
+        ],
+        "rank": 1
+    },
+    {
+        "title": "Lykaia — ANANTA Character Profile",
+        "category": "Characters",
+        "summary": "25-year-old Director of the NCCA and influential figure in Nova City connected with Richie and the Captain.",
+        "url": "characters/lykaia.html",
+        "keywords": [
+            "lykaia",
+            "ncca",
+            "director",
+            "nova city",
+            "richie"
+        ],
+        "rank": 1
+    },
+    {
+        "title": "Bai Jing — ANANTA Character Profile",
+        "category": "Characters",
+        "summary": "24-year-old cab driver and former professional racer from Chongxiao.",
+        "url": "characters/bai-jing.html",
+        "keywords": [
+            "bai jing",
+            "baijing",
+            "chongxiao",
+            "cab driver",
+            "racer",
+            "yeet squad"
+        ],
+        "rank": 1
     }
 ]
