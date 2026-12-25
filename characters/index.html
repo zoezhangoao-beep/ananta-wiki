@@ -147,12 +147,9 @@
           <button type="button" class="nav-drop-toggle" aria-label="Toggle Characters menu" aria-haspopup="true" aria-expanded="false">▾</button>
           <div class="nav-dropdown" role="menu" aria-label="Characters submenu">
             <a href="../characters/" role="menuitem" class="is-current">All Characters</a>
-            <a href="../characters/captain.html" role="menuitem">Captain &amp; Zhaozhao</a>
-            <a href="../characters/taffy.html" role="menuitem">Taffy</a>
-            <a href="../characters/richie.html" role="menuitem">Richie</a>
-            <a href="../characters/shi-ye.html" role="menuitem">SHI YE</a>
-            <a href="../characters/yinglong.html" role="menuitem">Yinglong</a>
-            <a href="../characters/seymour.html" role="menuitem">Seymour</a>
+            <a href="../characters/#character-roster" role="menuitem">Character Roster</a>
+            <a href="../characters/#factions" role="menuitem">Faction Overview</a>
+            <a href="../characters/#quick-reference" role="menuitem">Quick Reference &amp; Matrix</a>
           </div>
         </div>
         <div class="nav-item has-dropdown">
@@ -225,33 +222,34 @@
       <section class="guide-hero">
         <div class="guide-hero-top">
           <span class="guide-eyebrow">Game Database · Character Roster</span>
-          <span class="status-pill">12 Characters</span>
         </div>
         <h1>ANANTA Characters Directory</h1>
         <p class="guide-intro">
-          ANANTA's officially profiled roster currently features six character entries on the global website — Captain (with Chenxiu and Zhaozhao named by PlayStation.Blog), Taffy, Richie, SHI YE, Wei Yinglong, and Seymour — alongside confirmed roles, affiliations, and artwork.
+          Explore ANANTA's officially introduced characters, with profiles, affiliations, roles, and official artwork across Nova City and Chongxiao.
         </p>
       </section>
 
       <section class="filter-bar" aria-label="Filter characters">
         <div class="filter-search">
           <span aria-hidden="true">⌕</span>
-          <input id="char-search" type="search" aria-label="Filter characters by name" placeholder="Filter characters (e.g. Captain, Taffy)...">
+          <input id="char-search" type="search" aria-label="Filter characters by name or affiliation" placeholder="Search characters (e.g. Captain, Alan, DK9, 時夜)...">
         </div>
-        <div class="filter-controls" role="group" aria-label="Filter by confirmed affiliation">
-          <button type="button" class="filter-pill is-active" data-filter="all">All (6)</button>
+        <div class="filter-controls" role="group" aria-label="Filter by affiliation">
+          <button type="button" class="filter-pill is-active" data-filter="all">All (12)</button>
           <button type="button" class="filter-pill" data-filter="acd">ACD (3)</button>
+          <button type="button" class="filter-pill" data-filter="ncca">NCCA (1)</button>
+          <button type="button" class="filter-pill" data-filter="dk9">DK9 (1)</button>
           <button type="button" class="filter-pill" data-filter="lingyun">Lingyun / Longqi (1)</button>
         </div>
       </section>
 
       <div class="filter-meta">
-        <span>Showing <strong id="visible-count">6</strong> of <strong>6</strong> officially profiled characters</span>
+        <span>Showing <strong id="visible-count">12</strong> of <strong>12</strong> characters</span>
         <span>Source: <a class="source-link" href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">anantagame.com/en/ ↗</a></span>
       </div>
 
-      <section class="char-grid" aria-label="Confirmed character roster">
-        <a id="captain" class="char-card" href="captain.html" data-name="captain zhaozhao acd task force influencer" data-group="acd">
+      <section id="character-roster" class="char-grid" aria-label="ANANTA character roster">
+        <a id="captain" class="char-card" href="captain.html" data-name="captain chenxiu zhaozhao キャプテン 辰宿 昭昭 acd task force influencer protagonist" data-group="acd">
           <div class="char-media">
             <img src="../images/characters/captain.webp" alt="Captain — Official ANANTA Artwork" loading="eager" fetchpriority="high" decoding="async" width="800" height="500">
             <span class="char-badge">ACD · Chenxiu / Zhaozhao</span>
@@ -268,7 +266,7 @@
           </div>
         </a>
 
-        <a id="taffy" class="char-card" href="taffy.html" data-name="taffy acd yeet squad delivery" data-group="acd">
+        <a id="taffy" class="char-card" href="taffy.html" data-name="taffy タフィー acd yeet squad cat express delivery courier" data-group="acd">
           <div class="char-media">
             <img src="../images/characters/taffy.webp" alt="Taffy — Official ANANTA Artwork" loading="eager" decoding="async" width="800" height="500">
             <span class="char-badge">ACD · Yeet Squad</span>
@@ -285,24 +283,24 @@
           </div>
         </a>
 
-        <a id="richie" class="char-card" href="richie.html" data-name="richie acd ncca ncaa" data-group="acd">
+        <a id="richie" class="char-card" href="richie.html" data-name="richie リキ acd ncca ncaa officer police patrol" data-group="acd ncca">
           <div class="char-media">
             <img src="../images/characters/richie.webp" alt="Richie — Official ANANTA Artwork" loading="eager" decoding="async" width="800" height="500">
-            <span class="char-badge">ACD · NCCA / NCAA</span>
+            <span class="char-badge">ACD · NCCA</span>
             <span class="playable-badge">PLAYABLE CHARACTER</span>
           </div>
           <div class="char-head">
             <h2 class="char-name">Richie</h2>
           </div>
           <p class="char-tagline">"It's a shot in the dark, but I gotta go with my gut."</p>
-          <p class="char-desc">Described as a major boon to the ACD team, fighting crime by day, moonlighting at night, and praising the food at the NCCA (spelled NCAA in official trailer news).</p>
+          <p class="char-desc">Described as a major boon to the ACD team, fighting crime by day, moonlighting at night, and patrolling the streets as an NCCA officer.</p>
           <div class="char-cta">
             <span>View Richie Profile →</span>
             <span class="cta-note">Full Profile</span>
           </div>
         </a>
 
-        <a id="shi-ye" class="char-card" href="shi-ye.html" data-name="shi ye tech">
+        <a id="shi-ye" class="char-card" href="shi-ye.html" data-name="shi ye shiye 時夜 tech financier friend" data-group="">
           <div class="char-media">
             <img src="../images/characters/shi-ye.webp" alt="SHI YE — Official ANANTA Artwork" loading="eager" decoding="async" width="960" height="540">
           </div>
@@ -317,7 +315,7 @@
           </div>
         </a>
 
-        <a id="yinglong" class="char-card" href="yinglong.html" data-name="yinglong wei lingyun longqi" data-group="lingyun">
+        <a id="yinglong" class="char-card" href="yinglong.html" data-name="yinglong wei yinglong 魏瓔瓏 ウェイエイリュウ 瓔瓏 lingyun longqi chongxiao temple 凌雲 龍栖村 重霄" data-group="lingyun">
           <div class="char-media">
             <img src="../images/characters/yinglong.webp" alt="Yinglong — Official ANANTA Artwork" loading="eager" decoding="async" style="object-position: center 22%;" width="960" height="540">
             <span class="char-badge">Lingyun · Longqi</span>
@@ -334,7 +332,7 @@
           </div>
         </a>
 
-        <a id="seymour" class="char-card" href="seymour.html" data-name="seymour masked tracker hacker rv">
+        <a id="seymour" class="char-card" href="seymour.html" data-name="seymour セモア masked tracker hacker rv" data-group="">
           <div class="char-media">
             <img src="../images/characters/seymour.webp" alt="Seymour — Official ANANTA Artwork" loading="eager" decoding="async" style="object-position: center 26%;" width="660" height="880">
             <span class="playable-badge">PLAYABLE CHARACTER</span>
@@ -349,176 +347,195 @@
             <span class="cta-note">Full Profile</span>
           </div>
         </a>
+
+        <a id="alan" class="char-card" href="alan.html" data-name="alan アラン nova city streetball influencer basketball yeet squad" data-group="">
+          <div class="char-media">
+            <img src="../images/characters/alan.webp" alt="Alan — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 19%;" width="674" height="1199">
+            <span class="char-badge">Nova City</span>
+          </div>
+          <div class="char-head">
+            <h2 class="char-name">Alan</h2>
+          </div>
+          <p class="char-desc">24-year-old Nova City streetball influencer featured in pre-launch promotional profiles.</p>
+          <div class="char-cta">
+            <span>View Alan Profile →</span>
+            <span class="cta-note">Full Profile</span>
+          </div>
+        </a>
+
+        <a id="garm" class="char-card" href="garm.html" data-name="garm ガーム ガルム dk9 demon canine 犬魔社 nova city gang" data-group="dk9">
+          <div class="char-media">
+            <img src="../images/characters/garm.webp" alt="Garm — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 15%;" width="674" height="1199">
+            <span class="char-badge">DK9</span>
+          </div>
+          <div class="char-head">
+            <h2 class="char-name">Garm</h2>
+          </div>
+          <p class="char-desc">21-year-old leader and heir of the Nova City street gang DK9.</p>
+          <div class="char-cta">
+            <span>View Garm Profile →</span>
+            <span class="cta-note">Full Profile</span>
+          </div>
+        </a>
+
+        <a id="ringo" class="char-card" href="ringo.html" data-name="ringo リンゴ nova city student acd" data-group="">
+          <div class="char-media">
+            <img src="../images/characters/ringo.webp" alt="Ringo — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 20%;" width="674" height="1199">
+            <span class="char-badge">Nova City</span>
+          </div>
+          <div class="char-head">
+            <h2 class="char-name">Ringo</h2>
+          </div>
+          <p class="char-desc">18-year-old Nova City student who admires the Captain and trains to join the ACD.</p>
+          <div class="char-cta">
+            <span>View Ringo Profile →</span>
+            <span class="cta-note">Full Profile</span>
+          </div>
+        </a>
+
+        <a id="anonym" class="char-card" href="anonym.html" data-name="anonym アノニム anonymous shannon dairy landlord acd nova city" data-group="">
+          <div class="char-media">
+            <img src="../images/characters/anonym.webp" alt="Anonym — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 17%;" width="674" height="1199">
+            <span class="char-badge">Shannon Dairy</span>
+          </div>
+          <div class="char-head">
+            <h2 class="char-name">Anonym</h2>
+          </div>
+          <p class="char-desc">24-year-old owner of Shannon Dairy and landlord to the ACD in Nova City.</p>
+          <div class="char-cta">
+            <span>View Anonym Profile →</span>
+            <span class="cta-note">Full Profile</span>
+          </div>
+        </a>
+
+        <a id="hendrick" class="char-card" href="hendrick.html" data-name="hendrick ヘンドリック leonas レオネス superstar nova city" data-group="">
+          <div class="char-media">
+            <img src="../images/characters/hendrick.webp" alt="Hendrick — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 16%;" width="674" height="1199">
+            <span class="char-badge">Leonas Family</span>
+          </div>
+          <div class="char-head">
+            <h2 class="char-name">Hendrick</h2>
+          </div>
+          <p class="char-desc">24-year-old Nova City superstar from the prominent Leonas family.</p>
+          <div class="char-cta">
+            <span>View Hendrick Profile →</span>
+            <span class="cta-note">Full Profile</span>
+          </div>
+        </a>
+
+        <a id="mechanika" class="char-card" href="mechanika.html" data-name="mechanika meg メカニーカ メカニカ woolly workshop 子羊工房 inventor sheep nova city" data-group="">
+          <div class="char-media">
+            <img src="../images/characters/mechanika.webp" alt="Mechanika — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 18%;" width="674" height="1199">
+            <span class="char-badge">Woolly Workshop</span>
+          </div>
+          <div class="char-head">
+            <h2 class="char-name">Mechanika</h2>
+          </div>
+          <p class="char-desc">18-year-old inventor linked to Nova City's Woolly Workshop and mechanical sheep companions.</p>
+          <div class="char-cta">
+            <span>View Mechanika Profile →</span>
+            <span class="cta-note">Full Profile</span>
+          </div>
+        </a>
       </section>
 
       <div id="empty-state" class="empty-state" hidden>
-        No confirmed characters match your current filter. Clear the search box or select <strong>All (6)</strong>.
+        No characters match your current filter. Clear the search box or select <strong>All (12)</strong>.
       </div>
-
-      <section class="dir-section" id="additional-characters" aria-labelledby="additional-heading">
-        <div class="dir-section-head">
-          <h2 id="additional-heading">Additional Revealed Characters (Wave 1)</h2>
-          <span>6 Characters</span>
-        </div>
-        <div class="char-grid" aria-label="Additional revealed characters">
-          <a class="char-card" href="alan.html">
-            <div class="char-media">
-              <img src="../images/characters/alan.webp" alt="Alan — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 19%;" width="674" height="1199">
-              <span class="char-badge">Nova City · Wave 1</span>
-            </div>
-            <div class="char-head">
-              <h3 class="char-name">Alan</h3>
-            </div>
-            <p class="char-desc">24-year-old Nova City streetball influencer featured in pre-launch profiles (distinct from earlier Project Mugen student/model notes).</p>
-            <div class="char-cta">
-              <span>View Alan Profile →</span>
-              <span class="cta-note">Full Profile</span>
-            </div>
-          </a>
-
-          <a class="char-card" href="garm.html">
-            <div class="char-media">
-              <img src="../images/characters/garm.webp" alt="Garm — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 15%;" width="674" height="1199">
-              <span class="char-badge">DK9 · Wave 1</span>
-            </div>
-            <div class="char-head">
-              <h3 class="char-name">Garm</h3>
-            </div>
-            <p class="char-desc">21-year-old leader of Nova City street gang DK9, featured in pre-launch profiles and relationship charts.</p>
-            <div class="char-cta">
-              <span>View Garm Profile →</span>
-              <span class="cta-note">Full Profile</span>
-            </div>
-          </a>
-
-          <a class="char-card" href="ringo.html">
-            <div class="char-media">
-              <img src="../images/characters/ringo.webp" alt="Ringo — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 20%;" width="674" height="1199">
-              <span class="char-badge">Nova City · Wave 1</span>
-            </div>
-            <div class="char-head">
-              <h3 class="char-name">Ringo</h3>
-            </div>
-            <p class="char-desc">18-year-old Nova City student who admires the Captain and trains to join the ACD (earlier DPA note separated).</p>
-            <div class="char-cta">
-              <span>View Ringo Profile →</span>
-              <span class="cta-note">Full Profile</span>
-            </div>
-          </a>
-
-          <a class="char-card" href="anonym.html">
-            <div class="char-media">
-              <img src="../images/characters/anonym.webp" alt="Anonym — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 17%;" width="674" height="1199">
-              <span class="char-badge">Shannon Dairy · Wave 1</span>
-            </div>
-            <div class="char-head">
-              <h3 class="char-name">Anonym</h3>
-            </div>
-            <p class="char-desc">24-year-old owner of Shannon Dairy and landlord to the ACD in Nova City.</p>
-            <div class="char-cta">
-              <span>View Anonym Profile →</span>
-              <span class="cta-note">Full Profile</span>
-            </div>
-          </a>
-
-          <a class="char-card" href="hendrick.html">
-            <div class="char-media">
-              <img src="../images/characters/hendrick.webp" alt="Hendrick — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 16%;" width="674" height="1199">
-              <span class="char-badge">Leonas Family · Wave 1</span>
-            </div>
-            <div class="char-head">
-              <h3 class="char-name">Hendrick</h3>
-            </div>
-            <p class="char-desc">24-year-old Nova City superstar from the Leonas family featured in pre-launch profiles.</p>
-            <div class="char-cta">
-              <span>View Hendrick Profile →</span>
-              <span class="cta-note">Full Profile</span>
-            </div>
-          </a>
-
-          <a class="char-card" href="mechanika.html">
-            <div class="char-media">
-              <img src="../images/characters/mechanika.webp" alt="Mechanika — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 18%;" width="674" height="1199">
-              <span class="char-badge">Woolly Workshop · Wave 1</span>
-            </div>
-            <div class="char-head">
-              <h3 class="char-name">Mechanika</h3>
-            </div>
-            <p class="char-desc">18-year-old inventor linked to Nova City’s Woolly Workshop (earlier Shorewater material separated).</p>
-            <div class="char-cta">
-              <span>View Mechanika Profile →</span>
-              <span class="cta-note">Full Profile</span>
-            </div>
-          </a>
-        </div>
-      </section>
-
-      <section class="dir-section" id="character-updates" aria-labelledby="updates-heading">
-        <div class="dir-section-head">
-          <h2 id="updates-heading">Character Updates</h2>
-          <span>Database Coverage</span>
-        </div>
-
-        <div class="faction-grid">
-          <article class="faction-card">
-            <div class="faction-top">
-              <h3>New Character Profiles</h3>
-              <span class="faction-tag">Roster Expansion</span>
-            </div>
-            <p>New characters officially revealed by ANANTA will be added to the database.</p>
-          </article>
-
-          <article class="faction-card">
-            <div class="faction-top">
-              <h3>Profile Updates</h3>
-              <span class="faction-tag">Official Sources</span>
-            </div>
-            <p>Existing profiles will be updated as new official information becomes available.</p>
-          </article>
-        </div>
-      </section>
 
       <section class="dir-section" id="factions" aria-labelledby="faction-heading">
         <div class="dir-section-head">
           <h2 id="faction-heading">Faction Overview</h2>
-          <span>Confirmed Affiliations</span>
+          <span>Affiliations &amp; Related Characters</span>
         </div>
 
         <div class="faction-grid">
           <article class="faction-card">
             <div class="faction-top">
               <h3>ACD Task Force</h3>
-              <span class="faction-tag">Confirmed</span>
+              <span class="faction-tag">Anti-Chaos Directorate</span>
             </div>
-            <p>Nova City task force navigating crumbling operations, bizarre courier work, and sudden anomalies.</p>
-            <p class="faction-members"><strong>Confirmed characters:</strong> Captain (task force captain), Taffy (courier; also Yeet Squad founder), Richie (crime-fighter; major boon to the team)</p>
+            <p>Nova City task force rebuilding operations while handling Chaos incidents, courier work, and urban missions.</p>
+            <div class="avatar-chip-group">
+              <span class="avatar-chip-label">Members</span>
+              <div class="avatar-chip-list">
+                <a class="avatar-chip" href="captain.html"><img src="../images/characters/captain.webp" alt="Captain" loading="lazy" decoding="async" style="object-position: 50% 18%;" width="44" height="44"><span>Captain / Zhaozhao</span></a>
+                <a class="avatar-chip" href="taffy.html"><img src="../images/characters/taffy.webp" alt="Taffy" loading="lazy" decoding="async" style="object-position: 50% 18%;" width="44" height="44"><span>Taffy</span></a>
+                <a class="avatar-chip" href="richie.html"><img src="../images/characters/richie.webp" alt="Richie" loading="lazy" decoding="async" style="object-position: 50% 18%;" width="44" height="44"><span>Richie</span></a>
+              </div>
+            </div>
           </article>
 
           <article class="faction-card">
             <div class="faction-top">
               <h3>NCCA / NCAA &amp; Mission Organizations</h3>
-              <span class="faction-tag">Official Mention</span>
+              <span class="faction-tag">Law Enforcement</span>
             </div>
-            <p>Official English sources reference <strong>NCCA</strong> (Richie's site bio and Steam overview) alongside <strong>NCAA</strong>, <strong>DK9</strong>, and <strong>Cat Express</strong> in the September 23, 2025 Gameplay Trailer announcement.</p>
-            <p class="faction-members"><strong>Mentioned in bio:</strong> Richie (notes the food at NCCA)</p>
+            <p>Official sources reference <strong>NCCA</strong> (Richie's bio, Steam, and PlayStation.Blog) alongside <strong>NCAA</strong>, <strong>DK9</strong>, and <strong>Cat Express</strong> in early trailer news.</p>
+            <div class="avatar-chip-group">
+              <span class="avatar-chip-label">Associated Character</span>
+              <div class="avatar-chip-list">
+                <a class="avatar-chip" href="richie.html"><img src="../images/characters/richie.webp" alt="Richie" loading="lazy" decoding="async" style="object-position: 50% 18%;" width="44" height="44"><span>Richie</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="faction-card">
+            <div class="faction-top">
+              <h3>DK9 (Demon Canine)</h3>
+              <span class="faction-tag">Nova City Gang</span>
+            </div>
+            <p>Nova City street gang named in official trailer announcements and led by Garm in pre-launch character profiles.</p>
+            <div class="avatar-chip-group">
+              <span class="avatar-chip-label">Leader</span>
+              <div class="avatar-chip-list">
+                <a class="avatar-chip" href="garm.html"><img src="../images/characters/garm.webp" alt="Garm" loading="lazy" decoding="async" style="object-position: 50% 15%;" width="44" height="44"><span>Garm</span></a>
+              </div>
+            </div>
           </article>
 
           <article class="faction-card">
             <div class="faction-top">
               <h3>Lingyun / Longqi Temple</h3>
-              <span class="faction-tag">Confirmed</span>
+              <span class="faction-tag">Chongxiao Region</span>
             </div>
             <p>Temple and local community of Longqi in the Lingyun region protected from troublemakers.</p>
-            <p class="faction-members"><strong>Confirmed character:</strong> Yinglong ("Lingyun's 21st Director, Wei Yinglong"; matriarch of temple children and queen of Longqi)</p>
+            <div class="avatar-chip-group">
+              <span class="avatar-chip-label">21st Director</span>
+              <div class="avatar-chip-list">
+                <a class="avatar-chip" href="yinglong.html"><img src="../images/characters/yinglong.webp" alt="Wei Yinglong" loading="lazy" decoding="async" style="object-position: 50% 22%;" width="44" height="44"><span>Wei Yinglong</span></a>
+              </div>
+            </div>
           </article>
 
           <article class="faction-card">
             <div class="faction-top">
               <h3>Cat Express</h3>
-              <span class="faction-tag">Playable Mission Role</span>
+              <span class="faction-tag">Courier Service</span>
             </div>
-            <p>Alongside ACD and NCCA patrol duties, official sources name Cat Express as the courier service tied to Taffy's delivery work in Nova City.</p>
-            <p class="faction-members"><strong>Associated character:</strong> Taffy (Cat Express motorcycle courier)</p>
+            <p>Courier service tied to urban delivery missions across Nova City alongside ACD and NCCA patrol duties.</p>
+            <div class="avatar-chip-group">
+              <span class="avatar-chip-label">Associated Character</span>
+              <div class="avatar-chip-list">
+                <a class="avatar-chip" href="taffy.html"><img src="../images/characters/taffy.webp" alt="Taffy" loading="lazy" decoding="async" style="object-position: 50% 18%;" width="44" height="44"><span>Taffy</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="faction-card">
+            <div class="faction-top">
+              <h3>Nova City Businesses &amp; Families</h3>
+              <span class="faction-tag">Pre-Launch Profiles</span>
+            </div>
+            <p>Local businesses, families, and workshops featured in pre-launch character introductions across Nova City.</p>
+            <div class="avatar-chip-group">
+              <span class="avatar-chip-label">Associated Characters</span>
+              <div class="avatar-chip-list">
+                <a class="avatar-chip" href="anonym.html"><img src="../images/characters/anonym.webp" alt="Anonym" loading="lazy" decoding="async" style="object-position: 50% 16%;" width="44" height="44"><span>Anonym · Shannon Dairy</span></a>
+                <a class="avatar-chip" href="hendrick.html"><img src="../images/characters/hendrick.webp" alt="Hendrick" loading="lazy" decoding="async" style="object-position: 50% 16%;" width="44" height="44"><span>Hendrick · Leonas</span></a>
+                <a class="avatar-chip" href="mechanika.html"><img src="../images/characters/mechanika.webp" alt="Mechanika" loading="lazy" decoding="async" style="object-position: 50% 18%;" width="44" height="44"><span>Mechanika · Woolly Workshop</span></a>
+              </div>
+            </div>
           </article>
         </div>
         <p style="margin-top: 14px; font-size: 13.5px; color: #c6c6ca;">
@@ -529,7 +546,7 @@
       <section class="dir-section" id="quick-reference" aria-labelledby="quick-ref-heading">
         <div class="dir-section-head">
           <h2 id="quick-ref-heading">Quick Reference &amp; Switching Matrix</h2>
-          <span>Confirmed Roster Summary</span>
+          <span>All Characters</span>
         </div>
 
         <div class="quick-ref-wrap">
@@ -537,47 +554,83 @@
             <thead>
               <tr>
                 <th scope="col">Character</th>
-                <th scope="col">Confirmed Role or Identity</th>
+                <th scope="col">Role / Identity</th>
                 <th scope="col">Affiliation / City</th>
-                <th scope="col">Confirmed Mission Specialty</th>
+                <th scope="col">Mission Specialty</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td data-label="Character"><strong><a class="inline-link" href="captain.html">Captain (Chenxiu) / Zhaozhao</a></strong></td>
-                <td data-label="Confirmed Role or Identity">Officially named Captains (Chenxiu and Zhaozhao) rebuilding ACD</td>
-                <td data-label="Affiliation / City">Anti-Chaos Directorate (ACD) · Nova City &amp; Chongxiao</td>
-                <td data-label="Confirmed Mission Specialty">Martial arts, swinging traversal, Chaos anomaly resolution, firearms</td>
+                <td data-label="Character"><a class="avatar-chip" href="captain.html"><img src="../images/characters/captain.webp" alt="Captain" loading="lazy" decoding="async" style="object-position: 50% 18%;" width="28" height="28"><span>Captain (Chenxiu) / Zhaozhao</span></a></td>
+                <td data-label="Role / Identity">ACD Task Force Captains rebuilding the agency</td>
+                <td data-label="Affiliation / City">ACD · Nova City &amp; Chongxiao</td>
+                <td data-label="Mission Specialty">Martial arts, swinging traversal, Chaos anomaly resolution, firearms</td>
               </tr>
               <tr>
-                <td data-label="Character"><strong><a class="inline-link" href="taffy.html">Taffy</a></strong></td>
-                <td data-label="Confirmed Role or Identity">Bike and motorcycle courier; founding member of the Yeet Squad</td>
+                <td data-label="Character"><a class="avatar-chip" href="taffy.html"><img src="../images/characters/taffy.webp" alt="Taffy" loading="lazy" decoding="async" style="object-position: 50% 18%;" width="28" height="28"><span>Taffy</span></a></td>
+                <td data-label="Role / Identity">Bike and motorcycle courier; Yeet Squad founding member</td>
                 <td data-label="Affiliation / City">ACD · Cat Express · Yeet Squad</td>
-                <td data-label="Confirmed Mission Specialty">High-speed urban cargo deliveries &amp; 1M-fan ambition</td>
+                <td data-label="Mission Specialty">High-speed urban cargo deliveries</td>
               </tr>
               <tr>
-                <td data-label="Character"><strong><a class="inline-link" href="richie.html">Richie</a></strong></td>
-                <td data-label="Confirmed Role or Identity">Daytime crime-fighter who moonlights at night with ACD</td>
-                <td data-label="Affiliation / City">ACD · NCCA (spelled NCAA in early trailer notes)</td>
-                <td data-label="Confirmed Mission Specialty">Street ID checks, suspect apprehension, handgun patrol</td>
+                <td data-label="Character"><a class="avatar-chip" href="richie.html"><img src="../images/characters/richie.webp" alt="Richie" loading="lazy" decoding="async" style="object-position: 50% 18%;" width="28" height="28"><span>Richie</span></a></td>
+                <td data-label="Role / Identity">NCCA officer &amp; ACD teammate</td>
+                <td data-label="Affiliation / City">ACD · NCCA</td>
+                <td data-label="Mission Specialty">Street ID checks, suspect apprehension, patrol</td>
               </tr>
               <tr>
-                <td data-label="Character"><strong><a class="inline-link" href="seymour.html">Seymour</a></strong></td>
-                <td data-label="Confirmed Role or Identity">Masked signal tracker operating out of a mobile RV</td>
-                <td data-label="Affiliation / City">Not publicly announced</td>
-                <td data-label="Confirmed Mission Specialty">Hacking CCTV feeds, electronic locks, and online tracing</td>
+                <td data-label="Character"><a class="avatar-chip" href="seymour.html"><img src="../images/characters/seymour.webp" alt="Seymour" loading="lazy" decoding="async" style="object-position: 50% 26%;" width="28" height="28"><span>Seymour</span></a></td>
+                <td data-label="Role / Identity">Masked signal tracker operating from an RV</td>
+                <td data-label="Affiliation / City">Not announced</td>
+                <td data-label="Mission Specialty">Hacking CCTV feeds, electronic locks, online tracing</td>
               </tr>
               <tr>
-                <td data-label="Character"><strong><a class="inline-link" href="shi-ye.html">SHI YE</a></strong></td>
-                <td data-label="Confirmed Role or Identity">Tech-equipped financier and longtime friend of Captain</td>
-                <td data-label="Affiliation / City">Not publicly announced</td>
-                <td data-label="Confirmed Mission Specialty">Cashflow support, gadget sourcing</td>
+                <td data-label="Character"><a class="avatar-chip" href="shi-ye.html"><img src="../images/characters/shi-ye.webp" alt="SHI YE" loading="lazy" decoding="async" style="object-position: 50% 20%;" width="28" height="28"><span>SHI YE</span></a></td>
+                <td data-label="Role / Identity">Financier and longtime friend of Captain</td>
+                <td data-label="Affiliation / City">Not announced</td>
+                <td data-label="Mission Specialty">Cashflow &amp; tech support (playability unannounced)</td>
               </tr>
               <tr>
-                <td data-label="Character"><strong><a class="inline-link" href="yinglong.html">Wei Yinglong</a></strong></td>
-                <td data-label="Confirmed Role or Identity">21st Director managing Lingyun Temple &amp; Longqi defenders</td>
-                <td data-label="Affiliation / City">Lingyun Temple · Chongxiao</td>
-                <td data-label="Confirmed Mission Specialty">Village protection, sister storyline</td>
+                <td data-label="Character"><a class="avatar-chip" href="yinglong.html"><img src="../images/characters/yinglong.webp" alt="Wei Yinglong" loading="lazy" decoding="async" style="object-position: 50% 22%;" width="28" height="28"><span>Wei Yinglong</span></a></td>
+                <td data-label="Role / Identity">21st Director of Lingyun protecting Longqi Village</td>
+                <td data-label="Affiliation / City">Lingyun · Longqi · Chongxiao</td>
+                <td data-label="Mission Specialty">Stealth, parkour &amp; story exploration (gamescom 2026 demo)</td>
+              </tr>
+              <tr>
+                <td data-label="Character"><a class="avatar-chip" href="alan.html"><img src="../images/characters/alan.webp" alt="Alan" loading="lazy" decoding="async" style="object-position: 50% 19%;" width="28" height="28"><span>Alan</span></a></td>
+                <td data-label="Role / Identity">Streetball influencer (24)</td>
+                <td data-label="Affiliation / City">Nova City</td>
+                <td data-label="Mission Specialty">—</td>
+              </tr>
+              <tr>
+                <td data-label="Character"><a class="avatar-chip" href="garm.html"><img src="../images/characters/garm.webp" alt="Garm" loading="lazy" decoding="async" style="object-position: 50% 15%;" width="28" height="28"><span>Garm</span></a></td>
+                <td data-label="Role / Identity">Leader &amp; heir of street gang DK9 (21)</td>
+                <td data-label="Affiliation / City">DK9 · Nova City</td>
+                <td data-label="Mission Specialty">—</td>
+              </tr>
+              <tr>
+                <td data-label="Character"><a class="avatar-chip" href="ringo.html"><img src="../images/characters/ringo.webp" alt="Ringo" loading="lazy" decoding="async" style="object-position: 50% 20%;" width="28" height="28"><span>Ringo</span></a></td>
+                <td data-label="Role / Identity">Student aspiring to join ACD (18)</td>
+                <td data-label="Affiliation / City">Nova City</td>
+                <td data-label="Mission Specialty">—</td>
+              </tr>
+              <tr>
+                <td data-label="Character"><a class="avatar-chip" href="anonym.html"><img src="../images/characters/anonym.webp" alt="Anonym" loading="lazy" decoding="async" style="object-position: 50% 17%;" width="28" height="28"><span>Anonym</span></a></td>
+                <td data-label="Role / Identity">Owner of Shannon Dairy &amp; ACD landlord (24)</td>
+                <td data-label="Affiliation / City">Shannon Dairy · Nova City</td>
+                <td data-label="Mission Specialty">—</td>
+              </tr>
+              <tr>
+                <td data-label="Character"><a class="avatar-chip" href="hendrick.html"><img src="../images/characters/hendrick.webp" alt="Hendrick" loading="lazy" decoding="async" style="object-position: 50% 16%;" width="28" height="28"><span>Hendrick</span></a></td>
+                <td data-label="Role / Identity">Superstar of the Leonas family (24)</td>
+                <td data-label="Affiliation / City">Leonas Family · Nova City</td>
+                <td data-label="Mission Specialty">—</td>
+              </tr>
+              <tr>
+                <td data-label="Character"><a class="avatar-chip" href="mechanika.html"><img src="../images/characters/mechanika.webp" alt="Mechanika" loading="lazy" decoding="async" style="object-position: 50% 18%;" width="28" height="28"><span>Mechanika</span></a></td>
+                <td data-label="Role / Identity">Inventor linked to Woolly Workshop (18)</td>
+                <td data-label="Affiliation / City">Woolly Workshop · Nova City</td>
+                <td data-label="Mission Specialty">—</td>
               </tr>
             </tbody>
           </table>
@@ -732,19 +785,20 @@
     (function () {
       var searchInput = document.getElementById('char-search');
       var filterBtns = document.querySelectorAll('.filter-pill');
-      var cards = document.querySelector('.char-grid').querySelectorAll('.char-card');
+      var roster = document.getElementById('character-roster');
+      var cards = roster ? roster.querySelectorAll('.char-card') : [];
       var countEl = document.getElementById('visible-count');
       var emptyEl = document.getElementById('empty-state');
       var activeGroup = 'all';
 
       function applyFilters() {
-        var q = (searchInput.value || '').trim().toLowerCase();
+        var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
         var visible = 0;
         cards.forEach(function (card) {
-          var nameData = card.getAttribute('data-name') || '';
-          var group = card.getAttribute('data-group') || '';
+          var nameData = (card.getAttribute('data-name') || '').toLowerCase();
+          var groups = (card.getAttribute('data-group') || '').toLowerCase().split(/\s+/).filter(Boolean);
           var matchesQuery = !q || nameData.indexOf(q) !== -1;
-          var matchesGroup = activeGroup === 'all' || group === activeGroup;
+          var matchesGroup = activeGroup === 'all' || groups.indexOf(activeGroup) !== -1;
           var show = matchesQuery && matchesGroup;
           card.hidden = !show;
           if (show) visible++;
@@ -753,10 +807,7 @@
         if (emptyEl) emptyEl.hidden = visible > 0;
       }
 
-      if (searchInput) {
-        searchInput.addEventListener('input', applyFilters);
-      }
-
+      if (searchInput) searchInput.addEventListener('input', applyFilters);
       filterBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
           activeGroup = btn.getAttribute('data-filter') || 'all';

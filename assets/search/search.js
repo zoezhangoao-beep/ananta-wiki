@@ -633,6 +633,13 @@
         }
       });
 
+      menu.addEventListener('click', function (e) {
+        var link = e.target.closest('a[role="menuitem"]');
+        if (link) {
+          dismissDropdown(item);
+        }
+      });
+
       item.addEventListener('mouseenter', function () {
         item.classList.remove('is-dismissed');
         if (canHoverDesktop()) {
