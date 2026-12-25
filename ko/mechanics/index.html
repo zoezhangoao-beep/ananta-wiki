@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="무한대 ANANTA(아난타) 게임 시스템 총정리. 3C 스윙 이동, 3층 입체 공간, 전투 및 무기 탈취, 역할 전환(순찰청 경찰·해커·배달 등), NPC 교류와 도시 생활 요소, DLSS 4.5 기술 지원 현황을 공식 발표 기준으로 정리했습니다.">
+  <link rel="canonical" href="https://anantawiki.app/ko/mechanics/">
+  <link rel="alternate" hreflang="en" href="https://anantawiki.app/mechanics/">
+  <link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/mechanics/">
+  <link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/mechanics/">
+  <link rel="alternate" hreflang="x-default" href="https://anantawiki.app/mechanics/">
+  <title>무한대 ANANTA 게임 시스템 목록｜3C 이동·전투·경찰·NPC·생활 요소</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:site_name" content="ANANTA Wiki">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:title" content="무한대 ANANTA 게임 시스템 목록｜3C 이동·전투·경찰·NPC·생활 요소">
+  <meta property="og:description" content="무한대 ANANTA(아난타) 게임 시스템 총정리. 3C 스윙 이동, 3층 입체 공간, 전투 및 무기 탈취, 역할 전환(순찰청 경찰·해커·배달 등), NPC 교류와 도시 생활 요소, DLSS 4.5 기술 지원 현황을 공식 발표 기준으로 정리했습니다.">
+  <meta property="og:url" content="https://anantawiki.app/ko/mechanics/">
+  <meta property="og:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="무한대 ANANTA 게임 시스템 데이터베이스">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="무한대 ANANTA 게임 시스템 목록｜3C 이동·전투·경찰·NPC·생활 요소">
+  <meta name="twitter:description" content="무한대 ANANTA(아난타) 게임 시스템 총정리. 3C 스윙 이동, 3층 입체 공간, 전투 및 무기 탈취, 역할 전환(순찰청 경찰·해커·배달 등), NPC 교류와 도시 생활 요소, DLSS 4.5 기술 지원 현황을 공식 발표 기준으로 정리했습니다.">
+  <meta name="twitter:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="무한대 ANANTA 게임 시스템 데이터베이스">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://anantawiki.app/ko/mechanics/#webpage",
+        "url": "https://anantawiki.app/ko/mechanics/",
+        "name": "무한대 ANANTA 게임 시스템 목록｜3C 이동·전투·경찰·NPC·생활 요소",
+        "description": "무한대 ANANTA(아난타) 게임 시스템 총정리. 3C 스윙 이동, 3층 입체 공간, 전투 및 무기 탈취, 역할 전환(순찰청 경찰·해커·배달 등), NPC 교류와 도시 생활 요소, DLSS 4.5 기술 지원 현황을 공식 발표 기준으로 정리했습니다.",
+        "isPartOf": { "@id": "https://anantawiki.app/ko/#website" },
+        "breadcrumb": { "@id": "https://anantawiki.app/ko/mechanics/#breadcrumb" },
+        "inLanguage": "ko-KR",
+        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://anantawiki.app/assets/images/og-cover.jpg" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://anantawiki.app/ko/mechanics/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://anantawiki.app/ko/" },
+          { "@type": "ListItem", "position": 2, "name": "게임 시스템", "item": "https://anantawiki.app/ko/mechanics/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://anantawiki.app/ko/mechanics/#faq",
+        "isPartOf": { "@id": "https://anantawiki.app/ko/mechanics/#webpage" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "도시에서 어떤 활동을 할 수 있나요? (NPC 교류·경찰 등)",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "공원에서 고양이 쓰다듬기, 행인 스마트폰 엿보기, 스트리트 레이싱, 라이브 방송, 역할 전환을 통한 순찰(순찰청 경찰)·배달·해킹 등이 공식 발표와 영상으로 소개되었습니다. 하우징이나 연애·데이트 요소의 세부 사양은 현재 공식 발표되지 않았습니다. 공식 소식이 공개되는 대로 업데이트합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "PC 버전의 DLSS 4.5 지원은 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PC 버전에서는 NVIDIA DLSS 4.5(슈퍼 해상도·다이내믹 멀티 프레임 생성) 및 레이 트레이싱 지원이 공식 발표되었습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/mechanics/mechanics.css">
+  <link rel="stylesheet" href="/assets/search/search.css">
+  <style>
+    .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
+    .nav-upcoming-item { display: block; padding: 9px 14px; font-size: 13px; color: #9699a6; cursor: default; white-space: nowrap; }
+    .nav-upcoming-item small { font-size: 11px; color: #7e818e; margin-left: 4px; }
+    @media (max-width: 640px) { .navbar nav.primary-nav > a:first-child { margin-right: 4px; } }
+    footer .footer-links span.footer-upcoming { display: inline-flex; align-items: center; min-height: 36px; padding: 3px 0; font-size: 13px; color: #7f828e; }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7NM16BHMZB');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpqsyp4grl");
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="/ko/" class="logo">ANANTA <span>WIKI</span></a>
+      <nav class="primary-nav" aria-label="주요 내비게이션">
+        <a href="/ko/">홈</a>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/characters/" class="nav-link">캐릭터</a>
+          <button type="button" class="nav-drop-toggle" aria-label="캐릭터 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="캐릭터 하위 메뉴">
+            <a href="/ko/characters/#character-roster" role="menuitem">캐릭터 목록</a>
+            <a href="/ko/characters/#factions" role="menuitem">세력·조직 개요</a>
+            <a href="/ko/characters/#quick-reference" role="menuitem">요약표·전환 목록</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/locations/" class="nav-link active-link">데이터베이스</a>
+          <button type="button" class="nav-drop-toggle" aria-label="데이터베이스 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="데이터베이스 하위 메뉴">
+            <a href="/ko/locations/" role="menuitem">지역·도시</a>
+            <a href="/ko/weapons/" role="menuitem">무기·장비</a>
+            <a href="/ko/items/" role="menuitem">아이템·재화</a>
+            <a href="/ko/missions/" role="menuitem">임무·의뢰</a>
+            <a href="/ko/mechanics/" role="menuitem" class="is-current" aria-current="page">게임 시스템</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ko/factions/" role="menuitem">세력·조직</a>
+            <a href="/ko/worldview/" role="menuitem">세계관·스토리</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/guides/" class="nav-link">가이드</a>
+          <button type="button" class="nav-drop-toggle" aria-label="가이드 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="가이드 하위 메뉴">
+            <a href="/ko/guides/" role="menuitem">공략 가이드 목록</a>
+            <a href="/ko/guides/beginners-guide.html" role="menuitem">입문자 가이드</a>
+            <a href="/ko/guides/combat-guide.html" role="menuitem">전투 가이드</a>
+            <a href="/ko/guides/exploration-guide.html" role="menuitem">탐험·이동 수단</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ko/release-date/" role="menuitem">출시일·오픈 시간</a>
+            <a href="/ko/system-requirements/" role="menuitem">권장 사양·용량</a>
+            <a href="/ko/pre-registration/" role="menuitem">사전예약·보상</a>
+            <a href="/ko/codes/" role="menuitem">교환 코드</a>
+            <a href="/ko/download/" role="menuitem">다운로드</a>
+          </div>
+        </div>
+        <a href="/ko/news/">뉴스</a>
+      </nav>
+
+      <div class="nav-search-wrap" data-lang="ko" data-search-base="/ko/" data-search-index="/assets/search/search-index-ko.json">
+        <div class="nav-search">
+          <span class="nav-search-icon" aria-hidden="true">⌕</span>
+          <input id="header-search" type="search" placeholder="위키 검색..." aria-label="ANANTA Wiki 검색" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+          <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="검색어 지우기" hidden>✕</button>
+        </div>
+        <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="검색 결과" hidden></div>
+      </div>
+      <div class="nav-lang-wrap" data-current-lang="ko">
+        <button type="button" class="nav-lang-btn" aria-label="언어 선택" aria-haspopup="menu" aria-expanded="false" aria-controls="nav-lang-menu">
+          <svg class="nav-lang-globe" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          <span class="nav-lang-label"><span class="nav-lang-label-full">한국어</span><span class="nav-lang-label-short" aria-hidden="true">한국어</span></span>
+          <svg class="nav-lang-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        <div class="nav-lang-menu" id="nav-lang-menu" role="menu" aria-label="사용 가능한 언어" hidden>
+          <a class="nav-lang-option" href="https://anantawiki.app/mechanics/" role="menuitem" hreflang="en"><span>English</span></a>
+          <a class="nav-lang-option" href="https://anantawiki.app/ja/mechanics/" role="menuitem" hreflang="ja-JP"><span>日本語</span></a>
+          <a class="nav-lang-option is-active" href="https://anantawiki.app/ko/mechanics/" role="menuitem" hreflang="ko-KR" aria-current="page"><span>한국어</span><span class="nav-lang-check" aria-hidden="true">✓</span></a>
+          <span class="nav-lang-option is-disabled" role="menuitem" aria-disabled="true" tabindex="-1">繁體中文</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="db-main" id="top">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="이동 경로">
+        <a href="/ko/">홈</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="current" aria-current="page">게임 시스템</span>
+      </nav>
+
+      <section class="guide-hero">
+        <div class="guide-hero-top">
+          <span class="guide-eyebrow">게임 데이터베이스 · 게임 시스템</span>
+          <span class="status-pill">출시 전 참고 자료</span>
+        </div>
+        <h1>무한대 ANANTA 게임 시스템 목록</h1>
+        <p class="guide-subtitle">3C 이동·전투·역할 전환·순찰청 경찰·NPC 교류·도시 생활 요소 총정리</p>
+        <p class="guide-intro">
+          NetEase Games 공식 발표, 아난타(무한대 ANANTA) 공식 사이트, Steam 및 PlayStation Store 정보를 바탕으로 정식 출시(<strong>2027년 1월 15일</strong> 예정) 전 공개된 3C 이동, 전투, 역할 전환(경찰·해커·배달원 등), NPC 생태계, SNS 방송, PC 기술 대응 현황을 정리했습니다.
+        </p>
+        <div class="quick-nav-links">
+          <a class="quick-pill" href="#traversal-vehicles">3C 이동·탈것</a>
+          <a class="quick-pill" href="#combat-systems">전투 시스템</a>
+          <a class="quick-pill" href="#roles-social">역할·NPC·생활 요소</a>
+          <a class="quick-pill" href="#visual-platform">UI·플랫폼 기술</a>
+        </div>
+      </section>
+
+      <section aria-label="게임 시스템 필터">
+        <div class="filter-bar">
+          <div class="filter-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="mechanics-search" type="search" aria-label="게임 시스템 검색" placeholder="3C, NPC, 경찰, 카오스, SNS 등으로 검색...">
+          </div>
+          <div class="filter-controls" role="group" aria-label="분류별 보기">
+            <button type="button" class="filter-pill is-active" data-filter="all">전체</button>
+            <button type="button" class="filter-pill" data-filter="traversal-vehicles">이동·탈것 (3)</button>
+            <button type="button" class="filter-pill" data-filter="combat-systems">전투 (3)</button>
+            <button type="button" class="filter-pill" data-filter="roles-social">역할·NPC·생활 (4)</button>
+            <button type="button" class="filter-pill" data-filter="visual-platform">UI·기술 (2)</button>
+          </div>
+        </div>
+        <div class="filter-meta">
+          <span><strong id="visible-count">12</strong>개 항목 표시 중 (<strong id="visible-sections">4</strong>개 섹션)</span>
+          <span>출처: <a class="source-link" href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase 공식 발표 ↗</a> · <a class="source-link" href="https://store.steampowered.com/app/4814120/ANANTA/?l=koreana" target="_blank" rel="noopener noreferrer">Steam App 4814120 ↗</a></span>
+        </div>
+      </section>
+
+      <section class="dir-section" id="traversal-vehicles" data-section="traversal-vehicles" aria-labelledby="traversal-vehicles-heading">
+        <div class="dir-section-head">
+          <h2 id="traversal-vehicles-heading">1. 3C 스윙 이동·입체 구조·탈것</h2>
+          <span>공식 문서·비주얼 확인</span>
+        </div>
+        <div class="item-grid">
+          <article class="item-card" id="swinging-3c" data-group="traversal-vehicles" data-search="3c 스윙 이동 와이어 자유 이동 캐릭터 카메라 컨트롤">
+            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 명시</span></div>
+            <div class="item-head"><h3 class="item-name">3C 시스템 &amp; 스윙 이동</h3><span class="item-qty">Character · Camera · Control</span></div>
+            <p class="item-quote">"플레이어는 초자유 3C(Character, Camera, Control) 시스템을 활용해 시야에 닿는 어디든 이동할 수 있으며, 스윙 같은 특수 이동 기술로 대부분의 목적지에 도달할 수 있습니다."</p>
+            <p class="item-desc">Steam 및 PlayStation 스토어에서는 도보 탐험과 더불어 빌딩 사이를 자유롭게 스윙하며 이동하는 요소가 소개됩니다(자세한 내용은 <a href="/ko/guides/exploration-guide.html">탐험·이동 수단 가이드 →</a>).</p>
+            <ul class="item-meta-list">
+              <li><strong>확인된 이동 방식:</strong> 도보, 스윙, 비정형 입체 이동</li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase 2025-09-22 · 스토어 소개</span>
+              <span class="item-card-foot-links">
+                <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase 뉴스 ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=koreana" target="_blank" rel="noopener noreferrer">Steam 스토어 ↗</a>
+              </span>
+            </div>
+          </article>
+
+          <article class="item-card" id="vertical-interiors" data-group="traversal-vehicles" data-search="3층 입체 옥상 중층 지상 실내 실외 신계 성중구">
+            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 명시</span></div>
+            <div class="item-head"><h3 class="item-name">3층 구조의 입체 공간과 실내</h3><span class="item-qty">옥상 · 중층 · 지상</span></div>
+            <p class="item-quote">"실내외 장면 상호작용은 실제 경험과 맞닿아 있으며, 도시는 옥상·중층·지상층의 3개 수직 계층에 걸쳐 진입 가능한 실내 공간을 갖추고 있습니다."</p>
+            <p class="item-desc"><a href="/ko/locations/#downtown">신계 성중구 →</a> 스카이라인을 조망하는 공식 아트워크에서도 옥상과 중층 블록, 도로가 이어지는 수직 구조가 확인됩니다.</p>
+            <ul class="item-meta-list">
+              <li><strong>시각 자료:</strong> 중층 건물과 도로가 내려다보이는 옥상 난간 위의 캡틴</li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase 뉴스 · 공식 아트워크</span>
+              <span class="item-card-foot-links">
+                <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase 뉴스 ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">공식 사이트 ↗</a>
+              </span>
+            </div>
+          </article>
+
+          <article class="item-card" id="vehicles-transit" data-group="traversal-vehicles" data-search="차 오토바이 자전거 지하철 버스 택시 헬리콥터 보트 탈것 대중교통 미란호">
+            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 명시</span></div>
+            <div class="item-head"><h3 class="item-name">탈것·대중교통·수상 이동</h3><span class="item-qty">육지 · 수상 · 항공</span></div>
+            <p class="item-quote">"지하철·버스 같은 대중교통과 자동차, 택시, 헬리콥터를 이용할 수 있으며, 넓은 지도를 돌아다닐 뿐 아니라 임무 수행에도 탈것을 적극 활용합니다."</p>
+            <p class="item-desc">Steam 및 PlayStation 설명에는 자전거와 수상 항해 요소도 추가 언급되어 있습니다(<a href="/ko/locations/#city-traversal-activities">탈것·활동 목록 →</a> 및 <a href="/ko/locations/#weilan-lake">미란호 →</a>).</p>
+            <ul class="item-meta-list">
+              <li><strong>시각 자료:</strong> 석등 옆 햇살 비치는 수면을 건너는 목재 노젓는 배</li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase · Steam · PS Store</span>
+              <span class="item-card-foot-links">
+                <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=koreana" target="_blank" rel="noopener noreferrer">Steam 스토어 ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://store.playstation.com/en-us/concept/10009022/" target="_blank" rel="noopener noreferrer">PS Store ↗</a>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dir-section" id="combat-systems" data-section="combat-systems" aria-labelledby="combat-systems-heading">
+        <div class="dir-section-head">
+          <h2 id="combat-systems-heading">2. 전투·액션 시스템</h2>
+          <span>상세 장비는 무기·장비 DB 참고</span>
+        </div>
+        <div class="item-grid">
+          <article class="item-card" id="combat-terrain-props" data-group="combat-systems" data-search="전투 환경 오브젝트 골프채 쓰레기통 즉석 무기">
+            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 명시</span></div>
+            <div class="item-head"><h3 class="item-name">환경 연동·즉석 무기</h3><span class="item-qty">거리 액션 전투</span></div>
+            <p class="item-quote">"다양한 액션 영화의 명장면에서 영감을 받은 역동적인 환경 전투가 펼쳐지며, 골프채나 쓰레기통 같은 주변 물건도 효과적인 무기로 활용할 수 있습니다."</p>
+            <p class="item-desc">닫힌 경기장이 아니라 골목과 옥상, 실내 지형과 사물을 그대로 활용해 난전이 전개됩니다(<a href="/ko/weapons/#urban-props">무기 DB →</a>, <a href="/ko/guides/combat-guide.html">전투 가이드 →</a>).</p>
+            <ul class="item-meta-list">
+              <li><strong>확인된 루프:</strong> 상호작용 지형 + 주변 환경 소품 활용</li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase 공식 발표 · 2025-09-22</span>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">공식 게시물 ↗</a>
+            </div>
+          </article>
+
+          <article class="item-card" id="combat-disarming" data-group="combat-systems" data-search="무기 탈취 적 무기 전투 스타일 전환">
+            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 명시</span></div>
+            <div class="item-head"><h3 class="item-name">적 무기 탈취와 스타일 전환</h3><span class="item-qty">전투 중 스위치</span></div>
+            <p class="item-quote">"자신의 장비뿐만 아니라 전투 중 적의 무기를 빼앗아 색다른 전투 스타일을 경험할 수 있습니다."</p>
+            <p class="item-desc">한 가지 전투 방식에 고정되지 않고, 무장 해제와 무기 탈취로 즉흥적인 전술을 구사할 수 있습니다(<a href="/ko/weapons/#disarming-weapons">무기·장비 →</a>).</p>
+            <ul class="item-meta-list">
+              <li><strong>확인된 루프:</strong> 적 무장 해제 및 장비 즉시 사용</li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase 공식 발표 · 2025-09-22</span>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">공식 게시물 ↗</a>
+            </div>
+          </article>
+
+          <article class="item-card" id="combat-defense-counters" data-group="combat-systems" data-search="회피 방어 반격 카운터 무술 격투">
+            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 명시</span></div>
+            <div class="item-head"><h3 class="item-name">회피·방어 &amp; 카운터</h3><span class="item-qty">격투 액션</span></div>
+            <p class="item-quote">"적과의 전투에서 정밀한 회피와 방어 타이밍을 활용해 반격할 수 있습니다."</p>
+            <p class="item-desc">Steam 스토어에서 소개하는 호쾌한 무술 액션 및 <a href="/ko/characters/richie.html">리키</a>의 맨손 격투 스타일과 맞물리는 방어·반격 시스템입니다.</p>
+            <ul class="item-meta-list">
+              <li><strong>확인된 메커니즘:</strong> 회피, 방어, 카운터, 맨손 격투</li>
+            </ul>
+            <div class="item-card-foot">
+              <span>NetEase · Steam App 4814120</span>
+              <span class="item-card-foot-links">
+                <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase 뉴스 ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=koreana" target="_blank" rel="noopener noreferrer">Steam 스토어 ↗</a>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dir-section" id="roles-social" data-section="roles-social" aria-labelledby="roles-social-heading">
+        <div class="dir-section-head">
+          <h2 id="roles-social-heading">3. 역할 전환·순찰청 경찰·NPC·도시 생활 요소</h2>
+          <span>멀티 롤 &amp; 오픈월드 시뮬레이션</span>
+        </div>
+        <div class="item-grid is-two-col">
+          <article class="item-card" id="role-switching" data-group="roles-social" data-search="역할 전환 직업 경찰 순찰청 ncca ncaa 해커 배달 스트리머 부서장 엘리트 갱 리더">
+            <div class="item-card-badges">
+              <span class="status-chip is-confirmed">공식 명시</span>
+              <span class="status-chip is-tbc">NCCA / NCAA 표기 병기</span>
+            </div>
+            <div class="item-head"><h3 class="item-name">자유로운 직업·역할 전환</h3><span class="item-qty">경찰·해커·배달 등</span></div>
+            <p class="item-quote">"다양한 역할을 매끄럽게 전환하며 각기 다른 사연을 지닌 다채로운 도시 생활을 경험하게 됩니다."</p>
+            <p class="item-desc"><strong>경찰(순찰청 NCCA 요원)</strong>, 해커, 배달원, 라이브 스트리머, 부서장, 엘리트, 갱단 리더 등 여러 신분을 전환하며 플레이할 수 있습니다. 영문 공식 자료 중 프로필·스토어는 <strong>NCCA</strong>로, 2025년 9월 23일 트레일러 공지는 <strong>NCAA</strong>로 표기한 차이가 있으며, 본 위키는 <strong>순찰청(NCCA)</strong>을 기본 표기로 사용합니다(<a href="/ko/characters/">캐릭터 목록 →</a>, <a href="/ko/missions/#mission-clients">임무 의뢰처 →</a>).</p>
+            <div class="item-card-foot">
+              <span>NetEase · 트레일러 · Steam</span>
+              <span class="item-card-foot-links">
+                <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase 뉴스 ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://www.anantagame.com/news/banner/20250923/41405_1260743.html" target="_blank" rel="noopener noreferrer">트레일러 공지 ↗</a>
+              </span>
+            </div>
+          </article>
+
+          <article class="item-card" id="city-hotspots" data-group="roles-social" data-search="활동 핫스팟 고양이 스마트폰 레이싱 갱단 하우징 연애">
+            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 명시</span></div>
+            <div class="item-head"><h3 class="item-name">도시 핫스팟과 자유 행동</h3><span class="item-qty">일상·생활 요소</span></div>
+            <p class="item-quote">"지도 곳곳의 상호작용 핫스팟에서 공원 고양이 쓰다듬기, 갱단 충돌 등을 자유롭게 발생시키거나, 행인의 스마트폰을 엿보고 교통법규를 어기며 스트리트 레이싱을 즐길 수 있습니다."</p>
+            <p class="item-desc">플레이어의 모든 선택이 도시의 일상에 파장을 남기는 구조입니다. 다만 하우징이나 연애·데이트 요소의 세부 사양은 현재 공식 발표되지 않았으며, 추후 공식 발표 시 업데이트됩니다.</p>
+            <div class="item-card-foot">
+              <span>NetEase 공식 발표 · 2025-09-22</span>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">공식 게시물 ↗</a>
+            </div>
+          </article>
+
+          <article class="item-card" id="npc-oddities" data-group="roles-social" data-search="npc 교류 도시 생활 카오스 이상 현상 변기">
+            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 명시</span></div>
+            <div class="item-head"><h3 class="item-name">살아 숨 쉬는 NPC와 카오스 기현상</h3><span class="item-qty">도시 시뮬레이션</span></div>
+            <p class="item-quote">"화면 속 NPC는 자연스럽고 지능적인 생활 패턴을 보여주며, 다리가 달린 변기가 도로를 전력 질주하더라도 놀라지 마세요!"</p>
+            <p class="item-desc">일상적인 군중 루틴과 기묘한 <strong>카오스</strong> 현상이 신계와 중소에 공존합니다. 영경 관리국(LSA) 포탈의 사건 기록은 <a href="/ko/missions/#lsa-portal-cases">임무·의뢰 목록 →</a>에서 확인할 수 있습니다.</p>
+            <div class="item-card-foot">
+              <span>NetEase 공식 발표 · 2025-09-22</span>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">공식 게시물 ↗</a>
+            </div>
+          </article>
+
+          <article class="item-card" id="social-livestreaming" data-group="roles-social" data-search="sns 라이브 방송 스트리밍 킥 스쿼드 yeet squad 평판 타피">
+            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 명시</span></div>
+            <div class="item-head"><h3 class="item-name">SNS·24시간 라이브 방송</h3><span class="item-qty">팀 평판 루프</span></div>
+            <p class="item-quote">"매시간 새로운 일이 벌어지고 언제든 방송할 수 있습니다... 당신에게는 비밀 병기가 있죠. 바로 SNS입니다."</p>
+            <p class="item-desc">SNS는 팀의 영향력을 키우는 핵심 장치로 소개되며, <a href="/ko/characters/taffy.html">타피</a>의 킥 스쿼드(Yeet Squad) 100만 팬 목표 및 캡틴의 온라인 화제성과도 이어집니다(<a href="/ko/missions/#social-reputation">스토리 배경 →</a>).</p>
+            <div class="item-card-foot">
+              <span>Steam · 트레일러 2025-09-23</span>
+              <span class="item-card-foot-links">
+                <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=koreana" target="_blank" rel="noopener noreferrer">Steam 스토어 ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://www.anantagame.com/news/banner/20250923/41405_1260743.html" target="_blank" rel="noopener noreferrer">트레일러 공지 ↗</a>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dir-section" id="visual-platform" data-section="visual-platform" aria-labelledby="visual-platform-heading">
+        <div class="dir-section-head">
+          <h2 id="visual-platform-heading">4. 화면 UI 관찰 정보 및 플랫폼 기술 지원</h2>
+          <span>비주얼 확인 · 스토어 표기 · PC 기술</span>
+        </div>
+
+        <div class="section-note">
+          <strong>정보 구분 안내:</strong> 홍보 아트워크에서 확인된 UI 요소는 <strong>비주얼 확인</strong>으로, Steam 스토어의 모드·과금 태그는 <strong>스토어 공개 정보</strong>로 명확히 구분해 표기합니다.
+        </div>
+
+        <div class="item-grid is-two-col">
+          <article class="item-card" id="promotional-traversal-hud" data-group="visual-platform" data-search="hud 미니맵 ui 스윙 타피 00:03">
+            <div class="item-card-badges"><span class="status-chip is-visual">비주얼 확인</span></div>
+            <div class="item-head"><h3 class="item-name">스윙 이동 중 홍보용 HUD 묘사</h3><span class="item-qty">공식 키아트 UI</span></div>
+            <p class="item-desc">공식 키아트(<code>database-mechanics.webp</code>, 3840×2160)에서 좌측 하단 미니맵(방위 <code>N</code>, 파란 방향 화살표, 파란 <strong><code>M</code></strong> 아이콘, 보라색 아이콘)과 우측 상단 타피 포트레이트(<code>00:03</code> 표기)가 확인됩니다. 정식 출시 버전의 최종 UI 사양은 현재 공식 발표되지 않았습니다.</p>
+            <div class="item-card-foot">
+              <span>비주얼 확인 · 아트워크</span>
+              <a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">공식 사이트 ↗</a>
+            </div>
+          </article>
+
+          <article class="item-card" id="store-disclosures-tech" data-group="visual-platform" data-search="dlss 4.5 슈퍼 해상도 다이내믹 멀티 프레임 생성 레이 트레이싱 steam 멀티플레이 크로스플랫폼">
+            <div class="item-card-badges"><span class="status-chip is-disclosure">스토어 공개 정보</span><span class="status-chip is-confirmed">DLSS 4.5 확정</span></div>
+            <div class="item-head"><h3 class="item-name">온라인 기능·스토어 표기·DLSS 4.5 지원</h3><span class="item-qty">Steam · PC 렌더링 기술</span></div>
+            <p class="item-desc">Steam 스토어(App 4814120)에는 <em>싱글 플레이어</em>, <em>MMO</em>, <em>온라인 협동</em>, <em>크로스 플랫폼 멀티플레이</em>, <em>인앱 구매</em>가 표기되어 있으며 PlayStation 스토어에는 온라인 상호작용 미등급 안내가 포함됩니다(<a href="/ko/items/">아이템·재화 →</a>). 별도로 PC 버전은 NVIDIA <strong>DLSS 4.5</strong>(<strong>슈퍼 해상도</strong>·<strong>다이내믹 멀티 프레임 생성</strong>) 및 <strong>레이 트레이싱</strong> 지원이 공식 발표되었습니다.</p>
+            <div class="item-card-foot">
+              <span>Steam · PS Store · 공식 뉴스</span>
+              <span class="item-card-foot-links">
+                <a href="https://store.steampowered.com/app/4814120/ANANTA/?l=koreana" target="_blank" rel="noopener noreferrer">Steam 스토어 ↗</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://www.anantagame.com/news/official/20260827/41397_1312458.html" target="_blank" rel="noopener noreferrer">DLSS 4.5 발표 ↗</a>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p>조건에 일치하는 게임 시스템 항목이 없습니다.</p>
+        <button type="button" class="empty-reset-btn" id="reset-filters-btn">전체 보기</button>
+      </div>
+
+      <div class="back-top-row">
+        <a class="back-link" href="/ko/guides/">← 공략 가이드 목록으로</a>
+        <a class="back-link" href="/ko/">← 홈으로</a>
+        <a class="back-link" href="#top">↑ 맨 위로</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ko/" class="footer-logo">ANANTA <span>WIKI</span></a>
+          <div class="footer-notice">
+            <p><strong>ANANTA Wiki는 비공식 팬 공략 사이트입니다.</strong></p>
+            <p>공식 게임 개발사 및 퍼블리셔와 제휴되어 있지 않습니다. 게임 내 이미지, 명칭, 상표의 모든 권리는 각 권리자에게 있습니다.</p>
+            <p class="footer-contact">문의: <a href="mailto:contact@anantawiki.app">contact@anantawiki.app</a></p>
+          </div>
+        </div>
+        <nav aria-label="하단 내비게이션">
+          <h3 class="footer-heading">내비게이션</h3>
+          <ul class="footer-links">
+            <li><a href="/ko/">홈</a></li>
+            <li><a href="/ko/characters/">캐릭터 목록</a></li>
+            <li><a href="/ko/locations/">지역·도시</a></li>
+            <li><a href="/ko/news/">뉴스</a></li>
+            <li><a href="/ko/release-date/">출시일·오픈 시간</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="가이드 및 사전 준비">
+          <h3 class="footer-heading">가이드·준비</h3>
+          <ul class="footer-links">
+            <li><a href="/ko/guides/beginners-guide.html">입문자 가이드</a></li>
+            <li><a href="/ko/system-requirements/">권장 사양·용량</a></li>
+            <li><a href="/ko/pre-registration/">사전예약·보상</a></li>
+            <li><a href="/ko/codes/">교환 코드</a></li>
+            <li><a href="/ko/items/">아이템·재화</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="사이트 정보">
+          <h3 class="footer-heading">사이트 정보</h3>
+          <ul class="footer-links">
+            <li><a href="/ko/about/">사이트 소개</a></li>
+            <li><a href="/ko/contact/">문의하기</a></li>
+            <li><a href="/ko/privacy/">개인정보처리방침</a></li>
+            <li><a href="/ko/terms/">이용약관</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+        <a href="#top" class="footer-top-link">맨 위로 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('mechanics-search');
+      var filterBtns = document.querySelectorAll('.filter-pill');
+      var cards = document.querySelectorAll('.item-card[data-group]');
+      var sections = document.querySelectorAll('[data-section]');
+      var countEl = document.getElementById('visible-count');
+      var secCountEl = document.getElementById('visible-sections');
+      var emptyEl = document.getElementById('empty-state');
+      var resetBtn = document.getElementById('reset-filters-btn');
+      var activeGroup = 'all';
+
+      function applyFilters() {
+        var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        var visible = 0, visSecs = 0;
+        cards.forEach(function (card) {
+          var sd = (card.getAttribute('data-search') || '').toLowerCase();
+          var textFallback = (card.textContent || '').toLowerCase();
+          var g = card.getAttribute('data-group') || '';
+          var show = (!q || sd.indexOf(q) !== -1 || textFallback.indexOf(q) !== -1) && (activeGroup === 'all' || g === activeGroup);
+          card.hidden = !show;
+          if (show) visible++;
+        });
+        sections.forEach(function (sec) {
+          var anyVis = Array.prototype.some.call(sec.querySelectorAll('[data-group]'), function (el) { return !el.hidden; });
+          sec.hidden = !anyVis;
+          if (anyVis) visSecs++;
+        });
+        if (countEl) countEl.textContent = String(visible);
+        if (secCountEl) secCountEl.textContent = String(visSecs);
+        if (emptyEl) emptyEl.hidden = visible > 0;
+      }
+      if (searchInput) searchInput.addEventListener('input', applyFilters);
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeGroup = btn.getAttribute('data-filter') || 'all';
+          filterBtns.forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          applyFilters();
+        });
+      });
+      if (resetBtn) resetBtn.addEventListener('click', function () {
+        if (searchInput) searchInput.value = '';
+        activeGroup = 'all';
+        filterBtns.forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-filter') === 'all'); });
+        applyFilters();
+      });
+    })();
+  </script>
+  <script src="/assets/search/search.js" defer></script>
+</body>
+</html>

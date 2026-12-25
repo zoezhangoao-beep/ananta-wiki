@@ -8,19 +8,25 @@
 
   var basePath = wrap.getAttribute('data-search-base') || '';
   var rawLang = (wrap.getAttribute('data-lang') || document.documentElement.lang || 'en').toLowerCase();
-  var lang = rawLang.indexOf('ja') === 0 ? 'ja' : 'en';
+  var lang = rawLang.indexOf('ja') === 0 ? 'ja' : (rawLang.indexOf('ko') === 0 ? 'ko' : 'en');
 
-  // Strict language index isolation: EN never loads JA index, JA never loads EN index.
+  // Strict language index isolation: EN, JA, and KO each load only their own search index.
   var explicitIndex = (wrap.getAttribute('data-search-index') || '').trim();
   var indexUrl;
   if (lang === 'ja') {
-    if (explicitIndex && !/(?:^|\/)search-index\.json$/i.test(explicitIndex)) {
+    if (explicitIndex && /search-index-ja\.json$/i.test(explicitIndex)) {
       indexUrl = explicitIndex;
     } else {
       indexUrl = '/assets/search/search-index-ja.json';
     }
+  } else if (lang === 'ko') {
+    if (explicitIndex && /search-index-ko\.json$/i.test(explicitIndex)) {
+      indexUrl = explicitIndex;
+    } else {
+      indexUrl = '/assets/search/search-index-ko.json';
+    }
   } else {
-    if (explicitIndex && !/(?:^|\/)search-index-ja\.json$/i.test(explicitIndex)) {
+    if (explicitIndex && !/search-index-(?:ja|ko)\.json$/i.test(explicitIndex)) {
       indexUrl = explicitIndex;
     } else {
       indexUrl = basePath + 'assets/search/search-index.json';
@@ -75,6 +81,29 @@
       shownTop: function (max) { return '上位 ' + max + ' 件を表示'; },
       shownExact: function (n) { return n + ' 件を表示'; },
       footHtml: '<span><span class="nav-search-kbd">↑</span> <span class="nav-search-kbd">↓</span> 選択 · <span class="nav-search-kbd">Enter</span> 開く</span><span><span class="nav-search-kbd">Esc</span> 閉じる</span>'
+    },
+    ko: {
+      categories: [
+        { label: '캐릭터', url: 'characters/' },
+        { label: '임무·의뢰', url: 'missions/' },
+        { label: '게임 시스템', url: 'mechanics/' },
+        { label: '무기·장비', url: 'weapons/' },
+        { label: '아이템·재화', url: 'items/' },
+        { label: '지도·지역', url: 'locations/' },
+        { label: '공략 가이드', url: 'guides/' }
+      ],
+      errorTitle: '검색 인덱스를 불러오지 못했습니다.',
+      errorSub: '아래 카테고리에서 위키 내용을 바로 확인하세요:',
+      emptyPrefix: '',
+      emptySuffix: '에 대한 검색 결과가 없습니다.',
+      emptySub: '캐릭터(캡틴, 타피, 시야), 지역(신계, 중소, 미란호), 사전예약·사양 등으로 다시 검색해 보세요:',
+      clearBtn: '검색 초기화',
+      countLabel: function (n, q) {
+        return '건 검색됨 ("' + q + '")';
+      },
+      shownTop: function (max) { return '상위 ' + max + '건 표시'; },
+      shownExact: function (n) { return n + '건 표시'; },
+      footHtml: '<span><span class="nav-search-kbd">↑</span> <span class="nav-search-kbd">↓</span> 이동 · <span class="nav-search-kbd">Enter</span> 열기</span><span><span class="nav-search-kbd">Esc</span> 닫기</span>'
     }
   };
   var ui = UI_CONFIG[lang];
@@ -82,7 +111,7 @@
 
   function normalizeText(str) {
     var s = String(str || '');
-    if (lang === 'ja' && typeof s.normalize === 'function') {
+    if ((lang === 'ja' || lang === 'ko') && typeof s.normalize === 'function') {
       s = s.normalize('NFKC');
     }
     return s.toLowerCase();
@@ -713,7 +742,7 @@
   var LANG_STATUS = {
     en: { label: 'English', shortLabel: 'ENG', available: true, home: SITE_ORIGIN + '/' },
     ja: { label: '日本語', shortLabel: '日本語', available: true, home: SITE_ORIGIN + '/ja/' },
-    ko: { label: '한국어', shortLabel: '한국어', available: false, home: null },
+    ko: { label: '한국어', shortLabel: '한국어', available: true, home: SITE_ORIGIN + '/ko/' },
     'zh-tw': { label: '繁體中文', shortLabel: '繁中', available: false, home: null }
   };
   var PUBLISHED_PAIRS = {
@@ -773,47 +802,61 @@
   function resolveLanguageMenu(pathname, currentLang, statusOverride, pairsOverride) {
     var status = statusOverride || LANG_STATUS;
     var pairs = pairsOverride || PUBLISHED_PAIRS;
-    var cur = (String(currentLang || 'en').toLowerCase().indexOf('ja') === 0) ? 'ja' : 'en';
+    var rawCur = String(currentLang || 'en').toLowerCase();
+    var cur = rawCur.indexOf('ja') === 0 ? 'ja' : (rawCur.indexOf('ko') === 0 ? 'ko' : 'en');
     var normPath = normalizePathname(pathname);
 
-    var reversePairs = Object.create(null);
-    Object.keys(pairs).forEach(function (enPath) {
-      reversePairs[normalizePathname(pairs[enPath])] = normalizePathname(enPath);
-    });
+    // Strip any active /ja or /ko prefix only to look up verified entries in pairs.
+    var enBasePath = null;
+    if (cur === 'en') {
+      enBasePath = normPath;
+    } else if (cur === 'ja') {
+      Object.keys(pairs).forEach(function (enPath) {
+        if (normalizePathname(pairs[enPath]) === normPath) enBasePath = normalizePathname(enPath);
+      });
+    } else if (cur === 'ko') {
+      Object.keys(pairs).forEach(function (enPath) {
+        if (normalizePathname('/ko' + enPath) === normPath) enBasePath = normalizePathname(enPath);
+      });
+    }
 
     var order = ['en', 'ja', 'ko', 'zh-tw'];
     return order.map(function (code) {
       var cfg = status[code] || { label: code, available: false, home: null };
       var active = code === cur;
 
-      if (code === 'ko' || code === 'zh-tw') {
+      if (code === 'zh-tw' || (!cfg.available && !active)) {
         return { code: code, label: cfg.label, available: false, active: false, href: null };
       }
 
       if (code === 'en') {
-        if (cur === 'en') {
+        if (active) {
           return { code: 'en', label: 'English', available: true, active: true, href: SITE_ORIGIN + normPath };
         }
-        var enMatch = reversePairs[normPath];
-        if (enMatch) {
-          return { code: 'en', label: 'English', available: true, active: false, href: SITE_ORIGIN + enMatch };
+        if (enBasePath && pairs[enBasePath]) {
+          return { code: 'en', label: 'English', available: true, active: false, href: SITE_ORIGIN + enBasePath };
         }
-        // Safe explicit fallback — never guess or strip /ja blindly.
         return { code: 'en', label: 'English Home', available: true, active: false, href: (cfg.home || SITE_ORIGIN + '/') };
       }
 
-      // code === 'ja'
-      if (cur === 'ja') {
-        return { code: 'ja', label: '日本語', available: true, active: true, href: SITE_ORIGIN + normPath };
+      if (code === 'ja') {
+        if (active) {
+          return { code: 'ja', label: '日本語', available: true, active: true, href: SITE_ORIGIN + normPath };
+        }
+        if (enBasePath && pairs[enBasePath]) {
+          return { code: 'ja', label: '日本語', available: true, active: false, href: SITE_ORIGIN + normalizePathname(pairs[enBasePath]) };
+        }
+        return { code: 'ja', label: '日本語トップ', available: true, active: false, href: (cfg.home || SITE_ORIGIN + '/ja/') };
       }
-      if (!cfg.available) {
-        return { code: 'ja', label: '日本語', available: false, active: false, href: null };
+
+      // code === 'ko'
+      if (active) {
+        return { code: 'ko', label: '한국어', available: true, active: true, href: SITE_ORIGIN + normPath };
       }
-      var jaMatch = pairs[normPath];
-      if (jaMatch) {
-        return { code: 'ja', label: '日本語', available: true, active: false, href: SITE_ORIGIN + normalizePathname(jaMatch) };
+      if (enBasePath && pairs[enBasePath]) {
+        return { code: 'ko', label: '한국어', available: true, active: false, href: SITE_ORIGIN + normalizePathname('/ko' + enBasePath) };
       }
-      return { code: 'ja', label: '日本語トップ', available: true, active: false, href: (cfg.home || SITE_ORIGIN + '/ja/') };
+      return { code: 'ko', label: '한국어 홈', available: true, active: false, href: (cfg.home || SITE_ORIGIN + '/ko/') };
     });
   }
 
@@ -831,7 +874,8 @@
     var langBtn = langWrap.querySelector('.nav-lang-btn');
     var langMenu = langWrap.querySelector('.nav-lang-menu');
     var langLabel = langWrap.querySelector('.nav-lang-label');
-    var activeLang = (langWrap.getAttribute('data-current-lang') || lang).toLowerCase().indexOf('ja') === 0 ? 'ja' : 'en';
+    var rawActive = (langWrap.getAttribute('data-current-lang') || lang).toLowerCase();
+    var activeLang = rawActive.indexOf('ja') === 0 ? 'ja' : (rawActive.indexOf('ko') === 0 ? 'ko' : 'en');
 
     if (langBtn && langMenu) {
       if (langLabel) {
@@ -857,7 +901,7 @@
             a.className = 'nav-lang-option' + (entry.active ? ' is-active' : '');
             a.href = entry.href;
             a.setAttribute('role', 'menuitem');
-            a.setAttribute('hreflang', entry.code === 'ja' ? 'ja-JP' : 'en');
+            a.setAttribute('hreflang', entry.code === 'ja' ? 'ja-JP' : (entry.code === 'ko' ? 'ko-KR' : 'en'));
             if (entry.active) a.setAttribute('aria-current', 'page');
 
             var txtSpan = document.createElement('span');

@@ -456,7 +456,8 @@ nav.primary-nav a.active-link {
   line-height: 1;
 }
 
-:lang(ja) .playable-badge {
+:lang(ja) .playable-badge,
+:lang(ko) .playable-badge {
   letter-spacing: 0.2px;
   text-transform: none;
 }
@@ -475,7 +476,8 @@ nav.primary-nav a.active-link {
   max-width: calc(100% - 24px);
 }
 
-:lang(ja) .char-card .playable-badge {
+:lang(ja) .char-card .playable-badge,
+:lang(ko) .char-card .playable-badge {
   letter-spacing: 0.1px;
   font-size: 9.5px;
 }
@@ -518,7 +520,8 @@ nav.primary-nav a.active-link {
     font-size: 8.5px;
   }
 
-  :lang(ja) .char-media .playable-badge {
+  :lang(ja) .char-media .playable-badge,
+  :lang(ko) .char-media .playable-badge {
     font-size: 8.5px;
     letter-spacing: 0.05px;
   }
@@ -546,7 +549,8 @@ nav.primary-nav a.active-link {
   letter-spacing: 0.5px;
 }
 
-:lang(ja) .profile-row .playable-badge {
+:lang(ja) .profile-row .playable-badge,
+:lang(ko) .profile-row .playable-badge {
   letter-spacing: 0.1px;
 }
 
@@ -957,7 +961,8 @@ nav.primary-nav a.active-link {
     vertical-align: bottom;
   }
 
-  :lang(ja) .quick-ref-table thead th {
+  :lang(ja) .quick-ref-table thead th,
+  :lang(ko) .quick-ref-table thead th {
     font-size: 10px;
     letter-spacing: 0.15px;
   }

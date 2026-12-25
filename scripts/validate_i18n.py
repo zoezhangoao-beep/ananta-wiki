@@ -30,7 +30,7 @@ DEFERRED_JA_URLS: set[str] = set()
 DEFERRED_JA_PATHS: set[str] = set()
 
 REQUIRED_SEARCH_KEYS = {"title", "category", "summary", "url", "keywords", "rank"}
-UNRELEASED_LANG_SLUGS = ("/ko/", "/zh-tw/")
+UNRELEASED_LANG_SLUGS = ("/zh-tw/",)
 
 # Hybrid heuristic checks for Japanese pages (warnings only; manual QA still required).
 JP_PLACEHOLDER_PATTERNS = [
@@ -41,6 +41,19 @@ JP_TERM_ERROR_PATTERNS = [
     (re.compile(r"タフィ(?!ー)"), "Possible misspelling 'タフィ' (official spelling: 'タフィー')"),
     (re.compile(r"中霄"), "Possible misspelling '中霄' (official name: '重霄')"),
     (re.compile(r"ノヴァシティ"), "Non-official city name 'ノヴァシティ' (official JP name: '新啓')"),
+]
+
+# Hybrid heuristic checks for Korean pages (warnings only; manual QA still required).
+KO_PLACEHOLDER_PATTERNS = [
+    (re.compile(r"\b(?:TBD|TBC)\b", re.IGNORECASE), "Placeholder token TBD/TBC detected"),
+]
+KO_TERM_ERROR_PATTERNS = [
+    (re.compile(r"혼돈"), "Non-official term '혼돈' detected (official KR term: '카오스')"),
+    (re.compile(r"노바\s*시티"), "Non-official city name '노바 시티' detected (official KR name: '신계' / '신계시')"),
+    (re.compile(r"위란\s*호|웨이란"), "Non-official location name detected (official KR name: '미란호')"),
+    (re.compile(r"밍푸\s*구"), "Non-official location name detected (official KR name: '명포구')"),
+    (re.compile(r"롱치\s*마을|용치촌"), "Non-official location name detected (official KR name: '용서촌')"),
+    (re.compile(r"벨룩시티\s*존"), "Non-official location name detected (official KR name: '석속구')"),
 ]
 
 SITEMAP_NS = {
@@ -455,6 +468,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
     excluded_404_count = 0
     en_pages: list[str] = []
     ja_pages: list[str] = []
+    ko_pages: list[str] = []
 
     for html_path in html_files:
         rel_posix = html_path.relative_to(root).as_posix()
@@ -482,10 +496,13 @@ def validate_repo(root: Path) -> dict[str, Any]:
 
         expected_canon = rel_html_to_canonical(rel_posix)
         is_ja = rel_posix.startswith("ja/")
-        expected_lang = "ja" if is_ja else "en"
+        is_ko = rel_posix.startswith("ko/")
+        expected_lang = "ja" if is_ja else ("ko" if is_ko else "en")
 
         if is_ja:
             ja_pages.append(expected_canon)
+        elif is_ko:
+            ko_pages.append(expected_canon)
         else:
             en_pages.append(expected_canon)
 
@@ -495,6 +512,8 @@ def validate_repo(root: Path) -> dict[str, Any]:
             add_issue(errors, "MISSING_HTML_LANG", "Missing <html lang> attribute", file=rel_posix)
         elif expected_lang == "ja" and not actual_lang.startswith("ja"):
             add_issue(errors, "WRONG_HTML_LANG", f"Expected lang='ja', found lang='{actual_lang}'", file=rel_posix)
+        elif expected_lang == "ko" and not actual_lang.startswith("ko"):
+            add_issue(errors, "WRONG_HTML_LANG", f"Expected lang='ko', found lang='{actual_lang}'", file=rel_posix)
         elif expected_lang == "en" and not actual_lang.startswith("en"):
             add_issue(errors, "WRONG_HTML_LANG", f"Expected lang='en', found lang='{actual_lang}'", file=rel_posix)
 
@@ -521,6 +540,8 @@ def validate_repo(root: Path) -> dict[str, Any]:
         # og:locale advisory check
         if is_ja and parser.og_locale and parser.og_locale != "ja_JP":
             add_issue(warnings, "OG_LOCALE_MISMATCH", f"JP page og:locale is '{parser.og_locale}', expected 'ja_JP'", file=rel_posix)
+        elif is_ko and parser.og_locale != "ko_KR":
+            add_issue(warnings, "OG_LOCALE_MISMATCH", f"KO page og:locale is '{parser.og_locale}', expected 'ko_KR'", file=rel_posix)
 
         # Duplicate hreflang codes check
         hreflang_map: dict[str, str] = {}
@@ -573,6 +594,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
                     )
                 if (
                     not is_ja
+                    and not is_ko
                     and rel_posix != "index.html"
                     and href.rstrip("/") == f"{SITE_ORIGIN}/ja"
                     and "日本語トップ" not in txt
@@ -585,7 +607,8 @@ def validate_repo(root: Path) -> dict[str, Any]:
                         url=href,
                     )
 
-        # Check local internal href/src paths on /ja/ pages (and flag broken site-local links on EN too as warnings).
+        # Check local internal href/src paths on /ja/ and /ko/ pages (and flag broken site-local links on EN too as warnings).
+        is_localized = is_ja or is_ko
         for ref in parser.local_refs:
             target = resolve_local_target(root, html_path, ref["value"])
             if target is None:
@@ -594,7 +617,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
                 target.relative_to(root)
             except ValueError:
                 add_issue(
-                    errors if is_ja else warnings,
+                    errors if is_localized else warnings,
                     "LOCAL_PATH_ESCAPES_ROOT",
                     f"{ref['tag']}[{ref['attr']}] escapes repo root: {ref['value']}",
                     file=rel_posix,
@@ -602,18 +625,23 @@ def validate_repo(root: Path) -> dict[str, Any]:
                 continue
             if not target.exists():
                 add_issue(
-                    errors if is_ja else warnings,
+                    errors if is_localized else warnings,
                     "BROKEN_LOCAL_PATH",
                     f"Broken {ref['tag']}[{ref['attr']}] target: {ref['value']}",
                     file=rel_posix,
                 )
 
-        # Hybrid JP wording/terminology QA warnings.
+        # Hybrid JP / KO wording/terminology QA warnings.
         if is_ja:
             body_text = " ".join(parser.body_text_parts)
             for pattern, msg in JP_PLACEHOLDER_PATTERNS + JP_TERM_ERROR_PATTERNS:
                 if pattern.search(body_text):
                     add_issue(warnings, "JP_TEXT_QA", msg, file=rel_posix)
+        elif is_ko:
+            body_text = " ".join(parser.body_text_parts)
+            for pattern, msg in KO_PLACEHOLDER_PATTERNS + KO_TERM_ERROR_PATTERNS:
+                if pattern.search(body_text):
+                    add_issue(warnings, "KO_TEXT_QA", msg, file=rel_posix)
 
         if expected_canon in public_pages:
             add_issue(
@@ -627,6 +655,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
             public_pages[expected_canon] = {
                 "rel_path": rel_posix,
                 "is_ja": is_ja,
+                "is_ko": is_ko,
                 "hreflang_map": hreflang_map,
                 "noindex": is_noindex(parser.robots_content),
             }
@@ -638,7 +667,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
             continue
 
         # Must include self-reference when hreflang is present.
-        self_lang = "ja-JP" if info["is_ja"] else "en"
+        self_lang = "ja-JP" if info["is_ja"] else ("ko-KR" if info["is_ko"] else "en")
         if hl_map.get(self_lang) != url:
             add_issue(
                 errors,
@@ -651,7 +680,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
         # Validate targets & reciprocity.
         for code, target_url in sorted(hl_map.items()):
             if code == "x-default":
-                if not info["is_ja"] and target_url != url:
+                if not info["is_ja"] and not info["is_ko"] and target_url != url:
                     add_issue(
                         errors,
                         "X_DEFAULT_NOT_EN",
@@ -659,13 +688,13 @@ def validate_repo(root: Path) -> dict[str, Any]:
                         file=info["rel_path"],
                         url=target_url,
                     )
-                elif info["is_ja"]:
+                elif info["is_ja"] or info["is_ko"]:
                     en_target = hl_map.get("en")
                     if not en_target or target_url != en_target:
                         add_issue(
                             errors,
                             "X_DEFAULT_NOT_EN",
-                            f"x-default on JP page must match its EN counterpart '{en_target}', found '{target_url}'",
+                            f"x-default on localized page must match its EN counterpart '{en_target}', found '{target_url}'",
                             file=info["rel_path"],
                             url=target_url,
                         )
@@ -692,7 +721,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
                 )
                 continue
 
-            expected_back_code = "ja-JP" if info["is_ja"] else "en"
+            expected_back_code = "ja-JP" if info["is_ja"] else ("ko-KR" if info["is_ko"] else "en")
             back_href = target_info["hreflang_map"].get(expected_back_code)
             if back_href != url:
                 add_issue(
@@ -713,6 +742,14 @@ def validate_repo(root: Path) -> dict[str, Any]:
         warnings,
         required=len(ja_pages) > 0,
     )
+    ko_idx = validate_search_index(
+        root,
+        "assets/search/search-index-ko.json",
+        "ko/",
+        errors,
+        warnings,
+        required=len(ko_pages) > 0,
+    )
 
     paired_count = sum(1 for info in public_pages.values() if info["hreflang_map"])
 
@@ -723,12 +760,15 @@ def validate_repo(root: Path) -> dict[str, Any]:
             "public_canonical_pages": len(public_pages),
             "en_pages": len(en_pages),
             "ja_pages": len(ja_pages),
+            "ko_pages": len(ko_pages),
             "excluded_404_files": excluded_404_count,
             "sitemap_urls": sitemap_count,
             "pages_with_hreflang": paired_count,
             "en_search_index_entries": en_idx["entries"],
             "ja_search_index_present": ja_idx["exists"],
             "ja_search_index_entries": ja_idx["entries"],
+            "ko_search_index_present": ko_idx["exists"],
+            "ko_search_index_entries": ko_idx["entries"],
             "error_count": len(errors),
             "warning_count": len(warnings),
         },
@@ -755,12 +795,13 @@ def main(argv: list[str] | None = None) -> int:
         print("=== ANANTA Wiki i18n Validation Summary ===")
         print(f"Root:                   {result['root']}")
         print(f"Total HTML (excl docs): {s.get('total_html_files', 0)}")
-        print(f"Public canonical pages: {s.get('public_canonical_pages', 0)} (EN: {s.get('en_pages', 0)}, JA: {s.get('ja_pages', 0)})")
+        print(f"Public canonical pages: {s.get('public_canonical_pages', 0)} (EN: {s.get('en_pages', 0)}, JA: {s.get('ja_pages', 0)}, KO: {s.get('ko_pages', 0)})")
         print(f"Excluded 404.html:      {s.get('excluded_404_files', 0)}")
         print(f"Sitemap URLs:           {s.get('sitemap_urls', 0)}")
         print(f"Pages with hreflang:    {s.get('pages_with_hreflang', 0)}")
         print(f"EN search-index items:  {s.get('en_search_index_entries', 0)}")
         print(f"JA search-index:        {'present (' + str(s.get('ja_search_index_entries', 0)) + ' items)' if s.get('ja_search_index_present') else 'not present (optional until JA launch)'}")
+        print(f"KO search-index:        {'present (' + str(s.get('ko_search_index_entries', 0)) + ' items)' if s.get('ko_search_index_present') else 'not present (optional until KO launch)'}")
         print(f"Errors:                 {s.get('error_count', 0)}")
         print(f"Warnings:               {s.get('warning_count', 0)}")
 

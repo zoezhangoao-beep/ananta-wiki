@@ -1550,8 +1550,9 @@ footer .footer-notice .footer-contact a:focus-visible {
   text-underline-offset: 3px;
 }
 
-/* Japanese typography adjustments for Download page */
-html:lang(ja) .dl-badge {
+/* Japanese & Korean typography adjustments for Download page */
+html:lang(ja) .dl-badge,
+html:lang(ko) .dl-badge {
   white-space: normal;
   font-size: 11px;
   letter-spacing: 0.2px;
@@ -1559,11 +1560,15 @@ html:lang(ja) .dl-badge {
 
 html:lang(ja) .dl-card-desc,
 html:lang(ja) .dl-facts,
-html:lang(ja) .dl-related-card p {
+html:lang(ja) .dl-related-card p,
+html:lang(ko) .dl-card-desc,
+html:lang(ko) .dl-facts,
+html:lang(ko) .dl-related-card p {
   line-height: 1.65;
 }
 
-html:lang(ja) .dl-btn {
+html:lang(ja) .dl-btn,
+html:lang(ko) .dl-btn {
   white-space: normal;
   line-height: 1.4;
 }

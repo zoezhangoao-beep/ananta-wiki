@@ -598,11 +598,24 @@ html:lang(ja) body {
   line-height: 1.75;
 }
 
+html:lang(ko) body {
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Nanum Gothic", sans-serif;
+  line-height: 1.75;
+  word-break: keep-all;
+}
+
 html:lang(ja) h1,
 html:lang(ja) h2,
 html:lang(ja) h3 {
   line-height: 1.35;
   letter-spacing: 0.02em;
+}
+
+html:lang(ko) h1,
+html:lang(ko) h2,
+html:lang(ko) h3 {
+  line-height: 1.35;
+  letter-spacing: 0.01em;
 }
 
 html:lang(ja) .navbar nav.primary-nav > a,
@@ -611,24 +624,35 @@ html:lang(ja) .navbar nav.primary-nav .nav-link {
   letter-spacing: 0.02em;
 }
 
-html:lang(ja) .nav-search-cat {
+html:lang(ko) .navbar nav.primary-nav > a,
+html:lang(ko) .navbar nav.primary-nav .nav-link {
+  font-size: 13.5px;
+  letter-spacing: 0.01em;
+}
+
+html:lang(ja) .nav-search-cat,
+html:lang(ko) .nav-search-cat {
   text-transform: none;
   letter-spacing: 0.02em;
 }
 
 html:lang(ja) .nav-search-desc,
-html:lang(ja) .nav-search-empty-sub {
+html:lang(ja) .nav-search-empty-sub,
+html:lang(ko) .nav-search-desc,
+html:lang(ko) .nav-search-empty-sub {
   line-height: 1.6;
   overflow-wrap: break-word;
 }
 
-html:lang(ja) .data-table th {
+html:lang(ja) .data-table th,
+html:lang(ko) .data-table th {
   white-space: normal;
   overflow-wrap: break-word;
   line-height: 1.45;
 }
 
-html:lang(ja) .data-table td {
+html:lang(ja) .data-table td,
+html:lang(ko) .data-table td {
   overflow-wrap: break-word;
   line-height: 1.6;
 }
@@ -638,7 +662,13 @@ html:lang(ja) .item-qty,
 html:lang(ja) .reward-status-badge,
 html:lang(ja) .badge-reference,
 html:lang(ja) .status-tag-blue,
-html:lang(ja) .badge-confirmed {
+html:lang(ja) .badge-confirmed,
+html:lang(ko) .char-status,
+html:lang(ko) .item-qty,
+html:lang(ko) .reward-status-badge,
+html:lang(ko) .badge-reference,
+html:lang(ko) .status-tag-blue,
+html:lang(ko) .badge-confirmed {
   white-space: normal;
   text-align: center;
   line-height: 1.35;
@@ -646,7 +676,10 @@ html:lang(ja) .badge-confirmed {
 
 html:lang(ja) .related-card h3,
 html:lang(ja) .related-card h4,
-html:lang(ja) .related-card-title {
+html:lang(ja) .related-card-title,
+html:lang(ko) .related-card h3,
+html:lang(ko) .related-card h4,
+html:lang(ko) .related-card-title {
   min-width: 0;
   overflow-wrap: break-word;
 }
@@ -654,31 +687,38 @@ html:lang(ja) .related-card-title {
 /* Preserve continuous rendering for brand mark, codes, and identifiers */
 html:lang(ja) .logo,
 html:lang(ja) .code-token,
-html:lang(ja) code {
+html:lang(ja) code,
+html:lang(ko) .logo,
+html:lang(ko) .code-token,
+html:lang(ko) code {
   overflow-wrap: normal;
   word-break: normal;
 }
 
 @media (max-width: 900px) {
-  html:lang(ja) .navbar nav.primary-nav .nav-dropdown a {
+  html:lang(ja) .navbar nav.primary-nav .nav-dropdown a,
+  html:lang(ko) .navbar nav.primary-nav .nav-dropdown a {
     white-space: normal;
     line-height: 1.45;
   }
 }
 
 @media (max-width: 640px) {
-  html:lang(ja) .news-tag {
+  html:lang(ja) .news-tag,
+  html:lang(ko) .news-tag {
     white-space: normal;
   }
 
-  html:lang(ja) .news-card-meta {
+  html:lang(ja) .news-card-meta,
+  html:lang(ko) .news-card-meta {
     flex-wrap: wrap;
     row-gap: 6px;
   }
 }
 
 @media (max-width: 480px) {
-  html:lang(ja) .nav-search-item-top {
+  html:lang(ja) .nav-search-item-top,
+  html:lang(ko) .nav-search-item-top {
     flex-wrap: wrap;
   }
 }
@@ -997,18 +1037,22 @@ a.nav-lang-option:focus-visible {
     min-width: 0;
   }
 
-  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav {
+  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav,
+  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav {
     gap: clamp(8px, 2.2vw, 16px);
     padding-inline: 0;
   }
 
   html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav > a,
-  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-link {
+  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-link,
+  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav > a,
+  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-link {
     font-size: 12.5px;
     letter-spacing: 0.01em;
   }
 
-  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-drop-toggle {
+  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-drop-toggle,
+  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-drop-toggle {
     min-width: 14px;
     padding: 0 1px;
     margin-left: 1px;
@@ -1039,12 +1083,15 @@ a.nav-lang-option:focus-visible {
     gap: clamp(8px, 2.8vw, 14px);
   }
 
-  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav {
+  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav,
+  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav {
     gap: 8px;
   }
 
   html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav > a,
-  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-link {
+  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-link,
+  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav > a,
+  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-link {
     font-size: 12px;
     letter-spacing: 0;
   }

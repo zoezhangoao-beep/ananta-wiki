@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="무한대 ANANTA(아난타) 전투 시스템 가이드입니다. 공식 영상에서 확인된 격투 액션, 환경 오브젝트 활용, 무기 탈취, 회피·카운터, NPC 공격 가능 여부 발표 현황을 정리했습니다.">
+  <link rel="canonical" href="https://anantawiki.app/ko/guides/combat-guide.html">
+  <link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/combat-guide.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/combat-guide.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/guides/combat-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://anantawiki.app/guides/combat-guide.html">
+  <title>무한대 ANANTA(아난타) 전투 시스템 가이드｜격투·카운터·무기 탈취·NPC</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:site_name" content="ANANTA Wiki">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:title" content="무한대 ANANTA(아난타) 전투 시스템 가이드｜격투·카운터·무기 탈취·NPC">
+  <meta property="og:description" content="무한대 ANANTA(아난타) 전투 시스템 가이드입니다. 공식 영상에서 확인된 격투 액션, 환경 오브젝트 활용, 무기 탈취, 회피·카운터, NPC 공격 가능 여부 발표 현황을 정리했습니다.">
+  <meta property="og:url" content="https://anantawiki.app/ko/guides/combat-guide.html">
+  <meta property="og:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="무한대 ANANTA(아난타) 전투 시스템 가이드">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="무한대 ANANTA(아난타) 전투 시스템 가이드｜격투·카운터·무기 탈취·NPC">
+  <meta name="twitter:description" content="무한대 ANANTA(아난타) 전투 시스템 가이드입니다. 공식 영상에서 확인된 격투 액션, 환경 오브젝트 활용, 무기 탈취, 회피·카운터, NPC 공격 가능 여부 발표 현황을 정리했습니다.">
+  <meta name="twitter:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="무한대 ANANTA(아난타) 전투 시스템 가이드">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://anantawiki.app/ko/guides/combat-guide.html#article",
+        "headline": "무한대 ANANTA(아난타) 전투 시스템 가이드｜격투·카운터·무기 탈취·NPC",
+        "description": "무한대 ANANTA(아난타) 전투 시스템 가이드입니다. 공식 영상에서 확인된 격투 액션, 환경 오브젝트 활용, 무기 탈취, 회피·카운터, NPC 공격 가능 여부 발표 현황을 정리했습니다.",
+        "dateModified": "2026-12-24",
+        "url": "https://anantawiki.app/ko/guides/combat-guide.html",
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://anantawiki.app/ko/guides/combat-guide.html" },
+        "image": [
+          "https://anantawiki.app/assets/images/weapons/steam-ss-2969f29a.webp",
+          "https://anantawiki.app/assets/images/weapons/steam-ss-51b598f3.webp",
+          "https://anantawiki.app/assets/images/og-cover.jpg"
+        ],
+        "author": { "@type": "Organization", "name": "ANANTA Wiki", "url": "https://anantawiki.app/" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ANANTA Wiki",
+          "url": "https://anantawiki.app/",
+          "logo": { "@type": "ImageObject", "url": "https://anantawiki.app/apple-touch-icon.png" }
+        },
+        "isPartOf": { "@id": "https://anantawiki.app/ko/#website" },
+        "breadcrumb": { "@id": "https://anantawiki.app/ko/guides/combat-guide.html#breadcrumb" },
+        "inLanguage": "ko-KR"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://anantawiki.app/ko/guides/combat-guide.html#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://anantawiki.app/ko/" },
+          { "@type": "ListItem", "position": 2, "name": "공략 가이드", "item": "https://anantawiki.app/ko/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "전투 가이드", "item": "https://anantawiki.app/ko/guides/combat-guide.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://anantawiki.app/ko/guides/combat-guide.html#faq",
+        "isPartOf": { "@id": "https://anantawiki.app/ko/guides/combat-guide.html" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "일반 시민이나 NPC를 공격하거나 처치할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "일반 시민 공격·처치 가능 여부는 공식 발표되지 않았습니다. 공식 영상에서 확인된 것은 적대 대상과의 전투, 무기 탈취, 리키(순찰청 NCCA)의 단속·체포, 고양이 쓰다듬기 같은 일상 상호작용입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "어떤 전투 스타일과 무기가 확인되었나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "격투 액션, 중소의 숨은 고수에게 배우는 비전 유파 전환, 총기, 적 무기 탈취, 적을 대형 쓰레기통에 던지는 연출, 골프채·쓰레기통·쇠파이프 같은 환경 오브젝트 활용이 공식 소개되었습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "전투 중 적의 무기를 빼앗아 쓸 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네. NetEase Games 공식 발표와 PlayStation.Blog에서 적을 무장 해제해 무기를 탈취하고 그 자리에서 전투 스타일을 바꿀 수 있다고 명시했습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "전투에서 캐릭터별 역할 전환은 어떻게 이루어지나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "임무 상황에 따라 캡틴, 타피(Taffy, 오토바이 이동·추격), 리키(순찰청 NCCA 신원 확인·체포), 세이머(CCTV·전자 잠금장치 해킹) 역할을 전환하는 장면이 공개되었습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/guides/guides.css">
+  <link rel="stylesheet" href="/assets/search/search.css">
+  <style>
+    .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
+    .nav-upcoming-item { display: block; padding: 9px 14px; font-size: 13px; color: #9699a6; cursor: default; white-space: nowrap; }
+    .nav-upcoming-item small { font-size: 11px; color: #7e818e; margin-left: 4px; }
+    @media (max-width: 640px) { .navbar nav.primary-nav > a:first-child { margin-right: 4px; } }
+    #sec-npc-answer { margin-bottom: 24px; }
+    #sec-npc-answer .ev-chip { display: inline-block; padding: 3px 8px; border-radius: 4px; font-size: 10.5px; font-weight: 700; white-space: nowrap; }
+    #sec-npc-answer .ev-shown { background: rgba(114, 189, 255, 0.14); border: 1px solid rgba(114, 189, 255, 0.42); color: #8fd0ff; }
+    #sec-npc-answer .ev-confirmed { background: rgba(216, 184, 121, 0.14); border: 1px solid rgba(216, 184, 121, 0.42); color: var(--gold); }
+    #sec-npc-answer .ev-not { background: rgba(153, 155, 165, 0.14); border: 1px solid rgba(153, 155, 165, 0.38); color: #c8cad2; }
+    #sec-npc-answer .ev-inf { background: rgba(232, 132, 114, 0.14); border: 1px solid rgba(232, 132, 114, 0.42); color: #f1a798; }
+    .table-scroll-hint { display: none; font-size: 11.5px; color: #9b9ea9; margin: 0 0 6px; text-align: right; }
+    @media (max-width: 768px) { .table-scroll-hint { display: block; } }
+    @media (max-width: 640px) {
+      #sec-npc-answer .data-table { min-width: 540px; font-size: 13px; }
+      #sec-npc-answer .data-table th, #sec-npc-answer .data-table td { padding: 10px 11px; }
+    }
+    footer .footer-links span.footer-upcoming { display: inline-flex; align-items: center; min-height: 36px; padding: 3px 0; font-size: 13px; color: #7f828e; }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7NM16BHMZB');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpqsyp4grl");
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="/ko/" class="logo">ANANTA <span>WIKI</span></a>
+      <nav class="primary-nav" aria-label="메인 내비게이션">
+        <a href="/ko/">홈</a>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/characters/" class="nav-link">캐릭터</a>
+          <button type="button" class="nav-drop-toggle" aria-label="캐릭터 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="캐릭터 하위 메뉴">
+            <a href="/ko/characters/#character-roster" role="menuitem">캐릭터 목록</a>
+            <a href="/ko/characters/#factions" role="menuitem">조직·진영 개요</a>
+            <a href="/ko/characters/#quick-reference" role="menuitem">요약표·전환 목록</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/locations/" class="nav-link">데이터베이스</a>
+          <button type="button" class="nav-drop-toggle" aria-label="데이터베이스 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="데이터베이스 하위 메뉴">
+            <a href="/ko/locations/" role="menuitem">지도·지역</a>
+            <a href="/ko/weapons/" role="menuitem">무기·장비</a>
+            <a href="/ko/items/" role="menuitem">아이템·재화</a>
+            <a href="/ko/missions/" role="menuitem">임무·의뢰</a>
+            <a href="/ko/mechanics/" role="menuitem">게임 시스템</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ko/factions/" role="menuitem">조직·세력</a>
+            <a href="/ko/worldview/" role="menuitem">세계관·스토리</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/guides/" class="nav-link active-link">가이드</a>
+          <button type="button" class="nav-drop-toggle" aria-label="가이드 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="가이드 하위 메뉴">
+            <a href="/ko/guides/" role="menuitem">공략 가이드 전체보기</a>
+            <a href="/ko/guides/beginners-guide.html" role="menuitem">초보자 가이드</a>
+            <a href="/ko/guides/combat-guide.html" role="menuitem" class="is-current" aria-current="page">전투 가이드</a>
+            <a href="/ko/guides/exploration-guide.html" role="menuitem">탐색·이동 가이드</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ko/release-date/" role="menuitem">출시일·오픈 시간</a>
+            <a href="/ko/system-requirements/" role="menuitem">권장 사양·용량</a>
+            <a href="/ko/pre-registration/" role="menuitem">사전예약·보상</a>
+            <a href="/ko/codes/" role="menuitem">쿠폰 코드</a>
+            <a href="/ko/download/" role="menuitem">다운로드</a>
+          </div>
+        </div>
+        <a href="/ko/news/">뉴스</a>
+      </nav>
+
+      <div class="nav-search-wrap" data-lang="ko" data-search-base="/ko/" data-search-index="/assets/search/search-index-ko.json">
+        <div class="nav-search">
+          <span class="nav-search-icon" aria-hidden="true">⌕</span>
+          <input id="header-search" type="search" placeholder="위키 검색..." aria-label="ANANTA Wiki 검색" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+          <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="검색어 지우기" hidden>✕</button>
+        </div>
+        <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="검색 결과" hidden></div>
+      </div>
+      <div class="nav-lang-wrap" data-current-lang="ko">
+        <button type="button" class="nav-lang-btn" aria-label="언어 선택" aria-haspopup="menu" aria-expanded="false" aria-controls="nav-lang-menu">
+          <svg class="nav-lang-globe" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          <span class="nav-lang-label"><span class="nav-lang-label-full">한국어</span><span class="nav-lang-label-short" aria-hidden="true">한국어</span></span>
+          <svg class="nav-lang-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        <div class="nav-lang-menu" id="nav-lang-menu" role="menu" aria-label="지원 언어" hidden>
+          <a class="nav-lang-option" href="https://anantawiki.app/guides/combat-guide.html" role="menuitem" hreflang="en"><span>English</span></a>
+          <a class="nav-lang-option" href="https://anantawiki.app/ja/guides/combat-guide.html" role="menuitem" hreflang="ja-JP"><span>日本語</span></a>
+          <a class="nav-lang-option is-active" href="https://anantawiki.app/ko/guides/combat-guide.html" role="menuitem" hreflang="ko-KR" aria-current="page"><span>한국어</span><span class="nav-lang-check" aria-hidden="true">✓</span></a>
+          <span class="nav-lang-option is-disabled" role="menuitem" aria-disabled="true" tabindex="-1">繁體中文</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="guide-main" id="top">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="/ko/">홈</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="/ko/guides/">공략 가이드</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="current" aria-current="page">전투 가이드</span>
+      </nav>
+
+      <section class="guide-hero">
+        <div class="guide-hero-top">
+          <span class="guide-eyebrow">전투 해설</span>
+          <span class="status-pill">출시 전 요약</span>
+        </div>
+        <h1>무한대 ANANTA 전투 시스템 가이드</h1>
+        <p class="guide-intro">
+          공식 발표, PlayStation.Blog, 게임플레이 영상에서 확인된 무한대 (ANANTA, 아난타)의 격투 액션, 환경 오브젝트 활용, 카운터·회피, 적 세력 및 NPC 상호작용 규칙을 정리했습니다. 무기 종류와 총기 정보는 <a class="inline-link" href="/ko/weapons/">무기·장비 목록</a>에서도 볼 수 있습니다.
+        </p>
+        <div class="quick-nav-links">
+          <a class="quick-pill" href="#sec-npc-answer">NPC 공격 가능 여부</a>
+          <a class="quick-pill" href="#sec-1">격투·환경 아이템</a>
+          <a class="quick-pill" href="#sec-2">무기 탈취·카운터·조작</a>
+          <a class="quick-pill" href="#sec-npc">NPC·순찰 요소</a>
+          <a class="quick-pill" href="#sec-3">적 세력·역할 전환</a>
+          <a class="quick-pill" href="#sec-5">자주 묻는 질문</a>
+        </div>
+      </section>
+
+      <section class="content-card" id="sec-npc-answer" aria-labelledby="npc-answer-heading">
+        <div class="content-card-head">
+          <h2 id="npc-answer-heading">결론: 일반 시민이나 NPC를 공격·처치할 수 있나요?</h2>
+          <span class="badge-tbc">현재 미공개</span>
+        </div>
+        <p>
+          일반 시민을 자유롭게 공격하거나 처치할 수 있는지에 대해서는 <strong>공식 발표되지 않았습니다. 공식 발표가 확인되면 즉시 업데이트하겠습니다.</strong> 현재 공개된 영상에서는 적대 세력과의 전투, 무기 탈취, 리키(순찰청 NCCA)의 신원 확인과 체포, 고양이 쓰다듬기 같은 일상적 상호작용만 소개되었습니다.
+        </p>
+        <p class="table-scroll-hint">※표는 좌우로 스크롤할 수 있습니다</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>항목</th>
+                <th>정보 상태</th>
+                <th>공식 자료로 확인되는 범위</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>적대 대상과의 전투</strong></td>
+                <td><span class="ev-chip ev-shown">영상 공개됨</span></td>
+                <td>적대 상대를 향한 격투·총기·환경 오브젝트 액션이 공개되었습니다.</td>
+              </tr>
+              <tr>
+                <td><strong>적 무기 탈취</strong></td>
+                <td><span class="ev-chip ev-confirmed">공식 확인됨</span></td>
+                <td>NetEase Games 공식 발표(2025-09-22) 및 PlayStation.Blog(2026-12-07)에서 명시되었습니다.</td>
+              </tr>
+              <tr>
+                <td><strong>리키(NCCA) 순찰·체포</strong></td>
+                <td><span class="ev-chip ev-shown">영상 공개됨</span></td>
+                <td>신원 확인과 용의자 체포를 수행하는 법 집행 장면이 소개되었습니다.</td>
+              </tr>
+              <tr>
+                <td><strong>고양이 교감·휴대폰 확인</strong></td>
+                <td><span class="ev-chip ev-shown">영상 공개됨</span></td>
+                <td>비전투 도시 생활 및 거리 상호작용 요소로 소개되었습니다.</td>
+              </tr>
+              <tr>
+                <td><strong>일반 시민 공격·처치</strong></td>
+                <td><span class="ev-chip ev-not">미공개 상태</span></td>
+                <td>일반 시민 공격, 피해, 처치 가능 여부에 관한 규칙은 발표되지 않았습니다.</td>
+              </tr>
+              <tr>
+                <td><strong>적 전투 규칙의 시민 적용</strong></td>
+                <td><span class="ev-chip ev-inf">추론 주의</span></td>
+                <td>적대 전투 영상만으로 시민 공격 규칙을 단정할 수 없습니다.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="source-citation">
+          <strong>출처:</strong>
+          <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase Games 공식 발표(2025-09-22) ↗</a> ·
+          <a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">PlayStation.Blog(2026-12-07) ↗</a>
+        </div>
+      </section>
+
+      <div class="guide-layout is-sidebar-first">
+        <div class="guide-article">
+          <article class="content-card" id="sec-1">
+            <div class="content-card-head">
+              <h2>1. 격투 액션·비전 유파·환경 오브젝트</h2>
+              <span class="badge-confirmed">공식 정보</span>
+            </div>
+            <p>
+              무한대 (ANANTA)의 전투는 쿵푸 액션 영화처럼 역동적인 격투 연출에 도시의 물리 오브젝트를 결합한 스타일이 특징입니다.
+            </p>
+            <h3>1.1 즉석 거리 무기와 중소의 고수 유파</h3>
+            <p>
+              골목과 상점, 공사 현장에서 전투가 벌어지면 주변 사물이 그대로 무기가 됩니다. 공식 발표에서는 <strong>골프채</strong>, <strong>쓰레기통</strong>, <strong>쇠파이프</strong> 활용과 <strong>적을 대형 쓰레기통(덤프스터)에 던져 넣는</strong> 액션이 소개되었습니다. 또한 <a class="inline-link" href="/ko/locations/#chongxiao">중소</a>에서는 은거하는 무술 고수에게 비전 유파를 배워 전투 중 자유롭게 전환할 수 있습니다.
+            </p>
+            <h3>1.2 입체적인 도시 지형을 살린 난전</h3>
+            <p>
+              전투는 막힌 아레나가 아니라 거리, 건물 내부, 옥상 비계처럼 높낮이가 살아 있는 도시 공간에서 끊김 없이 이어집니다. 확인된 무기 분류는 <a class="inline-link" href="/ko/weapons/">무기·장비 데이터베이스</a>에서 확인하세요.
+            </p>
+            <p class="table-scroll-hint">※표는 좌우로 스크롤할 수 있습니다</p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>전투 액션</th>
+                    <th>공식 확인 특징</th>
+                    <th>유리한 활용 상황</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>맨손 격투·비전 유파</strong></td>
+                    <td>연속 타격과 발차기, 중소에서 익히는 전환 가능 유파</td>
+                    <td>좁은 골목이나 실내 근접전</td>
+                  </tr>
+                  <tr>
+                    <td><strong>거리 즉석 무기 (쇠파이프·골프채)</strong></td>
+                    <td>전투 구역에 배치된 오브젝트를 주워 활용</td>
+                    <td>다수의 적 견제 및 경직 유도</td>
+                  </tr>
+                  <tr>
+                    <td><strong>탈취한 적의 총기</strong></td>
+                    <td>무장한 적에게서 무기를 빼앗아 즉시 반격</td>
+                    <td>원거리 위협 대응 및 스타일 전환</td>
+                  </tr>
+                  <tr>
+                    <td><strong>중량 오브젝트·대형 쓰레기통</strong></td>
+                    <td>쓰레기통 투척 및 적을 쓰레기통에 던지기</td>
+                    <td>포위 상황에서의 다수 적 제어</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="guide-figure">
+              <img src="/assets/images/weapons/steam-ss-2969f29a.webp" alt="옥상 공사 현장에서 골프채를 휘두르는 캡틴" width="1280" height="720" loading="lazy" decoding="async">
+              <figcaption>공식 Steam 스크린샷: 옥상 공사 현장에서 골프채를 활용해 전투를 펼치는 장면.</figcaption>
+            </figure>
+            <div class="source-citation">
+              <strong>출처:</strong>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase Games 공식 발표 ↗</a> ·
+              <a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">PlayStation.Blog(2026-12-07) ↗</a>
+            </div>
+          </article>
+
+          <article class="content-card" id="sec-2">
+            <div class="content-card-head">
+              <h2>2. 무기 탈취·회피·카운터와 전투 조작</h2>
+              <span class="badge-confirmed">공식 정보</span>
+            </div>
+            <ul class="fact-list">
+              <li><strong>무장 해제·무기 탈취:</strong> 기본 장비 외에도 적대 대상의 무기를 빼앗아 그 자리에서 곧바로 사용할 수 있습니다.</li>
+              <li><strong>회피·방어·카운터:</strong> 적의 움직임을 읽고 타이밍에 맞춰 <strong>회피</strong>와 <strong>방어</strong>를 수행한 뒤 <strong>카운터 공격</strong>으로 반격하는 흐름이 소개되었습니다.</li>
+              <li><strong>격투·총기 자연 전환:</strong> 근접 격투 콤보에서 거리가 벌어졌을 때 총격이나 오브젝트 투척으로 매끄럽게 이어지는 전투 연출이 확인됩니다.</li>
+            </ul>
+            <h3>2.1 컨트롤러 기능 및 조작 키 공개 현황</h3>
+            <p>
+              PlayStation Store에서는 PS5 버전에 대해 <strong>진동 기능 및 트리거 효과 필수</strong>라고 표기하고 있습니다. PC·PS5·모바일 각각의 상세 키 배치와 버튼 할당, 터치 레이아웃은 공식 발표되지 않았습니다.
+            </p>
+            <figure class="guide-figure">
+              <img src="/assets/images/weapons/steam-ss-51b598f3.webp" alt="맨손 격투전에서 상대의 공격을 막아내는 캡틴" width="1280" height="720" loading="lazy" decoding="async">
+              <figcaption>공식 Steam 스크린샷: 근접 격투에서 방어 및 카운터를 시도하는 장면.</figcaption>
+            </figure>
+            <div class="source-citation">
+              <strong>출처:</strong>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase Games 공식 발표(2025-09-22) ↗</a>
+            </div>
+          </article>
+
+          <article class="content-card" id="sec-npc">
+            <div class="content-card-head">
+              <h2>3. NPC 상호작용과 법 집행 (순찰·체포)</h2>
+              <span class="badge-confirmed">공식 프리뷰</span>
+            </div>
+            <ul class="fact-list">
+              <li><strong>도시 NPC와 일상 이벤트:</strong> 각 구역의 NPC가 자연스럽게 행동하며 공원에서 고양이 쓰다듬기, 행인 휴대폰 엿보기, 무모한 길거리 레이싱 같은 다양한 도시 이벤트가 소개되었습니다.</li>
+              <li><strong>순찰청(NCCA) 단속·체포 (리키):</strong> 공식 프리뷰에서는 <a class="inline-link" href="/ko/characters/richie.html">리키</a>가 용의자 신원을 확인하고 체포하는 장면이 그려지며, 공식 소개에서는 협조하지 않는 불량배들에게 주먹을 조심하라는 문구가 등장합니다. 치안 시스템 전반은 <a class="inline-link" href="/ko/mechanics/">게임 시스템 목록</a>에서도 확인할 수 있습니다.</li>
+            </ul>
+            <div class="source-citation">
+              <strong>출처:</strong>
+              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase 공식 발표 ↗</a> ·
+              <a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">PlayStation.Blog(2026-12-07) ↗</a>
+            </div>
+          </article>
+
+          <article class="content-card" id="sec-3">
+            <div class="content-card-head">
+              <h2>4. 공개된 적대 위협과 역할 전환</h2>
+              <span class="badge-confirmed">공식 정보</span>
+            </div>
+            <ul class="fact-list">
+              <li><strong>카오스 이상 현상 (Maniac Chaos 등):</strong> 카오스 대책국(ACD)이 대응하는 도시 이상 현상입니다. 2025년 9월 영상에서 도로 위 대혼란 장면이 주목을 받았습니다.</li>
+              <li><strong>거리 갱단:</strong> 캡틴 공식 소개문의 로큰롤 광신도 갱단 언급과 NetEase 개요의 갱단 항쟁 이벤트가 확인됩니다.</li>
+              <li><strong>무장 적·불량배:</strong> 무기 탈취 대상이 되는 무장 적과 리키 소개에 언급된 거리 불량배가 포함됩니다. 참고로 Vault Security 등 기업 보안 문구는 <a class="inline-link" href="/ko/weapons/#agency-lore">무기·조직 로어 항목</a>에서 세계관 설정으로 구분해 정리했습니다.</li>
+            </ul>
+
+            <h3>4.1 팀 내 역할 전환</h3>
+            <p class="table-scroll-hint">※표는 좌우로 스크롤할 수 있습니다</p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>캐릭터</th>
+                    <th>전투·임무 역할</th>
+                    <th>영상에서 확인되는 수단</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong><a class="inline-link" href="/ko/characters/captain.html">캡틴 (Captain)</a></strong></td>
+                    <td>카오스 이상 해결, 근·원거리 종합 액션</td>
+                    <td>격투, 스윙 이동, 환경 오브젝트</td>
+                  </tr>
+                  <tr>
+                    <td><strong><a class="inline-link" href="/ko/characters/taffy.html">타피 (Taffy)</a></strong></td>
+                    <td>Cat Express 배달 및 이동 목표 추격</td>
+                    <td>자전거·오토바이 주행, 거리 액션 장면</td>
+                  </tr>
+                  <tr>
+                    <td><strong><a class="inline-link" href="/ko/characters/richie.html">리키 (Richie)</a> · 순찰청</strong></td>
+                    <td>신원 확인, 체포, 주간 치안 유지</td>
+                    <td>공식 아트워크의 권총 묘사</td>
+                  </tr>
+                  <tr>
+                    <td><strong><a class="inline-link" href="/ko/characters/seymour.html">세이머 (Seymour)</a></strong></td>
+                    <td>감시 카메라와 전자 잠금장치 해킹 잠입</td>
+                    <td>해킹 단말기 및 신호 추적</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              중소 지역 인물인 <a class="inline-link" href="/ko/characters/shi-ye.html">시야(SHI YE)</a>와 <a class="inline-link" href="/ko/characters/yinglong.html">위영롱(영롱)</a>의 공식 프로필도 함께 확인할 수 있습니다.
+            </p>
+          </article>
+
+          <article class="content-card" id="sec-5">
+            <div class="content-card-head">
+              <h2>5. 전투·NPC 자주 묻는 질문 (FAQ)</h2>
+              <span class="badge-confirmed">공식 근거 기준</span>
+            </div>
+            <div class="faq-list">
+              <div class="faq-entry">
+                <h3>일반 시민이나 NPC를 공격하거나 처치할 수 있나요?</h3>
+                <p>일반 시민 공격·처치 가능 여부는 공식 발표되지 않았습니다. 공식 영상에서는 적대 대상 전투, 무기 탈취, 리키(순찰청 NCCA)의 단속·체포, 고양이 교감 같은 일상 상호작용이 소개되었습니다.</p>
+              </div>
+              <div class="faq-entry">
+                <h3>어떤 전투 스타일과 무기가 확인되었나요?</h3>
+                <p>격투 액션, 중소의 숨은 고수에게 배우는 유파 전환, 총기, 적 무기 탈취, 골프채·쓰레기통·쇠파이프 등 환경 오브젝트 활용이 공식 소개되었습니다.</p>
+              </div>
+              <div class="faq-entry">
+                <h3>전투 중 적의 무기를 빼앗아 쓸 수 있나요?</h3>
+                <p>네. NetEase Games 공식 발표와 PlayStation.Blog에서 적을 무장 해제해 탈취한 무기를 그 자리에서 사용할 수 있다고 밝혔습니다.</p>
+              </div>
+              <div class="faq-entry">
+                <h3>전투에서 캐릭터별 역할 전환은 어떻게 이루어지나요?</h3>
+                <p>임무 상황에 따라 캡틴, 타피(Taffy), 리키(순찰청 NCCA), 세이머(해킹) 등으로 역할을 전환하는 장면이 공개되었습니다.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="guide-sidebar">
+          <div class="sidebar-card">
+            <h3>핵심 포인트</h3>
+            <ul class="fact-list">
+              <li><strong>전투 기본:</strong> 격투·비전 유파·총기</li>
+              <li><strong>즉석 무기:</strong> 골프채·쓰레기통·쇠파이프</li>
+              <li><strong>전술 액션:</strong> 무기 탈취·회피·방어·카운터</li>
+              <li><strong>법 집행 플레이:</strong> 리키(순찰청 NCCA) 순찰·체포</li>
+              <li><strong>PS5 사양:</strong> PS5 Pro Enhanced·진동/트리거 필수</li>
+            </ul>
+          </div>
+          <div class="sidebar-card">
+            <h3>관련 페이지</h3>
+            <ul class="sidebar-links">
+              <li><a href="/ko/weapons/">무기·장비 목록 <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ko/mechanics/">게임 시스템 목록 <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ko/characters/richie.html">리키 (순찰청 NCCA) <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ko/characters/seymour.html">세이머 (해커) <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ko/guides/">공략 가이드 목록 <span aria-hidden="true">→</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <section class="related-section" aria-labelledby="related-heading">
+        <div class="related-head">
+          <h2 id="related-heading">함께 읽으면 좋은 가이드</h2>
+          <a href="/ko/guides/">공략 가이드 목록 →</a>
+        </div>
+        <div class="related-grid">
+          <a class="related-card" href="/ko/guides/beginners-guide.html">
+            <span class="tag">입문 가이드</span>
+            <h3>초보자 가이드</h3>
+            <p>시작 방법, 리세마라·과금 방향, 대책국과 주요 캐릭터 기초 정리.</p>
+            <span class="go">초보자 가이드 읽기 →</span>
+          </a>
+          <a class="related-card" href="/ko/guides/exploration-guide.html">
+            <span class="tag">이동·탈것</span>
+            <h3>탐색·이동 수단 가이드</h3>
+            <p>스윙 이동과 3층 도시 구조, 자동차·오토바이 등 탈것 정보 확인.</p>
+            <span class="go">탐색 가이드 보기 →</span>
+          </a>
+        </div>
+      </section>
+
+      <div class="back-top-row">
+        <a class="back-link" href="/ko/guides/">← 공략 가이드 목록으로</a>
+        <a class="back-link" href="/ko/">← 홈으로</a>
+        <a class="back-link" href="#top">↑ 맨 위로 이동</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ko/" class="footer-logo">ANANTA <span>WIKI</span></a>
+          <div class="footer-notice">
+            <p><strong>ANANTA Wiki는 비공식 팬 공략 사이트입니다.</strong></p>
+            <p>공식 게임 개발사 및 퍼블리셔와 제휴 관계가 없으며, 게임 내 이미지·명칭·상표의 권리는 각 권리자에게 있습니다.</p>
+            <p class="footer-contact">문의: <a href="mailto:contact@anantawiki.app">contact@anantawiki.app</a></p>
+          </div>
+        </div>
+        <nav aria-label="하단 내비게이션">
+          <h3 class="footer-heading">내비게이션</h3>
+          <ul class="footer-links">
+            <li><a href="/ko/">홈</a></li>
+            <li><a href="/ko/characters/">캐릭터 목록</a></li>
+            <li><a href="/ko/locations/">지도·지역</a></li>
+            <li><a href="/ko/news/">뉴스</a></li>
+            <li><a href="/ko/release-date/">출시일·오픈 시간</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="가이드 및 출시 준비">
+          <h3 class="footer-heading">가이드·준비</h3>
+          <ul class="footer-links">
+            <li><a href="/ko/guides/beginners-guide.html">초보자 가이드</a></li>
+            <li><a href="/ko/system-requirements/">권장 사양·용량</a></li>
+            <li><a href="/ko/pre-registration/">사전예약·보상</a></li>
+            <li><a href="/ko/codes/">쿠폰 코드</a></li>
+            <li><a href="/ko/items/">아이템·재화</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="사이트 정보">
+          <h3 class="footer-heading">사이트 정보</h3>
+          <ul class="footer-links">
+            <li><a href="/ko/about/">사이트 소개</a></li>
+            <li><a href="/ko/contact/">문의하기</a></li>
+            <li><a href="/ko/privacy/">개인정보처리방침</a></li>
+            <li><a href="/ko/terms/">이용약관</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+        <a href="#top" class="footer-top-link">맨 위로 이동 ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/search/search.js" defer></script>
+</body>
+</html>

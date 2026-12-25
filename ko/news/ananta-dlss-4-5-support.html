@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="『무한대 (ANANTA)』 PC판의 NVIDIA DLSS 4.5 지원 발표를 분석합니다. 슈퍼 해상도, 다이내믹 멀티 프레임 생성, 레이 트레이싱 효과 및 현재 PC 권장 사양 공개 현황을 정리했습니다.">
+  <link rel="canonical" href="https://anantawiki.app/ko/news/ananta-dlss-4-5-support.html">
+  <link rel="alternate" hreflang="en" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/news/ananta-dlss-4-5-support.html">
+  <link rel="alternate" hreflang="x-default" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html">
+  <title>무한대 ANANTA DLSS 4.5 지원 확정｜슈퍼 해상도·멀티 프레임 생성 분석</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:site_name" content="ANANTA Wiki">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:title" content="무한대 ANANTA DLSS 4.5 지원 확정｜슈퍼 해상도·멀티 프레임 생성 분석">
+  <meta property="og:description" content="『무한대 (ANANTA)』 PC판의 NVIDIA DLSS 4.5 지원 발표를 분석합니다. 슈퍼 해상도, 다이내믹 멀티 프레임 생성, 레이 트레이싱 효과 및 현재 PC 권장 사양 공개 현황을 정리했습니다.">
+  <meta property="og:url" content="https://anantawiki.app/ko/news/ananta-dlss-4-5-support.html">
+  <meta property="og:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="무한대 (ANANTA) DLSS 4.5 지원 분석">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="무한대 ANANTA DLSS 4.5 지원 확정｜슈퍼 해상도·멀티 프레임 생성 분석">
+  <meta name="twitter:description" content="『무한대 (ANANTA)』 PC판의 NVIDIA DLSS 4.5 지원 발표를 분석합니다. 슈퍼 해상도, 다이내믹 멀티 프레임 생성, 레이 트레이싱 효과 및 현재 PC 권장 사양 공개 현황을 정리했습니다.">
+  <meta name="twitter:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="무한대 (ANANTA) DLSS 4.5 지원 분석">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "NewsArticle",
+        "@id": "https://anantawiki.app/ko/news/ananta-dlss-4-5-support.html#article",
+        "headline": "무한대 ANANTA DLSS 4.5 지원 확정｜슈퍼 해상도·멀티 프레임 생성 분석",
+        "description": "『무한대 (ANANTA)』 PC판의 NVIDIA DLSS 4.5 지원 발표를 분석합니다. 슈퍼 해상도, 다이내믹 멀티 프레임 생성, 레이 트레이싱 효과 및 현재 PC 권장 사양 공개 현황을 정리했습니다.",
+        "datePublished": "2026-08-27",
+        "dateModified": "2026-08-27",
+        "url": "https://anantawiki.app/ko/news/ananta-dlss-4-5-support.html",
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://anantawiki.app/ko/news/ananta-dlss-4-5-support.html" },
+        "image": "https://anantawiki.app/assets/images/og-cover.jpg",
+        "author": { "@type": "Organization", "name": "ANANTA Wiki", "url": "https://anantawiki.app/ko/" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ANANTA Wiki",
+          "url": "https://anantawiki.app/ko/",
+          "logo": { "@type": "ImageObject", "url": "https://anantawiki.app/apple-touch-icon.png" }
+        },
+        "isPartOf": { "@id": "https://anantawiki.app/ko/#website" },
+        "breadcrumb": { "@id": "https://anantawiki.app/ko/news/ananta-dlss-4-5-support.html#breadcrumb" },
+        "inLanguage": "ko-KR"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://anantawiki.app/ko/news/ananta-dlss-4-5-support.html#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://anantawiki.app/ko/" },
+          { "@type": "ListItem", "position": 2, "name": "뉴스", "item": "https://anantawiki.app/ko/news/" },
+          { "@type": "ListItem", "position": 3, "name": "DLSS 4.5 지원", "item": "https://anantawiki.app/ko/news/ananta-dlss-4-5-support.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/news/news.css">
+  <link rel="stylesheet" href="/assets/search/search.css">
+  <style>
+    .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
+    .nav-upcoming-item { display: block; padding: 9px 14px; font-size: 13px; color: #9699a6; cursor: default; white-space: nowrap; }
+    .nav-upcoming-item small { font-size: 11px; color: #7e818e; margin-left: 4px; }
+    @media (max-width: 640px) { .navbar nav.primary-nav > a:first-child { margin-right: 4px; } }
+    .table-scroll-hint { display: none; font-size: 11.5px; color: #9b9ea9; margin: 0 0 6px; text-align: right; }
+    @media (max-width: 768px) { .table-scroll-hint { display: block; } }
+    footer .footer-links span.footer-upcoming { display: inline-flex; align-items: center; min-height: 36px; padding: 3px 0; font-size: 13px; color: #7f828e; }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7NM16BHMZB');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpqsyp4grl");
+  </script>
+</head>
+<body id="top">
+  <header>
+    <div class="container navbar">
+      <a href="/ko/" class="logo">ANANTA <span>WIKI</span></a>
+      <nav class="primary-nav" aria-label="메인 내비게이션">
+        <a href="/ko/">홈</a>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/characters/" class="nav-link">캐릭터</a>
+          <button type="button" class="nav-drop-toggle" aria-label="캐릭터 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="캐릭터 하위 메뉴">
+            <a href="/ko/characters/#character-roster" role="menuitem">캐릭터 목록</a>
+            <a href="/ko/characters/#factions" role="menuitem">조직·세력 개요</a>
+            <a href="/ko/characters/#quick-reference" role="menuitem">요약표·역할 전환 목록</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/locations/" class="nav-link">데이터베이스</a>
+          <button type="button" class="nav-drop-toggle" aria-label="데이터베이스 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="데이터베이스 하위 메뉴">
+            <a href="/ko/locations/" role="menuitem">지도·지역</a>
+            <a href="/ko/weapons/" role="menuitem">무기·장비</a>
+            <a href="/ko/items/" role="menuitem">아이템·재화</a>
+            <a href="/ko/missions/" role="menuitem">임무·의뢰</a>
+            <a href="/ko/mechanics/" role="menuitem">게임 시스템</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ko/factions/" role="menuitem">조직·세력</a>
+            <a href="/ko/worldview/" role="menuitem">세계관·스토리</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/guides/" class="nav-link">가이드</a>
+          <button type="button" class="nav-drop-toggle" aria-label="가이드 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="가이드 하위 메뉴">
+            <a href="/ko/guides/" role="menuitem">공략 가이드 목록</a>
+            <a href="/ko/guides/beginners-guide.html" role="menuitem">입문 가이드</a>
+            <a href="/ko/guides/combat-guide.html" role="menuitem">전투 시스템</a>
+            <a href="/ko/guides/exploration-guide.html" role="menuitem">탐험·이동 수단</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ko/release-date/" role="menuitem">출시일·오픈 시간</a>
+            <a href="/ko/system-requirements/" role="menuitem">권장 사양·용량</a>
+            <a href="/ko/pre-registration/" role="menuitem">사전예약·보상</a>
+            <a href="/ko/codes/" role="menuitem">교환 코드</a>
+            <a href="/ko/download/" role="menuitem">다운로드</a>
+          </div>
+        </div>
+        <a href="/ko/news/" class="active-link">뉴스</a>
+      </nav>
+
+      <div class="nav-search-wrap" data-lang="ko" data-search-base="/ko/" data-search-index="/assets/search/search-index-ko.json">
+        <div class="nav-search">
+          <span class="nav-search-icon" aria-hidden="true">⌕</span>
+          <input id="header-search" type="search" placeholder="위키 검색..." aria-label="ANANTA Wiki 검색" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+          <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="검색 지우기" hidden>✕</button>
+        </div>
+        <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="검색 결과" hidden></div>
+      </div>
+      <div class="nav-lang-wrap" data-current-lang="ko">
+        <button type="button" class="nav-lang-btn" aria-label="언어 선택" aria-haspopup="menu" aria-expanded="false" aria-controls="nav-lang-menu">
+          <svg class="nav-lang-globe" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          <span class="nav-lang-label"><span class="nav-lang-label-full">한국어</span><span class="nav-lang-label-short" aria-hidden="true">한국어</span></span>
+          <svg class="nav-lang-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        <div class="nav-lang-menu" id="nav-lang-menu" role="menu" aria-label="지원 언어" hidden>
+          <a class="nav-lang-option" href="https://anantawiki.app/news/ananta-dlss-4-5-support.html" role="menuitem" hreflang="en"><span>English</span></a>
+          <a class="nav-lang-option" href="https://anantawiki.app/ja/news/ananta-dlss-4-5-support.html" role="menuitem" hreflang="ja-JP"><span>日本語</span></a>
+          <a class="nav-lang-option is-active" href="https://anantawiki.app/ko/news/ananta-dlss-4-5-support.html" role="menuitem" hreflang="ko-KR" aria-current="page"><span>한국어</span><span class="nav-lang-check" aria-hidden="true">✓</span></a>
+          <span class="nav-lang-option is-disabled" role="menuitem" aria-disabled="true" tabindex="-1">繁體中文</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="news-main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="/ko/">홈</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="/ko/news/">뉴스</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="current" aria-current="page">DLSS 4.5 지원</span>
+      </nav>
+
+      <section class="news-hero">
+        <div class="news-hero-top">
+          <div class="news-hero-meta">
+            <span class="news-eyebrow">PC 기술</span>
+            <span class="status-pill">공식 발표 기록</span>
+          </div>
+          <span class="date-pill">2026년 8월 27일 공개</span>
+        </div>
+        <h1>무한대 ANANTA DLSS 4.5 지원 확정｜슈퍼 해상도·멀티 프레임 생성 분석</h1>
+        <p class="news-intro">
+          2026년 8월 27일, Naked Rain과 NetEase Games는 기존에 발표되었던 DLSS 4 지원을 <strong>NVIDIA DLSS 4.5</strong>로 업그레이드한다고 밝혔습니다. <strong>슈퍼 해상도</strong>과 <strong>다이내믹 멀티 프레임 생성</strong>을 결합해 신계시와 중소의 레이 트레이싱 그래픽을 뒷받침합니다.
+        </p>
+        <div class="quick-nav-links">
+          <a class="quick-pill" href="#sec-overview">업그레이드 개요</a>
+          <a class="quick-pill" href="#sec-world-impact">도시 오픈월드 효과</a>
+          <a class="quick-pill" href="#sec-combat-traversal">이동·전투 시너지</a>
+          <a class="quick-pill" href="#sec-platform-notes">PC 사양 공개 현황</a>
+        </div>
+      </section>
+
+      <div class="news-layout">
+        <div class="news-article">
+          <article class="content-card" id="sec-overview">
+            <div class="content-card-head">
+              <h2>1. DLSS 4에서 DLSS 4.5로의 업그레이드</h2>
+              <span class="badge-confirmed">공식 발표</span>
+            </div>
+            <p>
+              2027년 1월 15일(금) 글로벌 동시 출시를 앞둔 PC판 기술 발표를 통해 기존 DLSS 4 지원 예정에서 바로 <strong>DLSS 4.5</strong>로 상향된다는 사실이 공개되었습니다. 지원 기능으로는 <strong>슈퍼 해상도</strong>과 <strong>다이내믹 멀티 프레임 생성</strong> 두 가지가 핵심 축으로 제시되었습니다.
+            </p>
+            <p>
+              공식 발표에서는 이 두 기술의 목적으로 ‘프레임 레이트 향상’과 ‘레이 트레이싱 표현 강화’를 명시했습니다. Steam판(App 4814120)을 포함한 PC 플랫폼에서의 렌더링 최적화 방향성이 분명해진 셈이며, 관련 사양은 <a class="inline-link" href="/ko/mechanics/">게임 시스템 목록</a>에서도 함께 정리하고 있습니다.
+            </p>
+            <h3>주목되는 주요 기능</h3>
+            <ul class="fact-list">
+              <li><strong>슈퍼 해상도:</strong> 내부 렌더링 해상도 부담을 줄이면서도 고해상도 화면을 재구성해 고층 빌딩, 간판, 캐릭터 윤곽의 선명함을 유지합니다.</li>
+              <li><strong>다이내믹 멀티 프레임 생성:</strong> GPU 부하에 따라 생성하는 중간 프레임 수를 동적으로 조절해 빠른 카메라 전환이나 고부하 장면에서도 부드러운 프레임 흐름을 유지합니다.</li>
+              <li><strong>레이 트레이싱 표현 지원:</strong> 조명과 도시 표면 반사 같은 레이 트레이싱 연산 부담을 완화해 화질과 조작 반응성을 함께 확보하도록 돕습니다.</li>
+            </ul>
+          </article>
+
+          <article class="content-card" id="sec-world-impact">
+            <div class="content-card-head">
+              <h2>2. 밀집된 현대 도시 오픈월드와의 궁합</h2>
+              <span class="badge-confirmed">도시·렌더링</span>
+            </div>
+            <p>
+              『무한대 (ANANTA)』의 무대는 드넓은 초원이 아니라 밀도가 높은 현대 도시와 전통 지구입니다. <a class="inline-link" href="/ko/locations/">지도·지역 데이터베이스</a>에 정리된 것처럼 <strong>신계시</strong>(성중구·석속구 등)의 고층 빌딩가와 <strong>중소</strong>(능운·미란호·명포구·용서촌)의 수변·역사적 랜드마크가 구현되어 있습니다.
+            </p>
+            <p>
+              유리 외벽 고층 빌딩, 비에 젖은 아스팔트, 네온사인, 호수 표면 반사는 레이 트레이싱 부하가 커지기 쉬운 요소들입니다. 게다가 <a class="inline-link" href="/ko/guides/exploration-guide.html">탐험·이동 수단 가이드</a>에서 설명하듯 건물은 <strong>옥상·중간 층 실내·지상층</strong>의 3층 구조로 매끄럽게 이어져 있어 오브젝트와 조명, NPC가 카메라 가까이에서 끊임없이 로딩됩니다.
+            </p>
+            <p>
+              어두운 골목에서 밝은 실내로, 혹은 교통량이 많은 대로를 내려다보는 스카이라인으로 전환되는 순간 슈퍼 해상도과 다이내믹 멀티 프레임 생성의 조합이 큰 효과를 발휘합니다.
+            </p>
+          </article>
+
+          <article class="content-card" id="sec-combat-traversal">
+            <div class="content-card-head">
+              <h2>3. 3C 스윙 이동·도심 전투에서의 프레임 안정성</h2>
+              <span class="badge-confirmed">플레이 경험</span>
+            </div>
+            <p>
+              높은 프레임 레이트는 시각적 완성도뿐만 아니라 조작감에도 직결됩니다. <a class="inline-link" href="/ko/characters/captain.html">캡틴</a> 영상 등에서 확인할 수 있듯 도보에서 빌딩 사이를 넘나드는 <strong>3C 스윙 이동</strong>, 그리고 승용차·택시·버스·지하철·헬리콥터 등 탈것 이동으로 빠르게 전환할 때 프레임이 떨어지면 공간 파악과 카메라 호흡이 흔들리기 쉽습니다.
+            </p>
+            <p>
+              <a class="inline-link" href="/ko/guides/combat-guide.html">전투 시스템 가이드</a>에 소개된 도심 전투에서도 마찬가지입니다. 골프채나 쓰레기통 같은 환경 오브젝트를 집어 싸우는 액션과 무장 해제, 회피·방어·반격 타이밍 판단은 여러 적과 파괴 가능한 소품, 통행 차량이 동시에 움직이는 상황에서 안정적인 화면이 유지될수록 더욱 정확해집니다.
+            </p>
+          </article>
+
+          <article class="content-card" id="sec-platform-notes">
+            <div class="content-card-head">
+              <h2>4. PC 구동 환경·권장 사양 공개 현황</h2>
+              <span class="badge-confirmed">출시 전 정보</span>
+            </div>
+            <p>
+              DLSS 4.5 지원 자체는 공식 발표되었으나, 구체적인 최소·권장 사양(CPU·GPU 모델명, 메모리, 저장 공간 용량, 그래픽 프리셋 등)은 아직 공식 발표되지 않았습니다. 공식 발표가 나오는 대로 <a class="inline-link" href="/ko/system-requirements/">권장 사양·용량 페이지</a>에 업데이트할 예정입니다. 참고로 DLSS 4.5는 PC판의 지원 NVIDIA GeForce RTX 환경에서 제공되는 기능입니다.
+            </p>
+            <div class="source-citation">
+              <strong>출처:</strong>
+              <a href="https://www.anantagame.com/news/official/20260827/41397_1312458.html" target="_blank" rel="noopener noreferrer">ANANTA 공식 사이트 「ANANTA Adding DLSS 4.5」(2026년 8월 27일) ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <aside class="news-sidebar">
+          <div class="sidebar-card">
+            <h3>기사 핵심 요약</h3>
+            <ul class="fact-list">
+              <li><strong>분류:</strong> PC 기술</li>
+              <li><strong>발표일:</strong> 2026년 8월 27일</li>
+              <li><strong>지원 기술:</strong> NVIDIA DLSS 4.5</li>
+              <li><strong>주요 기능:</strong> 슈퍼 해상도·다이내믹 멀티 프레임 생성</li>
+              <li><strong>목적:</strong> 고프레임 레이트·레이 트레이싱 표현 강화</li>
+              <li><strong>대상 환경:</strong> Steam / PC (지원 GPU)</li>
+            </ul>
+          </div>
+          <div class="sidebar-card">
+            <h3>관련 페이지</h3>
+            <ul class="sidebar-links">
+              <li><a href="/ko/system-requirements/">권장 사양·용량 <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ko/mechanics/">게임 시스템 목록 <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ko/guides/exploration-guide.html">탐험·이동 수단 가이드 <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ko/guides/combat-guide.html">전투 시스템 가이드 <span aria-hidden="true">→</span></a></li>
+              <li><a href="/ko/news/">뉴스 목록 <span aria-hidden="true">→</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <section class="related-section" aria-labelledby="related-news-heading">
+        <div class="related-head">
+          <h2 id="related-news-heading">다른 공식 뉴스 분석</h2>
+          <a href="/ko/news/">뉴스 목록으로 →</a>
+        </div>
+        <div class="related-grid">
+          <a class="related-card" href="/ko/news/ps5-8-minute-gameplay-overview.html">
+            <span class="tag">PS5·영상 · 2026년 12월 8일</span>
+            <h3>PS5 사전 예약과 8분 소개 영상</h3>
+            <p>02:00 UTC 출시, 예약 구매 보급 패키지, 여성 캡틴(Zhaozhao), 중소 총정리.</p>
+            <span class="go">기사 읽기 →</span>
+          </a>
+          <a class="related-card" href="/ko/news/global-release-january-15-2027.html">
+            <span class="tag">발표 기록 · 2026년 8월 25일</span>
+            <h3>2027년 1월 15일 출시 확정</h3>
+            <p>PS5·Steam/PC·iOS·Android 글로벌 동시 출시 공식 발표 기록.</p>
+            <span class="go">기사 읽기 →</span>
+          </a>
+          <a class="related-card" href="/ko/news/gameplay-video-breakdown.html">
+            <span class="tag">영상 · 2025년 9월 25일</span>
+            <h3>10분 게임플레이 영상 분석</h3>
+            <p>신계시 부임 첫날의 사무실 위기, 간선 도로 소동, 환경 활용 전투.</p>
+            <span class="go">기사 읽기 →</span>
+          </a>
+        </div>
+      </section>
+
+      <div class="back-top-row">
+        <a class="back-link" href="/ko/news/">← 뉴스 목록으로 돌아가기</a>
+        <a class="back-link" href="#top">↑ 페이지 맨 위로</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/ko/" class="footer-logo">ANANTA <span>WIKI</span></a>
+          <div class="footer-notice">
+            <p><strong>ANANTA Wiki는 비공식 팬 공략 사이트입니다.</strong></p>
+            <p>공식 게임 개발사·퍼블리셔와 제휴되어 있지 않습니다. 게임 내 이미지·명칭·상표권은 각 권리자에게 귀속됩니다.</p>
+            <p class="footer-contact">문의: <a href="mailto:contact@anantawiki.app">contact@anantawiki.app</a></p>
+          </div>
+        </div>
+        <nav aria-label="푸터 내비게이션">
+          <h3 class="footer-heading">내비게이션</h3>
+          <ul class="footer-links">
+            <li><a href="/ko/">홈</a></li>
+            <li><a href="/ko/characters/">캐릭터 목록</a></li>
+            <li><a href="/ko/locations/">지도·지역</a></li>
+            <li><a href="/ko/news/">뉴스</a></li>
+            <li><a href="/ko/release-date/">출시일·오픈 시간</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="가이드·출시 준비">
+          <h3 class="footer-heading">가이드·출시 준비</h3>
+          <ul class="footer-links">
+            <li><a href="/ko/guides/beginners-guide.html">입문 가이드</a></li>
+            <li><a href="/ko/system-requirements/">권장 사양·용량</a></li>
+            <li><a href="/ko/pre-registration/">사전예약·보상</a></li>
+            <li><a href="/ko/codes/">교환 코드</a></li>
+            <li><a href="/ko/items/">아이템·재화</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="사이트 정보">
+          <h3 class="footer-heading">사이트 정보</h3>
+          <ul class="footer-links">
+            <li><a href="/ko/about/">사이트 소개</a></li>
+            <li><a href="/ko/contact/">문의하기</a></li>
+            <li><a href="/ko/privacy/">개인정보처리방침</a></li>
+            <li><a href="/ko/terms/">이용약관</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ANANTA Wiki. All rights reserved.</p>
+        <a href="#top" class="footer-top-link">페이지 맨 위로 ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/search/search.js" defer></script>
+</body>
+</html>
