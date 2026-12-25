@@ -1,0 +1,743 @@
+[
+  {
+    "title": "《無限大 ANANTA》攻略 Wiki 首頁",
+    "category": "首頁",
+    "summary": "《無限大 ANANTA》繁體中文攻略與資料庫：角色圖鑑、雙城地圖、上市時間、系統需求、事前登錄與兌換碼。",
+    "url": "index.html",
+    "keywords": [
+      "無限大",
+      "无限大",
+      "ANANTA",
+      "Project MUGEN",
+      "攻略",
+      "資料庫",
+      "維基",
+      "開放世界",
+      "免費"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "官方情報快速總覽",
+    "category": "首頁",
+    "summary": "2027 年 1 月 15 日上午 10:00（UTC+8／02:00 UTC）上線時間、平台、免費模式、DLSS 4.5 總表。",
+    "url": "index.html#launch-overview",
+    "keywords": [
+      "上市",
+      "開服",
+      "平台",
+      "DLSS 4.5",
+      "PS5 Pro",
+      "Naked Rain",
+      "NetEase"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "常見問題（FAQ）",
+    "category": "首頁",
+    "summary": "遊戲類型、上線時間、平台語系、免費與轉蛋機制、都市移動與戰鬥簡介。",
+    "url": "index.html#faq",
+    "keywords": [
+      "faq",
+      "常見問題",
+      "免費",
+      "轉蛋",
+      "抽卡",
+      "語系"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "角色圖鑑（全部 15 位角色）",
+    "category": "角色圖鑑",
+    "summary": "收錄 15 位角色檔案、陣營歸屬、生日與可操作狀態，並附轉蛋與聲優現況說明。",
+    "url": "characters/",
+    "keywords": [
+      "角色",
+      "全角色",
+      "角色圖鑑",
+      "轉蛋",
+      "抽卡",
+      "聲優",
+      "cv",
+      "characters",
+      "roster"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "轉蛋機制與聲優（CV）現況",
+    "category": "角色圖鑑",
+    "summary": "角色不抽卡媒體訪談報導整理、商店隨機物品標示與語音／聲優進度。",
+    "url": "characters/#gacha-cv-summary",
+    "keywords": [
+      "轉蛋",
+      "抽卡",
+      "不抽角色",
+      "gacha",
+      "cv",
+      "聲優",
+      "配音"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "隊長（Captain）",
+    "category": "角色圖鑑",
+    "summary": "混厄對策局（ACD）特遣隊隊長，可選擇男主辰宿或女主昭昭視角。",
+    "url": "characters/captain.html",
+    "keywords": [
+      "隊長",
+      "主角",
+      "辰宿",
+      "昭昭",
+      "captain",
+      "chenxiu",
+      "zhaozhao",
+      "acd",
+      "混厄對策局"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "塔菲（Taffy）",
+    "category": "角色圖鑑",
+    "summary": "混厄對策局與踹飛小隊初創成員，替藍貓物流配送怪貨。",
+    "url": "characters/taffy.html",
+    "keywords": [
+      "塔菲",
+      "taffy",
+      "藍貓物流",
+      "踹飛小隊",
+      "外送員",
+      "機車"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "里希（Richie）",
+    "category": "角色圖鑑",
+    "summary": "實戰派執法角色，展現街頭身分查驗與近戰打擊玩法。",
+    "url": "characters/richie.html",
+    "keywords": [
+      "里希",
+      "里奇",
+      "richie",
+      "ncca",
+      "nccp",
+      "巡衛署",
+      "巡察署",
+      "警察"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "時夜（SHI YE）",
+    "category": "角色圖鑑",
+    "summary": "隊長的青梅竹馬，負責出資與科技點子支援。",
+    "url": "characters/shi-ye.html",
+    "keywords": [
+      "時夜",
+      "shi ye",
+      "shiye",
+      "青梅竹馬",
+      "後勤"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "魏瓔瓏（Yinglong）",
+    "category": "角色圖鑑",
+    "summary": "重霄凌雲第 21 任局長，管理龍棲村禪院與村務。",
+    "url": "characters/yinglong.html",
+    "keywords": [
+      "魏瓔瓏",
+      "瓔瓏",
+      "yinglong",
+      "wei yinglong",
+      "凌雲",
+      "龍棲村",
+      "重霄"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "賽默爾（Seymour）",
+    "category": "角色圖鑑",
+    "summary": "戴著醒目面具的天才駭客與信號追蹤者。",
+    "url": "characters/seymour.html",
+    "keywords": [
+      "賽默爾",
+      "賽默",
+      "塞莫爾",
+      "seymour",
+      "駭客",
+      "黑客",
+      "信號追蹤"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "Alan",
+    "category": "角色圖鑑",
+    "summary": "新啟街頭籃球與影像創作者背景（暫保留官方英文原名）。",
+    "url": "characters/alan.html",
+    "keywords": [
+      "alan",
+      "亞蘭",
+      "亚兰",
+      "阿蘭",
+      "街球",
+      "新啟"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "Garm",
+    "category": "角色圖鑑",
+    "summary": "新啟犬魔社（DK9）領袖（暫保留官方英文原名）。",
+    "url": "characters/garm.html",
+    "keywords": [
+      "garm",
+      "嘉姆",
+      "加爾姆",
+      "犬魔社",
+      "dk9"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "Ringo",
+    "category": "角色圖鑑",
+    "summary": "新啟年輕角色，憧憬隊長與混厄對策局（暫保留官方英文原名）。",
+    "url": "characters/ringo.html",
+    "keywords": [
+      "ringo",
+      "林檎",
+      "混厄對策局",
+      "新啟"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "Anonym",
+    "category": "角色圖鑑",
+    "summary": "混厄對策局基地相關神秘房東角色（暫保留官方英文原名）。",
+    "url": "characters/anonym.html",
+    "keywords": [
+      "anonym",
+      "匿名",
+      "匿名者",
+      "房東"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "Hendrick",
+    "category": "角色圖鑑",
+    "summary": "新啟巨星形象與萊奧納斯家族背景（暫保留官方英文原名）。",
+    "url": "characters/hendrick.html",
+    "keywords": [
+      "hendrick",
+      "亨德里克",
+      "巨星",
+      "萊奧納斯"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "Mechanika",
+    "category": "角色圖鑑",
+    "summary": "Woolly Workshop 年輕發明家角色（暫保留官方英文原名）。",
+    "url": "characters/mechanika.html",
+    "keywords": [
+      "mechanika",
+      "梅卡妮卡",
+      "發明家",
+      "woolly workshop"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "Mimiko",
+    "category": "角色圖鑑",
+    "summary": "19 歲新啟遊戲實況主（暫保留官方英文原名）。",
+    "url": "characters/mimiko.html",
+    "keywords": [
+      "mimiko",
+      "彌彌古",
+      "弥弥古",
+      "米米可",
+      "實況主",
+      "主播"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "Lykaia",
+    "category": "角色圖鑑",
+    "summary": "25 歲新啟統理長，與里希及 NCCA 體系關聯（暫保留官方英文原名）。",
+    "url": "characters/lykaia.html",
+    "keywords": [
+      "lykaia",
+      "萊卡婭",
+      "統理長",
+      "ncca"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "Bai Jing",
+    "category": "角色圖鑑",
+    "summary": "重霄出身前賽車手，與踹飛小隊關聯（暫保留官方英文原名）。",
+    "url": "characters/bai-jing.html",
+    "keywords": [
+      "bai jing",
+      "baijing",
+      "白景",
+      "白靖",
+      "重霄",
+      "賽車手",
+      "踹飛小隊"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "全部攻略與開服資源",
+    "category": "攻略",
+    "summary": "新手攻略、戰鬥攻略、探索攻略與開服工具一站總覽。",
+    "url": "guides/",
+    "keywords": [
+      "攻略",
+      "指南",
+      "guides",
+      "開服",
+      "新手",
+      "進階"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "新手攻略與入門總覽",
+    "category": "攻略",
+    "summary": "核心玩法循環、免費與轉蛋說明、刷首抽疑問、與 GTA 差異及多人連線現況。",
+    "url": "guides/beginners-guide.html",
+    "keywords": [
+      "新手攻略",
+      "入門",
+      "免費嗎",
+      "轉蛋",
+      "抽卡",
+      "刷首抽",
+      "課金",
+      "gta",
+      "多人連線"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "戰鬥系統攻略",
+    "category": "攻略",
+    "summary": "功夫動作、閃避反擊、街頭環境物件武器與敵人 NPC 戰鬥機制。",
+    "url": "guides/combat-guide.html",
+    "keywords": [
+      "戰鬥",
+      "戰鬥攻略",
+      "戰鬥系統",
+      "功夫",
+      "反擊",
+      "閃避",
+      "環境物件",
+      "combat"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "探索與移動攻略",
+    "category": "攻略",
+    "summary": "3C 飛索擺盪、垂直攀爬、汽車機車遊艇直升機與地鐵探索方式。",
+    "url": "guides/exploration-guide.html",
+    "keywords": [
+      "探索",
+      "探索攻略",
+      "移動",
+      "飛索",
+      "鉤索",
+      "跑酷",
+      "載具",
+      "機車",
+      "汽車",
+      "exploration"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "地圖與地點資料庫",
+    "category": "地圖與地點",
+    "summary": "新啟與重霄兩大核心都市、五大已公開區域與娛樂設施總覽。",
+    "url": "locations/",
+    "keywords": [
+      "地圖",
+      "地點",
+      "城市",
+      "locations",
+      "maps",
+      "麻將",
+      "貓咖啡廳"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "新啟（Nova City）",
+    "category": "地圖與地點",
+    "summary": "現代商業都會，含城中區與夕速區。",
+    "url": "locations/#nova-city",
+    "keywords": [
+      "新啟",
+      "新启",
+      "nova city",
+      "城中區",
+      "夕速區"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "重霄（Chongxiao）",
+    "category": "地圖與地點",
+    "summary": "東方傳統與現代融合都市，含凌雲、明浦區、未瀾湖與龍棲村。",
+    "url": "locations/#chongxiao",
+    "keywords": [
+      "重霄",
+      "chongxiao",
+      "凌雲",
+      "明浦區",
+      "明浦区",
+      "未瀾湖",
+      "龍棲村",
+      "龍栖村"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "五大已公開區域與地標",
+    "category": "地圖與地點",
+    "summary": "城中區、夕速區、明浦區、未瀾湖（八崇塔）、龍棲村整理。",
+    "url": "locations/#districts",
+    "keywords": [
+      "城中區",
+      "夕速區",
+      "明浦區",
+      "未瀾湖",
+      "八崇塔",
+      "龍棲村",
+      "靈境管理局"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "武器與戰鬥裝備",
+    "category": "武器",
+    "summary": "槍械、近戰功夫動作與可拾取街頭環境物件分類總覽。",
+    "url": "weapons/",
+    "keywords": [
+      "武器",
+      "槍械",
+      "近戰",
+      "裝備",
+      "weapons",
+      "guns",
+      "環境物件"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "道具與資源資料庫",
+    "category": "道具",
+    "summary": "金約幣、萬象券、Yuntong（待確認）與事前登錄／預購補給包道具。",
+    "url": "items/",
+    "keywords": [
+      "道具",
+      "物品",
+      "貨幣",
+      "items",
+      "金約幣",
+      "萬象券",
+      "yuntong",
+      "服飾染色劑",
+      "痛車塗裝自選包"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "金約幣（貨幣）",
+    "category": "道具",
+    "summary": "全球事前登錄 ×10,000、PS5 預購補給包 ×100,000。",
+    "url": "items/#golvent",
+    "keywords": [
+      "金約幣",
+      "golvent",
+      "貨幣"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "任務與委託資料庫",
+    "category": "任務",
+    "summary": "主線劇情、職業日常委託與都市突發事件分類。",
+    "url": "missions/",
+    "keywords": [
+      "任務",
+      "委託",
+      "主線",
+      "支線",
+      "missions",
+      "quests"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "遊戲機制資料庫",
+    "category": "遊戲機制",
+    "summary": "3C 飛索擺盪、垂直空間、網紅熱度、角色職業切換與 NPC 互動。",
+    "url": "mechanics/",
+    "keywords": [
+      "遊戲機制",
+      "機制",
+      "3c",
+      "網紅系統",
+      "npc",
+      "職業切換",
+      "mechanics"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "陣營與組織一覽",
+    "category": "陣營",
+    "summary": "混厄對策局、NCCA（與 NCCP 分列）、藍貓物流、踹飛小隊、犬魔社、靈境管理局與 Vault Security。",
+    "url": "factions/",
+    "keywords": [
+      "陣營",
+      "組織",
+      "勢力",
+      "factions",
+      "混厄對策局",
+      "acd",
+      "ncca",
+      "nccp",
+      "藍貓物流",
+      "踹飛小隊",
+      "犬魔社",
+      "dk9",
+      "靈境管理局",
+      "vault security"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "世界觀與劇情設定",
+    "category": "世界觀",
+    "summary": "混厄異常危機、新啟與重霄雙城背景及核心劇情設定。",
+    "url": "worldview/",
+    "keywords": [
+      "世界觀",
+      "劇情",
+      "故事",
+      "混厄",
+      "worldview",
+      "lore",
+      "story"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "上市日期、開服時間與支援平台",
+    "category": "上市資訊",
+    "summary": "預計 2027 年 1 月 15 日上午 10:00（UTC+8／02:00 UTC）全球上線與倒數計時。",
+    "url": "release-date/",
+    "keywords": [
+      "上市日期",
+      "發售日期",
+      "開服時間",
+      "上市時間",
+      "utc+8",
+      "02:00 utc",
+      "2027",
+      "release date"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "系統需求與配備需求",
+    "category": "開服工具",
+    "summary": "PC、PS5、iOS 與 Android 系統需求與儲存空間追蹤及 DLSS 4.5 支援。",
+    "url": "system-requirements/",
+    "keywords": [
+      "系統需求",
+      "配備需求",
+      "pc 配備",
+      "手機容量",
+      "儲存空間",
+      "system requirements",
+      "dlss 4.5"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "事前登錄與獎勵追蹤",
+    "category": "開服工具",
+    "summary": "全球里程碑獎勵表與 PlayStation 預購補給包（NT$345）內容物明細。",
+    "url": "pre-registration/",
+    "keywords": [
+      "事前登錄",
+      "預約",
+      "獎勵",
+      "ps5 預購",
+      "nt$345",
+      "特輯邀請函",
+      "pre-registration"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "兌換碼與虛寶序號",
+    "category": "開服工具",
+    "summary": "追蹤官方兌換碼與虛寶序號最新可用狀態（目前尚無釋出序號）。",
+    "url": "codes/",
+    "keywords": [
+      "兌換碼",
+      "兑换码",
+      "虛寶碼",
+      "虛寶序號",
+      "序號",
+      "codes",
+      "redeem codes"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "官方下載與商店連結",
+    "category": "開服工具",
+    "summary": "Steam、PlayStation Store、App Store 與 Google Play 官方下載與預約入口。",
+    "url": "download/",
+    "keywords": [
+      "下載",
+      "steam",
+      "ps5",
+      "pc 版",
+      "手機版",
+      "ios",
+      "android",
+      "download"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "最新消息與專題解析",
+    "category": "最新消息",
+    "summary": "最新情報、官方公告、實機演示拆解與上市動態彙整。",
+    "url": "news/",
+    "keywords": [
+      "最新消息",
+      "最新情報",
+      "公告",
+      "更新",
+      "news"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "PS5 預購與 8 分鐘遊戲總覽影片解析",
+    "category": "最新消息",
+    "summary": "拆解 8 分鐘實機總覽影片重點與 NT$345 預購補給包說明。",
+    "url": "news/ps5-8-minute-gameplay-overview.html",
+    "keywords": [
+      "ps5",
+      "8分鐘",
+      "總覽影片",
+      "預購補給包"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "DLSS 4.5 支援解析",
+    "category": "最新消息",
+    "summary": "超級解析度、動態多畫格生成與光線追蹤對開放世界畫格率的意義。",
+    "url": "news/ananta-dlss-4-5-support.html",
+    "keywords": [
+      "dlss 4.5",
+      "超級解析度",
+      "動態多畫格生成",
+      "光線追蹤",
+      "nvidia",
+      "fps",
+      "畫格率"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "確認 2027 年 1 月 15 日全球上市公告",
+    "category": "最新消息",
+    "summary": "跨平台定檔公告重點與雙城角色總覽。",
+    "url": "news/global-release-january-15-2027.html",
+    "keywords": [
+      "全球上市",
+      "2027年1月15日",
+      "定檔"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "實機演示解析：抵達新啟與街頭戰鬥",
+    "category": "最新消息",
+    "summary": "逐段拆解實機演示影片之新啟登場、混厄亂象與街頭物件戰鬥。",
+    "url": "news/gameplay-video-breakdown.html",
+    "keywords": [
+      "實機演示",
+      "實機",
+      "新啟",
+      "街頭戰鬥"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "預告片解析：職業、陣營與互動都市",
+    "category": "最新消息",
+    "summary": "分析預告片揭示的角色切換、勢力線索與任務活動。",
+    "url": "news/gameplay-trailer-analysis.html",
+    "keywords": [
+      "預告片",
+      "預告解析",
+      "職業",
+      "陣營"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "關於 ANANTA Wiki",
+    "category": "網站資訊",
+    "summary": "獨立非官方攻略網站說明、資料查證與術語凍結原則。",
+    "url": "about/",
+    "keywords": [
+      "關於",
+      "關於我們",
+      "about",
+      "非官方"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "聯絡我們",
+    "category": "網站資訊",
+    "summary": "透過 contact@anantawiki.app 回報勘誤、版權署名或隱私相關諮詢。",
+    "url": "contact/",
+    "keywords": [
+      "聯絡",
+      "聯絡我們",
+      "contact",
+      "email"
+    ],
+    "rank": 2
+  }
+]

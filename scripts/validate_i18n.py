@@ -29,8 +29,29 @@ EXCLUDED_HTML_FILES = {"404.html"}
 DEFERRED_JA_URLS: set[str] = set()
 DEFERRED_JA_PATHS: set[str] = set()
 
+# Traditional Chinese (zh-Hant) legal pages are drafted on feature branch pending legal review (B4).
+# They must remain noindex/nofollow, excluded from sitemap.xml, hreflang, search index, and public dropdowns.
+ISOLATED_ZH_HANT_LEGAL_PATHS: set[str] = {
+    "zh-hant/privacy/index.html",
+    "zh-hant/terms/index.html",
+}
+ISOLATED_ZH_HANT_LEGAL_URLS: set[str] = {
+    f"{SITE_ORIGIN}/zh-hant/privacy/",
+    f"{SITE_ORIGIN}/zh-hant/terms/",
+}
+
 REQUIRED_SEARCH_KEYS = {"title", "category", "summary", "url", "keywords", "rank"}
 UNRELEASED_LANG_SLUGS = ("/zh-tw/",)
+
+ZH_HANT_PLACEHOLDER_PATTERNS = [
+    (re.compile(r"\b(?:TBD|TBC)\b", re.IGNORECASE), "Placeholder token TBD/TBC detected"),
+]
+ZH_HANT_TERM_ERROR_PATTERNS = [
+    (re.compile(r"台灣時間|台灣玩家|台灣版|台灣伺服器|台灣市場|面向台灣|台港澳|台灣地區|臺灣"), "Region label detected in public zh-Hant copy"),
+    (re.compile(r"鳴浦區|金庫保全|新啓|龍栖村|里奇|混沌對策局|刷初始|氪金|數據庫|視頻|信息|幀率|黑客"), "Non-official or Mainland/stale term detected"),
+    (re.compile(r"/zh-tw/|zh-TW\b"), "Legacy zh-TW / /zh-tw/ identifier detected"),
+    (re.compile(r"[启体戏发装据链账帧]"), "Simplified Chinese character detected"),
+]
 
 # Hybrid heuristic checks for Japanese pages (warnings only; manual QA still required).
 JP_PLACEHOLDER_PATTERNS = [
@@ -288,11 +309,11 @@ def validate_sitemap(
             add_issue(errors, "SITEMAP_DUPLICATE", f"Duplicate sitemap URL: {loc}", file="sitemap.xml", url=loc)
         seen_locs.add(loc)
 
-        if loc in DEFERRED_JA_URLS:
+        if loc in DEFERRED_JA_URLS or loc in ISOLATED_ZH_HANT_LEGAL_URLS:
             add_issue(
                 errors,
                 "SITEMAP_DEFERRED_LEGAL",
-                f"Deferred legal page must not appear in sitemap.xml: {loc}",
+                f"Deferred/isolated legal page must not appear in sitemap.xml: {loc}",
                 file="sitemap.xml",
                 url=loc,
             )
@@ -313,11 +334,11 @@ def validate_sitemap(
             href = (link_el.attrib.get("href") or "").strip()
             if hl and href:
                 alt_map[hl] = href
-                if href in DEFERRED_JA_URLS:
+                if href in DEFERRED_JA_URLS or href in ISOLATED_ZH_HANT_LEGAL_URLS:
                     add_issue(
                         errors,
                         "SITEMAP_HREFLANG_DEFERRED",
-                        f"Sitemap hreflang targets deferred legal page: {href}",
+                        f"Sitemap hreflang targets deferred/isolated legal page: {href}",
                         file="sitemap.xml",
                         url=loc,
                     )
@@ -469,6 +490,8 @@ def validate_repo(root: Path) -> dict[str, Any]:
     en_pages: list[str] = []
     ja_pages: list[str] = []
     ko_pages: list[str] = []
+    zh_hant_pages: list[str] = []
+    isolated_zh_hant_count = 0
 
     for html_path in html_files:
         rel_posix = html_path.relative_to(root).as_posix()
@@ -494,27 +517,51 @@ def validate_repo(root: Path) -> dict[str, Any]:
                 file=rel_posix,
             )
 
+        if rel_posix in ISOLATED_ZH_HANT_LEGAL_PATHS:
+            isolated_zh_hant_count += 1
+            if not is_noindex(parser.robots_content):
+                add_issue(
+                    errors,
+                    "ISOLATED_LEGAL_NOT_NOINDEX",
+                    f"Unapproved zh-Hant legal draft must carry noindex: {rel_posix}",
+                    file=rel_posix,
+                )
+            if parser.hreflangs:
+                add_issue(
+                    errors,
+                    "ISOLATED_LEGAL_HAS_HREFLANG",
+                    f"Unapproved zh-Hant legal draft must not emit hreflang: {rel_posix}",
+                    file=rel_posix,
+                )
+            continue
+
         expected_canon = rel_html_to_canonical(rel_posix)
         is_ja = rel_posix.startswith("ja/")
         is_ko = rel_posix.startswith("ko/")
-        expected_lang = "ja" if is_ja else ("ko" if is_ko else "en")
+        is_zh_hant = rel_posix.startswith("zh-hant/")
+        expected_lang = "ja" if is_ja else ("ko" if is_ko else ("zh-hant" if is_zh_hant else "en"))
 
         if is_ja:
             ja_pages.append(expected_canon)
         elif is_ko:
             ko_pages.append(expected_canon)
+        elif is_zh_hant:
+            zh_hant_pages.append(expected_canon)
         else:
             en_pages.append(expected_canon)
 
         # <html lang> check
-        actual_lang = (parser.html_lang or "").strip().lower()
+        actual_lang = (parser.html_lang or "").strip()
+        actual_lang_l = actual_lang.lower()
         if not actual_lang:
             add_issue(errors, "MISSING_HTML_LANG", "Missing <html lang> attribute", file=rel_posix)
-        elif expected_lang == "ja" and not actual_lang.startswith("ja"):
+        elif expected_lang == "ja" and not actual_lang_l.startswith("ja"):
             add_issue(errors, "WRONG_HTML_LANG", f"Expected lang='ja', found lang='{actual_lang}'", file=rel_posix)
-        elif expected_lang == "ko" and not actual_lang.startswith("ko"):
+        elif expected_lang == "ko" and not actual_lang_l.startswith("ko"):
             add_issue(errors, "WRONG_HTML_LANG", f"Expected lang='ko', found lang='{actual_lang}'", file=rel_posix)
-        elif expected_lang == "en" and not actual_lang.startswith("en"):
+        elif expected_lang == "zh-hant" and actual_lang != "zh-Hant":
+            add_issue(errors, "WRONG_HTML_LANG", f"Expected lang='zh-Hant', found lang='{actual_lang}'", file=rel_posix)
+        elif expected_lang == "en" and not actual_lang_l.startswith("en"):
             add_issue(errors, "WRONG_HTML_LANG", f"Expected lang='en', found lang='{actual_lang}'", file=rel_posix)
 
         # Canonical checks
@@ -542,6 +589,10 @@ def validate_repo(root: Path) -> dict[str, Any]:
             add_issue(warnings, "OG_LOCALE_MISMATCH", f"JP page og:locale is '{parser.og_locale}', expected 'ja_JP'", file=rel_posix)
         elif is_ko and parser.og_locale != "ko_KR":
             add_issue(warnings, "OG_LOCALE_MISMATCH", f"KO page og:locale is '{parser.og_locale}', expected 'ko_KR'", file=rel_posix)
+        elif not is_ja and not is_ko and not is_zh_hant and parser.og_locale != "en_US":
+            add_issue(warnings, "OG_LOCALE_MISMATCH", f"EN page og:locale is '{parser.og_locale}', expected 'en_US'", file=rel_posix)
+        elif is_zh_hant and parser.og_locale:
+            add_issue(errors, "OG_LOCALE_FORBIDDEN_ZH_HANT", f"zh-Hant page must omit og:locale (no valid region-neutral OG locale); found '{parser.og_locale}'", file=rel_posix)
 
         # Duplicate hreflang codes check
         hreflang_map: dict[str, str] = {}
@@ -552,11 +603,11 @@ def validate_repo(root: Path) -> dict[str, Any]:
                 add_issue(errors, "HREFLANG_DUPLICATE", f"Duplicate hreflang='{code}' on page", file=rel_posix, url=href)
             hreflang_map[code] = href
 
-            if href in DEFERRED_JA_URLS:
+            if href in DEFERRED_JA_URLS or href in ISOLATED_ZH_HANT_LEGAL_URLS:
                 add_issue(
                     errors,
                     "HREFLANG_DEFERRED_LEGAL",
-                    f"hreflang='{code}' targets legally deferred page: {href}",
+                    f"hreflang='{code}' targets deferred/isolated legal page: {href}",
                     file=rel_posix,
                     url=href,
                 )
@@ -575,7 +626,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
                         file=rel_posix,
                         url=href,
                     )
-                if href in DEFERRED_JA_URLS or (is_disabled and href):
+                if href in DEFERRED_JA_URLS or href in ISOLATED_ZH_HANT_LEGAL_URLS or (is_disabled and href):
                     add_issue(
                         errors,
                         "DROPDOWN_INVALID_LINK",
@@ -595,6 +646,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
                 if (
                     not is_ja
                     and not is_ko
+                    and not is_zh_hant
                     and rel_posix != "index.html"
                     and href.rstrip("/") == f"{SITE_ORIGIN}/ja"
                     and "日本語トップ" not in txt
@@ -608,7 +660,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
                     )
 
         # Check local internal href/src paths on /ja/ and /ko/ pages (and flag broken site-local links on EN too as warnings).
-        is_localized = is_ja or is_ko
+        is_localized = is_ja or is_ko or is_zh_hant
         for ref in parser.local_refs:
             target = resolve_local_target(root, html_path, ref["value"])
             if target is None:
@@ -642,6 +694,11 @@ def validate_repo(root: Path) -> dict[str, Any]:
             for pattern, msg in KO_PLACEHOLDER_PATTERNS + KO_TERM_ERROR_PATTERNS:
                 if pattern.search(body_text):
                     add_issue(warnings, "KO_TEXT_QA", msg, file=rel_posix)
+        elif is_zh_hant:
+            body_text = " ".join(parser.body_text_parts)
+            for pattern, msg in ZH_HANT_PLACEHOLDER_PATTERNS + ZH_HANT_TERM_ERROR_PATTERNS:
+                if pattern.search(body_text):
+                    add_issue(warnings, "ZH_HANT_TEXT_QA", msg, file=rel_posix)
 
         if expected_canon in public_pages:
             add_issue(
@@ -656,6 +713,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
                 "rel_path": rel_posix,
                 "is_ja": is_ja,
                 "is_ko": is_ko,
+                "is_zh_hant": is_zh_hant,
                 "hreflang_map": hreflang_map,
                 "noindex": is_noindex(parser.robots_content),
             }
@@ -667,7 +725,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
             continue
 
         # Must include self-reference when hreflang is present.
-        self_lang = "ja-JP" if info["is_ja"] else ("ko-KR" if info["is_ko"] else "en")
+        self_lang = "ja-JP" if info["is_ja"] else ("ko-KR" if info["is_ko"] else ("zh-Hant" if info["is_zh_hant"] else "en"))
         if hl_map.get(self_lang) != url:
             add_issue(
                 errors,
@@ -680,7 +738,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
         # Validate targets & reciprocity.
         for code, target_url in sorted(hl_map.items()):
             if code == "x-default":
-                if not info["is_ja"] and not info["is_ko"] and target_url != url:
+                if not info["is_ja"] and not info["is_ko"] and not info["is_zh_hant"] and target_url != url:
                     add_issue(
                         errors,
                         "X_DEFAULT_NOT_EN",
@@ -688,7 +746,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
                         file=info["rel_path"],
                         url=target_url,
                     )
-                elif info["is_ja"] or info["is_ko"]:
+                elif info["is_ja"] or info["is_ko"] or info["is_zh_hant"]:
                     en_target = hl_map.get("en")
                     if not en_target or target_url != en_target:
                         add_issue(
@@ -721,7 +779,7 @@ def validate_repo(root: Path) -> dict[str, Any]:
                 )
                 continue
 
-            expected_back_code = "ja-JP" if info["is_ja"] else ("ko-KR" if info["is_ko"] else "en")
+            expected_back_code = "ja-JP" if info["is_ja"] else ("ko-KR" if info["is_ko"] else ("zh-Hant" if info["is_zh_hant"] else "en"))
             back_href = target_info["hreflang_map"].get(expected_back_code)
             if back_href != url:
                 add_issue(
@@ -750,6 +808,14 @@ def validate_repo(root: Path) -> dict[str, Any]:
         warnings,
         required=len(ko_pages) > 0,
     )
+    zh_hant_idx = validate_search_index(
+        root,
+        "assets/search/search-index-zh-hant.json",
+        "zh-hant/",
+        errors,
+        warnings,
+        required=len(zh_hant_pages) > 0,
+    )
 
     paired_count = sum(1 for info in public_pages.values() if info["hreflang_map"])
 
@@ -761,6 +827,8 @@ def validate_repo(root: Path) -> dict[str, Any]:
             "en_pages": len(en_pages),
             "ja_pages": len(ja_pages),
             "ko_pages": len(ko_pages),
+            "zh_hant_pages": len(zh_hant_pages),
+            "isolated_zh_hant_legal": isolated_zh_hant_count,
             "excluded_404_files": excluded_404_count,
             "sitemap_urls": sitemap_count,
             "pages_with_hreflang": paired_count,
@@ -769,6 +837,8 @@ def validate_repo(root: Path) -> dict[str, Any]:
             "ja_search_index_entries": ja_idx["entries"],
             "ko_search_index_present": ko_idx["exists"],
             "ko_search_index_entries": ko_idx["entries"],
+            "zh_hant_search_index_present": zh_hant_idx["exists"],
+            "zh_hant_search_index_entries": zh_hant_idx["entries"],
             "error_count": len(errors),
             "warning_count": len(warnings),
         },
@@ -795,13 +865,15 @@ def main(argv: list[str] | None = None) -> int:
         print("=== ANANTA Wiki i18n Validation Summary ===")
         print(f"Root:                   {result['root']}")
         print(f"Total HTML (excl docs): {s.get('total_html_files', 0)}")
-        print(f"Public canonical pages: {s.get('public_canonical_pages', 0)} (EN: {s.get('en_pages', 0)}, JA: {s.get('ja_pages', 0)}, KO: {s.get('ko_pages', 0)})")
+        print(f"Public canonical pages: {s.get('public_canonical_pages', 0)} (EN: {s.get('en_pages', 0)}, JA: {s.get('ja_pages', 0)}, KO: {s.get('ko_pages', 0)}, zh-Hant: {s.get('zh_hant_pages', 0)})")
+        print(f"Isolated legal drafts:  {s.get('isolated_zh_hant_legal', 0)}")
         print(f"Excluded 404.html:      {s.get('excluded_404_files', 0)}")
         print(f"Sitemap URLs:           {s.get('sitemap_urls', 0)}")
         print(f"Pages with hreflang:    {s.get('pages_with_hreflang', 0)}")
         print(f"EN search-index items:  {s.get('en_search_index_entries', 0)}")
         print(f"JA search-index:        {'present (' + str(s.get('ja_search_index_entries', 0)) + ' items)' if s.get('ja_search_index_present') else 'not present (optional until JA launch)'}")
         print(f"KO search-index:        {'present (' + str(s.get('ko_search_index_entries', 0)) + ' items)' if s.get('ko_search_index_present') else 'not present (optional until KO launch)'}")
+        print(f"zh-Hant search-index:   {'present (' + str(s.get('zh_hant_search_index_entries', 0)) + ' items)' if s.get('zh_hant_search_index_present') else 'not present'}")
         print(f"Errors:                 {s.get('error_count', 0)}")
         print(f"Warnings:               {s.get('warning_count', 0)}")
 
