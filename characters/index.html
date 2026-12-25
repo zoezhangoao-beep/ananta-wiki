@@ -393,6 +393,113 @@
         No confirmed characters match your current filter. Clear the search box or select <strong>All (6)</strong>.
       </div>
 
+      <section class="dir-section" id="additional-characters" aria-labelledby="additional-heading">
+        <div class="dir-section-head">
+          <h2 id="additional-heading">Additional Revealed Characters (Wave 1)</h2>
+          <span>6 Profiled Entries · Playability Not Announced</span>
+        </div>
+        <p class="expansion-note">
+          <strong>Source Separation:</strong> These six Nova City characters appear in pre-launch promotional profiles, relationship charts, media coverage, or earlier <em>Project Mugen</em>-era reveals rather than the six-character global website drawer. None are labeled Playable or NPC without explicit official confirmation.
+        </p>
+        <div class="char-grid" aria-label="Additional revealed characters">
+          <a class="char-card" href="alan.html">
+            <div class="char-media">
+              <img src="../images/characters/alan.webp" alt="Alan — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 19%;" width="674" height="1199">
+              <span class="char-badge">Nova City · Wave 1</span>
+            </div>
+            <div class="char-head">
+              <h3 class="char-name">Alan</h3>
+              <span class="char-status">Wave 1</span>
+            </div>
+            <p class="char-desc">24-year-old Nova City streetball influencer featured in pre-launch profiles (distinct from earlier Project Mugen student/model notes).</p>
+            <div class="char-cta">
+              <span>View Alan Profile →</span>
+              <span class="cta-note">Source-Separated</span>
+            </div>
+          </a>
+
+          <a class="char-card" href="garm.html">
+            <div class="char-media">
+              <img src="../images/characters/garm.webp" alt="Garm — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 15%;" width="674" height="1199">
+              <span class="char-badge">DK9 · Wave 1</span>
+            </div>
+            <div class="char-head">
+              <h3 class="char-name">Garm</h3>
+              <span class="char-status">Wave 1</span>
+            </div>
+            <p class="char-desc">21-year-old leader of Nova City street gang DK9, featured in pre-launch profiles and relationship charts.</p>
+            <div class="char-cta">
+              <span>View Garm Profile →</span>
+              <span class="cta-note">Source-Separated</span>
+            </div>
+          </a>
+
+          <a class="char-card" href="ringo.html">
+            <div class="char-media">
+              <img src="../images/characters/ringo.webp" alt="Ringo — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 20%;" width="674" height="1199">
+              <span class="char-badge">Nova City · Wave 1</span>
+            </div>
+            <div class="char-head">
+              <h3 class="char-name">Ringo</h3>
+              <span class="char-status">Wave 1</span>
+            </div>
+            <p class="char-desc">18-year-old Nova City student who admires the Captain and trains to join the ACD (earlier DPA note separated).</p>
+            <div class="char-cta">
+              <span>View Ringo Profile →</span>
+              <span class="cta-note">Source-Separated</span>
+            </div>
+          </a>
+
+          <a class="char-card" href="anonym.html">
+            <div class="char-media">
+              <img src="../images/characters/anonym.webp" alt="Anonym — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 17%;" width="674" height="1199">
+              <span class="char-badge">Shannon Dairy · Wave 1</span>
+            </div>
+            <div class="char-head">
+              <h3 class="char-name">Anonym</h3>
+              <span class="char-status">Wave 1</span>
+            </div>
+            <p class="char-desc">24-year-old owner of Shannon Dairy and landlord to the ACD in Nova City.</p>
+            <div class="char-cta">
+              <span>View Anonym Profile →</span>
+              <span class="cta-note">Source-Separated</span>
+            </div>
+          </a>
+
+          <a class="char-card" href="hendrick.html">
+            <div class="char-media">
+              <img src="../images/characters/hendrick.webp" alt="Hendrick — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 16%;" width="674" height="1199">
+              <span class="char-badge">Leonas Family · Wave 1</span>
+            </div>
+            <div class="char-head">
+              <h3 class="char-name">Hendrick</h3>
+              <span class="char-status">Wave 1</span>
+            </div>
+            <p class="char-desc">24-year-old Nova City superstar from the Leonas family featured in pre-launch profiles.</p>
+            <div class="char-cta">
+              <span>View Hendrick Profile →</span>
+              <span class="cta-note">Source-Separated</span>
+            </div>
+          </a>
+
+          <a class="char-card" href="mechanika.html">
+            <div class="char-media">
+              <img src="../images/characters/mechanika.webp" alt="Mechanika — Official ANANTA Artwork" loading="lazy" decoding="async" style="object-position: center 18%;" width="674" height="1199">
+              <span class="char-badge">Woolly Workshop · Wave 1</span>
+            </div>
+            <div class="char-head">
+              <h3 class="char-name">Mechanika</h3>
+              <span class="char-status">Wave 1</span>
+            </div>
+            <p class="char-desc">18-year-old inventor linked to Nova City’s Woolly Workshop (earlier Shorewater material separated).</p>
+            <div class="char-cta">
+              <span>View Mechanika Profile →</span>
+              <span class="cta-note">Source-Separated</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
       <section class="dir-section" id="character-updates" aria-labelledby="updates-heading">
         <div class="dir-section-head">
           <h2 id="updates-heading">Character Updates</h2>
@@ -672,7 +779,7 @@
     (function () {
       var searchInput = document.getElementById('char-search');
       var filterBtns = document.querySelectorAll('.filter-pill');
-      var cards = document.querySelectorAll('.char-card');
+      var cards = document.querySelector('.char-grid').querySelectorAll('.char-card');
       var countEl = document.getElementById('visible-count');
       var emptyEl = document.getElementById('empty-state');
       var activeGroup = 'all';

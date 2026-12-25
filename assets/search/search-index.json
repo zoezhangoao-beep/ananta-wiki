@@ -1480,5 +1480,92 @@
             "region"
         ],
         "rank": 2
+    },
+    {
+        "title": "Alan — ANANTA Character Profile",
+        "category": "Characters",
+        "summary": "24-year-old Nova City streetball influencer featured in pre-launch profiles (distinct from earlier Project Mugen student/model notes).",
+        "url": "characters/alan.html",
+        "keywords": [
+            "alan",
+            "streetball",
+            "influencer",
+            "nova city",
+            "yeet squad",
+            "project mugen"
+        ],
+        "rank": 1
+    },
+    {
+        "title": "Garm — ANANTA Character Profile",
+        "category": "Characters",
+        "summary": "21-year-old leader of Nova City street gang DK9, featured in pre-launch profiles and relationship charts.",
+        "url": "characters/garm.html",
+        "keywords": [
+            "garm",
+            "dk9",
+            "demon canine",
+            "nova city",
+            "gang leader"
+        ],
+        "rank": 1
+    },
+    {
+        "title": "Ringo — ANANTA Character Profile",
+        "category": "Characters",
+        "summary": "18-year-old Nova City student who admires the Captain and trains to join the ACD (earlier DPA note separated).",
+        "url": "characters/ringo.html",
+        "keywords": [
+            "ringo",
+            "student",
+            "acd",
+            "dpa",
+            "nova city",
+            "taffy"
+        ],
+        "rank": 1
+    },
+    {
+        "title": "Anonym — ANANTA Character Profile",
+        "category": "Characters",
+        "summary": "24-year-old owner of Shannon Dairy and landlord to the ACD in Nova City.",
+        "url": "characters/anonym.html",
+        "keywords": [
+            "anonym",
+            "shannon dairy",
+            "landlord",
+            "acd",
+            "nova city"
+        ],
+        "rank": 1
+    },
+    {
+        "title": "Hendrick — ANANTA Character Profile",
+        "category": "Characters",
+        "summary": "24-year-old Nova City superstar from the Leonas family featured in pre-launch profiles.",
+        "url": "characters/hendrick.html",
+        "keywords": [
+            "hendrick",
+            "leonas",
+            "superstar",
+            "lily leonas",
+            "nova city"
+        ],
+        "rank": 1
+    },
+    {
+        "title": "Mechanika — ANANTA Character Profile",
+        "category": "Characters",
+        "summary": "18-year-old inventor linked to Nova City’s Woolly Workshop (earlier Shorewater material separated).",
+        "url": "characters/mechanika.html",
+        "keywords": [
+            "mechanika",
+            "meg",
+            "woolly workshop",
+            "shorewater",
+            "inventor",
+            "nova city"
+        ],
+        "rank": 1
     }
 ]

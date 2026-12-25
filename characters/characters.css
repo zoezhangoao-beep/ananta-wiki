@@ -1613,3 +1613,123 @@ footer .footer-notice .footer-contact a:focus-visible {
   color: #ebd097;
   text-decoration-color: var(--gold);
 }
+
+/* Wave 1 Monogram Emblem Placeholders & Source Badges */
+.char-emblem {
+  width: 100%;
+  height: 100%;
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: radial-gradient(circle at 50% 35%, rgba(216, 184, 121, 0.16), rgba(20, 21, 26, 0.96) 72%), #14151a;
+  border-bottom: 1px solid #2b2d35;
+  text-align: center;
+  padding: 20px;
+}
+
+.portrait-frame .char-emblem {
+  min-height: 240px;
+  border-bottom: none;
+  border-radius: 6px;
+}
+
+.char-emblem-code {
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  line-height: 1;
+  color: var(--gold);
+  text-shadow: 0 2px 14px rgba(216, 184, 121, 0.24);
+}
+
+.char-emblem-name {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #d6d8df;
+}
+
+.char-emblem-note {
+  font-size: 11px;
+  color: #8f93a0;
+  letter-spacing: 0.4px;
+}
+
+.source-tier-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.source-tier-current {
+  background: rgba(216, 184, 121, 0.14);
+  border: 1px solid rgba(216, 184, 121, 0.42);
+  color: var(--gold);
+}
+
+.source-tier-media {
+  background: rgba(124, 157, 219, 0.14);
+  border: 1px solid rgba(124, 157, 219, 0.4);
+  color: #b7cef7;
+}
+
+.source-tier-legacy {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #454854;
+  color: #bfc3cf;
+}
+
+.expansion-note {
+  margin: 0 0 18px;
+  padding: 13px 16px;
+  border-radius: 8px;
+  background: #141519;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  font-size: 13.5px;
+  color: #cfd1d8;
+  line-height: 1.65;
+}
+
+.expansion-note strong {
+  color: var(--gold);
+}
+
+/* Wave 1 Official Character Card Artwork (reuses .char-card / .related-card) */
+.portrait-frame.is-full-card {
+  height: auto;
+  aspect-ratio: auto;
+  max-height: none;
+  padding: 0;
+  background: #14151a;
+}
+
+.portrait-frame.is-full-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center top;
+  border-radius: 6px;
+}
+
+@media (max-width: 640px) {
+  .portrait-frame.is-full-card {
+    aspect-ratio: 4 / 4.2;
+    overflow: hidden;
+  }
+
+  .portrait-frame.is-full-card img {
+    height: 100%;
+    object-fit: cover;
+    object-position: var(--mobile-pos, center 20%);
+  }
+}

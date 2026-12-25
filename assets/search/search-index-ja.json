@@ -1409,5 +1409,94 @@
       "1580円"
     ],
     "rank": 2
+  },
+  {
+    "title": "アラン（Alan） — キャラクタープロフィール",
+    "category": "キャラ",
+    "summary": "新啓の24歳ストリートバスケ系インフルエンサー。初期Project Mugen期の学生・モデル設定とは区別して整理。",
+    "url": "characters/alan.html",
+    "keywords": [
+      "alan",
+      "アラン",
+      "ストリートバスケ",
+      "インフルエンサー",
+      "新啓",
+      "yeet squad"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "ガーム（Garm） — キャラクタープロフィール",
+    "category": "キャラ",
+    "summary": "新啓のストリートギャング「DK9（犬魔社）」を率いる21歳のリーダー。",
+    "url": "characters/garm.html",
+    "keywords": [
+      "garm",
+      "ガーム",
+      "ガルム",
+      "dk9",
+      "犬魔社",
+      "新啓"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "リンゴ（Ringo） — キャラクタープロフィール",
+    "category": "キャラ",
+    "summary": "キャプテンに憧れACD入りを目指す18歳の学生。旧DPA連絡員表記は区別して記載。",
+    "url": "characters/ringo.html",
+    "keywords": [
+      "ringo",
+      "リンゴ",
+      "学生",
+      "acd",
+      "新啓",
+      "タフィー"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "アノニム（Anonym） — キャラクタープロフィール",
+    "category": "キャラ",
+    "summary": "Shannon Dairyオーナー兼カオス対策局（ACD）の大家を務める24歳のキャラクター。",
+    "url": "characters/anonym.html",
+    "keywords": [
+      "anonym",
+      "アノニム",
+      "shannon dairy",
+      "大家",
+      "acd",
+      "新啓"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "ヘンドリック（Hendrick） — キャラクタープロフィール",
+    "category": "キャラ",
+    "summary": "新啓の大スターであり、有力財閥レオネス家の御曹司として紹介される24歳のキャラクター。",
+    "url": "characters/hendrick.html",
+    "keywords": [
+      "hendrick",
+      "ヘンドリック",
+      "レオネス家",
+      "リリー",
+      "新啓"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "メカニーカ（Mechanika） — キャラクタープロフィール",
+    "category": "キャラ",
+    "summary": "新啓の「子羊工房」に関わる18歳の発明家。初期Shorewater期資料は区別して整理。",
+    "url": "characters/mechanika.html",
+    "keywords": [
+      "mechanika",
+      "メカニーカ",
+      "子羊工房",
+      "woolly workshop",
+      "発明家",
+      "新啓"
+    ],
+    "rank": 1
   }
 ]

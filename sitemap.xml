@@ -50,6 +50,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/seymour.html"/>
   </url>
   <url>
+    <loc>https://anantawiki.app/characters/alan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/alan.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/alan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/alan.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/characters/garm.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/garm.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/garm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/garm.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/characters/ringo.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/ringo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/ringo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/ringo.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/characters/anonym.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/anonym.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/anonym.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/anonym.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/characters/hendrick.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/hendrick.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/hendrick.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/hendrick.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/characters/mechanika.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/mechanika.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/mechanika.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/mechanika.html"/>
+  </url>
+  <url>
     <loc>https://anantawiki.app/guides/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/guides/"/>
@@ -252,6 +288,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/seymour.html"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/seymour.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/seymour.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/alan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/alan.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/alan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/alan.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/garm.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/garm.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/garm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/garm.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/ringo.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/ringo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/ringo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/ringo.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/anonym.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/anonym.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/anonym.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/anonym.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/hendrick.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/hendrick.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/hendrick.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/hendrick.html"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/mechanika.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/mechanika.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/mechanika.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/mechanika.html"/>
   </url>
   <url>
     <loc>https://anantawiki.app/ja/guides/</loc>
