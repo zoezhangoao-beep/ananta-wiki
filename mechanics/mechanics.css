@@ -363,7 +363,7 @@ nav.primary-nav a.active-link {
 }
 
 .item-grid.is-two-col {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .item-card {
@@ -449,17 +449,11 @@ nav.primary-nav a.active-link {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .item-media.is-text-only {
-  background: radial-gradient(circle at top right, rgba(216, 184, 121, 0.1), transparent 62%), #13151a;
-  border: 1px dashed #4a4d58;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 14px 16px;
-  gap: 5px;
+  display: none;
 }
 
 .text-only-kicker {
@@ -891,9 +885,13 @@ footer .footer-top-link {
     width: 100%;
   }
 
-  .item-grid,
-  .item-grid.is-two-col {
+  .item-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .item-grid.is-two-col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
   }
 

@@ -494,20 +494,28 @@ nav.primary-nav a.active-link {
   pointer-events: none;
 }
 
-/* Text-Only Showcase Panel for Mingpu District */
+/* Compact Text-Only Location Card (No Image Placeholder Box) */
 .char-media.is-text-only {
-  background: radial-gradient(circle at top right, rgba(216, 184, 121, 0.12), transparent 62%), #13151a;
-  border: 1px dashed #4a4d58;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 16px 16px 40px;
+  display: none;
 }
 
-.char-media.is-text-only::after {
-  display: none;
+.region-inline-badge {
+  display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 12px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: rgba(216, 184, 121, 0.12);
+  border: 1px solid rgba(216, 184, 121, 0.4);
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.85px;
+  text-transform: uppercase;
+}
+
+.char-card.is-no-media {
+  justify-content: flex-start;
 }
 
 .text-only-kicker {
