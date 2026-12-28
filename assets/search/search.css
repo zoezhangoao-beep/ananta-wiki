@@ -918,10 +918,11 @@ a.nav-lang-option:focus-visible {
   }
 }
 
-/* Touch target sizing for tablet & iPad Landscape (<=1024px) */
-@media (max-width: 1024px) {
+/* Touch target sizing for tablet, iPad Landscape & pointer: coarse touch devices */
+@media (max-width: 1024px), (hover: none) and (pointer: coarse) {
   .nav-lang-btn,
-  .nav-lang-option {
+  .nav-lang-option,
+  .navbar nav.primary-nav .nav-drop-toggle {
     min-height: 44px;
   }
 }
@@ -1139,5 +1140,23 @@ a.nav-lang-option:focus-visible {
   html:lang(zh-Hant) .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-link {
     font-size: 12px;
     letter-spacing: 0;
+  }
+}
+
+/* Narrow split-screen / 320px viewports — keep outer nav links off screen edges */
+@media (max-width: 350px) {
+  .navbar:has(.nav-lang-wrap) nav.primary-nav {
+    gap: 6px;
+  }
+
+  .navbar:has(.nav-lang-wrap) nav.primary-nav > a,
+  .navbar:has(.nav-lang-wrap) nav.primary-nav .nav-link {
+    font-size: 11.5px;
+    letter-spacing: 0;
+  }
+
+  html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav,
+  html:lang(zh-Hant) .navbar:has(.nav-lang-wrap) nav.primary-nav {
+    gap: 10px;
   }
 }

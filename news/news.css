@@ -1140,12 +1140,18 @@ footer .footer-top-link:focus-visible {
   }
 }
 
-/* Tablet */
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .news-layout {
     grid-template-columns: 1fr;
   }
 
+  .content-card {
+    scroll-margin-top: 128px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
   .news-feed-grid,
   .news-channel-card.is-headline {
     grid-template-columns: 1fr;
@@ -1161,10 +1167,6 @@ footer .footer-top-link:focus-visible {
 
   .related-grid {
     grid-template-columns: 1fr;
-  }
-
-  .content-card {
-    scroll-margin-top: 128px;
   }
 }
 

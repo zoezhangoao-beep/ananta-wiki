@@ -1003,9 +1003,7 @@ footer .footer-top-link:focus-visible {
   footer .footer-brand {
     grid-column: 1 / -1;
   }
-}
 
-@media (max-width: 768px) {
   .landing-layout {
     grid-template-columns: 1fr;
   }
@@ -1014,16 +1012,18 @@ footer .footer-top-link:focus-visible {
     order: -1;
   }
 
+  .content-card {
+    scroll-margin-top: 128px;
+  }
+}
+
+@media (max-width: 768px) {
   .landing-hero h1 {
     font-size: 27px;
   }
 
   .related-grid {
     grid-template-columns: 1fr;
-  }
-
-  .content-card {
-    scroll-margin-top: 128px;
   }
 }
 

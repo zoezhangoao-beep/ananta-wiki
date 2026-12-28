@@ -749,20 +749,20 @@ footer .footer-top-link:focus-visible {
     flex-wrap: wrap;
     gap: 16px;
   }
-}
 
-/* Tablet */
-@media (max-width: 768px) {
   .guide-layout {
     grid-template-columns: 1fr;
   }
 
-  .guide-hero h1 {
-    font-size: 27px;
-  }
-
   .content-card {
     scroll-margin-top: 128px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .guide-hero h1 {
+    font-size: 27px;
   }
 }
 
@@ -918,7 +918,7 @@ footer .footer-top-link:focus-visible {
   color: var(--muted);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .guide-layout.is-sidebar-first .guide-sidebar {
     order: -1;
   }
