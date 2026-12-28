@@ -87,6 +87,10 @@
     .nav-upcoming-item { display: block; padding: 9px 14px; font-size: 13px; color: #9699a6; cursor: default; white-space: nowrap; }
     .nav-upcoming-item small { font-size: 11px; color: #7e818e; margin-left: 4px; }
     @media (max-width: 640px) { .navbar nav.primary-nav > a:first-child { margin-right: 4px; } }
+    .b1-faq-list { display: grid; gap: 12px; }
+    .b1-faq-entry { padding: 14px 16px; border-radius: 8px; background: #141519; border: 1px solid var(--border); }
+    .b1-faq-entry h3 { font-size: 15px; color: #ffffff; margin: 0 0 6px; }
+    .b1-faq-entry p { font-size: 13.5px; color: #d4d6dd; line-height: 1.65; margin: 0; }
     footer .footer-links span.footer-upcoming { display: inline-flex; align-items: center; min-height: 36px; padding: 3px 0; font-size: 13px; color: #7f828e; }
   </style>
   <!-- Google tag (gtag.js) -->
@@ -336,6 +340,23 @@
         <p>条件に一致する項目が見つかりません。</p>
         <button type="button" class="empty-reset-btn" id="reset-filters-btn">すべて表示</button>
       </div>
+
+      <section class="dir-section" id="sec-faq" aria-labelledby="mechanics-faq-heading">
+        <div class="dir-section-head">
+          <h2 id="mechanics-faq-heading">ゲームシステムのよくある質問</h2>
+          <span>公式公開基準</span>
+        </div>
+        <div class="b1-faq-list">
+          <div class="b1-faq-entry">
+            <h3>街でどんなことができますか？（NPC交流・警察など）</h3>
+            <p>公園で猫をなでる、通行人のスマホ確認、ストリートレース、ライブ配信、役割切り替えによる巡察（警察）・配達・ハッキングなどが公式発表・映像で紹介されています。ハウジングや恋愛・デート要素などの詳細な仕様は、現時点では公式から発表されていません。公式発表があり次第、情報を更新します。</p>
+          </div>
+          <div class="b1-faq-entry">
+            <h3>PC版のDLSS 4.5対応とは何ですか？</h3>
+            <p>PC版ではNVIDIA DLSS 4.5（スーパー解像度・ダイナミック マルチフレーム生成）およびレイトレーシング対応が公式発表されています。</p>
+          </div>
+        </div>
+      </section>
 
       <div class="back-top-row">
         <a class="back-link" href="/ja/guides/">← 攻略ガイド一覧へ</a>
