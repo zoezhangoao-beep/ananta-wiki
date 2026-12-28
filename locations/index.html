@@ -76,8 +76,33 @@
                                                      "item":  "https://anantawiki.app/locations/"
                                                  }
                                              ]
-                     }
-                 ]
+                     },
+      {
+        "@type": "FAQPage",
+        "@id": "https://anantawiki.app/locations/#faq",
+        "isPartOf": {
+          "@id": "https://anantawiki.app/locations/#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How big is ANANTA's map, and is there an official interactive map?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ANANTA features two contrasting urban hubs—Nova City and Chongxiao—but official sources have not announced exact map dimensions or released an official interactive full-world map ahead of the January 15, 2027 (02:00 UTC) global launch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you travel between Nova City and Chongxiao?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Official previews showcase 3C swinging, Wingsuit gliding, cars, motorcycles, bicycles, tricycles, trucks, Jet Skis, rowboats, and helicopters for traversing rooftops, mid-levels, and streets. Official sources have not announced inter-city fast-travel or border transition rules."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <link rel="stylesheet" href="locations.css">
@@ -104,6 +129,11 @@
     .b3-act-box h4 { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.7px; color: var(--gold); margin: 0 0 8px; }
     .b3-act-list { margin: 0 0 0 18px; display: grid; gap: 6px; font-size: 13px; color: #d6d7dc; line-height: 1.55; }
     @media (max-width: 720px) { .b3-act-grid { grid-template-columns: 1fr; } }
+
+    .b1-faq-list { display: grid; gap: 12px; }
+    .b1-faq-entry { padding: 14px 16px; border-radius: 8px; background: #141519; border: 1px solid var(--border); }
+    .b1-faq-entry h3 { font-size: 15px; color: #ffffff; margin: 0 0 6px; }
+    .b1-faq-entry p { font-size: 13.5px; color: #d4d6dd; line-height: 1.65; margin: 0; }
   </style>
 </head>
 <body>
@@ -598,6 +628,23 @@
               <a href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">Official ANANTA Global Website (anantagame.com/en/) ↗</a>
             </div>
           </article>
+        </div>
+      </section>
+
+      <section class="dir-section" id="sec-faq" aria-labelledby="batch3-faq-heading">
+        <div class="dir-section-head">
+          <h2 id="batch3-faq-heading">Locations &amp; Map FAQ</h2>
+          <span>Official Baseline</span>
+        </div>
+        <div class="b1-faq-list">
+          <div class="b1-faq-entry">
+            <h3>How big is ANANTA&#39;s map, and is there an official interactive map?</h3>
+            <p>ANANTA features two contrasting urban hubs—Nova City and Chongxiao—but official sources have not announced exact map dimensions or released an official interactive full-world map ahead of the January 15, 2027 (02:00 UTC) global launch.</p>
+          </div>
+          <div class="b1-faq-entry">
+            <h3>How do you travel between Nova City and Chongxiao?</h3>
+            <p>Official previews showcase 3C swinging, Wingsuit gliding, cars, motorcycles, bicycles, tricycles, trucks, Jet Skis, rowboats, and helicopters for traversing rooftops, mid-levels, and streets. Official sources have not announced inter-city fast-travel or border transition rules.</p>
+          </div>
         </div>
       </section>
 

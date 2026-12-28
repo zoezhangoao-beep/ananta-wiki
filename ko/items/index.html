@@ -53,6 +53,31 @@
           { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://anantawiki.app/ko/" },
           { "@type": "ListItem", "position": 2, "name": "아이템·재화", "item": "https://anantawiki.app/ko/items/" }
         ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://anantawiki.app/ko/items/#faq",
+        "isPartOf": {
+          "@id": "https://anantawiki.app/ko/items/#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "PS5 예약 구매 보급 패키지에서 확인된 재화·강화 아이템은 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026년 12월 8일 예약 접수가 시작된 선택형 PlayStation Store 보급 패키지에는 스페셜 초대장(Spotlight Invitation)×2, 대형 활력 에너지바(Energy Recharge Brick)×2, 상급 전투 가이드(Advanced Combat Guide)×5, 연마석(Whetstone)×5, 골벤 코인(Golvent)×100,000이 포함됩니다(한국 PS Store 최종 번역명·가격은 출시 전 확인 권장). 본편은 기본 무료 플레이이며 각 아이템의 세부 수치는 공식 발표되지 않았습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "의상·헤어스타일·차량 도색 커스터마이징이 지원되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네. 2026년 12월 8일 공개된 8분 게임 소개 영상에서 의상 교체와 헤어스타일 커스터마이징이 확인되었으며, 공식 사전 예약 달성 보상에도 코스튬 염색제와 페인팅 커스텀 패키지가 포함되어 있습니다. 전체 상품 구성과 가격은 공식 발표되지 않았습니다."
+            }
+          }
+        ]
       }
     ]
   }
@@ -67,6 +92,11 @@
     .table-scroll-hint { display: none; font-size: 11.5px; color: #9b9ea9; margin: 0 0 6px; text-align: right; }
     @media (max-width: 768px) { .table-scroll-hint { display: block; } }
     footer .footer-links span.footer-upcoming { display: inline-flex; align-items: center; min-height: 36px; padding: 3px 0; font-size: 13px; color: #7f828e; }
+
+    .b1-faq-list { display: grid; gap: 12px; }
+    .b1-faq-entry { padding: 14px 16px; border-radius: 8px; background: #141519; border: 1px solid var(--border); }
+    .b1-faq-entry h3 { font-size: 15px; color: #ffffff; margin: 0 0 6px; }
+    .b1-faq-entry p { font-size: 13.5px; color: #d4d6dd; line-height: 1.65; margin: 0; }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -372,6 +402,23 @@
               <span>무기류는 별도 카테고리(무기·장비)에서 관리</span>
             </div>
           </article>
+        </div>
+      </section>
+
+      <section class="dir-section" id="sec-faq" aria-labelledby="batch3-faq-heading">
+        <div class="dir-section-head">
+          <h2 id="batch3-faq-heading">아이템·재화 자주 묻는 질문</h2>
+          <span>공식 공개 기준</span>
+        </div>
+        <div class="b1-faq-list">
+          <div class="b1-faq-entry">
+            <h3>PS5 예약 구매 보급 패키지에서 확인된 재화&#183;강화 아이템은 무엇인가요?</h3>
+            <p>2026년 12월 8일 예약 접수가 시작된 선택형 PlayStation Store 보급 패키지에는 스페셜 초대장(Spotlight Invitation)&#215;2, 대형 활력 에너지바(Energy Recharge Brick)&#215;2, 상급 전투 가이드(Advanced Combat Guide)&#215;5, 연마석(Whetstone)&#215;5, 골벤 코인(Golvent)&#215;100,000이 포함됩니다(한국 PS Store 최종 번역명&#183;가격은 출시 전 확인 권장). 본편은 기본 무료 플레이이며 각 아이템의 세부 수치는 공식 발표되지 않았습니다.</p>
+          </div>
+          <div class="b1-faq-entry">
+            <h3>의상&#183;헤어스타일&#183;차량 도색 커스터마이징이 지원되나요?</h3>
+            <p>네. 2026년 12월 8일 공개된 8분 게임 소개 영상에서 의상 교체와 헤어스타일 커스터마이징이 확인되었으며, 공식 사전 예약 달성 보상에도 코스튬 염색제와 페인팅 커스텀 패키지가 포함되어 있습니다. 전체 상품 구성과 가격은 공식 발표되지 않았습니다.</p>
+          </div>
         </div>
       </section>
 

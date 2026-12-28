@@ -76,8 +76,33 @@
                                                      "item":  "https://anantawiki.app/mechanics/"
                                                  }
                                              ]
-                     }
-                 ]
+                     },
+      {
+        "@type": "FAQPage",
+        "@id": "https://anantawiki.app/mechanics/#faq",
+        "isPartOf": {
+          "@id": "https://anantawiki.app/mechanics/#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What everyday city activities and mini-games are confirmed in ANANTA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Official announcements and the December 8, 2026 8-Minute Game Overview Trailer highlight petting cats in parks, checking passersby's phones, dining out, dancing, ring toss, chestnut roasting, Gomoku board matches, street racing, livestreaming, and role-based jobs including courier deliveries, NCCA patrol inspections, and hacking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ANANTA have housing, romance, or dating systems?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Official sources have not announced detailed specifications for housing, romance, or dating systems. This page will be updated once official announcements are published."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <link rel="stylesheet" href="mechanics.css">
@@ -98,6 +123,12 @@
       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zpqsyp4grl");
   </script>
+  <style>
+    .b1-faq-list { display: grid; gap: 12px; }
+    .b1-faq-entry { padding: 14px 16px; border-radius: 8px; background: #141519; border: 1px solid var(--border); }
+    .b1-faq-entry h3 { font-size: 15px; color: #ffffff; margin: 0 0 6px; }
+    .b1-faq-entry p { font-size: 13.5px; color: #d4d6dd; line-height: 1.65; margin: 0; }
+  </style>
 </head>
 <body>
   <header>
@@ -537,6 +568,23 @@
         <p>No game mechanics entries matched your current filter or search keyword.</p>
         <button type="button" class="empty-reset-btn" id="reset-filters-btn">Show All Mechanics Sections</button>
       </div>
+
+      <section class="dir-section" id="sec-faq" aria-labelledby="batch3-faq-heading">
+        <div class="dir-section-head">
+          <h2 id="batch3-faq-heading">Gameplay Mechanics FAQ</h2>
+          <span>Official Baseline</span>
+        </div>
+        <div class="b1-faq-list">
+          <div class="b1-faq-entry">
+            <h3>What everyday city activities and mini-games are confirmed in ANANTA?</h3>
+            <p>Official announcements and the December 8, 2026 8-Minute Game Overview Trailer highlight petting cats in parks, checking passersby&#39;s phones, dining out, dancing, ring toss, chestnut roasting, Gomoku board matches, street racing, livestreaming, and role-based jobs including courier deliveries, NCCA patrol inspections, and hacking.</p>
+          </div>
+          <div class="b1-faq-entry">
+            <h3>Does ANANTA have housing, romance, or dating systems?</h3>
+            <p>Official sources have not announced detailed specifications for housing, romance, or dating systems. This page will be updated once official announcements are published.</p>
+          </div>
+        </div>
+      </section>
 
       <div class="back-top-row">
         <a class="back-link" href="../#database">← Return to Game Database</a>
