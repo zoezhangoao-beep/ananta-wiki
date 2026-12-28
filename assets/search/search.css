@@ -1048,7 +1048,7 @@ a.nav-lang-option:focus-visible {
     order: 3;
     width: 100%;
     justify-content: center;
-    gap: clamp(10px, 3.4vw, 22px);
+    gap: clamp(13px, 4.4vw, 28px);
     padding-inline: 0;
   }
 
@@ -1069,9 +1069,13 @@ a.nav-lang-option:focus-visible {
   }
 
   html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav,
-  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav,
+  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav {
+    gap: clamp(11px, 2.9vw, 21px);
+    padding-inline: 0;
+  }
+
   html:lang(zh-Hant) .navbar:has(.nav-lang-wrap) nav.primary-nav {
-    gap: clamp(8px, 2.2vw, 16px);
+    gap: clamp(15px, 4.1vw, 24px);
     padding-inline: 0;
   }
 
@@ -1115,13 +1119,16 @@ a.nav-lang-option:focus-visible {
   }
 
   .navbar:has(.nav-lang-wrap) nav.primary-nav {
-    gap: clamp(8px, 2.8vw, 14px);
+    gap: clamp(11px, 3.6vw, 18px);
   }
 
   html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav,
-  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav,
+  html:lang(ko) .navbar:has(.nav-lang-wrap) nav.primary-nav {
+    gap: 10.5px;
+  }
+
   html:lang(zh-Hant) .navbar:has(.nav-lang-wrap) nav.primary-nav {
-    gap: 8px;
+    gap: 15px;
   }
 
   html:lang(ja) .navbar:has(.nav-lang-wrap) nav.primary-nav > a,
