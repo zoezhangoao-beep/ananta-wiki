@@ -3,7 +3,7 @@
     "title": "무한대 ANANTA 공략 위키 홈",
     "category": "홈",
     "summary": "도시형 오픈월드 RPG 『무한대 (ANANTA / 아난타)』 비공식 공략 위키. 신계·중소 지역 정보, 공식 캐릭터, 무기, 임무, 출시일, 사전예약 보상, 초보자 가이드를 정리했습니다.",
-    "url": "index.html",
+    "url": "/ko/",
     "keywords": [
       "무한대",
       "무한대 ANANTA",
@@ -24,7 +24,7 @@
     "title": "무한대 ANANTA 공식 정보 요약 (출시·무대·기술)",
     "category": "홈",
     "summary": "2027년 1월 15일(금) 02:00 UTC(한국 시간 오전 11:00 KST), 기본 무료 플레이, 신계·중소, PS5 Pro Enhanced, NVIDIA DLSS 4.5 공식 정보 요약표.",
-    "url": "index.html#launch-overview",
+    "url": "/ko/#launch-overview",
     "keywords": [
       "공식 정보",
       "요약",
@@ -43,7 +43,7 @@
     "title": "무한대 ANANTA 자주 묻는 질문 (FAQ)",
     "category": "홈",
     "summary": "게임 소개, 출시일과 한국 시간, 지원 플랫폼, 가격·무료 플레이와 PS5 예약 팩 차이, 도시·이동 수단, 캐릭터 전환 및 전투 특징 안내.",
-    "url": "index.html#faq",
+    "url": "/ko/#faq",
     "keywords": [
       "faq",
       "자주 묻는 질문",

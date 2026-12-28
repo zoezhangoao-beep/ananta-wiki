@@ -3,7 +3,7 @@
     "title": "《無限大 ANANTA》攻略 Wiki 首頁",
     "category": "首頁",
     "summary": "《無限大 ANANTA》繁體中文攻略與資料庫：角色圖鑑、雙城地圖、上市時間、系統需求、事前登錄與兌換碼。",
-    "url": "index.html",
+    "url": "/zh-hant/",
     "keywords": [
       "無限大",
       "无限大",
@@ -21,7 +21,7 @@
     "title": "官方情報快速總覽",
     "category": "首頁",
     "summary": "2027 年 1 月 15 日上午 10:00（UTC+8／02:00 UTC）上線時間、平台、免費模式、DLSS 4.5 總表。",
-    "url": "index.html#launch-overview",
+    "url": "/zh-hant/#launch-overview",
     "keywords": [
       "上市",
       "開服",
@@ -37,7 +37,7 @@
     "title": "常見問題（FAQ）",
     "category": "首頁",
     "summary": "遊戲類型、上線時間、平台語系、免費與轉蛋機制、都市移動與戰鬥簡介。",
-    "url": "index.html#faq",
+    "url": "/zh-hant/#faq",
     "keywords": [
       "faq",
       "常見問題",
