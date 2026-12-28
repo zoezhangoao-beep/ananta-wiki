@@ -774,11 +774,8 @@
     ko: { label: '한국어', shortLabel: '한국어', available: true, home: SITE_ORIGIN + '/ko/' },
     'zh-hant': { label: '繁體中文', shortLabel: '繁中', available: true, home: SITE_ORIGIN + '/zh-hant/' }
   };
-  // Legal pages remain isolated pending legal review (B4); not linked publicly from EN/JA/KO.
-  var ZH_HANT_ISOLATED_PATHS = {
-    '/privacy/': true,
-    '/terms/': true
-  };
+  // All 43 zh-Hant pages (including Privacy Policy and Terms of Service) are published.
+  var ZH_HANT_ISOLATED_PATHS = {};
   var PUBLISHED_PAIRS = {
     '/': '/ja/',
     '/characters/': '/ja/characters/',

@@ -302,6 +302,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/privacy/"/>
   </url>
   <url>
@@ -325,6 +326,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/terms/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/terms/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/terms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/terms/"/>
   </url>
   <url>
@@ -644,6 +646,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/privacy/"/>
   </url>
   <url>
@@ -667,6 +670,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/terms/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/terms/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/terms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/terms/"/>
   </url>
   <url>
@@ -986,6 +990,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/privacy/"/>
   </url>
   <url>
@@ -1009,6 +1014,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/terms/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/terms/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/terms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/terms/"/>
   </url>
   <url>
@@ -1322,6 +1328,22 @@
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/pre-registration/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/pre-registration/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/pre-registration/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/zh-hant/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/privacy/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/zh-hant/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/terms/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/zh-hant/release-date/</loc>

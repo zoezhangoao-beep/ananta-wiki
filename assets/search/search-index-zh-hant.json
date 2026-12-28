@@ -739,5 +739,40 @@
       "email"
     ],
     "rank": 2
+  },
+  {
+    "title": "隱私權政策",
+    "category": "網站資訊",
+    "summary": "說明 ANANTA Wiki 如何使用 Google Analytics 4、Microsoft Clarity、Cookie、Cloudflare Email Routing 與聯絡方式。",
+    "url": "privacy/",
+    "keywords": [
+      "隱私權政策",
+      "隱私權",
+      "privacy",
+      "privacy policy",
+      "Cookie",
+      "GA4",
+      "Microsoft Clarity",
+      "Cloudflare Email Routing",
+      "資料保存"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "服務條款",
+    "category": "網站資訊",
+    "summary": "說明 ANANTA Wiki 獨立非官方狀態、允許使用範圍、智慧財產權區分、免責聲明與外部連結。",
+    "url": "terms/",
+    "keywords": [
+      "服務條款",
+      "使用條款",
+      "terms",
+      "terms of service",
+      "智慧財產權",
+      "免責聲明",
+      "版權",
+      "移除請求"
+    ],
+    "rank": 2
   }
 ]

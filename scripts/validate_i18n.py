@@ -29,16 +29,9 @@ EXCLUDED_HTML_FILES = {"404.html"}
 DEFERRED_JA_URLS: set[str] = set()
 DEFERRED_JA_PATHS: set[str] = set()
 
-# Traditional Chinese (zh-Hant) legal pages are drafted on feature branch pending legal review (B4).
-# They must remain noindex/nofollow, excluded from sitemap.xml, hreflang, search index, and public dropdowns.
-ISOLATED_ZH_HANT_LEGAL_PATHS: set[str] = {
-    "zh-hant/privacy/index.html",
-    "zh-hant/terms/index.html",
-}
-ISOLATED_ZH_HANT_LEGAL_URLS: set[str] = {
-    f"{SITE_ORIGIN}/zh-hant/privacy/",
-    f"{SITE_ORIGIN}/zh-hant/terms/",
-}
+# Traditional Chinese (zh-Hant) Privacy Policy and Terms of Service were approved and published (43/43 parity).
+ISOLATED_ZH_HANT_LEGAL_PATHS: set[str] = set()
+ISOLATED_ZH_HANT_LEGAL_URLS: set[str] = set()
 
 REQUIRED_SEARCH_KEYS = {"title", "category", "summary", "url", "keywords", "rank"}
 UNRELEASED_LANG_SLUGS = ("/zh-tw/",)
