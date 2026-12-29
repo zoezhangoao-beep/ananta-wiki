@@ -1409,4 +1409,36 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/multiplayer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/multiplayer/"/>
   </url>
+  <url>
+    <loc>https://anantawiki.app/is-ananta-gacha/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/is-ananta-gacha/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/is-ananta-gacha/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/is-ananta-gacha/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ko/is-ananta-gacha/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/is-ananta-gacha/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/zh-hant/is-ananta-gacha/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/is-ananta-gacha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/is-ananta-gacha/"/>
+  </url>
 </urlset>

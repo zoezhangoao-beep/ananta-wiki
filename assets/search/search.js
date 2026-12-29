@@ -811,6 +811,7 @@
     '/codes/': '/ja/codes/',
     '/download/': '/ja/download/',
     '/multiplayer/': '/ja/multiplayer/',
+    '/is-ananta-gacha/': '/ja/is-ananta-gacha/',
     '/news/': '/ja/news/',
     '/news/ps5-8-minute-gameplay-overview.html': '/ja/news/ps5-8-minute-gameplay-overview.html',
     '/news/ananta-dlss-4-5-support.html': '/ja/news/ananta-dlss-4-5-support.html',
