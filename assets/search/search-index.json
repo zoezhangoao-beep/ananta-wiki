@@ -1358,7 +1358,7 @@
     {
         "title": "ANANTA Factions & Organizations",
         "category": "Factions",
-        "summary": "Official English overview of ANANTA organizations including ACD, NCCA (also written NCAA), Cat Express, Yeet Squad, DK9, Lingyun / Longqi Village, LSA, Vault Security, and Reign Construction.",
+        "summary": "Official English overview of ANANTA organizations including ACD, NCCA (also written NCAA), Cat Express, Yeet Squad, DK9, Lingyun City organizations (Lakefront Institute, LSA, Lingyun Sentinels, Zenith Project, Northman Film), Vault Security, and Reign Construction.",
         "url": "factions/",
         "keywords": [
             "factions",
@@ -1373,6 +1373,10 @@
             "longqi",
             "lingyun",
             "lsa",
+            "lakefront institute",
+            "lingyun sentinels",
+            "zenith project",
+            "northman film",
             "vault security",
             "reign construction",
             "reign group"
@@ -1611,6 +1615,38 @@
             "yeet squad"
         ],
         "rank": 1
+    },
+    {
+        "title": "Fang Ye — ANANTA Character Profile",
+        "category": "Characters",
+        "summary": "20-year-old Northman Film (N.B. Studios) star born in Chongxiao obsessed with martial arts who wants to be a true hero. Playability not announced.",
+        "url": "characters/fang-ye.html",
+        "keywords": [
+            "fang ye",
+            "fangye",
+            "chongxiao",
+            "northman film",
+            "n.b. studios",
+            "martial arts",
+            "hero"
+        ],
+        "rank": 1
+    },
+    {
+        "title": "Lingyun City Organizations — Factions & Organizations",
+        "category": "Factions",
+        "summary": "Five officially introduced Lingyun City organizations: Lakefront Institute, Lingjing Supervisory Agency (LSA), Lingyun Sentinels, Zenith Project, and Northman Film.",
+        "url": "factions/#lingyun-orgs",
+        "keywords": [
+            "lingyun city",
+            "lakefront institute",
+            "lingjing supervisory agency",
+            "lsa",
+            "lingyun sentinels",
+            "zenith project",
+            "northman film"
+        ],
+        "rank": 2
     },
     {
         "title": "ANANTA Multiplayer, Co-op, Crossplay & Platforms Guide",

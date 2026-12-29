@@ -500,6 +500,26 @@
     "rank": 1
   },
   {
+    "title": "방야 (Fang Ye) — 캐릭터 프로필",
+    "category": "캐릭터",
+    "summary": "중소 출신 20세 노던 브라더스 픽처스(Northman Film) 소속 톱스타. 무술을 사랑하고 진정한 협객을 꿈꾸는 인물(플레이어블 여부 미발표).",
+    "url": "characters/fang-ye.html",
+    "keywords": [
+      "방야",
+      "fang ye",
+      "fangye",
+      "方野",
+      "중소",
+      "노던 브라더스 픽처스",
+      "노던 브라더스",
+      "northman film",
+      "n.b. studios",
+      "무술",
+      "협객"
+    ],
+    "rank": 1
+  },
+  {
     "title": "소속·세력 개요 (캐릭터 목록)",
     "url": "characters/#factions",
     "category": "캐릭터",
@@ -1089,7 +1109,7 @@
   {
     "title": "무한대 ANANTA 세력·조직 목록 (대책국·순찰청·영경 관리국·능운)",
     "category": "지도·지역",
-    "summary": "카오스 대책국(ACD), 순찰청(NCCA), 영경 관리국, 호시선원, 킥 스쿼드, 견마파(DK9), 캣 익스프레스 관계 정리.",
+    "summary": "카오스 대책국(ACD), 순찰청(NCCA), 영경 관리국(LSA), 능운시 5개 조직(경호학원, 능운 성안, 제니스 프로젝트, 노던 브라더스 픽처스), 호시선원, 킥 스쿼드, 견마파(DK9), 캣 익스프레스 관계 정리.",
     "url": "factions/",
     "keywords": [
       "세력",
@@ -1101,6 +1121,15 @@
       "순찰청",
       "ncca",
       "영경 관리국",
+      "경호학원",
+      "lakefront institute",
+      "능운 성안",
+      "lingyun sentinels",
+      "제니스 프로젝트",
+      "zenith project",
+      "노던 브라더스 픽처스",
+      "northman film",
+      "n.b. studios",
       "호시선원",
       "킥 스쿼드",
       "견마파",
@@ -1108,6 +1137,26 @@
       "factions"
     ],
     "rank": 1
+  },
+  {
+    "title": "능운시 5개 조직 — 세력·조직 목록",
+    "category": "지도·지역",
+    "summary": "경호학원(Lakefront Institute), 영경 관리국(LSA), 능운 성안(Lingyun Sentinels), 제니스 프로젝트(ZENITH PROJECT), 노던 브라더스 픽처스(Northman Film) 공식 정보 정리.",
+    "url": "factions/#lingyun-orgs",
+    "keywords": [
+      "능운시",
+      "경호학원",
+      "lakefront institute",
+      "영경 관리국",
+      "lsa",
+      "능운 성안",
+      "lingyun sentinels",
+      "제니스 프로젝트",
+      "zenith project",
+      "노던 브라더스 픽처스",
+      "northman film"
+    ],
+    "rank": 2
   },
   {
     "title": "카오스 대책국 (ACD) — 캡틴·타피 소속 조직",

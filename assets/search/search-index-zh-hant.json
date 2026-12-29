@@ -304,6 +304,24 @@
     "rank": 1
   },
   {
+    "title": "方野（Fang Ye）",
+    "category": "角色圖鑑",
+    "summary": "20 歲、重霄出身的北方兄弟影視（Northman Film）大明星，癡迷武學並想成為真正的大俠（官方尚未公布是否可操作）。",
+    "url": "characters/fang-ye.html",
+    "keywords": [
+      "方野",
+      "fang ye",
+      "fangye",
+      "重霄",
+      "北方兄弟影視",
+      "northman film",
+      "n.b. studios",
+      "武學",
+      "大俠"
+    ],
+    "rank": 1
+  },
+  {
     "title": "全部攻略與開服資源",
     "category": "攻略",
     "summary": "新手攻略、戰鬥攻略、探索攻略與開服工具一站總覽。",
@@ -515,7 +533,7 @@
   {
     "title": "陣營與組織一覽",
     "category": "陣營",
-    "summary": "混厄對策局、NCCA（與 NCCP 分列）、藍貓物流、踹飛小隊、犬魔社、靈境管理局與 Vault Security。",
+    "summary": "混厄對策局、NCCA（與 NCCP 分列）、藍貓物流、踹飛小隊、犬魔社、凌雲市五個組織（Lakefront Institute、靈境管理局、Lingyun Sentinels、雲宙計劃、北方兄弟影視）與 Vault Security。",
     "url": "factions/",
     "keywords": [
       "陣營",
@@ -531,9 +549,34 @@
       "犬魔社",
       "dk9",
       "靈境管理局",
+      "lakefront institute",
+      "lingyun sentinels",
+      "雲宙計劃",
+      "zenith project",
+      "北方兄弟影視",
+      "northman film",
+      "n.b. studios",
       "vault security"
     ],
     "rank": 1
+  },
+  {
+    "title": "凌雲市五個組織 — 陣營與組織一覽",
+    "category": "陣營",
+    "summary": "整理 Lakefront Institute、靈境管理局（LSA）、Lingyun Sentinels、雲宙計劃（ZENITH PROJECT）與北方兄弟影視（Northman Film）官方介紹資訊。",
+    "url": "factions/#lingyun-orgs",
+    "keywords": [
+      "凌雲市",
+      "lakefront institute",
+      "靈境管理局",
+      "lsa",
+      "lingyun sentinels",
+      "雲宙計劃",
+      "zenith project",
+      "北方兄弟影視",
+      "northman film"
+    ],
+    "rank": 2
   },
   {
     "title": "世界觀與劇情設定",
