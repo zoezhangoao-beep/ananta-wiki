@@ -272,11 +272,20 @@
     .data-table td strong { color: #ffffff; }
 
     .home-prep-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-    .home-prep-card { background: linear-gradient(145deg, #202024, #151518); border: 1px solid #39383a; border-radius: 10px; padding: 20px; min-width: 0; }
+    .home-prep-card { background: linear-gradient(145deg, #202024, #151518); border: 1px solid #39383a; border-radius: 10px; padding: 20px; min-width: 0; transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease; }
     .home-prep-card span { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; color: var(--gold); margin-bottom: 6px; }
     .home-prep-card h3 { font-size: 17px; color: #ffffff; margin-bottom: 8px; }
     .home-prep-card p { font-size: 13.5px; color: #cfcfd4; margin-bottom: 10px; line-height: 1.75; }
-    .home-prep-card a.prep-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--gold); font-size: 13px; font-weight: 700; text-decoration: underline; text-decoration-color: rgba(216,184,121,0.45); text-underline-offset: 3px; }
+    .home-prep-card a.prep-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--gold); font-size: 13px; font-weight: 700; text-decoration: underline; text-decoration-color: rgba(216,184,121,0.45); text-underline-offset: 3px; transition: color 0.22s ease, text-decoration-color 0.22s ease; }
+    .home-prep-card .inline-link { transition: color 0.22s ease, text-decoration-color 0.22s ease; }
+    @media (hover: hover) and (pointer: fine) {
+      .home-prep-card:hover { transform: translateY(-4px); border-color: var(--gold); box-shadow: inset 0 0 0 999px rgba(255,255,255,0.035), 0 10px 26px rgba(0,0,0,0.34), 0 0 0 1px rgba(216,184,121,0.14); }
+      .home-prep-card:hover a.prep-link, .home-prep-card:hover .inline-link { color: #ebd097; text-decoration-color: var(--gold); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .home-prep-card, .home-prep-card a.prep-link, .home-prep-card .inline-link { transition: none; }
+      .home-prep-card:hover { transform: none; }
+    }
     .inline-link { color: var(--gold); font-weight: 600; text-decoration: underline; text-decoration-color: rgba(216,184,121,0.45); text-underline-offset: 3px; }
 
     .news-featured { background: linear-gradient(145deg, #212228, #16171b); border: 1px solid rgba(216,184,121,0.42); border-radius: 10px; padding: 24px 26px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 420px); align-items: center; gap: 26px; }

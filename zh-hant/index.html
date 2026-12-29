@@ -2159,6 +2159,7 @@ section#launch-overview {
   border-radius: 10px;
   padding: 20px;
   min-width: 0;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
 }
 .home-prep-card span {
   display: block;
@@ -2189,6 +2190,32 @@ section#launch-overview {
   text-decoration: underline;
   text-decoration-color: rgba(216, 184, 121, 0.45);
   text-underline-offset: 3px;
+  transition: color 0.22s ease, text-decoration-color 0.22s ease;
+}
+.home-prep-card .inline-link {
+  transition: color 0.22s ease, text-decoration-color 0.22s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .home-prep-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold);
+    box-shadow: inset 0 0 0 999px rgba(255, 255, 255, 0.035), 0 10px 26px rgba(0, 0, 0, 0.34), 0 0 0 1px rgba(216, 184, 121, 0.14);
+  }
+  .home-prep-card:hover a.prep-link,
+  .home-prep-card:hover .inline-link {
+    color: #ebd097;
+    text-decoration-color: var(--gold);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-prep-card,
+  .home-prep-card a.prep-link,
+  .home-prep-card .inline-link {
+    transition: none;
+  }
+  .home-prep-card:hover {
+    transform: none;
+  }
 }
 .inline-link {
   color: var(--gold);
