@@ -230,6 +230,7 @@
     .character-all-link:hover { color: var(--gold); }
 
     .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+    #guides .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .card { display: flex; flex-direction: column; height: 100%; min-width: 0; background: linear-gradient(145deg, #202024, #151518); border: 1px solid #39383a; border-radius: 10px; padding: 22px; transition: transform .2s ease, border-color .2s ease; }
     a.card:hover { transform: translateY(-4px); border-color: var(--gold); }
     .card.is-upcoming { opacity: 0.84; border-style: dashed; border-color: #414450; }
@@ -365,6 +366,7 @@
     }
     @media (max-width: 640px) {
       .cards { grid-template-columns: 1fr; }
+      #guides .cards { grid-template-columns: 1fr; }
       #launch-overview h2 { font-size: 20px; }
       #launch-overview > .container > p { font-size: 13.5px !important; line-height: 1.68; margin-bottom: 14px !important; }
       #launch-overview .table-scroll-hint { display: none; }
@@ -438,6 +440,7 @@
             <a href="/ko/pre-registration/" role="menuitem">사전예약·보상</a>
             <a href="/ko/codes/" role="menuitem">쿠폰 코드</a>
             <a href="/ko/download/" role="menuitem">다운로드</a>
+            <a href="/ko/multiplayer/" role="menuitem">멀티플레이·크로스플레이</a>
           </div>
         </div>
         <a href="/ko/news/">뉴스</a>
@@ -651,6 +654,21 @@
             <li>회피·방어·카운터 전투 기본기</li>
           </ul>
           <div class="card-cta"><span>전투 가이드 읽기 →</span></div>
+        </a>
+
+        <a class="card" href="/ko/multiplayer/">
+          <div class="guide-card-top">
+            <div class="guide-icon" aria-hidden="true">❖</div>
+            <span class="guide-tag">온라인·지원 플랫폼</span>
+          </div>
+          <h3>멀티플레이·크로스플레이</h3>
+          <p>싱글 플레이와 Steam 스토어 태그 구분, 지원 플랫폼 채널 및 크로스 세이브 공개 현황 정리.</p>
+          <ul class="guide-topics">
+            <li>싱글 전환과 온라인 협동 태그 구분</li>
+            <li>PS5·PC·iOS·Android 배포 채널 표</li>
+            <li>크로스플레이·PS Plus 안내</li>
+          </ul>
+          <div class="card-cta"><span>멀티 가이드 읽기 →</span></div>
         </a>
       </div>
 

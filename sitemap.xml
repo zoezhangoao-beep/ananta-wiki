@@ -1377,4 +1377,36 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/worldview/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/worldview/"/>
   </url>
+  <url>
+    <loc>https://anantawiki.app/multiplayer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/multiplayer/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/multiplayer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/multiplayer/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ko/multiplayer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/multiplayer/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/zh-hant/multiplayer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/multiplayer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/multiplayer/"/>
+  </url>
 </urlset>

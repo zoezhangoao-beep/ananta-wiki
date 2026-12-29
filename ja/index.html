@@ -230,6 +230,7 @@
     .character-all-link:hover { color: var(--gold); }
 
     .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+    #guides .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .card { display: flex; flex-direction: column; height: 100%; min-width: 0; background: linear-gradient(145deg, #202024, #151518); border: 1px solid #39383a; border-radius: 10px; padding: 22px; transition: transform .2s ease, border-color .2s ease; }
     a.card:hover { transform: translateY(-4px); border-color: var(--gold); }
     .card.is-upcoming { opacity: 0.84; border-style: dashed; border-color: #414450; }
@@ -365,6 +366,7 @@
     }
     @media (max-width: 640px) {
       .cards { grid-template-columns: 1fr; }
+      #guides .cards { grid-template-columns: 1fr; }
       #launch-overview h2 { font-size: 20px; }
       #launch-overview > .container > p { font-size: 13.5px !important; line-height: 1.68; margin-bottom: 14px !important; }
       #launch-overview .table-scroll-hint { display: none; }
@@ -430,6 +432,7 @@
             <a href="/ja/pre-registration/" role="menuitem">事前登録・特典</a>
             <a href="/ja/codes/" role="menuitem">交換コード</a>
             <a href="/ja/download/" role="menuitem">ダウンロード</a>
+            <a href="/ja/multiplayer/" role="menuitem">マルチプレイ・クロスプレイ</a>
           </div>
         </div>
         <a href="/ja/news/">ニュース</a>
@@ -643,6 +646,21 @@
             <li>回避・ブロック・カウンターの基本</li>
           </ul>
           <div class="card-cta"><span>戦闘システムを読む →</span></div>
+        </a>
+
+        <a class="card" href="/ja/multiplayer/">
+          <div class="guide-card-top">
+            <div class="guide-icon" aria-hidden="true">❖</div>
+            <span class="guide-tag">オンライン・対応機種</span>
+          </div>
+          <h3>マルチプレイ・クロスプレイ</h3>
+          <p>シングルプレイとSteamストア表記の違い、対応機種チャネル、クロスセーブ公開状況を整理。</p>
+          <ul class="guide-topics">
+            <li>ソロ切り替えとオンライン協力タグの区別</li>
+            <li>PS5・PC・iOS・Android 販路別一覧</li>
+            <li>クロスプレイ・PS Plus の注意点</li>
+          </ul>
+          <div class="card-cta"><span>マルチ対応を読む →</span></div>
         </a>
       </div>
 
