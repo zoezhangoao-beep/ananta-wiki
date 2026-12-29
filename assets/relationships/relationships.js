@@ -53,6 +53,7 @@
       fullscreenExit: "Exit Fullscreen",
       rotateLock: "Lock Landscape",
       rotateTipText: "Tip: Rotate your phone or tap Fullscreen for a wider relationship map.",
+      rotateTipFsText: "Please rotate your phone to landscape for a better experience.",
       rotateTipAction: "Fullscreen",
       stats: (chars, edges, orgs) => [
         [chars, "Characters"],
@@ -101,6 +102,7 @@
       fullscreenExit: "全画面を終了",
       rotateLock: "横画面に固定",
       rotateTipText: "ヒント：端末を横向きにするか全画面表示にすると広く見られます。",
+      rotateTipFsText: "より見やすく表示するため、端末を横向きに回転してください。",
       rotateTipAction: "全画面表示",
       stats: (chars, edges, orgs) => [
         [chars, "収録キャラ"],
@@ -149,6 +151,7 @@
       fullscreenExit: "전체 화면 종료",
       rotateLock: "가로 화면 고정",
       rotateTipText: "팁: 기기를 가로로 돌리거나 전체 화면으로 보면 더 넓게 탐색할 수 있습니다.",
+      rotateTipFsText: "더 나은 화면을 위해 기기를 가로로 돌려 주세요.",
       rotateTipAction: "전체 화면",
       stats: (chars, edges, orgs) => [
         [chars, "수록 캐릭터"],
@@ -197,6 +200,7 @@
       fullscreenExit: "退出全螢幕",
       rotateLock: "鎖定橫向",
       rotateTipText: "提示：橫放手機或開啟全螢幕，可獲得更寬廣的關係圖瀏覽體驗。",
+      rotateTipFsText: "請旋轉手機至橫向，以獲得更好的體驗。",
       rotateTipAction: "全螢幕",
       stats: (chars, edges, orgs) => [
         [chars, "收錄角色"],
@@ -772,20 +776,34 @@
     svgElLayer.innerHTML = "";
     nodesLayer.innerHTML = "";
 
-    // Marker defs per relation type
+    // Marker defs per relation type (normal + highlighted, userSpaceOnUse for crisp proportional arrows)
     const defs = svgEl("defs");
     d.relationTypes.forEach((rt) => {
       const mk = svgEl("marker", {
         id: `rg-arr-${rt.id}`,
         viewBox: "0 0 12 12",
-        refX: "9.5",
+        refX: "9.8",
         refY: "6",
-        markerWidth: "8",
-        markerHeight: "8",
+        markerUnits: "userSpaceOnUse",
+        markerWidth: "11",
+        markerHeight: "11",
         orient: "auto-start-reverse",
       });
-      mk.appendChild(svgEl("path", { d: "M 1 1.5 L 10.2 6 L 1 10.5 Z", fill: rt.color }));
+      mk.appendChild(svgEl("path", { d: "M 1 1.4 L 10.6 6 L 1 10.6 Z", fill: rt.color, "fill-opacity": "0.82" }));
       defs.appendChild(mk);
+
+      const mkHi = svgEl("marker", {
+        id: `rg-arr-${rt.id}-hi`,
+        viewBox: "0 0 12 12",
+        refX: "9.6",
+        refY: "6",
+        markerUnits: "userSpaceOnUse",
+        markerWidth: "15",
+        markerHeight: "15",
+        orient: "auto-start-reverse",
+      });
+      mkHi.appendChild(svgEl("path", { d: "M 1 1.2 L 10.8 6 L 1 10.8 Z", fill: rt.color, "fill-opacity": "1" }));
+      defs.appendChild(mkHi);
     });
     svgElLayer.appendChild(defs);
 
@@ -900,14 +918,20 @@
       const offset = (idx % 2 === 0 ? 1 : -1) * (state.viewMode === "ego" ? 20 : 22);
       const geom = curvedEdge(pA.x, pA.y, pA.r, pB.x, pB.y, pB.r, offset);
 
+      const isBidirectional = lk.bidirectional === true || lk.direction === "bidirectional";
+      const isDirected = !isBidirectional && !!lk.directed;
+      const dirMode = isBidirectional ? "bi" : isDirected ? "uni" : "none";
+
       const g = svgEl("g", {
         class: `rg-edge-group${isHi ? " is-highlighted" : ""}${isDim ? " is-dimmed" : ""}`,
         "data-edge-id": lk.id,
         "data-from": lk.from,
         "data-to": lk.to,
+        "data-type": lk.type,
+        "data-dir": dirMode,
       });
-      const sw = isHi ? 3.1 : isSecondary ? 1.3 : state.viewMode === "ego" ? 2.2 : 1.5;
-      const baseOp = isHi ? 0.96 : isSecondary ? 0.3 : state.viewMode === "ego" ? 0.58 : 0.34;
+      const sw = isHi ? 4.2 : isSecondary ? 1.8 : state.viewMode === "ego" ? 3.1 : 2.1;
+      const baseOp = isHi ? 1 : isSecondary ? 0.4 : state.viewMode === "ego" ? 0.68 : 0.46;
       const lineAttrs = {
         d: geom.d,
         stroke: rt.color,
@@ -916,7 +940,13 @@
         class: "rg-edge-line",
       };
       if (rt.dashed) lineAttrs["stroke-dasharray"] = "7 6";
-      if (lk.directed) lineAttrs["marker-end"] = `url(#rg-arr-${lk.type})`;
+      const markerSuffix = isHi ? "-hi" : "";
+      if (isBidirectional) {
+        lineAttrs["marker-start"] = `url(#rg-arr-${lk.type}${markerSuffix})`;
+        lineAttrs["marker-end"] = `url(#rg-arr-${lk.type}${markerSuffix})`;
+      } else if (isDirected) {
+        lineAttrs["marker-end"] = `url(#rg-arr-${lk.type}${markerSuffix})`;
+      }
       g.appendChild(svgEl("path", lineAttrs));
 
       g.appendChild(svgEl("path", { d: geom.d, class: "rg-edge-flow" }));
@@ -1040,7 +1070,7 @@
         `<div class="rg-bubble-pair">` +
           (nA?.avatar ? `<img src="${esc(nA.avatar)}" alt="">` : "") +
           `<span>${esc(pick(nA?.names))}</span>` +
-          `<span style="color:${esc(rt?.color || "#d8b879")};">${edge.directed ? "→" : "—"}</span>` +
+          `<span style="color:${esc(rt?.color || "#d8b879")};">${(edge.bidirectional === true || edge.direction === "bidirectional") ? "↔" : edge.directed ? "→" : "—"}</span>` +
           (nB?.avatar ? `<img src="${esc(nB.avatar)}" alt="">` : "") +
           `<span>${esc(pick(nB?.names))}</span>` +
           `<span class="rg-tier-badge is-${esc(edge.type)}">${esc(pick(edge.labels))}</span>` +
@@ -1216,8 +1246,21 @@
     });
     edgeEls.forEach((el) => {
       const eid = el.getAttribute("data-edge-id");
-      el.classList.toggle("is-highlighted", active && spotEdges.has(eid));
+      const hi = active && spotEdges.has(eid);
+      el.classList.toggle("is-highlighted", hi);
       el.classList.toggle("is-dimmed", active && !spotEdges.has(eid));
+      const line = el.querySelector(".rg-edge-line");
+      if (line) {
+        const type = el.getAttribute("data-type");
+        const dir = el.getAttribute("data-dir");
+        const suffix = hi ? "-hi" : "";
+        if (dir === "bi") {
+          line.setAttribute("marker-start", `url(#rg-arr-${type}${suffix})`);
+          line.setAttribute("marker-end", `url(#rg-arr-${type}${suffix})`);
+        } else if (dir === "uni") {
+          line.setAttribute("marker-end", `url(#rg-arr-${type}${suffix})`);
+        }
+      }
     });
   }
 
@@ -1746,15 +1789,41 @@
     let savedScrollY = 0;
     let isFullscreenActive = false;
     let orientationLockedByUs = false;
+    let autoLockAttempted = false;
+    let orientationLockFailed = false;
+    let fsTipDismissed = false;
     let refitTimer = null;
+    let refitTimeouts = [];
 
     const ROTATE_TIP_KEY = "rg_rotate_tip_dismissed";
     const supportsOrientationLock = () =>
       !!(window.screen && screen.orientation && typeof screen.orientation.lock === "function");
+    const supportsOrientationUnlock = () =>
+      !!(window.screen && screen.orientation && typeof screen.orientation.unlock === "function");
+    const isPortraitNow = () => {
+      if (window.screen && screen.orientation && typeof screen.orientation.type === "string") {
+        if (screen.orientation.type.startsWith("portrait")) return true;
+        if (screen.orientation.type.startsWith("landscape")) return false;
+      }
+      return window.matchMedia("(orientation: portrait)").matches || window.innerHeight > window.innerWidth;
+    };
     const isPhonePortrait = () =>
-      window.matchMedia("(max-width: 640px) and (orientation: portrait)").matches;
+      window.matchMedia("(max-width: 640px) and (orientation: portrait)").matches ||
+      (isPortraitNow() && window.innerWidth <= 640);
     const isMobileLike = () =>
-      window.matchMedia("(max-width: 900px)").matches;
+      window.matchMedia("(max-width: 900px)").matches ||
+      window.matchMedia("(pointer: coarse)").matches ||
+      (typeof navigator !== "undefined" && navigator.maxTouchPoints > 0 && Math.min(window.screen.width || 9999, window.screen.height || 9999) <= 900);
+
+    function clearRefitTimers() {
+      if (refitTimer !== null) {
+        cancelAnimationFrame(refitTimer);
+        refitTimer = null;
+      }
+      while (refitTimeouts.length) {
+        clearTimeout(refitTimeouts.pop());
+      }
+    }
 
     function scheduleRefit() {
       if (refitTimer !== null) cancelAnimationFrame(refitTimer);
@@ -1764,6 +1833,14 @@
           fitView(false);
         });
       });
+    }
+
+    function scheduleMultiRefit() {
+      clearRefitTimers();
+      scheduleRefit();
+      // Mobile browsers finish animating fullscreen / orientation rotation asynchronously
+      refitTimeouts.push(setTimeout(() => fitView(false), 150));
+      refitTimeouts.push(setTimeout(() => fitView(false), 380));
     }
 
     function syncFullscreenUI() {
@@ -1785,11 +1862,23 @@
 
     function syncRotateTip() {
       if (!rotateTip) return;
+      if (isFullscreenActive) {
+        // Inside fullscreen (e.g., iOS Safari CSS fallback or rejected orientation.lock):
+        // Show an explicit rotate-to-landscape hint while still in portrait.
+        const showFsHint = !fsTipDismissed && isPortraitNow() && isMobileLike() && (!supportsOrientationLock() || orientationLockFailed);
+        rotateTip.hidden = !showFsHint;
+        rotateTip.setAttribute("data-mode", "fs-hint");
+        if (rotateTipText) rotateTipText.textContent = t.rotateTipFsText;
+        if (rotateTipAction) rotateTipAction.hidden = true;
+        return;
+      }
+
+      rotateTip.removeAttribute("data-mode");
       let dismissed = false;
       try {
         dismissed = sessionStorage.getItem(ROTATE_TIP_KEY) === "1";
       } catch {}
-      const show = !isFullscreenActive && !dismissed && isPhonePortrait();
+      const show = !dismissed && isPhonePortrait();
       rotateTip.hidden = !show;
       if (rotateTipText) rotateTipText.textContent = t.rotateTipText;
       if (rotateTipAction) {
@@ -1798,66 +1887,119 @@
       }
     }
 
-    function tryLockLandscape() {
-      if (!supportsOrientationLock()) return;
+    function tryLockLandscape(isAuto) {
+      if (!supportsOrientationLock()) {
+        orientationLockFailed = true;
+        syncRotateTip();
+        return;
+      }
+      if (isAuto && autoLockAttempted) return;
+      if (isAuto) autoLockAttempted = true;
       try {
         const res = screen.orientation.lock("landscape");
         if (res && typeof res.then === "function") {
-          res.then(() => { orientationLockedByUs = true; }).catch(() => {});
+          res.then(() => {
+            orientationLockedByUs = true;
+            orientationLockFailed = false;
+            syncRotateTip();
+            scheduleMultiRefit();
+          }).catch(() => {
+            // Device/browser denied landscape lock (e.g. iOS Safari or OS lock) -> surface rotate hint
+            orientationLockFailed = true;
+            syncRotateTip();
+            scheduleMultiRefit();
+          });
+        } else {
+          orientationLockedByUs = true;
+          orientationLockFailed = false;
+          syncRotateTip();
+          scheduleMultiRefit();
         }
-      } catch {}
+      } catch {
+        orientationLockFailed = true;
+        syncRotateTip();
+      }
     }
 
     function tryUnlockOrientation() {
-      if (!orientationLockedByUs) return;
+      const shouldUnlock = orientationLockedByUs || autoLockAttempted;
       orientationLockedByUs = false;
+      autoLockAttempted = false;
+      orientationLockFailed = false;
+      if (!shouldUnlock || !supportsOrientationUnlock()) return;
       try {
-        if (window.screen && screen.orientation && typeof screen.orientation.unlock === "function") {
-          screen.orientation.unlock();
-        }
+        screen.orientation.unlock();
       } catch {}
+    }
+
+    function activateFullscreenState(nativeEntered) {
+      if (!isFullscreenActive) {
+        isFullscreenActive = true;
+        fsTipDismissed = false;
+      }
+      if (nativeEntered && isMobileLike()) {
+        // Attempt auto-landscape right after native Fullscreen API succeeds
+        tryLockLandscape(true);
+      } else if (!nativeEntered) {
+        // CSS fullscreen fallback (e.g. iOS Safari or blocked native fullscreen):
+        // orientation.lock requires active native fullscreen, so surface the rotate prompt directly.
+        orientationLockFailed = true;
+      }
+      syncFullscreenUI();
+      scheduleMultiRefit();
     }
 
     function finalizeExitFullscreen() {
       if (!isFullscreenActive) return;
       isFullscreenActive = false;
+      fsTipDismissed = false;
       tryUnlockOrientation();
       syncFullscreenUI();
       window.scrollTo({ top: savedScrollY, behavior: "instant" });
-      scheduleRefit();
+      scheduleMultiRefit();
     }
 
     function enterFullscreen() {
       if (isFullscreenActive) return;
       savedScrollY = window.scrollY || window.pageYOffset || 0;
-      isFullscreenActive = true;
-      syncFullscreenUI();
+      autoLockAttempted = false;
+      orientationLockFailed = false;
 
-      // Native Fullscreen API when supported; graceful CSS fixed fullscreen fallback for iOS Safari etc.
+      // Priority 1: Call native Fullscreen API synchronously inside the user click gesture
+      // BEFORE mutating fixed layout classes, so Android Chrome grants fullscreen & orientation.lock.
       const target = document.documentElement;
       const req = target.requestFullscreen || target.webkitRequestFullscreen;
       if (typeof req === "function") {
+        let p = null;
         try {
-          const p = req.call(target);
-          if (p && typeof p.then === "function") {
-            p.then(() => {
-              if (isMobileLike()) tryLockLandscape();
-              scheduleRefit();
-            }).catch(() => {
-              // Permission or platform blocked native fullscreen -> keep CSS fallback active seamlessly
-              scheduleRefit();
-            });
-          } else {
-            if (isMobileLike()) tryLockLandscape();
-            scheduleRefit();
-          }
+          p = target.requestFullscreen
+            ? target.requestFullscreen({ navigationUI: "hide" })
+            : req.call(target);
         } catch {
-          scheduleRefit();
+          try {
+            p = req.call(target);
+          } catch {
+            activateFullscreenState(false);
+            return;
+          }
         }
-      } else {
-        // Unsupported browser (e.g. iPhone Safari) -> pure CSS fullscreen mode active
-        scheduleRefit();
+        if (p && typeof p.then === "function") {
+          p.then(() => {
+            activateFullscreenState(true);
+          }).catch(() => {
+            // Permission or platform blocked native fullscreen -> graceful CSS fallback + rotate tip
+            activateFullscreenState(false);
+          });
+          return;
+        }
+        // Legacy synchronous webkitRequestFullscreen (no Promise returned)
+        const nowNative = !!(document.fullscreenElement || document.webkitFullscreenElement);
+        activateFullscreenState(nowNative);
+        return;
       }
+
+      // Unsupported browser (e.g. iPhone Safari) -> pure CSS fullscreen fallback + rotate tip
+      activateFullscreenState(false);
     }
 
     function exitFullscreen() {
@@ -1881,8 +2023,9 @@
       const nativeEl = document.fullscreenElement || document.webkitFullscreenElement;
       if (!nativeEl && isFullscreenActive) {
         finalizeExitFullscreen();
-      } else if (nativeEl && isFullscreenActive) {
-        scheduleRefit();
+      } else if (nativeEl) {
+        // Backup trigger: guarantees tryLockLandscape runs once fullscreenchange actually commits
+        activateFullscreenState(true);
       }
     };
     document.addEventListener("fullscreenchange", onNativeFsChange);
@@ -1902,14 +2045,18 @@
     orientBtn?.addEventListener("click", (e) => {
       e.preventDefault();
       e.stopPropagation();
-      tryLockLandscape();
+      tryLockLandscape(false);
     });
     rotateTipAction?.addEventListener("click", (e) => {
       e.preventDefault();
       enterFullscreen();
     });
     rotateTipClose?.addEventListener("click", () => {
-      try { sessionStorage.setItem(ROTATE_TIP_KEY, "1"); } catch {}
+      if (isFullscreenActive) {
+        fsTipDismissed = true;
+      } else {
+        try { sessionStorage.setItem(ROTATE_TIP_KEY, "1"); } catch {}
+      }
       if (rotateTip) rotateTip.hidden = true;
     });
 
@@ -1935,14 +2082,20 @@
 
     window.addEventListener("resize", () => {
       syncRotateTip();
-      scheduleRefit();
+      scheduleMultiRefit();
     });
     window.addEventListener("orientationchange", () => {
       syncRotateTip();
-      setTimeout(scheduleRefit, 120);
+      scheduleMultiRefit();
     });
+    if (window.screen && screen.orientation && typeof screen.orientation.addEventListener === "function") {
+      screen.orientation.addEventListener("change", () => {
+        syncRotateTip();
+        scheduleMultiRefit();
+      });
+    }
     if (window.visualViewport) {
-      window.visualViewport.addEventListener("resize", scheduleRefit);
+      window.visualViewport.addEventListener("resize", scheduleMultiRefit);
     }
     window.addEventListener("pointermove", () => {
       if (state.suppressHoverUntilMove) state.suppressHoverUntilMove = false;
