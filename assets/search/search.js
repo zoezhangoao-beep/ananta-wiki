@@ -779,6 +779,7 @@
   var PUBLISHED_PAIRS = {
     '/': '/ja/',
     '/characters/': '/ja/characters/',
+    '/characters/relationships/': '/ja/characters/relationships/',
     '/characters/captain.html': '/ja/characters/captain.html',
     '/characters/richie.html': '/ja/characters/richie.html',
     '/characters/seymour.html': '/ja/characters/seymour.html',

@@ -2258,6 +2258,11 @@ section#launch-overview {
 }
   </style>
   <link rel="stylesheet" href="assets/search/search.css?v=20261225-zh1">
+  <style id="rg-home-cta-css">
+    .character-section-footer, .section-footer-center { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+    .rg-home-cta-gold { background: rgba(216, 184, 121, 0.24) !important; border-color: rgba(216, 184, 121, 0.82) !important; color: #f8e6bd !important; }
+    .rg-home-cta-gold:hover { background: rgba(216, 184, 121, 0.38) !important; border-color: #f2d492 !important; color: #ffffff !important; }
+  </style>
 </head>
 
 <body>
@@ -2273,6 +2278,7 @@ section#launch-overview {
           <a href="characters/#character-roster" role="menuitem">Character Roster</a>
           <a href="characters/#factions" role="menuitem">Faction Overview</a>
           <a href="characters/#quick-reference" role="menuitem">Quick Reference &amp; Matrix</a>
+          <a href="/characters/relationships/" role="menuitem">Relationship Graph</a>
         </div>
       </div>
       <div class="nav-item has-dropdown">
@@ -2431,6 +2437,7 @@ section#launch-overview {
 
       <div class="character-section-footer">
         <a class="character-view-all" href="characters/">View All Characters →</a>
+        <a class="character-view-all rg-home-cta-gold" href="/characters/relationships/">Relationship Graph →</a>
       </div>
     </div>
   </section>
@@ -2930,6 +2937,6 @@ section#launch-overview {
     });
   });
 </script>
-<script src="assets/search/search.js?v=20261225-zh1" defer></script>
+<script src="assets/search/search.js?v=20261229-rg1" defer></script>
 </body>
 </html>

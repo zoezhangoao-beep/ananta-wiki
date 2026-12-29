@@ -74,6 +74,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/"/>
   </url>
   <url>
+    <loc>https://anantawiki.app/characters/relationships/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/relationships/"/>
+  </url>
+  <url>
     <loc>https://anantawiki.app/characters/lykaia.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/lykaia.html"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/lykaia.html"/>
@@ -424,6 +432,14 @@
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/characters/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/characters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/characters/relationships/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/relationships/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/ja/characters/lykaia.html</loc>
@@ -778,6 +794,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/"/>
   </url>
   <url>
+    <loc>https://anantawiki.app/ko/characters/relationships/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/relationships/"/>
+  </url>
+  <url>
     <loc>https://anantawiki.app/ko/characters/lykaia.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/lykaia.html"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/lykaia.html"/>
@@ -1128,6 +1152,14 @@
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/characters/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/characters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/zh-hant/characters/relationships/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/characters/relationships/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/characters/relationships/"/>
   </url>
   <url>
     <loc>https://anantawiki.app/zh-hant/characters/lykaia.html</loc>

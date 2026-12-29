@@ -388,6 +388,11 @@
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
   </style>
+  <style id="rg-home-cta-css">
+    .character-section-footer, .section-footer-center { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+    .rg-home-cta-gold { background: rgba(216, 184, 121, 0.24) !important; border-color: rgba(216, 184, 121, 0.82) !important; color: #f8e6bd !important; }
+    .rg-home-cta-gold:hover { background: rgba(216, 184, 121, 0.38) !important; border-color: #f2d492 !important; color: #ffffff !important; }
+  </style>
 </head>
 <body id="top">
 <header>
@@ -402,6 +407,7 @@
             <a href="/ja/characters/#character-roster" role="menuitem">キャラクターリスト</a>
             <a href="/ja/characters/#factions" role="menuitem">組織・陣営概要</a>
             <a href="/ja/characters/#quick-reference" role="menuitem">早見表・切り替え一覧</a>
+            <a href="/ja/characters/relationships/" role="menuitem">キャラクター相関図</a>
           </div>
         </div>
         <div class="nav-item has-dropdown">
@@ -538,6 +544,7 @@
 
       <div class="section-footer-center">
         <a class="view-all-btn" href="/ja/characters/">すべてのキャラを見る →</a>
+        <a class="view-all-btn rg-home-cta-gold" href="/ja/characters/relationships/">キャラクター相関図 →</a>
       </div>
     </div>
   </section>
@@ -954,6 +961,6 @@
     });
   });
 </script>
-<script src="/assets/search/search.js?v=20261225-zh1" defer></script>
+<script src="/assets/search/search.js?v=20261229-rg1" defer></script>
 </body>
 </html>
