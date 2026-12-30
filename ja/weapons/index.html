@@ -33,60 +33,87 @@
   <meta name="twitter:image:alt" content="無限大ANANTA 武器・装備データベース">
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://anantawiki.app/ja/weapons/#webpage",
-        "url": "https://anantawiki.app/ja/weapons/",
-        "name": "無限大ANANTA 武器一覧｜銃・近接武器の特徴と武器ガチャ情報",
-        "description": "『無限大ANANTA』の武器・装備データベース。公式映像で確認できる銃器や近接アクション、環境アイテムの活用、武器ガチャに関する発表状況を整理し、戦闘システムガイドと連携しています。",
-        "isPartOf": { "@id": "https://anantawiki.app/ja/#website" },
-        "breadcrumb": { "@id": "https://anantawiki.app/ja/weapons/#breadcrumb" },
-        "inLanguage": "ja-JP",
-        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://anantawiki.app/assets/images/og-cover.jpg" }
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://anantawiki.app/ja/weapons/#webpage",
+      "url": "https://anantawiki.app/ja/weapons/",
+      "name": "無限大ANANTA 武器一覧｜銃・近接武器の特徴と武器ガチャ情報",
+      "description": "『無限大ANANTA』の武器・装備データベース。公式映像で確認できる銃器や近接アクション、環境アイテムの活用、武器ガチャに関する発表状況を整理し、戦闘システムガイドと連携しています。",
+      "isPartOf": {
+        "@id": "https://anantawiki.app/ja/#website"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://anantawiki.app/ja/weapons/#breadcrumb",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "トップ", "item": "https://anantawiki.app/ja/" },
-          { "@type": "ListItem", "position": 2, "name": "武器・装備", "item": "https://anantawiki.app/ja/weapons/" }
-        ]
+      "breadcrumb": {
+        "@id": "https://anantawiki.app/ja/weapons/#breadcrumb"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://anantawiki.app/ja/weapons/#faq",
-        "isPartOf": { "@id": "https://anantawiki.app/ja/weapons/#webpage" },
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "銃や銃器はゲーム内に登場しますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "公式アートワークでは、リキがNCCA刻印入りの青黒ハンドガンやスコープ付き長銃身ライフルを構える姿が確認されています。ただし銃器の正式名称、弾薬仕様、レアリティやステータス表は現時点では公式発表なしです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "武器ガチャはありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "武器ガチャの有無や具体的な装備入手システムについては、現時点では公式発表なしです。なおキャラクターガチャを設けない方針はキャラ一覧ページで解説しています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "公式発表で明記されている街の即席武器は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "NetEase Games（2025年9月22日）ではゴルフクラブとゴミ箱が、PlayStation.Blog（2026年12月7日）では鉄パイプと大型ゴミ箱への投げ込みが明記されています。"
-            }
-          }
-        ]
+      "inLanguage": "ja-JP",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://anantawiki.app/assets/images/og-cover.jpg"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://anantawiki.app/ja/weapons/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "トップ",
+          "item": "https://anantawiki.app/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "武器・装備",
+          "item": "https://anantawiki.app/ja/weapons/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://anantawiki.app/ja/weapons/#faq",
+      "isPartOf": {
+        "@id": "https://anantawiki.app/ja/weapons/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "銃や銃器はゲーム内に登場しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式アートワークでは、リキがNCCA刻印入りの青黒ハンドガンやスコープ付き長銃身ライフルを構える姿が確認されています。ただし銃器の正式名称、弾薬仕様、レアリティやステータス表は現時点では公式発表なしです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "公式発表で明記されている街の即席武器は？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NetEase Games（2025年9月22日）ではゴルフクラブとゴミ箱が、PlayStation.Blog（2026年12月7日）では鉄パイプと大型ゴミ箱への投げ込みが明記されています。両ソースとも敵の武器を奪って使う戦闘アクションを確認済みです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "武器ガチャはありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "武器ガチャの有無や具体的な装備入手システムについては、現時点では公式発表なしです。キャラクターガチャを設けない方針はキャラ一覧ページで解説しています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "武器・装備ページとアイテム・通貨ページの違いは？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "本ページは戦闘アクション、銃器・小道具のビジュアル確認、警備装備の世界観設定を扱います。事前登録報酬、通貨、非武器アイテムはアイテム・通貨ページにまとめています。"
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <link rel="stylesheet" href="/weapons/weapons.css">
   <link rel="stylesheet" href="/assets/search/search.css?v=20261225-zh1">
@@ -272,9 +299,9 @@
       </section>
 
       <div class="filter-meta">
-        <span><strong id="visible-count">8</strong> 件を表示中（<strong id="visible-sections">3</strong> セクション）</span>
-        <span>主な出典：<a class="source-link" href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">NetEase公式発表 ↗</a></span>
-      </div>
+          <span><strong id="visible-count">8</strong> 件を表示中（<strong id="visible-sections">3</strong> セクション）</span>
+          <span><a class="source-link" href="#official-references">公式参考ソース ↓</a></span>
+        </div>
 
       <div class="empty-state" id="empty-state" hidden>
         <p id="empty-message">条件に一致する項目が見つかりません。</p>
@@ -301,10 +328,7 @@
             <ul class="item-meta-list">
               <li><strong>戦闘解説：</strong><a href="/ja/guides/combat-guide.html#sec-1">環境オブジェクト活用 →</a></li>
             </ul>
-            <div class="item-card-foot">
-              <span>NetEase公式 · 2025-09-22</span>
-              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">公式記事 ↗</a>
-            </div>
+            <div class="item-card-foot"><span>NetEase公式 · 2025-09-22</span></div>
           </article>
 
           <article class="item-card" id="martial-arts-counters" data-group="confirmed-systems" data-search="素手 格闘 近接武器 回避 防御 カウンター リキ">
@@ -317,10 +341,7 @@
               <span class="item-qty">拳・回避・防御</span>
             </div>
             <p class="item-desc">SteamストアとNetEaseの発表では、爽快な格闘アクションに精密な回避・防御・カウンターを組み合わせる戦闘が強調されています。<a href="/ja/characters/richie.html">リキ</a>の紹介文でも拳による制圧が描かれています。</p>
-            <div class="item-card-foot">
-              <span>Steam App 4814120</span>
-              <a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer">Steamストア ↗</a>
-            </div>
+            <div class="item-card-foot"><span>Steam App 4814120</span></div>
           </article>
 
           <article class="item-card" id="disarming-weapons" data-group="confirmed-systems" data-search="武器奪取 敵武器 持ち替え">
@@ -333,10 +354,7 @@
             <ul class="item-meta-list">
               <li><strong>戦闘解説：</strong><a href="/ja/guides/combat-guide.html#sec-2">武器奪取・カウンター →</a></li>
             </ul>
-            <div class="item-card-foot">
-              <span>NetEase公式 · 2025-09-22</span>
-              <a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer">公式記事 ↗</a>
-            </div>
+            <div class="item-card-foot"><span>NetEase公式 · 2025-09-22</span></div>
           </article>
 
           <article class="item-card" id="steel-pipe-dumpster" data-group="confirmed-systems" data-search="鉄パイプ ダンプスター ゴミ箱 投げ込み playstation blog">
@@ -346,10 +364,7 @@
               <span class="item-qty">即席戦闘プロップ</span>
             </div>
             <p class="item-desc">PlayStation.Blog（2026年12月7日）で、敵の武器奪取とあわせて「鉄パイプを拾って戦う」「敵を大型ゴミ箱へ投げ込む」演出が明記されています。</p>
-            <div class="item-card-foot">
-              <span>PlayStation.Blog · 2026-12-07</span>
-              <a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">公式記事 ↗</a>
-            </div>
+            <div class="item-card-foot"><span>PlayStation.Blog · 2026-12-07</span></div>
           </article>
         </div>
       </section>
@@ -376,7 +391,7 @@
               <span class="item-qty">リキ着用描写</span>
             </div>
             <p class="item-desc"><a href="/ja/characters/richie.html">リキ</a>の公式アートでは、スライドに<strong>NCCA</strong>と刻印された青黒のハンドガン、黒い前腕プロテクター、ベルトの手錠が描かれています。</p>
-            <div class="item-card-foot"><span>ビジュアル確認のみ</span><a href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">公式サイト ↗</a></div>
+            <div class="item-card-foot"><span>ビジュアル確認のみ</span></div>
           </article>
 
           <article class="item-card" id="visual-scoped-rifle" data-group="visual-references" data-search="ライフル 銃 スコープ リキ acd ヘリ">
@@ -392,7 +407,7 @@
               <span class="item-qty">リキ / ACD描写</span>
             </div>
             <p class="item-desc">ACDの肩部装備を着けたリキが、高層ビル街を見下ろすヘリコプターから青とオレンジの長銃身ライフルを構えるカットです。</p>
-            <div class="item-card-foot"><span>ビジュアル確認のみ</span><a href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">公式サイト ↗</a></div>
+            <div class="item-card-foot"><span>ビジュアル確認のみ</span></div>
           </article>
 
           <article class="item-card" id="visual-tame-chaos" data-group="visual-references" data-search="タイヤ ハンマー バット クラブ キャプテン キーアート">
@@ -408,7 +423,7 @@
               <span class="item-qty">ヒーロー・敵描写</span>
             </div>
             <p class="item-desc"><a href="/ja/characters/captain.html">キャプテン</a>が青い光を帯びたタイヤを投擲し、対峙する敵が大型ハンマーやバット・こん棒状の武器を持つキーアートです。</p>
-            <div class="item-card-foot"><span>ビジュアル確認のみ</span><a href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">公式サイト ↗</a></div>
+            <div class="item-card-foot"><span>ビジュアル確認のみ</span></div>
           </article>
         </div>
       </section>
@@ -424,7 +439,7 @@
             <h3>Vault Security — 契約プラン（//A-3 Lethal Threats）</h3>
             <span class="badge-lore">世界観資料</span>
           </div>
-          <p>公式の<a href="https://www.anantagame.com/vaultsecurity/" target="_blank" rel="noopener noreferrer">Vault Securityポータル</a>では、新啓の民間警備サービスにおける最上位契約<code>//A-3 Lethal Threats</code>として、12名の武装チーム・防衛武器・重装甲・戦術通信システム・200台超の車両などが紹介されています。これらは世界観設定であり、プレイヤー装備の仕様ではありません。</p>
+          <p>公式のVault Securityポータルでは、新啓の民間警備サービスにおける最上位契約<code>//A-3 Lethal Threats</code>として、12名の武装チーム・防衛武器・重装甲・戦術通信システム・200台超の車両などが紹介されています。これらは世界観設定であり、プレイヤー装備の仕様ではありません。</p>
         </article>
       </section>
 
@@ -439,15 +454,34 @@
             <p>公式アートワークでは、リキがNCCA刻印入りの青黒ハンドガンやスコープ付き長銃身ライフルを構える姿が確認されています。ただし銃器の正式名称、弾薬仕様、レアリティやステータス表は現時点では公式発表なしです。</p>
           </div>
           <div class="b1-faq-entry">
-            <h3>武器ガチャはありますか？</h3>
-            <p>武器ガチャの有無や具体的な装備入手システムについては、現時点では公式発表なしです。なおキャラクターガチャを設けない方針は<a href="/ja/characters/#gacha-cv-summary" style="color:var(--gold);text-decoration:underline;">キャラ一覧ページ</a>で解説しています。</p>
+            <h3>公式発表で明記されている街の即席武器は？</h3>
+            <p>NetEase Games（2025年9月22日）ではゴルフクラブとゴミ箱が、PlayStation.Blog（2026年12月7日）では鉄パイプと大型ゴミ箱への投げ込みが明記されています。両ソースとも敵の武器を奪って使う戦闘アクションを確認済みです。</p>
           </div>
           <div class="b1-faq-entry">
-            <h3>公式発表で明記されている街の即席武器は？</h3>
-            <p>NetEase Games（2025年9月22日）ではゴルフクラブとゴミ箱が、PlayStation.Blog（2026年12月7日）では鉄パイプと大型ゴミ箱への投げ込みが明記されています。</p>
+            <h3>武器ガチャはありますか？</h3>
+            <p>武器ガチャの有無や具体的な装備入手システムについては、現時点では公式発表なしです。キャラクターガチャを設けない方針はキャラ一覧ページで解説しています。</p>
+          </div>
+          <div class="b1-faq-entry">
+            <h3>武器・装備ページとアイテム・通貨ページの違いは？</h3>
+            <p>本ページは戦闘アクション、銃器・小道具のビジュアル確認、警備装備の世界観設定を扱います。事前登録報酬、通貨、非武器アイテムはアイテム・通貨ページにまとめています。</p>
           </div>
         </div>
       </section>
+
+      <section class="b1-panel" id="official-references" aria-labelledby="refs-heading">
+        <div class="b1-panel-head">
+          <h2 id="refs-heading">公式参考ソース</h2>
+          <span class="badge-lore">主要公式ソース</span>
+        </div>
+        <ul class="b1-list" style="font-size:13.5px;gap:8px;margin-left:18px;">
+              <li><a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-decoration-color:rgba(216,184,121,0.45);text-underline-offset:2px;">PlayStation.Blog（2026-12-07） ↗</a></li>
+              <li><a href="https://store.steampowered.com/app/4814120/ANANTA/" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-decoration-color:rgba(216,184,121,0.45);text-underline-offset:2px;">Steam ストアページ（App 4814120） ↗</a></li>
+              <li><a href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-decoration-color:rgba(216,184,121,0.45);text-underline-offset:2px;">ANANTA 公式サイト（英語：anantagame.com/en/） ↗</a></li>
+              <li><a href="https://www.anantagame.com/vaultsecurity/" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-decoration-color:rgba(216,184,121,0.45);text-underline-offset:2px;">Vault Security 公式ポータル（anantagame.com/vaultsecurity/） ↗</a></li>
+              <li><a href="https://www.neteasegames.com/news/20250922/37000_1260495.html" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-decoration-color:rgba(216,184,121,0.45);text-underline-offset:2px;">NetEase Games 公式プレスリリース（2025-09-22） ↗</a></li>
+        </ul>
+      </section>
+
 
       <div class="back-top-row">
         <a class="back-link" href="/ja/guides/combat-guide.html">← 戦闘システムガイドへ</a>

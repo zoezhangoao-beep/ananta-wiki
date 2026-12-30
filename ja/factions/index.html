@@ -112,6 +112,10 @@
     @media (max-width: 768px) { .related-strip { grid-template-columns: 1fr; } }
     @media (max-width: 640px) { .item-grid { grid-template-columns: 1fr; } }
     footer .footer-links span.footer-upcoming { display: inline-flex; align-items: center; min-height: 36px; padding: 3px 0; font-size: 13px; color: #7f828e; }
+    .references-card { padding: 20px 22px; border-radius: 10px; background: #17181d; border: 1px solid var(--border); min-width: 0; overflow-wrap: anywhere; }
+    .references-list { list-style: disc; padding-left: 20px; display: grid; gap: 8px; font-size: 13.5px; color: #cfcfd4; line-height: 1.55; min-width: 0; }
+    .references-list a { color: var(--gold); text-decoration: underline; text-decoration-color: rgba(216,184,121,0.45); text-underline-offset: 2px; overflow-wrap: anywhere; }
+    .references-list a:hover { color: #f3deb3; }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -227,6 +231,7 @@
           <a class="quick-pill" href="#worldbuilding-portals">世界観ポータル・企業（3）</a>
           <a class="quick-pill" href="#lingyun-orgs">凌雲市の組織（5）</a>
           <a class="quick-pill" href="#faq">よくある質問</a>
+          <a class="quick-pill" href="#official-references">公式参考ソース</a>
         </div>
       </section>
 
@@ -263,7 +268,7 @@
               <h3 class="item-name">カオス対策局（ACD）</h3>
               <span class="item-qty">新啓特捜チーム</span>
             </div>
-            <p class="item-desc">主人公（キャプテン／辰宿・昭昭）がTaffy（タフィー）とともに着任し、閉鎖の危機から立て直す特捜組織。カオス異常現象の解決やミッション達成、SNSでの注目拡大を通じて再建します。（※別表記：A.C.D.）</p>
+            <p class="item-desc">カオスの調査・封じ込めと市民保護を目的とする非政府・非営利組織。主人公（キャプテン／辰宿・昭昭）がTaffy（タフィー）とともに着任し、閉鎖の危機から立て直します。（※別表記：A.C.D.）</p>
             <ul class="item-meta-list">
               <li><strong>関連キャラ：</strong><a href="/ja/characters/captain.html">キャプテン</a>、<a href="/ja/characters/taffy.html">Taffy（タフィー）</a>、<a href="/ja/characters/richie.html">リキ</a></li>
               <li><strong>物語導入：</strong><a href="/ja/missions/#nova-arrival">ミッション・依頼一覧 →</a></li>
@@ -287,14 +292,14 @@
             <div class="item-card-foot"><span>公式サイト・PS Blog</span><a href="/ja/characters/richie.html">リキへ →</a></div>
           </article>
 
-          <article class="item-card" id="cat-express" data-group="main-orgs" data-search="藍猫運輸 キャットエクスプレス cat express 配達 依頼">
+          <article class="item-card" id="cat-express" data-group="main-orgs" data-search="藍猫運輸 キャットエクスプレス cat express 配達 物流 依頼">
             <div class="item-card-badges"><span class="status-chip is-confirmed">公式発表情報</span></div>
             <div class="item-head">
               <h3 class="item-name">藍猫運輸（Cat Express）</h3>
-              <span class="item-qty">依頼元団体</span>
+              <span class="item-qty">物流企業</span>
             </div>
-            <p class="item-desc">2025年9月23日の公式トレーラー発表記事で、DK9などとともにミッションを受ける団体として挙げられています。詳細な組織構造やリーダー情報は現時点では公式発表なしです。</p>
-            <div class="item-card-foot"><span>トレーラー発表</span><a href="/ja/missions/#mission-clients">依頼先一覧 →</a></div>
+            <p class="item-desc">拠点と車両フリートで市内全域に荷物・貨物を配送する物流企業。2025年9月23日の公式トレーラー発表記事でも、DK9などとともにミッションを受ける団体として挙げられています。</p>
+            <div class="item-card-foot"><span>新啓勢力ガイド・トレーラー</span><a href="/ja/missions/#mission-clients">依頼先一覧 →</a></div>
           </article>
         </div>
       </section>
@@ -329,14 +334,14 @@
             <div class="item-card-foot"><span>公式サイト</span><a href="/ja/locations/#longqi-village">龍栖村 →</a></div>
           </article>
 
-          <article class="item-card" id="dk9" data-group="community-clients" data-search="dk9 依頼 組織">
-            <div class="item-card-badges"><span class="status-chip is-editorial">名称のみ言及</span></div>
+          <article class="item-card" id="dk9" data-group="community-clients" data-search="dk9 demon canine ストリートギャング 依頼 組織">
+            <div class="item-card-badges"><span class="status-chip is-confirmed">公式発表情報</span></div>
             <div class="item-head">
-              <h3 class="item-name">DK9</h3>
-              <span class="item-qty">依頼元団体</span>
+              <h3 class="item-name">Demon Canine（DK9）</h3>
+              <span class="item-qty">ストリートギャング</span>
             </div>
-            <p class="item-desc">2025年9月23日のトレーラー案内記事でミッションの依頼先として名前が挙げられています。目的・拠点・メンバーなどの詳細は現時点では公式発表なしです。</p>
-            <div class="item-card-foot"><span>詳細未公表</span><a href="/ja/missions/#mission-clients">依頼先一覧 →</a></div>
+            <p class="item-desc">行き場のない者たちが集まり、独自の方法で勢力を拡大する新興ストリートギャング。2025年9月23日のトレーラー案内記事でミッションの依頼先としても挙げられています。</p>
+            <div class="item-card-foot"><span>新啓勢力ガイド・トレーラー</span><a href="/ja/missions/#mission-clients">依頼先一覧 →</a></div>
           </article>
         </div>
       </section>
@@ -359,7 +364,7 @@
               <span class="item-qty">重霄・明浦区</span>
             </div>
             <p class="item-desc">重霄・<a href="/ja/locations/#mingpu-district">明浦区</a>に置かれ、調査・カオス事案対応・異能試験・雇用窓口を担う機関としてポータルサイトで紹介されています。10件の事例記録は<a href="/ja/missions/#lsa-portal-cases">ミッション一覧</a>にまとめています。</p>
-            <div class="item-card-foot"><span>世界観ポータル</span><a href="https://www.anantagame.com/lsa/index.html" target="_blank" rel="noopener noreferrer">LSA公式 ↗</a></div>
+            <div class="item-card-foot"><span>世界観ポータル</span></div>
           </article>
 
           <article class="item-card" id="vault-security" data-group="worldbuilding-portals" data-search="vault security 警備 契約">
@@ -369,7 +374,7 @@
               <span class="item-qty">英語原名維持</span>
             </div>
             <p class="item-desc">VAULT Dynamics Group傘下の民間警備部門として公式ポータルで紹介。日本語公式訳が確認できていないため英語原名で掲載しています。契約プランは<a href="/ja/missions/#vault-security-contracts">ミッション一覧</a>、装備描写は<a href="/ja/weapons/#vault-security-a3">武器・装備</a>へ。</p>
-            <div class="item-card-foot"><span>世界観ポータル</span><a href="https://www.anantagame.com/vaultsecurity/" target="_blank" rel="noopener noreferrer">公式ポータル ↗</a></div>
+            <div class="item-card-foot"><span>世界観ポータル</span></div>
           </article>
 
           <article class="item-card" id="reign" data-group="worldbuilding-portals" data-search="reign group reign construction 新啓 夕速区">
@@ -378,7 +383,7 @@
               <h3 class="item-name">Reign Construction / Reign Group</h3>
               <span class="item-qty">新啓の巨大企業</span>
             </div>
-            <p class="item-desc"><a href="/ja/locations/#veluxity-zone">夕速区</a>の紹介文で言及される、新啓最大のコングロマリット。建設現場や不動産事業にまたがる企業として描写されています。</p>
+            <p class="item-desc"><a href="/ja/locations/#veluxity-zone">夕速区</a>の紹介文で言及される、新啓最大のコングロマリット。不動産投資・開発・販売・取引および建設現場にまたがる企業グループとして描写されています。</p>
             <div class="item-card-foot"><span>公式エリア紹介</span><a href="/ja/locations/#veluxity-zone">夕速区 →</a></div>
           </article>
         </div>
@@ -391,7 +396,7 @@
       <section class="dir-section" id="lingyun-orgs" data-section="lingyun-orgs" aria-labelledby="lingyun-orgs-heading">
         <div class="dir-section-head">
           <h2 id="lingyun-orgs-heading">4. 凌雲市の組織（5組織）</h2>
-          <span>公式 <a class="source-link" href="https://www.youtube.com/post/UgkxS1fKoAGpYBQdtukpDFhkjzwMympxTf_q" target="_blank" rel="noopener noreferrer">凌雲勢力ガイド ↗</a></span>
+          <span>公式 凌雲勢力ガイド</span>
         </div>
 
         <div class="item-grid">
@@ -401,8 +406,8 @@
               <h3 class="item-name">鏡湖学院（Lakefront Institute）</h3>
               <span class="item-qty">凌雲市・未瀾湖</span>
             </div>
-            <p class="item-desc">公式「<a href="https://www.youtube.com/post/UgkxS1fKoAGpYBQdtukpDFhkjzwMympxTf_q" target="_blank" rel="noopener noreferrer">凌雲勢力ガイド ↗</a>」では、<a href="/ja/locations/#weilan-lake">未瀾湖</a>のほとりに建つ教育と研究の両面で名高い総合大学として紹介されています。指導者・他組織との関係など追加情報は公式未発表です。</p>
-            <div class="item-card-foot"><span>公式ガイドカード</span><a href="https://www.youtube.com/post/UgkxS1fKoAGpYBQdtukpDFhkjzwMympxTf_q" target="_blank" rel="noopener noreferrer">公式投稿 ↗</a></div>
+            <p class="item-desc">公式「凌雲勢力ガイド」では、<a href="/ja/locations/#weilan-lake">未瀾湖</a>のほとりに建つ教育と研究の両面で名高い総合大学として紹介されています。指導者・他組織との関係など追加情報は公式未発表です。</p>
+            <div class="item-card-foot"><span>公式ガイドカード</span></div>
           </article>
 
           <article class="item-card" id="lingyun-lsa" data-group="lingyun-orgs" data-search="lsa 霊境管理局 lingjing supervisory agency 公共勢力 凌雲 重霄 明浦区">
@@ -414,7 +419,7 @@
               <h3 class="item-name">霊境管理局（LSA）</h3>
               <span class="item-qty">凌雲市・明浦区</span>
             </div>
-            <p class="item-desc">混沌事件への対応や霊境の登録・管理、市民向けの特殊能力認定・安全指導を担う凌雲市の公的機関（<a href="https://www.youtube.com/post/UgkxS1fKoAGpYBQdtukpDFhkjzwMympxTf_q" target="_blank" rel="noopener noreferrer">公式ガイド ↗</a>）。</p>
+            <p class="item-desc">混沌事件への対応や霊境の登録・管理、市民向けの特殊能力認定・安全指導を担う凌雲市の公的機関（公式ガイド）。</p>
             <ul class="item-meta-list">
               <li><strong>詳細項目：</strong><a href="#lsa">第3章のLSAポータル解説</a>および<a href="/ja/missions/#lsa-portal-cases">ミッション一覧</a>を参照してください。</li>
             </ul>
@@ -427,8 +432,8 @@
               <h3 class="item-name">凌雲城安（Lingyun Sentinels）</h3>
               <span class="item-qty">凌雲市・重霄</span>
             </div>
-            <p class="item-desc">公式「<a href="https://www.youtube.com/post/UgkxS1fKoAGpYBQdtukpDFhkjzwMympxTf_q" target="_blank" rel="noopener noreferrer">凌雲勢力ガイド ↗</a>」では、<a href="/ja/locations/#chongxiao">重霄</a>の街の安全を守り、治安維持・交通管理・トラブル仲裁・小規模な混沌事件への対応を担う公的機関として紹介されています。指導者等の詳細は公式未発表です。</p>
-            <div class="item-card-foot"><span>公式ガイドカード</span><a href="https://www.youtube.com/post/UgkxS1fKoAGpYBQdtukpDFhkjzwMympxTf_q" target="_blank" rel="noopener noreferrer">公式投稿 ↗</a></div>
+            <p class="item-desc">公式「凌雲勢力ガイド」では、<a href="/ja/locations/#chongxiao">重霄</a>の街の安全を守り、治安維持・交通管理・トラブル仲裁・小規模な混沌事件への対応を担う公的機関として紹介されています。指導者等の詳細は公式未発表です。</p>
+            <div class="item-card-foot"><span>公式ガイドカード</span></div>
           </article>
 
           <article class="item-card" id="zenith-project" data-group="lingyun-orgs" data-search="zenith project 雲宙計画 商業組織 雲宙タワー 宙合園 凌雲 重霄 明浦区 ロボット ドローン">
@@ -440,8 +445,8 @@
               <h3 class="item-name">雲宙計画（ZENITH PROJECT）</h3>
               <span class="item-qty">凌雲市・明浦区</span>
             </div>
-            <p class="item-desc">ロボットやドローンなどスマート機器の開発・製造を手がけるテクノロジー企業（<a href="https://www.youtube.com/post/UgkxS1fKoAGpYBQdtukpDFhkjzwMympxTf_q" target="_blank" rel="noopener noreferrer">公式ガイド ↗</a>）。公式ポータルでは<code>雲配・C3</code>・<code>雲巡・U8</code>・<code>天枢・X6</code>・<code>雲逐・Z5</code>や「宙合園」を紹介。<a href="/ja/locations/#mingpu-district">明浦区</a>解説では「雲宙タワー」にも言及があります。</p>
-            <div class="item-card-foot"><span>公式ガイド＋ポータル</span><a href="https://www.anantagame.com/zenithproject/jp/" target="_blank" rel="noopener noreferrer">公式ポータル ↗</a></div>
+            <p class="item-desc">ロボットやドローンなどスマート機器の開発・製造を手がけるテクノロジー企業（公式ガイド）。公式ポータルでは<code>雲配・C3</code>・<code>雲巡・U8</code>・<code>天枢・X6</code>・<code>雲逐・Z5</code>や「宙合園」を紹介。<a href="/ja/locations/#mingpu-district">明浦区</a>解説では「雲宙タワー」にも言及があります。</p>
+            <div class="item-card-foot"><span>公式ガイド＋ポータル</span></div>
           </article>
 
           <article class="item-card" id="northman-film" data-group="lingyun-orgs" data-search="北方兄弟映画 northman film n.b. studios 商業組織 方野 fang ye 凌雲 重霄">
@@ -476,21 +481,27 @@
               <h3 class="item-name">Nova City Crime Agency（NCCA）</h3>
               <span class="item-qty">公的機関</span>
             </div>
-            <p class="item-desc">パトロール・捜査・治安維持を担う新啓の法執行・治安機関。</p>
+            <div class="item-card-foot">
+              <a href="#ncca">詳細を見る ↑</a>
+            </div>
           </article>
           <article class="item-card">
             <div class="item-head">
               <h3 class="item-name">Anti-Chaos Directorate（ACD）</h3>
               <span class="item-qty">公的機関</span>
             </div>
-            <p class="item-desc">カオスの調査・封じ込めと市民保護を目的とする非政府・非営利組織。</p>
+            <div class="item-card-foot">
+              <a href="#acd">詳細を見る ↑</a>
+            </div>
           </article>
           <article class="item-card">
             <div class="item-head">
               <h3 class="item-name">Cat Express（藍猫運輸）</h3>
               <span class="item-qty">企業</span>
             </div>
-            <p class="item-desc">拠点と車両フリートで市内全域に荷物・貨物を配送する物流企業。</p>
+            <div class="item-card-foot">
+              <a href="#cat-express">詳細を見る ↑</a>
+            </div>
           </article>
           <article class="item-card">
             <div class="item-head">
@@ -553,17 +564,20 @@
               <h3 class="item-name">Demon Canine（DK9）</h3>
               <span class="item-qty">ストリートギャング</span>
             </div>
-            <p class="item-desc">行き場のない者たちが集まり、独自の方法で勢力を拡大する新興ギャング。</p>
+            <div class="item-card-foot">
+              <a href="#dk9">詳細を見る ↑</a>
+            </div>
           </article>
           <article class="item-card">
             <div class="item-head">
               <h3 class="item-name">Reign Group</h3>
               <span class="item-qty">企業</span>
             </div>
-            <p class="item-desc">不動産投資・開発・販売・取引を中心とする大規模企業グループ。</p>
+            <div class="item-card-foot">
+              <a href="#reign">詳細を見る ↑</a>
+            </div>
           </article>
         </div>
-        <p class="item-desc" style="margin:16px 0 0;font-size:0.86rem;"><strong>出典：</strong><a class="inline-link" href="https://www.youtube.com/post/Ugkxd_kyFU13euSSC3LOBt_-SGofiu165swl" target="_blank" rel="noopener noreferrer">@Ananta_Game — Guide to Nova City Factions ↗</a></p>
       </section>
 
 <section class="dir-section" id="faq" aria-labelledby="faq-heading">
@@ -586,6 +600,31 @@
           </div>
         </div>
       </section>
+
+      <section class="dir-section" id="official-references" aria-labelledby="refs-heading">
+        <div class="dir-section-head">
+          <h2 id="refs-heading">公式参考ソース</h2>
+          <span>主要公式ソース</span>
+        </div>
+        <div class="references-card">
+                    <ul class="references-list">
+            <li><a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">ANANTA 公式サイト（anantagame.com） ↗</a></li>
+            <li><a href="https://www.anantagame.com/news/activity/20241225/41400_1202278.html" target="_blank" rel="noopener noreferrer">公式ホリデー記事（2024-12-25） ↗</a></li>
+            <li><a href="https://www.anantagame.com/news/banner/20250923/41405_1260743.html" target="_blank" rel="noopener noreferrer">ANANTA ゲームプレイトレーラー発表記事（2025-09-23） ↗</a></li>
+            <li><a href="https://www.anantagame.com/news/banner/20250924/41405_1261256.html" target="_blank" rel="noopener noreferrer">ANANTA ゲームプレイ映像記事（2025-09-24 / 2025-09-25） ↗</a></li>
+            <li><a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">PlayStation.Blog（2026-12-07） ↗</a></li>
+            <li><a href="https://www.youtube.com/watch?v=VnFwQQD3z1U" target="_blank" rel="noopener noreferrer">ANANTA ゲーム紹介トレーラー（2026-12-08・YouTube） ↗</a></li>
+            <li><a href="https://store.playstation.com/ja-jp/concept/10009022/" target="_blank" rel="noopener noreferrer">PlayStation Store（日本） ↗</a></li>
+            <li><a href="https://store.steampowered.com/app/4814120/ANANTA/?l=japanese" target="_blank" rel="noopener noreferrer">Steam ストアページ（日本語・App 4814120） ↗</a></li>
+            <li><a href="https://www.anantagame.com/lsa/index.html" target="_blank" rel="noopener noreferrer">霊境管理局（LSA）公式ポータル（anantagame.com/lsa/） ↗</a></li>
+            <li><a href="https://www.anantagame.com/vaultsecurity/" target="_blank" rel="noopener noreferrer">Vault Security 公式ポータル（anantagame.com/vaultsecurity/） ↗</a></li>
+            <li><a href="https://www.anantagame.com/zenithproject/jp/" target="_blank" rel="noopener noreferrer">雲宙計画（ZENITH PROJECT）公式ポータル（日本語） ↗</a></li>
+            <li><a href="https://www.youtube.com/post/UgkxS1fKoAGpYBQdtukpDFhkjzwMympxTf_q" target="_blank" rel="noopener noreferrer">公式 YouTube — 凌雲勢力ガイド ↗</a></li>
+            <li><a href="https://www.youtube.com/post/Ugkxd_kyFU13euSSC3LOBt_-SGofiu165swl" target="_blank" rel="noopener noreferrer">公式 YouTube（@Ananta_Game）— Guide to Nova City Factions ↗</a></li>
+          </ul>
+        </div>
+      </section>
+
 
       <div class="related-strip" style="margin-top: 20px;">
         <a class="related-mini" href="/ja/worldview/"><strong>世界観・ストーリー →</strong><span>2都市の設定と用語解説。</span></a>
