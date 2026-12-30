@@ -1091,37 +1091,49 @@
       "id": "you-zhi",
       "kind": "mentioned",
       "defaultVisible": false,
-      "hasProfile": false,
-      "city": "unknown",
+      "hasProfile": true,
+      "city": "chongxiao",
       "factions": [
         "yeet-squad"
       ],
-      "avatar": null,
+      "avatar": "/images/characters/you-zhi.webp",
       "names": {
         "en": "You Zhi",
         "ja": "柚枝",
-        "ko": "You Zhi",
-        "zh-hant": "You Zhi"
+        "ko": "유즈",
+        "zh-hant": "柚枝"
       },
       "fullNames": {
         "en": "You Zhi",
         "ja": "柚枝（You Zhi）",
-        "ko": "You Zhi",
-        "zh-hant": "You Zhi"
+        "ko": "유즈（You Zhi）",
+        "zh-hant": "柚枝（You Zhi）"
       },
       "roles": {
-        "en": "Named on Fang Ye & Bai Jing official charts (Yeet Squad)",
-        "ja": "方野・白靖の公式相関図（キッカーズ枠）",
-        "ko": "방야·백경 공식 관계도 (킥 스쿼드)",
-        "zh-hant": "見於方野與 Bai Jing 官方關係圖（踹飛小隊）"
+        "en": "Chongxiao · Official character introduction (playability not announced)",
+        "ja": "重霄・公式キャラクター紹介（プレイアブル未発表）",
+        "ko": "중소 · 공식 캐릭터 소개 (플레이어블 미발표)",
+        "zh-hant": "重霄・官方角色介紹（官方尚未公布是否可操作）"
       },
-      "evidenceTier": "official-chart",
+      "evidenceTier": "official-direct",
       "sourceUrls": {
-        "en": "https://www.youtube.com/post/UgkxIX2gxM1iMFtCGeLJWfEd1HISIPGNBdX_",
-        "ja": "https://www.youtube.com/post/UgkxN0Uw5jx8GCR3fj9UTKMz2lwkcgg4fXW4"
+        "en": "https://www.youtube.com/post/UgkxkrXHIL3Q9GtVb6KjZtwUYZBZNgbgyMQO",
+        "ja": "https://www.youtube.com/post/Ugkx2v2o3Mo3KQ5mKJtshtH8VuJY4Z2egKix",
+        "ko": "https://www.youtube.com/post/UgkxZfl3hHcH9bkPEJsjqyZ-w95mgi21_g8S",
+        "zh-hant": "https://www.youtube.com/post/UgkxUfw5ccSkkA-AkEz4MEQknIikp9LV05iJ"
       },
-      "evidenceNote": "No dedicated wiki page yet.",
-      "sourceStatus": "direct-url"
+      "evidenceNote": "Official Dec 29, 2026 YouTube character introduction across all four channels (age 20, May 21, Chongxiao). Kept defaultVisible=false as approved; 0 relationship edges added.",
+      "sourceStatus": "direct-url",
+      "crop": {
+        "x": 46,
+        "y": 18
+      },
+      "profileUrls": {
+        "en": "/characters/you-zhi.html",
+        "ja": "/ja/characters/you-zhi.html",
+        "ko": "/ko/characters/you-zhi.html",
+        "zh-hant": "/zh-hant/characters/you-zhi.html"
+      }
     },
     {
       "id": "jiang-hu",

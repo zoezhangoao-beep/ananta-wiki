@@ -795,6 +795,7 @@
     '/characters/mimiko.html': '/ja/characters/mimiko.html',
     '/characters/lykaia.html': '/ja/characters/lykaia.html',
     '/characters/bai-jing.html': '/ja/characters/bai-jing.html',
+    '/characters/you-zhi.html': '/ja/characters/you-zhi.html',
     '/guides/': '/ja/guides/',
     '/guides/beginners-guide.html': '/ja/guides/beginners-guide.html',
     '/guides/combat-guide.html': '/ja/guides/combat-guide.html',
