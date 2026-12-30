@@ -465,13 +465,13 @@
         "en": "Lykaia",
         "ja": "ライカ",
         "ko": "라이카",
-        "zh-hant": "Lykaia"
+        "zh-hant": "萊卡婭"
       },
       "fullNames": {
         "en": "Lykaia",
         "ja": "ライカ（Lykaia）",
         "ko": "라이카 (Lykaia)",
-        "zh-hant": "Lykaia"
+        "zh-hant": "萊卡婭（Lykaia）"
       },
       "roles": {
         "en": "Director of NCCA (playability unannounced)",
@@ -480,7 +480,9 @@
         "zh-hant": "NCCA 署長（尚未公布是否可操作）"
       },
       "evidenceTier": "wiki-profile-summary",
-      "sourceUrls": {},
+      "sourceUrls": {
+        "zh-hant": "https://www.youtube.com/post/UgkxY_0-aqarv32sA4PBsvdIsqrihtTZe8lT"
+      },
       "evidenceNote": "From ANANTA Wiki character profile (Dec 23, 2026 official card summary; individual social post URL pending verification).",
       "sourceStatus": "url-pending"
     },
@@ -635,13 +637,13 @@
         "en": "Bai Jing",
         "ja": "白靖",
         "ko": "백경",
-        "zh-hant": "Bai Jing"
+        "zh-hant": "白靖"
       },
       "fullNames": {
         "en": "Bai Jing",
         "ja": "白靖（Bai Jing）",
         "ko": "백경 (Bai Jing)",
-        "zh-hant": "Bai Jing"
+        "zh-hant": "白靖（Bai Jing）"
       },
       "roles": {
         "en": "Cab Driver · Former Racer (playability unannounced)",
@@ -652,7 +654,8 @@
       "evidenceTier": "official-chart",
       "sourceUrls": {
         "en": "https://www.youtube.com/post/UgkxIX2gxM1iMFtCGeLJWfEd1HISIPGNBdX_",
-        "ja": "https://www.youtube.com/post/UgkxN0Uw5jx8GCR3fj9UTKMz2lwkcgg4fXW4"
+        "ja": "https://www.youtube.com/post/UgkxN0Uw5jx8GCR3fj9UTKMz2lwkcgg4fXW4",
+        "zh-hant": "https://www.youtube.com/post/Ugkx8r2XWflgAObGT62RiXTUZS-BYs6ix1H_"
       },
       "evidenceNote": "Pictured under Yeet Squad on Fang Ye's official chart and profiled in ANANTA Wiki (Dec 24, 2026 card).",
       "sourceStatus": "direct-url"
@@ -841,13 +844,13 @@
         "en": "Alan",
         "ja": "アラン",
         "ko": "앨런",
-        "zh-hant": "Alan"
+        "zh-hant": "亞蘭"
       },
       "fullNames": {
         "en": "Alan",
         "ja": "アラン（Alan）",
         "ko": "앨런 (Alan)",
-        "zh-hant": "Alan"
+        "zh-hant": "亞蘭（Alan）"
       },
       "roles": {
         "en": "Nova City Streetball Influencer (playability unannounced)",
@@ -856,7 +859,9 @@
         "zh-hant": "新啟街頭籃球網紅（尚未公布是否可操作）"
       },
       "evidenceTier": "prelaunch-note",
-      "sourceUrls": {},
+      "sourceUrls": {
+        "zh-hant": "https://www.youtube.com/post/Ugkxg4aqtuQgjBkuQcamU6R7IjYGefNQKMdo"
+      },
       "evidenceNote": "No official direct interpersonal edge verified in repo yet.",
       "sourceStatus": "prelaunch-internal-note"
     },
@@ -921,13 +926,13 @@
         "en": "Hendrick",
         "ja": "ヘンドリック",
         "ko": "헨드릭",
-        "zh-hant": "Hendrick"
+        "zh-hant": "亨德里克"
       },
       "fullNames": {
         "en": "Hendrick",
         "ja": "ヘンドリック（Hendrick）",
         "ko": "헨드릭 (Hendrick)",
-        "zh-hant": "Hendrick"
+        "zh-hant": "亨德里克（Hendrick）"
       },
       "roles": {
         "en": "Nova City Superstar · Leonas Family (unannounced)",
@@ -936,7 +941,9 @@
         "zh-hant": "新啟明星・Leonas 家族（尚未公布是否可操作）"
       },
       "evidenceTier": "prelaunch-note",
-      "sourceUrls": {},
+      "sourceUrls": {
+        "zh-hant": "https://www.youtube.com/post/UgkxVRrMB6mTH7cit6Bx1cZGlnnAdwAu0W3U"
+      },
       "evidenceNote": "Pre-launch profile mentions Leonas family; no verified wiki page exists for Lily Leonas yet.",
       "sourceStatus": "prelaunch-internal-note"
     },
@@ -1054,43 +1061,52 @@
     {
       "id": "cheng-niang",
       "kind": "mentioned",
-      "defaultVisible": false,
-      "hasProfile": false,
-      "city": "unknown",
+      "defaultVisible": true,
+      "hasProfile": true,
+      "city": "chongxiao",
       "factions": [
         "yeet-squad"
       ],
-      "avatar": null,
+      "avatar": "/images/characters/cheng-niang.webp",
       "names": {
         "en": "Cheng Niang",
         "ja": "程醸",
-        "ko": "Cheng Niang",
-        "zh-hant": "Cheng Niang"
+        "ko": "정양",
+        "zh-hant": "程釀"
       },
       "fullNames": {
         "en": "Cheng Niang",
         "ja": "程醸（Cheng Niang）",
-        "ko": "Cheng Niang",
-        "zh-hant": "Cheng Niang"
+        "ko": "정양（Cheng Niang）",
+        "zh-hant": "程釀（Cheng Niang）"
       },
       "roles": {
-        "en": "Named on Fang Ye & Bai Jing official charts (Yeet Squad)",
-        "ja": "方野・白靖の公式相関図（キッカーズ枠）",
-        "ko": "방야·백경 공식 관계도 (킥 스쿼드)",
-        "zh-hant": "見於方野與 Bai Jing 官方關係圖（踹飛小隊）"
+        "en": "Chongxiao · Chef of Chongxiao cuisine (playability not announced)",
+        "ja": "重霄・重霄料理の料理人（プレイアブル未発表）",
+        "ko": "중소 · 중소 요리사 (플레이어블 미발표)",
+        "zh-hant": "重霄・重霄菜系廚師（官方尚未公布是否可操作）"
       },
-      "evidenceTier": "official-chart",
+      "evidenceTier": "official-direct",
       "sourceUrls": {
-        "en": "https://www.youtube.com/post/UgkxIX2gxM1iMFtCGeLJWfEd1HISIPGNBdX_",
-        "ja": "https://www.youtube.com/post/UgkxN0Uw5jx8GCR3fj9UTKMz2lwkcgg4fXW4"
+        "en": "https://www.youtube.com/post/UgkxMzXMGpRelSj4zAEuNpRY5sbb6i2HyX-6",
+        "ja": "https://www.youtube.com/post/UgkxFFO5B8_bOIIGoEDZECtKjAwKJEwT4Nx9",
+        "ko": "https://www.youtube.com/post/UgkxZBs4f3vmjmWZMhlIZaM87u9eB0_w6fXD",
+        "zh-hant": "https://www.youtube.com/post/Ugkx8Ur8wJI7__iZZBQ37XJN4A7h5RPKgafK"
       },
       "evidenceNote": "No dedicated wiki page yet.",
-      "sourceStatus": "direct-url"
+      "sourceStatus": "direct-url",
+      "crop": "62% 26%",
+      "profileUrls": {
+        "en": "/characters/cheng-niang.html",
+        "ja": "/ja/characters/cheng-niang.html",
+        "ko": "/ko/characters/cheng-niang.html",
+        "zh-hant": "/zh-hant/characters/cheng-niang.html"
+      }
     },
     {
       "id": "you-zhi",
       "kind": "mentioned",
-      "defaultVisible": false,
+      "defaultVisible": true,
       "hasProfile": true,
       "city": "chongxiao",
       "factions": [
@@ -1124,10 +1140,7 @@
       },
       "evidenceNote": "Official Dec 29, 2026 YouTube character introduction across all four channels (age 20, May 21, Chongxiao). Kept defaultVisible=false as approved; 0 relationship edges added.",
       "sourceStatus": "direct-url",
-      "crop": {
-        "x": 46,
-        "y": 18
-      },
+      "crop": "46% 18%",
       "profileUrls": {
         "en": "/characters/you-zhi.html",
         "ja": "/ja/characters/you-zhi.html",
