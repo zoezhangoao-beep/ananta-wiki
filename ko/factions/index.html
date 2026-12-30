@@ -120,6 +120,452 @@
     @media (max-width: 768px) { .related-strip { grid-template-columns: 1fr; } }
     @media (max-width: 640px) { .item-grid { grid-template-columns: 1fr; } }
     footer .footer-links span.footer-upcoming { display: inline-flex; align-items: center; min-height: 36px; padding: 3px 0; font-size: 13px; color: #7f828e; }
+
+    .org-logo-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .org-logo-grid.is-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .org-logo-card {
+      appearance: none;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 14px;
+      width: 100%;
+      padding: 18px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, #202024, #151518);
+      border: 1px solid var(--card-border);
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      scroll-margin-top: 96px;
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .org-logo-card:hover,
+    .org-logo-card:focus-visible {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+      outline: none;
+    }
+
+    .org-logo-plate {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 140px;
+      padding: 18px;
+      border-radius: 8px;
+      background: #f2f2ef;
+    }
+
+    .org-logo-plate.is-dark {
+      background: #111216;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .org-logo-plate.is-placeholder {
+      background: #1d1f26;
+      border: 1px dashed rgba(216, 184, 121, 0.42);
+    }
+
+    .org-logo-plate img {
+      max-width: 100%;
+      max-height: 96px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .org-logo-plate.is-placeholder img {
+      width: 52px;
+      height: 52px;
+    }
+
+    .org-logo-card-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .org-card-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.32;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .org-card-cat {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.25px;
+    }
+
+    .org-card-brief {
+      font-size: 12.5px;
+      color: #b7bac4;
+      line-height: 1.45;
+      margin: 2px 0 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .org-xref-bar {
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: #17181d;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      color: #d6d7dc;
+      scroll-margin-top: 96px;
+    }
+
+    .org-xref-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid rgba(216, 184, 121, 0.45);
+      border-radius: 6px;
+      padding: 6px 12px;
+      color: var(--gold);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .org-xref-btn:hover,
+    .org-xref-btn:focus-visible {
+      border-color: var(--gold);
+      background: rgba(216, 184, 121, 0.1);
+      outline: none;
+    }
+
+    .org-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(8, 9, 12, 0.78);
+      backdrop-filter: blur(4px);
+    }
+
+    .org-modal-backdrop[hidden] {
+      display: none !important;
+    }
+
+    .org-modal {
+      position: relative;
+      width: 100%;
+      max-width: 540px;
+      max-height: calc(100vh - 32px);
+      max-height: calc(100dvh - 32px);
+      overflow-y: auto;
+      padding: 24px;
+      border-radius: 14px;
+      background: #17181d;
+      border: 1px solid rgba(216, 184, 121, 0.42);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+
+    .org-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #22242c;
+      color: #ececef;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .org-modal-close:hover,
+    .org-modal-close:focus-visible {
+      border-color: var(--gold);
+      color: var(--gold);
+      outline: none;
+    }
+
+    .org-modal-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-right: 44px;
+      margin-bottom: 16px;
+    }
+
+    .org-modal-logo {
+      flex: 0 0 88px;
+      width: 88px;
+      height: 88px;
+      padding: 10px;
+      border-radius: 10px;
+      background: #f2f2ef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .org-modal-logo.is-dark {
+      background: #111216;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .org-modal-logo.is-placeholder {
+      background: #1d1f26;
+      border: 1px dashed rgba(216, 184, 121, 0.42);
+    }
+
+    .org-modal-logo img {
+      max-width: 100%;
+      max-height: 68px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .org-modal-logo.is-placeholder img {
+      width: 44px;
+      height: 44px;
+    }
+
+    .org-modal-title-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .org-modal-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .org-modal-body {
+      display: grid;
+      gap: 14px;
+      font-size: 14px;
+      color: #d6d7dc;
+      line-height: 1.65;
+    }
+
+    .org-modal-field {
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .org-modal-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .org-modal-field p {
+      margin: 0;
+    }
+
+    .org-modal-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 5px;
+    }
+
+    .org-modal-field a {
+      color: var(--gold);
+      text-decoration: underline;
+      text-decoration-color: rgba(216, 184, 121, 0.45);
+      text-underline-offset: 2px;
+    }
+
+    .org-modal-field a:hover {
+      color: #f3deb3;
+    }
+
+    .org-char-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .org-char-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 8px;
+      width: 108px;
+      padding: 12px 8px 10px;
+      border-radius: 12px;
+      background: #20222a;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #ececef;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      text-align: center;
+      text-decoration: none !important;
+      transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .org-char-chip > span {
+      width: 100%;
+      overflow-wrap: break-word;
+    }
+
+    a.org-char-chip:hover,
+    a.org-char-chip:focus-visible {
+      border-color: var(--gold);
+      background: rgba(216, 184, 121, 0.12);
+      color: var(--gold);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .org-char-chip.is-static {
+      justify-content: center;
+      padding: 10px 8px;
+      cursor: default;
+    }
+
+    .org-char-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      flex-shrink: 0;
+      background: #23252d;
+      border: 1px solid rgba(216, 184, 121, 0.35);
+      display: block;
+    }
+
+    @media (min-width: 901px) {
+      .org-logo-grid {
+        gap: 20px;
+      }
+
+      .org-logo-grid.is-cols-3 {
+        max-width: 860px;
+        margin-inline: auto;
+        gap: 22px;
+      }
+
+      .org-logo-card {
+        padding: 20px 18px 22px;
+        gap: 18px;
+        height: 100%;
+        min-height: 304px;
+      }
+
+      .org-logo-plate {
+        height: 160px;
+        padding: 20px;
+      }
+
+      .org-logo-plate img {
+        max-height: 112px;
+      }
+
+      .org-logo-plate.is-placeholder img {
+        width: 56px;
+        height: 56px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .org-logo-grid,
+      .org-logo-grid.is-cols-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .org-logo-card {
+        padding: 13px;
+        gap: 11px;
+      }
+
+      .org-logo-plate {
+        height: 116px;
+        padding: 14px;
+      }
+
+      .org-logo-plate img {
+        max-height: 82px;
+      }
+
+      .org-card-name {
+        font-size: 14px;
+      }
+
+      .org-modal {
+        padding: 20px 16px;
+      }
+
+      .org-modal-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .org-char-list {
+        gap: 10px;
+      }
+
+      .org-char-chip {
+        width: calc((100% - 20px) / 3);
+        padding: 10px 6px 9px;
+        font-size: 12px;
+      }
+
+      .org-char-avatar {
+        width: 56px;
+        height: 56px;
+      }
+    }
+
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -246,350 +692,289 @@
             <input id="faction-search" type="search" aria-label="세력·조직 검색" placeholder="대책국, ACD, 순찰청, NCCA, 견마파, LSA 등으로 검색...">
           </div>
           <div class="filter-controls" role="group" aria-label="분류별 보기">
-            <button type="button" class="filter-pill is-active" data-filter="all">전체 (14)</button>
-            <button type="button" class="filter-pill" data-filter="main-orgs">주요 조직 (3)</button>
-            <button type="button" class="filter-pill" data-filter="community-clients">지역·의뢰 단체 (3)</button>
-            <button type="button" class="filter-pill" data-filter="worldbuilding-portals">포탈·기업 (3)</button>
-            <button type="button" class="filter-pill" data-filter="lingyun-orgs">능운시 (5)</button>
+            <button type="button" class="filter-pill is-active" data-filter="all">전체 (21)</button>
+            <button type="button" class="filter-pill" data-filter="main-orgs">공식 발표 조직 (3)</button>
+            <button type="button" class="filter-pill" data-filter="community-clients">커뮤니티·갱단 (3)</button>
+            <button type="button" class="filter-pill" data-filter="worldbuilding-portals">포탈·쇼케이스 (3)</button>
+            <button type="button" class="filter-pill" data-filter="lingyun-orgs">능운시 (4)</button>
+            <button type="button" class="filter-pill" data-filter="nova-city-guide">기타 신계시 (8)</button>
           </div>
         </div>
         <div class="filter-meta">
-          <span><strong id="visible-count">14</strong>개 항목 표시 중 (<strong id="visible-sections">4</strong>개 섹션)</span>
-          <span>출처: 공식 사이트 / PlayStation.Blog / Steam 스토어 · <a class="source-link" href="#official-references">공식 참고 자료 ↓</a></span>
+          <span><strong id="visible-count">21</strong>개 조직 표시 중 (<strong id="visible-sections">5</strong>개 섹션)</span>
+          <span>카드를 클릭해 상세 정보 확인 · <a class="source-link" href="#official-references">공식 참고 출처&nbsp;↓</a></span>
         </div>
       </section>
 
-      <section class="dir-section" id="main-orgs" data-section="main-orgs" aria-labelledby="main-orgs-heading">
+            <section class="dir-section" id="main-orgs" data-section="main-orgs" aria-labelledby="main-orgs-heading">
         <div class="dir-section-head">
-          <h2 id="main-orgs-heading">1. 주요 발표 조직</h2>
-          <span>공식 발표·캐릭터 소개</span>
+          <h2 id="main-orgs-heading">1. 공식 발표 조직</h2>
+          <span>신계 주요 기관 및 의뢰처</span>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="acd" data-group="main-orgs" data-search="acd a.c.d. 카오스 대책국 대책국 캡틴 타피 리키 신계">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 발표 정보</span></div>
-            <div class="item-head">
-              <h3 class="item-name">카오스 대책국 (ACD)</h3>
-              <span class="item-qty">신계 특수 대응팀</span>
-            </div>
-            <p class="item-desc">카오스 조사·억제 및 시민 보호를 목표로 하는 비정부·비영리 조직입니다. 주인공(<strong>캡틴</strong>)이 타피와 함께 부임해 폐쇄 위기에서 다시 세워 나가며, 이상 현상 해결·임무 수행·SNS 영향력 확대를 통해 재건을 추진합니다.(별칭: 대책국, A.C.D.)</p>
-            <ul class="item-meta-list">
-              <li><strong>관련 캐릭터:</strong> <a href="/ko/characters/captain.html">캡틴</a>, <a href="/ko/characters/taffy.html">타피</a>, <a href="/ko/characters/richie.html">리키</a></li>
-              <li><strong>스토리 배경:</strong> <a href="/ko/missions/#nova-arrival">임무·의뢰 목록 →</a></li>
-            </ul>
-            <div class="item-card-foot"><span>공식 사이트·PS Blog</span><a href="/ko/characters/captain.html">캡틴 프로필 →</a></div>
-          </article>
-
-          <article class="item-card" id="ncca" data-group="main-orgs" data-search="ncca ncaa 순찰청 신계 순찰청 경찰 리키 라이카">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">공식 발표 정보</span>
-              <span class="status-chip is-editorial">NCCA / NCAA 표기 병기</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">순찰청 (NCCA)</h3>
-              <span class="item-qty">법 집행·치안 유지</span>
-            </div>
-            <p class="item-desc"><a href="/ko/characters/richie.html">리키</a>가 소속되고 <a href="/ko/characters/lykaia.html">라이카</a>가 국장으로 소개되는 신계의 치안·법 집행 기관입니다(Nova City Crime Agency). 공식 프로필·Steam/PS 스토어·PlayStation.Blog·무기 아트워크 등은 모두 <strong>NCCA</strong>를 사용하며, 2025년 9월 23일 영문 트레일러 공지에서만 <strong>NCAA</strong>로 적혀 있습니다.</p>
-            <ul class="item-meta-list">
-              <li><strong>관련 장비:</strong> <a href="/ko/weapons/#visual-richie-handgun">NCCA 각인 권총 →</a></li>
-            </ul>
-            <div class="item-card-foot"><span>공식 사이트·PS Blog</span><a href="/ko/characters/richie.html">리키 프로필 →</a></div>
-          </article>
-
-          <article class="item-card" id="cat-express" data-group="main-orgs" data-search="캣 익스프레스 cat express 배달 물류 의뢰 운송">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 발표 정보</span></div>
-            <div class="item-head">
-              <h3 class="item-name">캣 익스프레스 (Cat Express)</h3>
-              <span class="item-qty">물류 기업</span>
-            </div>
-            <p class="item-desc">거점과 차량을 이용해 도시 전역에 화물을 배송하는 물류 기업입니다. 2025년 9월 23일 공식 트레일러 발표 기사에서 견마파(DK9) 등과 함께 임무를 수행하는 의뢰 조직으로 언급되었습니다.</p>
-            <div class="item-card-foot"><span>신계 세력 가이드·트레일러</span><a href="/ko/missions/#mission-clients">의뢰처 목록 →</a></div>
-          </article>
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="acd" data-group="main-orgs" data-search="acd a.c.d. anti-chaos directorate カオス対策局 카오스 대책국 混厄對策局 captain taffy richie nova city" data-org-id="acd" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/acd.webp" alt="카오스 대책국 (ACD) official logo" width="61" height="58" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">카오스 대책국 (ACD)</span>
+              <span class="org-card-cat">공공 기관</span>
+              <span class="org-card-brief">카오스 조사·억제를 맡는 비영리 조직.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="ncca" data-group="main-orgs" data-search="ncca ncaa nova city crime agency 新啓巡察署 순찰청 richie lykaia law enforcement" data-org-id="ncca" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/ncca.webp" alt="순찰청 (NCCA) official logo" width="54" height="64" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">순찰청 (NCCA)</span>
+              <span class="org-card-cat">공공 기관</span>
+              <span class="org-card-brief">신계시의 순찰·수사·치안 유지 기관.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="cat-express" data-group="main-orgs" data-search="cat express 藍貓運輸 캣 익스프레스 藍貓物流 logistics delivery courier" data-org-id="cat-express" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/cat-express.webp" alt="캣 익스프레스 (Cat Express) official logo" width="132" height="64" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">캣 익스프레스 (Cat Express)</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">도시 전역 화물 배송 물류 기업.</span>
+            </span>
+          </button>
         </div>
       </section>
 
       <section class="dir-section" id="community-clients" data-section="community-clients" aria-labelledby="community-clients-heading">
         <div class="dir-section-head">
-          <h2 id="community-clients-heading">2. 지역 커뮤니티·언급 단체</h2>
-          <span>캐릭터 소개·지역 설명</span>
+          <h2 id="community-clients-heading">2. 커뮤니티 및 스트리트 갱단</h2>
+          <span>캐릭터 소개·세력 가이드</span>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="yeet-squad" data-group="community-clients" data-search="킥 스쿼드 yeet squad 타피 taffy">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">캐릭터 소개 기재</span></div>
-            <div class="item-head">
-              <h3 class="item-name">킥 스쿼드 (Yeet Squad)</h3>
-              <span class="item-qty">타피 소속 그룹</span>
-            </div>
-            <p class="item-desc"><a href="/ko/characters/taffy.html">타피</a>의 공식 캐릭터 소개에 등장하는 그룹으로, 타피는 창립 멤버이자 100만 팬 달성을 목표로 활동 중입니다. 다른 멤버나 구체적인 조직 업무는 현재 공식 발표되지 않았습니다.</p>
-            <ul class="item-meta-list">
-              <li><strong>공식 관계도 멤버:</strong> <a href="/ko/characters/taffy.html">타피</a>(창립 멤버), <a href="/ko/characters/captain.html">캡틴</a>, <a href="/ko/characters/shi-ye.html">시야</a>, <a href="/ko/characters/bai-jing.html">백경</a>, <a href="/ko/characters/fang-ye.html">방야</a>, <a href="/ko/characters/you-zhi.html">유즈</a>, <a href="/ko/characters/cheng-niang.html">정양</a>.</li>
-              <li><strong>참고:</strong> 2026년 12월 PlayStation.Blog에 언급된 캡틴의 화제 별명과는 별개 명칭입니다.</li>
-            </ul>
-            <div class="item-card-foot"><span>공식 캐릭터 소개</span><a href="/ko/characters/taffy.html">타피 프로필 →</a></div>
-          </article>
-
-          <article class="item-card" id="longqi-village" data-group="community-clients" data-search="능운 용서촌 호시선원 위영롱 영롱 중소">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">캐릭터·지역 소개</span></div>
-            <div class="item-head">
-              <h3 class="item-name">능운 · 용서촌 (호시선원)</h3>
-              <span class="item-qty">사찰·지역 공동체</span>
-            </div>
-            <p class="item-desc"><a href="/ko/characters/yinglong.html">위영롱(영롱)</a>(능운시 제21대 국장)과 관련된 전통 사찰 <strong>호시선원</strong> 및 지역 공동체입니다. 중소의 <a href="/ko/locations/#longqi-village">용서촌</a> 주민들을 말썽꾸러기들로부터 지키고 있습니다.</p>
-            <div class="item-card-foot"><span>공식 사이트</span><a href="/ko/locations/#longqi-village">용서촌 →</a></div>
-          </article>
-
-          <article class="item-card" id="dk9" data-group="community-clients" data-search="dk9 견마파 demon canine 신계 갱단 의뢰">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">공식 발표 정보</span></div>
-            <div class="item-head">
-              <h3 class="item-name">견마파 (DK9)</h3>
-              <span class="item-qty">스트리트 갱단</span>
-            </div>
-            <p class="item-desc">갈 곳 없는 이들이 모여 자신들만의 방식으로 영역을 넓히는 신흥 스트리트 갱단입니다. 2025년 9월 23일 트레일러 공지에서 임무 의뢰 조직으로 언급되었습니다.</p>
-            <div class="item-card-foot"><span>신계 세력 가이드·트레일러</span><a href="/ko/missions/#mission-clients">의뢰처 목록 →</a></div>
-          </article>
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="yeet-squad" data-group="community-clients" data-search="yeet squad 踹飛小隊 킥 스쿼드 taffy captain shi ye bai jing fang ye you zhi cheng niang" data-org-id="yeet-squad" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-placeholder">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/></svg>" alt="킥 스쿼드 (Yeet Squad) — 공식 독립 로고 미공개" width="40" height="40" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">킥 스쿼드 (Yeet Squad)</span>
+              <span class="org-card-cat">커뮤니티 그룹</span>
+              <span class="org-card-brief">타피가 창립 멤버로 속한 그룹.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="longqi-village" data-group="community-clients" data-search="longqi village 龍棲村 龍栖村 용서촌 temple yinglong lingyun" data-org-id="longqi-village" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-placeholder">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/></svg>" alt="능운·용서촌 커뮤니티 — 공식 독립 로고 미공개" width="40" height="40" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">능운·용서촌 커뮤니티</span>
+              <span class="org-card-cat">지역 커뮤니티</span>
+              <span class="org-card-brief">위영롱이 지키는 전통 마을과 사찰.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="dk9" data-group="community-clients" data-search="dk9 demon canine 견마파 犬魔社 street gang mission client" data-org-id="dk9" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/dk9.webp" alt="견마파 (DK9) official logo" width="89" height="103" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">견마파 (DK9)</span>
+              <span class="org-card-cat">스트리트 갱단</span>
+              <span class="org-card-brief">갈 곳 없는 이들이 모인 신흥 갱단.</span>
+            </span>
+          </button>
         </div>
       </section>
 
       <section class="dir-section" id="worldbuilding-portals" data-section="worldbuilding-portals" aria-labelledby="worldbuilding-portals-heading">
         <div class="dir-section-head">
-          <h2 id="worldbuilding-portals-heading">3. 세계관 포탈·소개 기업</h2>
-          <span>게임 시스템과 별도 구분된 설정 자료</span>
+          <h2 id="worldbuilding-portals-heading">3. 세계관 포탈 및 쇼케이스</h2>
+          <span>공식 포탈·소개 기업</span>
         </div>
-
-        <div class="section-note">
-          아래 3개 항목은 공식 사이트 내 독립 세계관 포탈과 지역 소개 페이지의 자료입니다. 정식 출시 시점의 플레이 가능 콘텐츠와 직접 연결되는지 여부는 현재 공식 발표되지 않았습니다.
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="lsa" data-group="worldbuilding-portals" data-search="lsa lingjing supervisory agency 霊境管理局 영경 관리국 靈境管理局 chongxiao mingpu lingyun" data-org-id="lsa" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/lsa.webp" alt="영경 관리국 (LSA) official logo" width="65" height="62" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">영경 관리국 (LSA)</span>
+              <span class="org-card-cat">공공 기관</span>
+              <span class="org-card-brief">능운의 카오스·영경 전담 공식 기관.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="vault-security" data-group="worldbuilding-portals" data-search="vault security dynamics group nova city protection contract a-1 a-2 a-3" data-org-id="vault-security" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-dark">
+              <img src="/assets/images/factions/vault-security.webp" alt="Vault Security official logo" width="134" height="33" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Vault Security</span>
+              <span class="org-card-cat">민간 경비</span>
+              <span class="org-card-brief">VAULT Dynamics Group 산하 무장 경비 부문.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="reign" data-group="worldbuilding-portals" data-search="reign construction reign group nova city conglomerate veluxity zone real estate" data-org-id="reign" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/reign-group.webp" alt="Reign Construction / Reign Group official logo" width="135" height="61" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Reign Construction / Reign Group</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">신계 최대 부동산·건설 복합 기업.</span>
+            </span>
+          </button>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="lsa" data-group="worldbuilding-portals" data-search="lsa 영경 관리국 lingjing supervisory agency 중소 명포구">
-            <div class="item-card-badges"><span class="status-chip is-lore">세계관 포탈</span></div>
-            <div class="item-head">
-              <h3 class="item-name">영경 관리국 (LSA)</h3>
-              <span class="item-qty">중소 · 명포구</span>
-            </div>
-            <p class="item-desc">중소 <a href="/ko/locations/#mingpu-district">명포구</a>에 위치해 조사, <strong>카오스</strong> 사건 처리, 이능력 시험 및 취업 중개를 담당하는 기관으로 포탈 사이트에 소개되어 있습니다. 10건의 종결 사례 기록은 <a href="/ko/missions/#lsa-portal-cases">임무·의뢰 목록</a>에서 볼 수 있습니다.</p>
-            <div class="item-card-foot"><span>세계관 포탈</span></div>
-          </article>
-
-          <article class="item-card" id="vault-security" data-group="worldbuilding-portals" data-search="vault security 경비 보안 계약 신계">
-            <div class="item-card-badges"><span class="status-chip is-lore">세계관 포탈</span></div>
-            <div class="item-head">
-              <h3 class="item-name">Vault Security</h3>
-              <span class="item-qty">VAULT Dynamics Group</span>
-            </div>
-            <p class="item-desc">VAULT Dynamics Group 산하의 민간 무장 경비 부문으로 공식 포탈(<code>//A-1</code> ~ <code>//A-3</code> 등급)에 소개됩니다. 계약 등급은 <a href="/ko/missions/#vault-security-contracts">임무·의뢰 목록</a>, 장비 묘사는 <a href="/ko/weapons/#vault-security-a3">무기·장비</a>에 정리되어 있습니다.</p>
-            <div class="item-card-foot"><span>세계관 포탈</span></div>
-          </article>
-
-          <article class="item-card" id="reign" data-group="worldbuilding-portals" data-search="reign group reign construction 신계 석속구 대기업">
-            <div class="item-card-badges"><span class="status-chip is-showcase">지역 소개 쇼케이스</span></div>
-            <div class="item-head">
-              <h3 class="item-name">Reign Construction / Reign Group</h3>
-              <span class="item-qty">신계 최대 대기업</span>
-            </div>
-            <p class="item-desc"><a href="/ko/locations/#veluxity-zone">석속구</a> 소개에서 언급되는 신계 최대 복합 기업입니다. 부동산 투자·개발·분양·거래와 건설 현장 전반에 걸친 거대 기업 그룹으로 묘사됩니다.</p>
-            <div class="item-card-foot"><span>공식 지역 소개</span><a href="/ko/locations/#veluxity-zone">석속구 →</a></div>
-          </article>
-        </div>
-
         <div class="supporting-note">
-          <strong>위키 내 기타 언급 명칭:</strong>
-          <strong>ParaBoar</strong>(<a href="/ko/locations/#veluxity-zone">석속구</a>),
-          <strong>Fubao Food</strong>(<a href="/ko/items/#fubao-food">아이템·재화</a>),
-          <strong>Aerie Bank · Saturn Entertainment</strong>(<a href="/ko/locations/#landmarks">지역 랜드마크</a>),
-          <strong>Aura Dynamics</strong>(<a href="/ko/missions/#visual-missions-keyart">임무 키아트 묘사</a>).
+          <strong>기타 언급 그룹·자회사 브랜드:</strong> <strong>ParaBoar</strong>(<a href="/ko/locations/#veluxity-zone">석속구</a>), <strong>Fubao Food</strong>(<a href="/ko/items/#fubao-food">아이템·재화</a>), <strong>Aerie Bank</strong>(<strong>Leonas Enterprises</strong> 산하), <strong>Aura Dynamics</strong>(<a href="/ko/missions/#visual-missions-keyart">임무</a>).
         </div>
       </section>
 
       <section class="dir-section" id="lingyun-orgs" data-section="lingyun-orgs" aria-labelledby="lingyun-orgs-heading">
         <div class="dir-section-head">
-          <h2 id="lingyun-orgs-heading">4. 능운시 조직 (5개 조직)</h2>
-          <span>공식 &lt;능운 세력 가이드&gt;</span>
+          <h2 id="lingyun-orgs-heading">4. 능운시 조직</h2>
+          <span>공식 능운 세력 가이드</span>
         </div>
+        <div class="org-logo-grid">
+          <button type="button" class="org-logo-card" id="lakefront-institute" data-group="lingyun-orgs" data-search="lakefront institute 鏡湖学院 경호학원 weilan lake lingyun city chongxiao" data-org-id="lakefront-institute" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/lakefront-institute.webp" alt="경호학원 (Lakefront Institute) official logo" width="88" height="67" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">경호학원 (Lakefront Institute)</span>
+              <span class="org-card-cat">공공 기관</span>
+              <span class="org-card-brief">미란호변에 자리한 명문 학술 기관.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="lingyun-sentinels" data-group="lingyun-orgs" data-search="lingyun sentinels 凌雲城安 능운 성안 chongxiao lingyun city traffic peace" data-org-id="lingyun-sentinels" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/lingyun-sentinels.webp" alt="능운 성안 (Lingyun Sentinels) official logo" width="157" height="74" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">능운 성안 (Lingyun Sentinels)</span>
+              <span class="org-card-cat">공공 기관</span>
+              <span class="org-card-brief">중소의 치안·교통·경미 카오스 대응 기관.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="zenith-project" data-group="lingyun-orgs" data-search="zenith project 雲宙計画 제니스 프로젝트 雲宙計劃 mingpu district lingyun robots drones" data-org-id="zenith-project" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/zenith-project.webp" alt="제니스 프로젝트 (ZENITH PROJECT) official logo" width="130" height="123" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">제니스 프로젝트 (ZENITH PROJECT)</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">로봇·드론을 개발하는 첨단 기술 기업.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="northman-film" data-group="lingyun-orgs" data-search="northman film n.b. studios 北方兄弟映画 노던 브라더스 픽처스 北方兄弟影視 fang ye" data-org-id="northman-film" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/northman-film-nb-studios.webp" alt="노던 브라더스 픽처스 (Northman Film) official logo" width="100" height="80" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">노던 브라더스 픽처스 (Northman Film)</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">촬영 스튜디오와 소속 배우를 둔 엔터사.</span>
+            </span>
+          </button>
+        </div>
+        <div class="org-xref-bar" id="lingyun-lsa">
+          <span><strong>영경 관리국(LSA)</strong>은 능운 세력 가이드(명포구)에도 포함되어 있습니다.</span>
+          <button type="button" class="org-xref-btn" data-org-id="lsa">LSA 상세 보기 →</button>
+        </div>
+      </section>
 
-        <div class="item-grid">
-          <article class="item-card" id="lakefront-institute" data-group="lingyun-orgs" data-search="경호학원 lakefront institute 공익 세력 미란호 능운 중소">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">공익 세력</span></div>
-            <div class="item-head">
-              <h3 class="item-name">경호학원 (Lakefront Institute)</h3>
-              <span class="item-qty">능운시 · 미란호</span>
-            </div>
-            <p class="item-desc">공식 「&lt;능운 세력 가이드&gt;」에서 <a href="/ko/locations/#weilan-lake">미란호</a> 기슭에 자리한 명문 종합 교육기관으로 소개되며, 교육·연구와 개방적인 캠퍼스 분위기를 갖춘 곳입니다. 리더나 세부 관계는 공식 발표되지 않았습니다.</p>
-            <div class="item-card-foot"><span>공식 가이드 카드</span></div>
-          </article>
-
-          <article class="item-card" id="lingyun-lsa" data-group="lingyun-orgs" data-search="lsa 영경 관리국 lingjing supervisory agency 공익 세력 능운 중소 명포구">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">공익 세력</span>
-              <span class="status-chip is-lore">세계관 포탈</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">영경 관리국 (LSA)</h3>
-              <span class="item-qty">능운시 · 명포구</span>
-            </div>
-            <p class="item-desc">능운시의 카오스 사건 처리, 영경 등록 및 관리, 시민 대상 특수 능력 인증과 안전 지침을 담당하는 공식 기관(공식 가이드).</p>
-            <ul class="item-meta-list">
-              <li><strong>상세 항목:</strong> <a href="#lsa">3번 섹션 LSA 포탈 항목</a> 및 <a href="/ko/missions/#lsa-portal-cases">임무·의뢰 목록</a> 참고.</li>
-            </ul>
-            <div class="item-card-foot"><span>공식 가이드＋포탈</span><a href="#lsa">포탈 상세 →</a></div>
-          </article>
-
-          <article class="item-card" id="lingyun-sentinels" data-group="lingyun-orgs" data-search="능운 성안 lingyun sentinels 공익 세력 중소 치안 카오스">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">공익 세력</span></div>
-            <div class="item-head">
-              <h3 class="item-name">능운 성안 (Lingyun Sentinels)</h3>
-              <span class="item-qty">능운시 · 중소</span>
-            </div>
-            <p class="item-desc">공식 「&lt;능운 세력 가이드&gt;」에서 <a href="/ko/locations/#chongxiao">중소</a>의 공공 안전을 담당하며 치안 유지, 교통 관리, 시민 간 분쟁 조정, 경미한 카오스 사건 대응을 맡는 공식 기관으로 소개됩니다. 리더 정보는 공식 발표되지 않았습니다.</p>
-            <div class="item-card-foot"><span>공식 가이드 카드</span></div>
-          </article>
-
-          <article class="item-card" id="zenith-project" data-group="lingyun-orgs" data-search="제니스 프로젝트 zenith project 상업 조직 제니스 빌딩 주합원 능운 중소 명포구 로봇 드론">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">상업 조직</span>
-              <span class="status-chip is-lore">세계관 포탈</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">제니스 프로젝트 (ZENITH PROJECT)</h3>
-              <span class="item-qty">능운시 · 명포구</span>
-            </div>
-            <p class="item-desc">로봇과 드론 등 스마트 기기의 연구 개발 및 제조를 주력으로 하는 기술 기업(공식 가이드). 독립 포탈에서 <code>구름 배송 · C3</code>, <code>구름 순찰 · U8</code>, <code>천추 · X6</code>, <code>구름 추적 · Z5</code>와 「주합원」을 소개하며, <a href="/ko/locations/#mingpu-district">명포구</a> 설명에 제니스 빌딩이 언급됩니다.</p>
-            <div class="item-card-foot"><span>공식 가이드＋포탈</span></div>
-          </article>
-
-          <article class="item-card" id="northman-film" data-group="lingyun-orgs" data-search="노던 브라더스 픽처스 northman film n.b. studios 상업 조직 방야 fang ye 능운 중소">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">상업 조직</span></div>
-            <div class="item-head">
-              <h3 class="item-name">노던 브라더스 픽처스 (Northman Film)</h3>
-              <span class="item-qty">능운시 · N.B. Studios</span>
-            </div>
-            <p class="item-desc">촬영 스튜디오와 소속 배우를 보유한 영상 제작사(영문: Northman Film). 공식 캐릭터 카드에서 <a href="/ko/characters/fang-ye.html">방야(Fang Ye)</a>가 소속 톱스타로 소개되어 있습니다(캐릭터 카드 약칭: 노던 브라더스). 리더 정보는 미발표입니다.</p>
-            <ul class="item-meta-list">
-              <li><strong>관련 캐릭터:</strong> <a href="/ko/characters/fang-ye.html">방야(Fang Ye)</a> (플레이어블 여부 미발표)</li>
-            </ul>
-            <div class="item-card-foot"><span>공식 가이드＋카드</span><a href="/ko/characters/fang-ye.html">방야 프로필 →</a></div>
-          </article>
+      <section class="dir-section" id="nova-city-guide" data-section="nova-city-guide" aria-labelledby="nova-city-guide-heading">
+        <div class="dir-section-head">
+          <h2 id="nova-city-guide-heading">5. 기타 신계시 조직</h2>
+          <span>공식 가이드 · 8개 조직</span>
+        </div>
+        <p class="item-desc" style="margin:0 0 16px;">카드를 클릭하면 로고, 주요 기능, 관련 캐릭터, 소속 지역을 볼 수 있습니다.</p>
+        <div class="org-logo-grid">
+          <button type="button" class="org-logo-card" id="eonbug" data-group="nova-city-guide" data-search="eonbug hacker group forum 駭客 ハッカー 해커" data-org-id="eonbug" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/eonbug.webp" alt="EonBug official logo" width="76" height="83" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">EonBug</span>
+              <span class="org-card-cat">해커 그룹</span>
+              <span class="org-card-brief">온라인 포럼을 운영하는 해커 집단.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="saturn-entertainment" data-group="nova-city-guide" data-search="saturn entertainment neutraman media film tv music" data-org-id="saturn-entertainment" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/saturn-entertainment.webp" alt="Saturn Entertainment official logo" width="149" height="60" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Saturn Entertainment</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">특촬물 ‘NeutraMan’ 제작 미디어 기업.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="woolly-workshop" data-group="nova-city-guide" data-search="woolly workshop 子羊工房 mechanika inventions upgrades" data-org-id="woolly-workshop" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/woolly-workshop.webp" alt="Woolly Workshop official logo" width="71" height="84" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Woolly Workshop</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">메카니카의 발명·업그레이드 공방.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="solution-pawn" data-group="nova-city-guide" data-search="solution pawn emporium second-hand shop" data-org-id="solution-pawn" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/solution-pawn.webp" alt="Solution Pawn official logo" width="103" height="101" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Solution Pawn</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">이색 중고품을 취급하는 전당포.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="shannon-dairy" data-group="nova-city-guide" data-search="shannon dairy milk super delivery" data-org-id="shannon-dairy" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/shannon-dairy.webp" alt="Shannon Dairy official logo" width="103" height="101" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Shannon Dairy</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">‘Super Delivery’ 수행 유업 회사.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="marine-mechworks" data-group="nova-city-guide" data-search="marine mechworks shipbuilding heavy industry" data-org-id="marine-mechworks" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/marine-mechworks.webp" alt="Marine MechWorks official logo" width="91" height="91" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Marine MechWorks</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">자체 공급망을 갖춘 조선·중공업 선두 기업.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="leonas-enterprises" data-group="nova-city-guide" data-search="leonas enterprises aerie bank conglomerate finance" data-org-id="leonas-enterprises" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/leonas-enterprises.webp" alt="Leonas Enterprises official logo" width="91" height="90" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Leonas Enterprises</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">Aerie Bank 보유 레오네스 가문 그룹.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="youth-employment" data-group="nova-city-guide" data-search="youth employment agency likka jobs cleanup" data-org-id="youth-employment" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/youth-employment.webp" alt="Youth Employment Agency official logo" width="101" height="98" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Youth Employment Agency</span>
+              <span class="org-card-cat">기업</span>
+              <span class="org-card-brief">Likka가 운영하는 인력·취업 알선소.</span>
+            </span>
+          </button>
         </div>
       </section>
 
       <div id="empty-state" class="empty-state" hidden>
-        <p>조건에 일치하는 세력·조직이 없습니다.</p>
-        <button type="button" class="reset-btn" id="reset-filters">필터 초기화</button>
+        <p>일치하는 조직이 없습니다.</p>
+        <button type="button" class="reset-btn" id="reset-filters">초기화</button>
       </div>
 
-            <section class="dir-section" id="nova-city-guide" aria-labelledby="nova-city-guide-heading">
-        <div class="dir-section-head">
-          <h2 id="nova-city-guide-heading">신계시 세력 가이드 (공식 13개 조직)</h2>
-          <span>공식 가이드</span>
-        </div>
-        <p class="item-desc" style="margin:0 0 16px;">공식 게시물 ‘Guide to Nova City Factions’에 소개된 13개 조직 목록입니다(공공 기관·기업·해커 그룹·스트리트 갱단).</p>
-        <div class="item-grid">
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Nova City Crime Agency (NCCA)</h3>
-              <span class="item-qty">공공 기관</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#ncca">자세히 보기 ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Anti-Chaos Directorate (ACD)</h3>
-              <span class="item-qty">공공 기관</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#acd">자세히 보기 ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Cat Express</h3>
-              <span class="item-qty">기업</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#cat-express">자세히 보기 ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">EonBug</h3>
-              <span class="item-qty">해커 그룹</span>
-            </div>
-            <p class="item-desc">소통·거래·정보 접근용 포럼을 운영하는 온라인 해커 집단.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Saturn Entertainment</h3>
-              <span class="item-qty">기업</span>
-            </div>
-            <p class="item-desc">영화·TV·음악을 제작하는 미디어 기업. 특촬물 ‘NeutraMan’으로 인기.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Woolly Workshop</h3>
-              <span class="item-qty">기업</span>
-            </div>
-            <p class="item-desc">메카니카와 양 친구들이 운영하는 발명·제작·업그레이드 공방.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Solution Pawn</h3>
-              <span class="item-qty">기업</span>
-            </div>
-            <p class="item-desc">다양한 중고품을 다루는 전당포로, 친해지면 ‘흥미로운’ 물건을 보여준다.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Shannon Dairy</h3>
-              <span class="item-qty">기업</span>
-            </div>
-            <p class="item-desc">진한 우유로 유명하며 극난이도 ‘Super Delivery’ 주문도 받는 유업 회사.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Marine MechWorks</h3>
-              <span class="item-qty">기업</span>
-            </div>
-            <p class="item-desc">자체 공급망을 갖춘 오랜 역사의 조선업체이자 신계시 중공업 선두 기업.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Leonas Enterprises</h3>
-              <span class="item-qty">기업</span>
-            </div>
-            <p class="item-desc">Aerie Bank 등을 보유한 레오네스 가문의 대기업 집단.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Youth Employment Agency</h3>
-              <span class="item-qty">기업</span>
-            </div>
-            <p class="item-desc">Likka가 운영하는 인력·취업 알선소. 청소부터 미지의 영역 탐색까지 다룬다.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Demon Canine (DK9)</h3>
-              <span class="item-qty">스트리트 갱단</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#dk9">자세히 보기 ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Reign Group</h3>
-              <span class="item-qty">기업</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#reign">자세히 보기 ↑</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-<section class="dir-section" id="faq" aria-labelledby="faq-heading">
+      <section class="dir-section" id="faq" aria-labelledby="faq-heading">
         <div class="dir-section-head">
           <h2 id="faq-heading">5. 자주 묻는 질문 (FAQ)</h2>
           <span>공식 자료 기준</span>
@@ -696,52 +1081,219 @@
   <script>
     (function () {
       var searchInput = document.getElementById('faction-search');
-      var filterBtns = document.querySelectorAll('.filter-pill');
-      var cards = document.querySelectorAll('.item-card[data-group]');
-      var sections = document.querySelectorAll('[data-section]');
+      var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-pill'));
+      var entries = Array.prototype.slice.call(document.querySelectorAll('[data-group][data-search]'));
+      var sections = Array.prototype.slice.call(document.querySelectorAll('[data-section]'));
       var countEl = document.getElementById('visible-count');
-      var secCountEl = document.getElementById('visible-sections');
+      var sectionsCountEl = document.getElementById('visible-sections');
       var emptyEl = document.getElementById('empty-state');
       var resetBtn = document.getElementById('reset-filters');
+      var jumpLinks = Array.prototype.slice.call(document.querySelectorAll('.quick-pill'));
       var activeGroup = 'all';
 
       function applyFilters() {
         var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
-        var visible = 0, visSecs = 0;
-        cards.forEach(function (card) {
-          var sd = (card.getAttribute('data-search') || '').toLowerCase();
-          var textFallback = (card.textContent || '').toLowerCase();
-          var g = card.getAttribute('data-group') || '';
-          var show = (!q || sd.indexOf(q) !== -1 || textFallback.indexOf(q) !== -1) && (activeGroup === 'all' || g === activeGroup);
-          card.hidden = !show;
-          if (show) visible++;
+        var visibleEntries = 0;
+
+        entries.forEach(function (el) {
+          var group = el.getAttribute('data-group') || '';
+          var searchData = (el.getAttribute('data-search') || '').toLowerCase();
+          var textFallback = (el.textContent || '').toLowerCase();
+          var matchesGroup = activeGroup === 'all' || group === activeGroup;
+          var matchesQuery = !q || searchData.indexOf(q) !== -1 || textFallback.indexOf(q) !== -1;
+          var show = matchesGroup && matchesQuery;
+          el.hidden = !show;
+          if (show) visibleEntries++;
         });
+
+        var visibleSectionsCount = 0;
         sections.forEach(function (sec) {
-          var anyVis = Array.prototype.some.call(sec.querySelectorAll('[data-group]'), function (el) { return !el.hidden; });
-          sec.hidden = !anyVis;
-          if (anyVis) visSecs++;
+          var secKey = sec.getAttribute('data-section') || '';
+          var matchesSectionFilter = activeGroup === 'all' || secKey === activeGroup;
+          var hasVisibleChild = false;
+          sec.querySelectorAll('[data-group][data-search]').forEach(function (child) {
+            if (!child.hidden) hasVisibleChild = true;
+          });
+          var showSec = matchesSectionFilter && hasVisibleChild;
+          sec.hidden = !showSec;
+          if (showSec) visibleSectionsCount++;
         });
-        if (countEl) countEl.textContent = String(visible);
-        if (secCountEl) secCountEl.textContent = String(visSecs);
-        if (emptyEl) emptyEl.hidden = visible > 0;
+
+        if (countEl) countEl.textContent = String(visibleEntries);
+        if (sectionsCountEl) sectionsCountEl.textContent = String(visibleSectionsCount);
+        if (emptyEl) emptyEl.hidden = visibleEntries > 0;
       }
+
+      function setFilter(group) {
+        activeGroup = group || 'all';
+        filterBtns.forEach(function (b) {
+          b.classList.toggle('is-active', (b.getAttribute('data-filter') || 'all') === activeGroup);
+        });
+        applyFilters();
+      }
+
       if (searchInput) searchInput.addEventListener('input', applyFilters);
       filterBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          activeGroup = btn.getAttribute('data-filter') || 'all';
-          filterBtns.forEach(function (b) { b.classList.remove('is-active'); });
-          btn.classList.add('is-active');
-          applyFilters();
+          setFilter(btn.getAttribute('data-filter') || 'all');
         });
       });
-      if (resetBtn) resetBtn.addEventListener('click', function () {
-        if (searchInput) searchInput.value = '';
-        activeGroup = 'all';
-        filterBtns.forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-filter') === 'all'); });
-        applyFilters();
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          if (searchInput) searchInput.value = '';
+          setFilter('all');
+        });
+      }
+      jumpLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (activeGroup !== 'all' || (searchInput && searchInput.value.trim() !== '')) {
+            if (searchInput) searchInput.value = '';
+            setFilter('all');
+          }
+        });
       });
     })();
   </script>
   <script src="/assets/search/search.js?v=20261229-rg1" defer></script>
+  <div class="org-modal-backdrop" id="org-modal-backdrop" hidden>
+    <div class="org-modal" id="org-modal" role="dialog" aria-modal="true" aria-labelledby="org-modal-title" tabindex="-1">
+      <button type="button" class="org-modal-close" id="org-modal-close" aria-label="조직 상세 정보 닫기">×</button>
+      <div class="org-modal-header">
+        <div class="org-modal-logo" id="org-modal-logo-plate"><img id="org-modal-img" src="" alt=""></div>
+        <div class="org-modal-title-wrap">
+          <h3 class="org-modal-title" id="org-modal-title"></h3>
+          <span class="org-card-cat" id="org-modal-cat"></span>
+        </div>
+      </div>
+      <div class="org-modal-body" id="org-modal-body"></div>
+    </div>
+  </div>
+  <script id="org-modal-data" type="application/json">{"labels": {"intro": "개요", "func": "주요 기능 및 사업", "chars": "확인된 관련 캐릭터", "region": "소속 지역", "wiki": "관련 페이지"}, "fallbackAvatar": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none'><rect width='48' height='48' rx='24' fill='%2323252d'/><circle cx='24' cy='18' r='8' fill='%23545866'/><path d='M10 42c1.5-8.5 7-13 14-13s12.5 4.5 14 13' fill='%23545866'/><\/svg>", "orgs": {"acd": {"name": "카오스 대책국 (ACD)", "cat": "공공 기관", "logo": "/assets/images/factions/acd.webp", "alt": "카오스 대책국 (ACD) official logo", "w": 61, "h": 58, "variant": "light", "intro": "카오스 조사·억제 및 시민 보호를 목표로 하는 비정부·비영리 조직. 캡틴과 타피가 부임해 폐쇄 위기에서 재건을 추진합니다.", "functions": ["카오스 이상 현상 이해·조사·억제", "시민 보호 및 피해 경감", "임무 수행과 SNS 영향력 확대를 통한 재건"], "region": "신계시", "chars": [{"name": "캡틴", "avatar": "/images/characters/captain.webp", "href": "/ko/characters/captain.html"}, {"name": "타피", "avatar": "/images/characters/taffy.webp", "href": "/ko/characters/taffy.html"}, {"name": "리키", "avatar": "/images/characters/richie.webp", "href": "/ko/characters/richie.html"}], "wiki": {"href": "/ko/missions/#nova-arrival", "label": "오프닝 위기 (임무)"}}, "ncca": {"name": "순찰청 (NCCA)", "cat": "공공 기관", "logo": "/assets/images/factions/ncca.webp", "alt": "순찰청 (NCCA) official logo", "w": 54, "h": 64, "variant": "light", "intro": "라이카와 리키가 소속된 신계시의 법 집행 기관(Nova City Crime Agency). ※공식 자료 다수는 NCCA, 2025-09-23 영문 트레일러 공지만 NCAA 표기.", "functions": ["도시 순찰 및 사건 수사", "불법 행위 대응과 치안 유지", "시민의 일상 안전 확보"], "region": "신계시", "chars": [{"name": "라이카", "avatar": "/images/characters/lykaia.webp", "href": "/ko/characters/lykaia.html"}, {"name": "리키", "avatar": "/images/characters/richie.webp", "href": "/ko/characters/richie.html"}], "wiki": {"href": "/ko/weapons/#visual-richie-handgun", "label": "NCCA 각인 권총 (무기)"}}, "cat-express": {"name": "캣 익스프레스 (Cat Express)", "cat": "기업", "logo": "/assets/images/factions/cat-express.webp", "alt": "캣 익스프레스 (Cat Express) official logo", "w": 132, "h": 64, "variant": "light", "intro": "거점과 차량을 이용해 도시 전역에 화물을 배송하는 물류 기업. 2025-09-23 트레일러 공지에서 임무 의뢰 조직으로 언급되었습니다.", "functions": ["인력·거점·차량 기반 도시 전역 택배 및 화물 운송", "임무 의뢰 조직"], "region": "신계시", "wiki": {"href": "/ko/missions/#mission-clients", "label": "의뢰처 목록 (임무)"}}, "yeet-squad": {"name": "킥 스쿼드 (Yeet Squad)", "cat": "커뮤니티 그룹", "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/><\/svg>", "alt": "킥 스쿼드 (Yeet Squad) — 공식 독립 로고 미공개", "w": 40, "h": 40, "variant": "placeholder", "intro": "타피 공식 소개에서 팔로워 100만 명 특전을 노리는 창립 멤버로 언급된 그룹입니다. 아래 멤버는 공식 관계도 그룹 표기 기준이며 내부 서열을 뜻하지 않습니다.", "functions": ["타피 공식 소개 및 공식 관계도 그룹"], "region": "신계시", "chars": [{"name": "타피", "avatar": "/images/characters/taffy.webp", "href": "/ko/characters/taffy.html"}, {"name": "캡틴", "avatar": "/images/characters/captain.webp", "href": "/ko/characters/captain.html"}, {"name": "시야", "avatar": "/images/characters/shi-ye.webp", "href": "/ko/characters/shi-ye.html"}, {"name": "백경", "avatar": "/images/characters/bai-jing.webp", "href": "/ko/characters/bai-jing.html"}, {"name": "방야", "avatar": "/images/characters/fang-ye.webp", "href": "/ko/characters/fang-ye.html"}, {"name": "유즈", "avatar": "/images/characters/you-zhi.webp", "href": "/ko/characters/you-zhi.html"}, {"name": "정양", "avatar": "/images/characters/cheng-niang.webp", "href": "/ko/characters/cheng-niang.html"}], "wiki": {"href": "/ko/characters/relationships/", "label": "캐릭터 관계도"}}, "longqi-village": {"name": "능운·용서촌 커뮤니티", "cat": "지역 커뮤니티", "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/><\/svg>", "alt": "능운·용서촌 커뮤니티 — 공식 독립 로고 미공개", "w": 40, "h": 40, "variant": "placeholder", "intro": "위영롱(능운 제21대 관주)이 사찰을 관리하고 용서촌 아이들과 주민들을 보호하는 지역 커뮤니티입니다.", "functions": ["전통 백벽·흑와 마을 문화 유지", "위영롱이 관리하는 사찰 중심 지역 공동체"], "region": "중소 · 용서촌", "chars": [{"name": "위영롱", "avatar": "/images/characters/yinglong.webp", "href": "/ko/characters/yinglong.html"}], "wiki": {"href": "/ko/locations/#longqi-village", "label": "용서촌 (지역·도시)"}}, "dk9": {"name": "견마파 (DK9)", "cat": "스트리트 갱단", "logo": "/assets/images/factions/dk9.webp", "alt": "견마파 (DK9) official logo", "w": 89, "h": 103, "variant": "light", "intro": "갈 곳 없는 이들이 모여 자신들만의 방식으로 영역을 넓히는 신흥 스트리트 갱단입니다. 2025-09-23 트레일러 공지에서 임무 의뢰 조직으로 언급되었습니다.", "functions": ["신계시 신흥 스트리트 갱단", "임무 의뢰 조직"], "region": "신계시", "wiki": {"href": "/ko/missions/#mission-clients", "label": "의뢰처 목록 (임무)"}}, "lsa": {"name": "영경 관리국 (LSA)", "cat": "공공 기관", "logo": "/assets/images/factions/lsa.webp", "alt": "영경 관리국 (LSA) official logo", "w": 65, "h": 62, "variant": "light", "intro": "중소·능운 명포구에 위치한 카오스 대응 및 이능 인재 관리 기관으로, 독립 세계관 포탈도 운영됩니다.", "functions": ["카오스 사건 처리 및 영경 조사·기록", "이능 인재 인증 시험·안전 안내 제공", "고용 창구 및 시민 신고 사례 기록"], "region": "중소 · 능운 (명포구)", "wiki": {"href": "/ko/missions/#lsa-portal-cases", "label": "LSA 사례 기록 (임무)"}}, "vault-security": {"name": "Vault Security", "cat": "민간 경비", "logo": "/assets/images/factions/vault-security.webp", "alt": "Vault Security official logo", "w": 134, "h": 33, "variant": "dark", "intro": "독립 세계관 포탈로 공개된 VAULT Dynamics Group 산하 민간 보안·경비 기업입니다.", "functions": ["//A-1~//A-3 3단계 보호 계약 티어", "사전 보안 평가 및 창고·수송 순찰", "200대 이상의 방호 차량 운용"], "region": "신계시", "wiki": {"href": "/ko/missions/#vault-security-contracts", "label": "계약 티어 (임무)"}}, "reign": {"name": "Reign Construction / Reign Group", "cat": "기업", "logo": "/assets/images/factions/reign-group.webp", "alt": "Reign Construction / Reign Group official logo", "w": 135, "h": 61, "variant": "light", "intro": "석속구 소개와 공식 세력 가이드에서 신계 최대 대기업 그룹으로 묘사됩니다. 자료에 따라 두 표기가 병기됩니다.", "functions": ["부동산 투자·개발·분양·거래", "신계시 전역 건설 현장 및 부동산 대리점 운영"], "region": "신계시", "wiki": {"href": "/ko/locations/#veluxity-zone", "label": "석속구 (지역·도시)"}}, "lakefront-institute": {"name": "경호학원 (Lakefront Institute)", "cat": "공공 기관", "logo": "/assets/images/factions/lakefront-institute.webp", "alt": "경호학원 (Lakefront Institute) official logo", "w": 88, "h": 67, "variant": "light", "intro": "미란호 호숫가에 위치한 능운의 대표 학술 기관으로, 학업과 미래 탐구의 거점으로 소개됩니다.", "functions": ["교육·연구·개방성을 결합한 학술 활동"], "region": "중소 · 능운 (미란호)", "wiki": {"href": "/ko/locations/#weilan-lake", "label": "미란호 (지역·도시)"}}, "lingyun-sentinels": {"name": "능운 성안 (Lingyun Sentinels)", "cat": "공공 기관", "logo": "/assets/images/factions/lingyun-sentinels.webp", "alt": "능운 성안 (Lingyun Sentinels) official logo", "w": 157, "h": 74, "variant": "light", "intro": "중소의 평화와 안정을 수호하는 공식 치안·질서 유지 기관입니다.", "functions": ["공공 질서 유지 및 교통 관리", "분쟁 처리와 경미한 카오스 사건 대응"], "region": "중소 · 능운", "wiki": {"href": "/ko/locations/#chongxiao", "label": "중소 (지역·도시)"}}, "zenith-project": {"name": "제니스 프로젝트 (ZENITH PROJECT)", "cat": "기업", "logo": "/assets/images/factions/zenith-project.webp", "alt": "제니스 프로젝트 (ZENITH PROJECT) official logo", "w": 130, "h": 123, "variant": "light", "intro": "제품이 능운 거리 곳곳에 자리해 도시의 미래적인 분위기를 이끄는 기술 기업으로, 명포구의 Zenith Tower와도 연결됩니다.", "functions": ["로봇·드론 등 스마트 기기 연구 및 제조", "YunDi · C3, YunXun · U8, Dubhe · X6, YunZhu · Z5 제품군 공개"], "region": "중소 · 능운 (명포구)", "wiki": {"href": "/ko/locations/#mingpu-district", "label": "명포구 (지역·도시)"}}, "northman-film": {"name": "노던 브라더스 픽처스 (Northman Film)", "cat": "기업", "logo": "/assets/images/factions/northman-film-nb-studios.webp", "alt": "노던 브라더스 픽처스 (Northman Film) official logo", "w": 100, "h": 80, "variant": "light", "intro": "영화·TV·공연 예술 분야의 엔터테인먼트 기업입니다. 표시 로고는 산하 스튜디오 서브 브랜드 ‘N.B. Studios’의 공식 로고입니다.", "functions": ["자체 촬영 스튜디오(N.B. Studios) 운영 및 아티스트 매니지먼트", "영화·TV·공연 콘텐츠 제작"], "region": "중소 · 능운", "chars": [{"name": "방야", "avatar": "/images/characters/fang-ye.webp", "href": "/ko/characters/fang-ye.html"}]}, "eonbug": {"name": "EonBug", "cat": "해커 그룹", "logo": "/assets/images/factions/eonbug.webp", "alt": "EonBug official logo", "w": 76, "h": 83, "variant": "light", "intro": "온라인 세계를 무대로 활동하며 시민들의 관심을 모으는 해커 집단.", "functions": ["소통·거래·정보 접근을 위한 온라인 포럼 운영"], "region": "신계시"}, "saturn-entertainment": {"name": "Saturn Entertainment", "cat": "기업", "logo": "/assets/images/factions/saturn-entertainment.webp", "alt": "Saturn Entertainment official logo", "w": 149, "h": 60, "variant": "light", "intro": "감독·배우 등 크리에이터를 모아 대중문화 지형을 이끌어 가는 미디어 기업.", "functions": ["영화·TV·음악·엔터테인먼트 제작", "인기 특촬물 ‘NeutraMan’ 제작"], "region": "신계시"}, "woolly-workshop": {"name": "Woolly Workshop", "cat": "기업", "logo": "/assets/images/factions/woolly-workshop.webp", "alt": "Woolly Workshop official logo", "w": 71, "h": 84, "variant": "light", "intro": "메카니카와 양 친구들이 운영하며 다양한 의뢰를 받는 공방.", "functions": ["발명·제작·업그레이드"], "region": "신계시", "chars": [{"name": "메카니카", "avatar": "/images/characters/mechanika.webp", "href": "/ko/characters/mechanika.html"}]}, "solution-pawn": {"name": "Solution Pawn", "cat": "기업", "logo": "/assets/images/factions/solution-pawn.webp", "alt": "Solution Pawn official logo", "w": 103, "h": 101, "variant": "light", "intro": "다양한 중고품을 취급하는 신계시의 이색 전당포.", "functions": ["중고 물품 거래(친해지면 ‘흥미로운’ 물건을 보여줌)"], "region": "신계시"}, "shannon-dairy": {"name": "Shannon Dairy", "cat": "기업", "logo": "/assets/images/factions/shannon-dairy.webp", "alt": "Shannon Dairy official logo", "w": 103, "h": 101, "variant": "light", "intro": "진하고 크리미한 우유로 신계시에 잘 알려진 유업 회사.", "functions": ["우유 판매 및 배달", "극난이도 ‘Super Delivery’ 주문 수행"], "region": "신계시"}, "marine-mechworks": {"name": "Marine MechWorks", "cat": "기업", "logo": "/assets/images/factions/marine-mechworks.webp", "alt": "Marine MechWorks official logo", "w": 91, "h": 91, "variant": "light", "intro": "신계시의 성장을 지켜봐 온 오랜 역사의 중공업 선두 기업.", "functions": ["자체 공급망을 갖춘 조선 및 제조 사업"], "region": "신계시"}, "leonas-enterprises": {"name": "Leonas Enterprises", "cat": "기업", "logo": "/assets/images/factions/leonas-enterprises.webp", "alt": "Leonas Enterprises official logo", "w": 91, "h": 90, "variant": "light", "intro": "금융·재계에 막대한 영향력을 행사하는 레오네스 가문의 대기업 집단.", "functions": ["Aerie Bank를 비롯한 다수 사업체 운영"], "region": "신계시"}, "youth-employment": {"name": "Youth Employment Agency", "cat": "기업", "logo": "/assets/images/factions/youth-employment.webp", "alt": "Youth Employment Agency official logo", "w": 101, "h": 98, "variant": "light", "intro": "Likka가 운영하며 다양한 일자리를 연결해 주는 인력·취업 알선소.", "functions": ["도시 청소부터 미지의 영역 탐색까지 일자리 중개"], "region": "신계시", "chars": [{"name": "Likka"}]}}}</script>
+  <script>
+    (function () {
+      var dataEl = document.getElementById("org-modal-data");
+      var backdrop = document.getElementById("org-modal-backdrop");
+      var modal = document.getElementById("org-modal");
+      var closeBtn = document.getElementById("org-modal-close");
+      var logoPlate = document.getElementById("org-modal-logo-plate");
+      var titleEl = document.getElementById("org-modal-title");
+      var catEl = document.getElementById("org-modal-cat");
+      var imgEl = document.getElementById("org-modal-img");
+      var bodyEl = document.getElementById("org-modal-body");
+      if (!dataEl || !backdrop || !modal) return;
+      var parsed = JSON.parse(dataEl.textContent);
+      var lastTrigger = null;
+      function addField(label, node) {
+        var wrap = document.createElement("div");
+        wrap.className = "org-modal-field";
+        var lbl = document.createElement("span");
+        lbl.className = "org-modal-label";
+        lbl.textContent = label;
+        wrap.appendChild(lbl);
+        wrap.appendChild(node);
+        bodyEl.appendChild(wrap);
+      }
+      function openOrg(id, trigger) {
+        var org = parsed.orgs[id];
+        if (!org) return;
+        lastTrigger = trigger || null;
+        titleEl.textContent = org.name;
+        catEl.textContent = org.cat;
+        logoPlate.className = "org-modal-logo" + (org.variant && org.variant !== "light" ? " is-" + org.variant : "");
+        imgEl.src = org.logo;
+        imgEl.alt = org.alt;
+        imgEl.width = org.w;
+        imgEl.height = org.h;
+        bodyEl.textContent = "";
+        if (org.intro) {
+          var p = document.createElement("p");
+          p.textContent = org.intro;
+          addField(parsed.labels.intro, p);
+        }
+        if (org.functions && org.functions.length) {
+          var ul = document.createElement("ul");
+          ul.className = "org-modal-list";
+          org.functions.forEach(function (fn) {
+            var li = document.createElement("li");
+            li.textContent = fn;
+            ul.appendChild(li);
+          });
+          addField(parsed.labels.func, ul);
+        }
+        if (org.chars && org.chars.length) {
+          var row = document.createElement("div");
+          row.className = "org-char-list";
+          org.chars.forEach(function (c) {
+            if (c.href) {
+              var a = document.createElement("a");
+              a.className = "org-char-chip";
+              a.href = c.href;
+              var av = document.createElement("img");
+              av.className = "org-char-avatar";
+              av.src = c.avatar;
+              av.alt = c.name;
+              av.width = 44;
+              av.height = 44;
+              av.loading = "lazy";
+              av.onerror = function () { this.onerror = null; this.src = parsed.fallbackAvatar; };
+              var sp = document.createElement("span");
+              sp.textContent = c.name;
+              a.appendChild(av);
+              a.appendChild(sp);
+              row.appendChild(a);
+            } else {
+              var chip = document.createElement("span");
+              chip.className = "org-char-chip is-static";
+              chip.textContent = c.name;
+              row.appendChild(chip);
+            }
+          });
+          addField(parsed.labels.chars, row);
+        }
+        if (org.region) {
+          var rp = document.createElement("p");
+          rp.textContent = org.region;
+          addField(parsed.labels.region, rp);
+        }
+        if (org.wiki && org.wiki.href) {
+          var wp = document.createElement("p");
+          var wa = document.createElement("a");
+          wa.href = org.wiki.href;
+          wa.textContent = org.wiki.label + " →";
+          wp.appendChild(wa);
+          addField(parsed.labels.wiki, wp);
+        }
+        backdrop.hidden = false;
+        document.body.style.overflow = "hidden";
+        modal.scrollTop = 0;
+        closeBtn.focus();
+      }
+      function closeOrg() {
+        if (backdrop.hidden) return;
+        backdrop.hidden = true;
+        document.body.style.overflow = "";
+        if (lastTrigger) lastTrigger.focus();
+      }
+      document.querySelectorAll("[data-org-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openOrg(btn.getAttribute("data-org-id"), btn);
+        });
+      });
+      closeBtn.addEventListener("click", closeOrg);
+      backdrop.addEventListener("click", function (e) {
+        if (e.target === backdrop) closeOrg();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !backdrop.hidden) closeOrg();
+        if (e.key === "Tab" && !backdrop.hidden) {
+          var focusables = modal.querySelectorAll("button, a[href], [tabindex]:not([tabindex=\"-1\"])");
+          if (!focusables.length) return;
+          var first = focusables[0], last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

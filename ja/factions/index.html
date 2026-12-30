@@ -116,6 +116,452 @@
     .references-list { list-style: disc; padding-left: 20px; display: grid; gap: 8px; font-size: 13.5px; color: #cfcfd4; line-height: 1.55; min-width: 0; }
     .references-list a { color: var(--gold); text-decoration: underline; text-decoration-color: rgba(216,184,121,0.45); text-underline-offset: 2px; overflow-wrap: anywhere; }
     .references-list a:hover { color: #f3deb3; }
+
+    .org-logo-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .org-logo-grid.is-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .org-logo-card {
+      appearance: none;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 14px;
+      width: 100%;
+      padding: 18px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, #202024, #151518);
+      border: 1px solid var(--card-border);
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      scroll-margin-top: 96px;
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .org-logo-card:hover,
+    .org-logo-card:focus-visible {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+      outline: none;
+    }
+
+    .org-logo-plate {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 140px;
+      padding: 18px;
+      border-radius: 8px;
+      background: #f2f2ef;
+    }
+
+    .org-logo-plate.is-dark {
+      background: #111216;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .org-logo-plate.is-placeholder {
+      background: #1d1f26;
+      border: 1px dashed rgba(216, 184, 121, 0.42);
+    }
+
+    .org-logo-plate img {
+      max-width: 100%;
+      max-height: 96px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .org-logo-plate.is-placeholder img {
+      width: 52px;
+      height: 52px;
+    }
+
+    .org-logo-card-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .org-card-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.32;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .org-card-cat {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.25px;
+    }
+
+    .org-card-brief {
+      font-size: 12.5px;
+      color: #b7bac4;
+      line-height: 1.45;
+      margin: 2px 0 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .org-xref-bar {
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: #17181d;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      color: #d6d7dc;
+      scroll-margin-top: 96px;
+    }
+
+    .org-xref-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid rgba(216, 184, 121, 0.45);
+      border-radius: 6px;
+      padding: 6px 12px;
+      color: var(--gold);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .org-xref-btn:hover,
+    .org-xref-btn:focus-visible {
+      border-color: var(--gold);
+      background: rgba(216, 184, 121, 0.1);
+      outline: none;
+    }
+
+    .org-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(8, 9, 12, 0.78);
+      backdrop-filter: blur(4px);
+    }
+
+    .org-modal-backdrop[hidden] {
+      display: none !important;
+    }
+
+    .org-modal {
+      position: relative;
+      width: 100%;
+      max-width: 540px;
+      max-height: calc(100vh - 32px);
+      max-height: calc(100dvh - 32px);
+      overflow-y: auto;
+      padding: 24px;
+      border-radius: 14px;
+      background: #17181d;
+      border: 1px solid rgba(216, 184, 121, 0.42);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+
+    .org-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #22242c;
+      color: #ececef;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .org-modal-close:hover,
+    .org-modal-close:focus-visible {
+      border-color: var(--gold);
+      color: var(--gold);
+      outline: none;
+    }
+
+    .org-modal-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-right: 44px;
+      margin-bottom: 16px;
+    }
+
+    .org-modal-logo {
+      flex: 0 0 88px;
+      width: 88px;
+      height: 88px;
+      padding: 10px;
+      border-radius: 10px;
+      background: #f2f2ef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .org-modal-logo.is-dark {
+      background: #111216;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .org-modal-logo.is-placeholder {
+      background: #1d1f26;
+      border: 1px dashed rgba(216, 184, 121, 0.42);
+    }
+
+    .org-modal-logo img {
+      max-width: 100%;
+      max-height: 68px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .org-modal-logo.is-placeholder img {
+      width: 44px;
+      height: 44px;
+    }
+
+    .org-modal-title-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .org-modal-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .org-modal-body {
+      display: grid;
+      gap: 14px;
+      font-size: 14px;
+      color: #d6d7dc;
+      line-height: 1.65;
+    }
+
+    .org-modal-field {
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .org-modal-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .org-modal-field p {
+      margin: 0;
+    }
+
+    .org-modal-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 5px;
+    }
+
+    .org-modal-field a {
+      color: var(--gold);
+      text-decoration: underline;
+      text-decoration-color: rgba(216, 184, 121, 0.45);
+      text-underline-offset: 2px;
+    }
+
+    .org-modal-field a:hover {
+      color: #f3deb3;
+    }
+
+    .org-char-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .org-char-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 8px;
+      width: 108px;
+      padding: 12px 8px 10px;
+      border-radius: 12px;
+      background: #20222a;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #ececef;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      text-align: center;
+      text-decoration: none !important;
+      transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .org-char-chip > span {
+      width: 100%;
+      overflow-wrap: break-word;
+    }
+
+    a.org-char-chip:hover,
+    a.org-char-chip:focus-visible {
+      border-color: var(--gold);
+      background: rgba(216, 184, 121, 0.12);
+      color: var(--gold);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .org-char-chip.is-static {
+      justify-content: center;
+      padding: 10px 8px;
+      cursor: default;
+    }
+
+    .org-char-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      flex-shrink: 0;
+      background: #23252d;
+      border: 1px solid rgba(216, 184, 121, 0.35);
+      display: block;
+    }
+
+    @media (min-width: 901px) {
+      .org-logo-grid {
+        gap: 20px;
+      }
+
+      .org-logo-grid.is-cols-3 {
+        max-width: 860px;
+        margin-inline: auto;
+        gap: 22px;
+      }
+
+      .org-logo-card {
+        padding: 20px 18px 22px;
+        gap: 18px;
+        height: 100%;
+        min-height: 304px;
+      }
+
+      .org-logo-plate {
+        height: 160px;
+        padding: 20px;
+      }
+
+      .org-logo-plate img {
+        max-height: 112px;
+      }
+
+      .org-logo-plate.is-placeholder img {
+        width: 56px;
+        height: 56px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .org-logo-grid,
+      .org-logo-grid.is-cols-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .org-logo-card {
+        padding: 13px;
+        gap: 11px;
+      }
+
+      .org-logo-plate {
+        height: 116px;
+        padding: 14px;
+      }
+
+      .org-logo-plate img {
+        max-height: 82px;
+      }
+
+      .org-card-name {
+        font-size: 14px;
+      }
+
+      .org-modal {
+        padding: 20px 16px;
+      }
+
+      .org-modal-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .org-char-list {
+        gap: 10px;
+      }
+
+      .org-char-chip {
+        width: calc((100% - 20px) / 3);
+        padding: 10px 6px 9px;
+        font-size: 12px;
+      }
+
+      .org-char-avatar {
+        width: 56px;
+        height: 56px;
+      }
+    }
+
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -242,345 +688,289 @@
             <input id="faction-search" type="search" aria-label="組織・勢力を検索" placeholder="ACD、NCCA、DK9、LSAなどで検索...">
           </div>
           <div class="filter-controls" role="group" aria-label="区分で絞り込む">
-            <button type="button" class="filter-pill is-active" data-filter="all">すべて (14)</button>
-            <button type="button" class="filter-pill" data-filter="main-orgs">主要組織 (3)</button>
-            <button type="button" class="filter-pill" data-filter="community-clients">地域・依頼団体 (3)</button>
-            <button type="button" class="filter-pill" data-filter="worldbuilding-portals">ポータル・企業 (3)</button>
-            <button type="button" class="filter-pill" data-filter="lingyun-orgs">凌雲市 (5)</button>
+            <button type="button" class="filter-pill is-active" data-filter="all">すべて (21)</button>
+            <button type="button" class="filter-pill" data-filter="main-orgs">公式発表組織 (3)</button>
+            <button type="button" class="filter-pill" data-filter="community-clients">コミュニティ・ギャング (3)</button>
+            <button type="button" class="filter-pill" data-filter="worldbuilding-portals">ポータル・展示枠 (3)</button>
+            <button type="button" class="filter-pill" data-filter="lingyun-orgs">凌雲市 (4)</button>
+            <button type="button" class="filter-pill" data-filter="nova-city-guide">その他の新啓市 (8)</button>
           </div>
         </div>
         <div class="filter-meta">
-          <span><strong id="visible-count">14</strong> 件を表示中（<strong id="visible-sections">4</strong> セクション）</span>
-          <span>出典：公式サイト / PlayStation.Blog / Steamストア</span>
+          <span><strong id="visible-count">21</strong> 件を表示中（<strong id="visible-sections">5</strong> セクション）</span>
+          <span>カードをクリックして詳細表示 · <a class="source-link" href="#official-references">公式参考ソース&nbsp;↓</a></span>
         </div>
       </section>
 
-      <section class="dir-section" id="main-orgs" data-section="main-orgs" aria-labelledby="main-orgs-heading">
+            <section class="dir-section" id="main-orgs" data-section="main-orgs" aria-labelledby="main-orgs-heading">
         <div class="dir-section-head">
-          <h2 id="main-orgs-heading">1. 主要発表組織</h2>
-          <span>公式発表・キャラ紹介</span>
+          <h2 id="main-orgs-heading">1. 公式発表組織</h2>
+          <span>新啓主要組織・依頼先</span>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="acd" data-group="main-orgs" data-search="acd a.c.d. カオス対策局 キャプテン 辰宿 昭昭 タフィー リキ">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">公式発表情報</span></div>
-            <div class="item-head">
-              <h3 class="item-name">カオス対策局（ACD）</h3>
-              <span class="item-qty">新啓特捜チーム</span>
-            </div>
-            <p class="item-desc">カオスの調査・封じ込めと市民保護を目的とする非政府・非営利組織。主人公（キャプテン／辰宿・昭昭）がTaffy（タフィー）とともに着任し、閉鎖の危機から立て直します。（※別表記：A.C.D.）</p>
-            <ul class="item-meta-list">
-              <li><strong>関連キャラ：</strong><a href="/ja/characters/captain.html">キャプテン</a>、<a href="/ja/characters/taffy.html">Taffy（タフィー）</a>、<a href="/ja/characters/richie.html">リキ</a></li>
-              <li><strong>物語導入：</strong><a href="/ja/missions/#nova-arrival">ミッション・依頼一覧 →</a></li>
-            </ul>
-            <div class="item-card-foot"><span>公式サイト・PS Blog</span><a href="/ja/characters/captain.html">キャプテンへ →</a></div>
-          </article>
-
-          <article class="item-card" id="ncca" data-group="main-orgs" data-search="ncca ncaa 新啓巡察署 巡察署 警察 リキ">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">公式発表情報</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">新啓巡察署（NCCA）</h3>
-              <span class="item-qty">法執行・治安維持</span>
-            </div>
-            <p class="item-desc"><a href="/ja/characters/richie.html">リキ</a>が関わる法執行機関（Nova City Crime Agency）。公式キャラ紹介・Steam/PSストア・PlayStation.Blog・武器アートワーク等は<strong>NCCA</strong>を使用しています。なお2025年9月23日の英語トレーラー案内記事のみ「NCAA」表記となっており、当サイトでは本文表記をNCCAに統一しています。</p>
-            <ul class="item-meta-list">
-              <li><strong>関連キャラクター：</strong><a href="/ja/characters/lykaia.html">ライカ</a>（局長）、<a href="/ja/characters/richie.html">リキ</a>（巡察官）。</li>
-              <li><strong>関連装備：</strong><a href="/ja/weapons/#visual-richie-handgun">NCCA刻印ハンドガン →</a></li>
-            </ul>
-            <div class="item-card-foot"><span>公式サイト・PS Blog</span><a href="/ja/characters/richie.html">リキへ →</a></div>
-          </article>
-
-          <article class="item-card" id="cat-express" data-group="main-orgs" data-search="藍猫運輸 キャットエクスプレス cat express 配達 物流 依頼">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">公式発表情報</span></div>
-            <div class="item-head">
-              <h3 class="item-name">藍猫運輸（Cat Express）</h3>
-              <span class="item-qty">物流企業</span>
-            </div>
-            <p class="item-desc">拠点と車両フリートで市内全域に荷物・貨物を配送する物流企業。2025年9月23日の公式トレーラー発表記事でも、DK9などとともにミッションを受ける団体として挙げられています。</p>
-            <div class="item-card-foot"><span>新啓勢力ガイド・トレーラー</span><a href="/ja/missions/#mission-clients">依頼先一覧 →</a></div>
-          </article>
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="acd" data-group="main-orgs" data-search="acd a.c.d. anti-chaos directorate カオス対策局 카오스 대책국 混厄對策局 captain taffy richie nova city" data-org-id="acd" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/acd.webp" alt="カオス対策局（ACD） official logo" width="61" height="58" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">カオス対策局（ACD）</span>
+              <span class="org-card-cat">公的機関</span>
+              <span class="org-card-brief">カオスの調査・封じ込めを担う非営利組織。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="ncca" data-group="main-orgs" data-search="ncca ncaa nova city crime agency 新啓巡察署 순찰청 richie lykaia law enforcement" data-org-id="ncca" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/ncca.webp" alt="新啓巡察署（NCCA） official logo" width="54" height="64" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">新啓巡察署（NCCA）</span>
+              <span class="org-card-cat">公的機関</span>
+              <span class="org-card-brief">新啓の巡察・捜査・治安維持機関。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="cat-express" data-group="main-orgs" data-search="cat express 藍貓運輸 캣 익스프레스 藍貓物流 logistics delivery courier" data-org-id="cat-express" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/cat-express.webp" alt="藍猫運輸（Cat Express） official logo" width="132" height="64" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">藍猫運輸（Cat Express）</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">市内全域に荷物・貨物を運ぶ物流企業。</span>
+            </span>
+          </button>
         </div>
       </section>
 
       <section class="dir-section" id="community-clients" data-section="community-clients" aria-labelledby="community-clients-heading">
         <div class="dir-section-head">
-          <h2 id="community-clients-heading">2. 地域コミュニティ・名前のみ登場の団体</h2>
-          <span>キャラ紹介・エリア解説</span>
+          <h2 id="community-clients-heading">2. コミュニティ・ストリートギャング</h2>
+          <span>公式紹介・勢力ガイド</span>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="yeet-squad" data-group="community-clients" data-search="yeet squad タフィー taffy">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">キャラ紹介記載</span></div>
-            <div class="item-head">
-              <h3 class="item-name">Yeet Squad</h3>
-              <span class="item-qty">英語原名維持</span>
-            </div>
-            <p class="item-desc"><a href="/ja/characters/taffy.html">Taffy（タフィー）</a>の公式紹介文に登場するグループで、Taffyはその創設メンバーとされています。日本語公式訳が確認できていないため英語原名で掲載しています。他メンバーや詳細な任務は現時点では公式発表なしです。</p>
-            <ul class="item-meta-list">
-              <li><strong>公式相関図メンバー：</strong><a href="/ja/characters/taffy.html">Taffy</a>（創設メンバー）、<a href="/ja/characters/captain.html">キャプテン</a>、<a href="/ja/characters/shi-ye.html">SHIYE</a>、<a href="/ja/characters/bai-jing.html">白靖</a>、<a href="/ja/characters/fang-ye.html">方野</a>、<a href="/ja/characters/you-zhi.html">柚枝</a>、<a href="/ja/characters/cheng-niang.html">程醸</a>。</li>
-            </ul>
-            <div class="item-card-foot"><span>公式キャラ紹介</span><a href="/ja/characters/taffy.html">Taffyへ →</a></div>
-          </article>
-
-          <article class="item-card" id="longqi-village" data-group="community-clients" data-search="凌雲 龍栖村 りゅうせいそん yinglong 瓔瓏">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">キャラ・地域紹介</span></div>
-            <div class="item-head">
-              <h3 class="item-name">凌雲（りょううん）・龍栖村</h3>
-              <span class="item-qty">寺院・地域コミュニティ</span>
-            </div>
-            <p class="item-desc"><a href="/ja/characters/yinglong.html">魏瓔瓏（ウェイエイリュウ）</a>（凌雲市第21代局長）が関わる伝統的な寺院と地域コミュニティ。龍栖村（りゅうせいそん）の住民を問題児から守っています。</p>
-            <div class="item-card-foot"><span>公式サイト</span><a href="/ja/locations/#longqi-village">龍栖村 →</a></div>
-          </article>
-
-          <article class="item-card" id="dk9" data-group="community-clients" data-search="dk9 demon canine ストリートギャング 依頼 組織">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">公式発表情報</span></div>
-            <div class="item-head">
-              <h3 class="item-name">Demon Canine（DK9）</h3>
-              <span class="item-qty">ストリートギャング</span>
-            </div>
-            <p class="item-desc">行き場のない者たちが集まり、独自の方法で勢力を拡大する新興ストリートギャング。2025年9月23日のトレーラー案内記事でミッションの依頼先としても挙げられています。</p>
-            <div class="item-card-foot"><span>新啓勢力ガイド・トレーラー</span><a href="/ja/missions/#mission-clients">依頼先一覧 →</a></div>
-          </article>
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="yeet-squad" data-group="community-clients" data-search="yeet squad 踹飛小隊 킥 스쿼드 taffy captain shi ye bai jing fang ye you zhi cheng niang" data-org-id="yeet-squad" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-placeholder">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/></svg>" alt="Yeet Squad（踹飛小隊） — 独立した公式ロゴ未公開" width="40" height="40" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Yeet Squad（踹飛小隊）</span>
+              <span class="org-card-cat">コミュニティ団体</span>
+              <span class="org-card-brief">Taffyが創設メンバーを務めるグループ。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="longqi-village" data-group="community-clients" data-search="longqi village 龍棲村 龍栖村 용서촌 temple yinglong lingyun" data-org-id="longqi-village" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-placeholder">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/></svg>" alt="凌雲・龍栖村コミュニティ — 独立した公式ロゴ未公開" width="40" height="40" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">凌雲・龍栖村コミュニティ</span>
+              <span class="org-card-cat">地域コミュニティ</span>
+              <span class="org-card-brief">魏瓔瓏が守る伝統的な町と寺院。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="dk9" data-group="community-clients" data-search="dk9 demon canine 견마파 犬魔社 street gang mission client" data-org-id="dk9" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/dk9.webp" alt="Demon Canine（DK9） official logo" width="89" height="103" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Demon Canine（DK9）</span>
+              <span class="org-card-cat">ストリートギャング</span>
+              <span class="org-card-brief">独自の方法で勢力を広げる新興ギャング。</span>
+            </span>
+          </button>
         </div>
       </section>
 
       <section class="dir-section" id="worldbuilding-portals" data-section="worldbuilding-portals" aria-labelledby="worldbuilding-portals-heading">
         <div class="dir-section-head">
-          <h2 id="worldbuilding-portals-heading">3. 世界観ポータル・紹介企業</h2>
-          <span>ゲームシステムとは別枠の世界観資料</span>
+          <h2 id="worldbuilding-portals-heading">3. 世界観ポータル・エリア紹介枠</h2>
+          <span>公式ポータル・展示企業</span>
         </div>
-
-        <div class="section-note">
-          以下の3項目は公式サイト内の独立した世界観ポータル・エリア紹介ページからの情報です。リリース時のプレイ可能コンテンツとの連動については、現時点では公式から発表されていません。公式発表があり次第、情報を更新します。
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="lsa" data-group="worldbuilding-portals" data-search="lsa lingjing supervisory agency 霊境管理局 영경 관리국 靈境管理局 chongxiao mingpu lingyun" data-org-id="lsa" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/lsa.webp" alt="霊境管理局（LSA） official logo" width="65" height="62" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">霊境管理局（LSA）</span>
+              <span class="org-card-cat">公的機関</span>
+              <span class="org-card-brief">凌雲のカオス・霊境対応を担う公式機関。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="vault-security" data-group="worldbuilding-portals" data-search="vault security dynamics group nova city protection contract a-1 a-2 a-3" data-org-id="vault-security" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-dark">
+              <img src="/assets/images/factions/vault-security.webp" alt="Vault Security official logo" width="134" height="33" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Vault Security</span>
+              <span class="org-card-cat">民間警備</span>
+              <span class="org-card-brief">VAULT Dynamics Group傘下の武装警備部門。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="reign" data-group="worldbuilding-portals" data-search="reign construction reign group nova city conglomerate veluxity zone real estate" data-org-id="reign" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/reign-group.webp" alt="Reign Construction / Reign Group official logo" width="135" height="61" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Reign Construction / Reign Group</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">新啓最大の不動産・建設コングロマリット。</span>
+            </span>
+          </button>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="lsa" data-group="worldbuilding-portals" data-search="lsa lingjing supervisory agency 重霄 明浦区">
-            <div class="item-card-badges"><span class="status-chip is-lore">世界観ポータル</span></div>
-            <div class="item-head">
-              <h3 class="item-name">Lingjing Supervisory Agency（LSA）</h3>
-              <span class="item-qty">重霄・明浦区</span>
-            </div>
-            <p class="item-desc">重霄・<a href="/ja/locations/#mingpu-district">明浦区</a>に置かれ、調査・カオス事案対応・異能試験・雇用窓口を担う機関としてポータルサイトで紹介されています。10件の事例記録は<a href="/ja/missions/#lsa-portal-cases">ミッション一覧</a>にまとめています。</p>
-            <div class="item-card-foot"><span>世界観ポータル</span></div>
-          </article>
-
-          <article class="item-card" id="vault-security" data-group="worldbuilding-portals" data-search="vault security 警備 契約">
-            <div class="item-card-badges"><span class="status-chip is-lore">世界観ポータル</span></div>
-            <div class="item-head">
-              <h3 class="item-name">Vault Security</h3>
-              <span class="item-qty">英語原名維持</span>
-            </div>
-            <p class="item-desc">VAULT Dynamics Group傘下の民間警備部門として公式ポータルで紹介。日本語公式訳が確認できていないため英語原名で掲載しています。契約プランは<a href="/ja/missions/#vault-security-contracts">ミッション一覧</a>、装備描写は<a href="/ja/weapons/#vault-security-a3">武器・装備</a>へ。</p>
-            <div class="item-card-foot"><span>世界観ポータル</span></div>
-          </article>
-
-          <article class="item-card" id="reign" data-group="worldbuilding-portals" data-search="reign group reign construction 新啓 夕速区">
-            <div class="item-card-badges"><span class="status-chip is-showcase">エリア紹介枠</span></div>
-            <div class="item-head">
-              <h3 class="item-name">Reign Construction / Reign Group</h3>
-              <span class="item-qty">新啓の巨大企業</span>
-            </div>
-            <p class="item-desc"><a href="/ja/locations/#veluxity-zone">夕速区</a>の紹介文で言及される、新啓最大のコングロマリット。不動産投資・開発・販売・取引および建設現場にまたがる企業グループとして描写されています。</p>
-            <div class="item-card-foot"><span>公式エリア紹介</span><a href="/ja/locations/#veluxity-zone">夕速区 →</a></div>
-          </article>
-        </div>
-
         <div class="supporting-note">
-          <strong>その他Wiki内に記載のある名称：</strong>ParaBoar（<a href="/ja/locations/#veluxity-zone">夕速区</a>）、Fubao Food（<a href="/ja/locations/#landmarks">ランドマーク注記</a>）、Aerie Bank・Saturn Entertainment（<a href="/ja/locations/#landmarks">ランドマーク注記</a>）、Aura Dynamics（<a href="/ja/missions/#visual-missions-keyart">キーアート描写</a>）。
+          <strong>その他の言及グループ・子ブランド：</strong><strong>ParaBoar</strong>（<a href="/ja/locations/#veluxity-zone">夕速区</a>）、<strong>Fubao Food</strong>（<a href="/ja/items/#fubao-food">アイテム・通貨</a>）、<strong>Aerie Bank</strong>（<strong>Leonas Enterprises</strong> 傘下）、<strong>Aura Dynamics</strong>（<a href="/ja/missions/#visual-missions-keyart">ミッション</a>）。
         </div>
       </section>
 
       <section class="dir-section" id="lingyun-orgs" data-section="lingyun-orgs" aria-labelledby="lingyun-orgs-heading">
         <div class="dir-section-head">
-          <h2 id="lingyun-orgs-heading">4. 凌雲市の組織（5組織）</h2>
-          <span>公式 凌雲勢力ガイド</span>
+          <h2 id="lingyun-orgs-heading">4. 凌雲市の組織</h2>
+          <span>公式・凌雲勢力ガイド</span>
         </div>
+        <div class="org-logo-grid">
+          <button type="button" class="org-logo-card" id="lakefront-institute" data-group="lingyun-orgs" data-search="lakefront institute 鏡湖学院 경호학원 weilan lake lingyun city chongxiao" data-org-id="lakefront-institute" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/lakefront-institute.webp" alt="鏡湖学院（Lakefront Institute） official logo" width="88" height="67" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">鏡湖学院（Lakefront Institute）</span>
+              <span class="org-card-cat">公的機関</span>
+              <span class="org-card-brief">未瀾湖畔の名門学術機関。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="lingyun-sentinels" data-group="lingyun-orgs" data-search="lingyun sentinels 凌雲城安 능운 성안 chongxiao lingyun city traffic peace" data-org-id="lingyun-sentinels" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/lingyun-sentinels.webp" alt="凌雲城安（Lingyun Sentinels） official logo" width="157" height="74" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">凌雲城安（Lingyun Sentinels）</span>
+              <span class="org-card-cat">公的機関</span>
+              <span class="org-card-brief">重霄の治安・交通・軽度カオス対応機関。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="zenith-project" data-group="lingyun-orgs" data-search="zenith project 雲宙計画 제니스 프로젝트 雲宙計劃 mingpu district lingyun robots drones" data-org-id="zenith-project" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/zenith-project.webp" alt="雲宙計画（ZENITH PROJECT） official logo" width="130" height="123" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">雲宙計画（ZENITH PROJECT）</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">ロボット・ドローンを手がける先端技術企業。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="northman-film" data-group="lingyun-orgs" data-search="northman film n.b. studios 北方兄弟映画 노던 브라더스 픽처스 北方兄弟影視 fang ye" data-org-id="northman-film" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/northman-film-nb-studios.webp" alt="北方兄弟映画（Northman Film） official logo" width="100" height="80" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">北方兄弟映画（Northman Film）</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">撮影所と所属タレントを持つ映像芸能企業。</span>
+            </span>
+          </button>
+        </div>
+        <div class="org-xref-bar" id="lingyun-lsa">
+          <span><strong>霊境管理局（LSA）</strong>は凌雲勢力ガイド（明浦区）にも掲載されています。</span>
+          <button type="button" class="org-xref-btn" data-org-id="lsa">LSAの詳細を見る →</button>
+        </div>
+      </section>
 
-        <div class="item-grid">
-          <article class="item-card" id="lakefront-institute" data-group="lingyun-orgs" data-search="鏡湖学院 lakefront institute 公共勢力 未瀾湖 凌雲 重霄">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">公共勢力</span></div>
-            <div class="item-head">
-              <h3 class="item-name">鏡湖学院（Lakefront Institute）</h3>
-              <span class="item-qty">凌雲市・未瀾湖</span>
-            </div>
-            <p class="item-desc">公式「凌雲勢力ガイド」では、<a href="/ja/locations/#weilan-lake">未瀾湖</a>のほとりに建つ教育と研究の両面で名高い総合大学として紹介されています。指導者・他組織との関係など追加情報は公式未発表です。</p>
-            <div class="item-card-foot"><span>公式ガイドカード</span></div>
-          </article>
-
-          <article class="item-card" id="lingyun-lsa" data-group="lingyun-orgs" data-search="lsa 霊境管理局 lingjing supervisory agency 公共勢力 凌雲 重霄 明浦区">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">公共勢力</span>
-              <span class="status-chip is-lore">世界観ポータル</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">霊境管理局（LSA）</h3>
-              <span class="item-qty">凌雲市・明浦区</span>
-            </div>
-            <p class="item-desc">混沌事件への対応や霊境の登録・管理、市民向けの特殊能力認定・安全指導を担う凌雲市の公的機関（公式ガイド）。</p>
-            <ul class="item-meta-list">
-              <li><strong>詳細項目：</strong><a href="#lsa">第3章のLSAポータル解説</a>および<a href="/ja/missions/#lsa-portal-cases">ミッション一覧</a>を参照してください。</li>
-            </ul>
-            <div class="item-card-foot"><span>公式ガイド＋ポータル</span><a href="#lsa">ポータル詳細 →</a></div>
-          </article>
-
-          <article class="item-card" id="lingyun-sentinels" data-group="lingyun-orgs" data-search="凌雲城安 lingyun sentinels 公共勢力 重霄 治安">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">公共勢力</span></div>
-            <div class="item-head">
-              <h3 class="item-name">凌雲城安（Lingyun Sentinels）</h3>
-              <span class="item-qty">凌雲市・重霄</span>
-            </div>
-            <p class="item-desc">公式「凌雲勢力ガイド」では、<a href="/ja/locations/#chongxiao">重霄</a>の街の安全を守り、治安維持・交通管理・トラブル仲裁・小規模な混沌事件への対応を担う公的機関として紹介されています。指導者等の詳細は公式未発表です。</p>
-            <div class="item-card-foot"><span>公式ガイドカード</span></div>
-          </article>
-
-          <article class="item-card" id="zenith-project" data-group="lingyun-orgs" data-search="zenith project 雲宙計画 商業組織 雲宙タワー 宙合園 凌雲 重霄 明浦区 ロボット ドローン">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">商業組織</span>
-              <span class="status-chip is-lore">世界観ポータル</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">雲宙計画（ZENITH PROJECT）</h3>
-              <span class="item-qty">凌雲市・明浦区</span>
-            </div>
-            <p class="item-desc">ロボットやドローンなどスマート機器の開発・製造を手がけるテクノロジー企業（公式ガイド）。公式ポータルでは<code>雲配・C3</code>・<code>雲巡・U8</code>・<code>天枢・X6</code>・<code>雲逐・Z5</code>や「宙合園」を紹介。<a href="/ja/locations/#mingpu-district">明浦区</a>解説では「雲宙タワー」にも言及があります。</p>
-            <div class="item-card-foot"><span>公式ガイド＋ポータル</span></div>
-          </article>
-
-          <article class="item-card" id="northman-film" data-group="lingyun-orgs" data-search="北方兄弟映画 northman film n.b. studios 商業組織 方野 fang ye 凌雲 重霄">
-            <div class="item-card-badges"><span class="status-chip is-confirmed">商業組織</span></div>
-            <div class="item-head">
-              <h3 class="item-name">北方兄弟映画（Northman Film）</h3>
-              <span class="item-qty">凌雲市・N.B. Studios</span>
-            </div>
-            <p class="item-desc">自社の撮影所を持ち、俳優やタレントが所属する映像制作会社（英語表記：Northman Film）。公式カードで<a href="/ja/characters/fang-ye.html">方野（Fang Ye）</a>が所属の大スターとして紹介されています。指導者等の詳細は公式未発表です。</p>
-            <ul class="item-meta-list">
-              <li><strong>関連キャラ：</strong><a href="/ja/characters/fang-ye.html">方野（Fang Ye）</a>（プレイアブル可否は未発表）</li>
-            </ul>
-            <div class="item-card-foot"><span>公式ガイド＋カード</span><a href="/ja/characters/fang-ye.html">方野へ →</a></div>
-          </article>
+      <section class="dir-section" id="nova-city-guide" data-section="nova-city-guide" aria-labelledby="nova-city-guide-heading">
+        <div class="dir-section-head">
+          <h2 id="nova-city-guide-heading">5. その他の新啓市組織</h2>
+          <span>公式ガイド・8組織</span>
+        </div>
+        <p class="item-desc" style="margin:0 0 16px;">各カードをクリックすると、ロゴ・主な機能・関連キャラ・所属エリアを確認できます。</p>
+        <div class="org-logo-grid">
+          <button type="button" class="org-logo-card" id="eonbug" data-group="nova-city-guide" data-search="eonbug hacker group forum 駭客 ハッカー 해커" data-org-id="eonbug" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/eonbug.webp" alt="EonBug official logo" width="76" height="83" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">EonBug</span>
+              <span class="org-card-cat">ハッカー集団</span>
+              <span class="org-card-brief">オンラインフォーラムを運営するハッカー集団。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="saturn-entertainment" data-group="nova-city-guide" data-search="saturn entertainment neutraman media film tv music" data-org-id="saturn-entertainment" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/saturn-entertainment.webp" alt="Saturn Entertainment official logo" width="149" height="60" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Saturn Entertainment</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">特撮「NeutraMan」のメディア企業。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="woolly-workshop" data-group="nova-city-guide" data-search="woolly workshop 子羊工房 mechanika inventions upgrades" data-org-id="woolly-workshop" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/woolly-workshop.webp" alt="Woolly Workshop（子羊工房） official logo" width="71" height="84" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Woolly Workshop（子羊工房）</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">メカニーカと仲間たちの発明・工作工房。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="solution-pawn" data-group="nova-city-guide" data-search="solution pawn emporium second-hand shop" data-org-id="solution-pawn" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/solution-pawn.webp" alt="Solution Pawn official logo" width="103" height="101" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Solution Pawn</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">幅広い中古品を扱う質店系ショップ。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="shannon-dairy" data-group="nova-city-guide" data-search="shannon dairy milk super delivery" data-org-id="shannon-dairy" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/shannon-dairy.webp" alt="Shannon Dairy official logo" width="103" height="101" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Shannon Dairy</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">「Super Delivery」対応の乳業会社。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="marine-mechworks" data-group="nova-city-guide" data-search="marine mechworks shipbuilding heavy industry" data-org-id="marine-mechworks" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/marine-mechworks.webp" alt="Marine MechWorks official logo" width="91" height="91" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Marine MechWorks</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">自立サプライチェーンの老舗造船大手。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="leonas-enterprises" data-group="nova-city-guide" data-search="leonas enterprises aerie bank conglomerate finance" data-org-id="leonas-enterprises" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/leonas-enterprises.webp" alt="Leonas Enterprises official logo" width="91" height="90" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Leonas Enterprises</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">Aerie Bankを傘下に持つ財閥グループ。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="youth-employment" data-group="nova-city-guide" data-search="youth employment agency likka jobs cleanup" data-org-id="youth-employment" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/youth-employment.webp" alt="Youth Employment Agency official logo" width="101" height="98" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Youth Employment Agency</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">Likkaが運営する職業紹介所。</span>
+            </span>
+          </button>
         </div>
       </section>
 
       <div id="empty-state" class="empty-state" hidden>
-        <p>条件に一致する組織・勢力が見つかりません。</p>
-        <button type="button" class="reset-btn" id="reset-filters">絞り込みをリセット</button>
+        <p>該当する組織が見つかりません。</p>
+        <button type="button" class="reset-btn" id="reset-filters">リセット</button>
       </div>
 
-            <section class="dir-section" id="nova-city-guide" aria-labelledby="nova-city-guide-heading">
-        <div class="dir-section-head">
-          <h2 id="nova-city-guide-heading">新啓勢力ガイド（公式13組織）</h2>
-          <span>公式ガイド</span>
-        </div>
-        <p class="item-desc" style="margin:0 0 16px;">公式投稿「Guide to Nova City Factions」で紹介された13組織の一覧です（公的機関・企業・ハッカー集団・ストリートギャング）。</p>
-        <div class="item-grid">
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Nova City Crime Agency（NCCA）</h3>
-              <span class="item-qty">公的機関</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#ncca">詳細を見る ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Anti-Chaos Directorate（ACD）</h3>
-              <span class="item-qty">公的機関</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#acd">詳細を見る ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Cat Express（藍猫運輸）</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#cat-express">詳細を見る ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">EonBug</h3>
-              <span class="item-qty">ハッカー集団</span>
-            </div>
-            <p class="item-desc">情報交換や取引を行うフォーラムを運営するオンラインのハッカー集団。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Saturn Entertainment</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">映画・テレビ・音楽を制作するメディア企業。特撮作品「NeutraMan」が人気。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Woolly Workshop（子羊工房）</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">メカニーカと羊の仲間たちが運営する発明・工作・カスタム工房。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Solution Pawn</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">中古品を取り扱う質店系ショップ。親しい客には「面白い品」も見せてくれる。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Shannon Dairy</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">濃厚な牛乳で知られ、高難度の「Super Delivery」依頼も受ける乳業会社。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Marine MechWorks</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">長い歴史を持つ造船メーカーであり、自立したサプライチェーンを持つ重工業大手。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Leonas Enterprises</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">Aerie Bankなどを傘下に持つレオネス家の財閥グループ。金融・経済界に影響力を持つ。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Youth Employment Agency</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">Likkaが運営する職業紹介所。街の清掃から未知の領域探索まで様々な仕事を扱う。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Demon Canine（DK9）</h3>
-              <span class="item-qty">ストリートギャング</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#dk9">詳細を見る ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Reign Group</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#reign">詳細を見る ↑</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-<section class="dir-section" id="faq" aria-labelledby="faq-heading">
+      <section class="dir-section" id="faq" aria-labelledby="faq-heading">
         <div class="dir-section-head">
           <h2 id="faq-heading">5. よくある質問（FAQ）</h2>
           <span>公式根拠ベース</span>
@@ -690,51 +1080,219 @@
   <script>
     (function () {
       var searchInput = document.getElementById('faction-search');
-      var filterBtns = document.querySelectorAll('.filter-pill');
-      var cards = document.querySelectorAll('.item-card[data-group]');
-      var sections = document.querySelectorAll('[data-section]');
+      var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-pill'));
+      var entries = Array.prototype.slice.call(document.querySelectorAll('[data-group][data-search]'));
+      var sections = Array.prototype.slice.call(document.querySelectorAll('[data-section]'));
       var countEl = document.getElementById('visible-count');
-      var secCountEl = document.getElementById('visible-sections');
+      var sectionsCountEl = document.getElementById('visible-sections');
       var emptyEl = document.getElementById('empty-state');
       var resetBtn = document.getElementById('reset-filters');
+      var jumpLinks = Array.prototype.slice.call(document.querySelectorAll('.quick-pill'));
       var activeGroup = 'all';
 
       function applyFilters() {
-        var q = (searchInput.value || '').trim().toLowerCase();
-        var visible = 0, visSecs = 0;
-        cards.forEach(function (card) {
-          var sd = (card.getAttribute('data-search') || '').toLowerCase();
-          var g = card.getAttribute('data-group') || '';
-          var show = (!q || sd.indexOf(q) !== -1) && (activeGroup === 'all' || g === activeGroup);
-          card.hidden = !show;
-          if (show) visible++;
+        var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        var visibleEntries = 0;
+
+        entries.forEach(function (el) {
+          var group = el.getAttribute('data-group') || '';
+          var searchData = (el.getAttribute('data-search') || '').toLowerCase();
+          var textFallback = (el.textContent || '').toLowerCase();
+          var matchesGroup = activeGroup === 'all' || group === activeGroup;
+          var matchesQuery = !q || searchData.indexOf(q) !== -1 || textFallback.indexOf(q) !== -1;
+          var show = matchesGroup && matchesQuery;
+          el.hidden = !show;
+          if (show) visibleEntries++;
         });
+
+        var visibleSectionsCount = 0;
         sections.forEach(function (sec) {
-          var anyVis = Array.prototype.some.call(sec.querySelectorAll('[data-group]'), function (el) { return !el.hidden; });
-          sec.hidden = !anyVis;
-          if (anyVis) visSecs++;
+          var secKey = sec.getAttribute('data-section') || '';
+          var matchesSectionFilter = activeGroup === 'all' || secKey === activeGroup;
+          var hasVisibleChild = false;
+          sec.querySelectorAll('[data-group][data-search]').forEach(function (child) {
+            if (!child.hidden) hasVisibleChild = true;
+          });
+          var showSec = matchesSectionFilter && hasVisibleChild;
+          sec.hidden = !showSec;
+          if (showSec) visibleSectionsCount++;
         });
-        if (countEl) countEl.textContent = String(visible);
-        if (secCountEl) secCountEl.textContent = String(visSecs);
-        if (emptyEl) emptyEl.hidden = visible > 0;
+
+        if (countEl) countEl.textContent = String(visibleEntries);
+        if (sectionsCountEl) sectionsCountEl.textContent = String(visibleSectionsCount);
+        if (emptyEl) emptyEl.hidden = visibleEntries > 0;
       }
+
+      function setFilter(group) {
+        activeGroup = group || 'all';
+        filterBtns.forEach(function (b) {
+          b.classList.toggle('is-active', (b.getAttribute('data-filter') || 'all') === activeGroup);
+        });
+        applyFilters();
+      }
+
       if (searchInput) searchInput.addEventListener('input', applyFilters);
       filterBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          activeGroup = btn.getAttribute('data-filter') || 'all';
-          filterBtns.forEach(function (b) { b.classList.remove('is-active'); });
-          btn.classList.add('is-active');
-          applyFilters();
+          setFilter(btn.getAttribute('data-filter') || 'all');
         });
       });
-      if (resetBtn) resetBtn.addEventListener('click', function () {
-        if (searchInput) searchInput.value = '';
-        activeGroup = 'all';
-        filterBtns.forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-filter') === 'all'); });
-        applyFilters();
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          if (searchInput) searchInput.value = '';
+          setFilter('all');
+        });
+      }
+      jumpLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (activeGroup !== 'all' || (searchInput && searchInput.value.trim() !== '')) {
+            if (searchInput) searchInput.value = '';
+            setFilter('all');
+          }
+        });
       });
     })();
   </script>
   <script src="/assets/search/search.js?v=20261229-rg1" defer></script>
+  <div class="org-modal-backdrop" id="org-modal-backdrop" hidden>
+    <div class="org-modal" id="org-modal" role="dialog" aria-modal="true" aria-labelledby="org-modal-title" tabindex="-1">
+      <button type="button" class="org-modal-close" id="org-modal-close" aria-label="組織詳細を閉じる">×</button>
+      <div class="org-modal-header">
+        <div class="org-modal-logo" id="org-modal-logo-plate"><img id="org-modal-img" src="" alt=""></div>
+        <div class="org-modal-title-wrap">
+          <h3 class="org-modal-title" id="org-modal-title"></h3>
+          <span class="org-card-cat" id="org-modal-cat"></span>
+        </div>
+      </div>
+      <div class="org-modal-body" id="org-modal-body"></div>
+    </div>
+  </div>
+  <script id="org-modal-data" type="application/json">{"labels": {"intro": "概要", "func": "主な機能・事業", "chars": "確認済みの関連キャラクター", "region": "所属エリア", "wiki": "関連ページ"}, "fallbackAvatar": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none'><rect width='48' height='48' rx='24' fill='%2323252d'/><circle cx='24' cy='18' r='8' fill='%23545866'/><path d='M10 42c1.5-8.5 7-13 14-13s12.5 4.5 14 13' fill='%23545866'/><\/svg>", "orgs": {"acd": {"name": "カオス対策局（ACD）", "cat": "公的機関", "logo": "/assets/images/factions/acd.webp", "alt": "カオス対策局（ACD） official logo", "w": 61, "h": 58, "variant": "light", "intro": "カオスの調査・封じ込めと市民保護を目的とする非政府・非営利組織。主人公がTaffyとともに着任し、閉鎖の危機から再建を目指します。", "functions": ["カオス異常現象の調査・封じ込め", "市民保護と被害軽減", "任務達成・SNS注目拡大による組織再建"], "region": "新啓市", "chars": [{"name": "キャプテン", "avatar": "/images/characters/captain.webp", "href": "/ja/characters/captain.html"}, {"name": "Taffy（タフィー）", "avatar": "/images/characters/taffy.webp", "href": "/ja/characters/taffy.html"}, {"name": "リキ", "avatar": "/images/characters/richie.webp", "href": "/ja/characters/richie.html"}], "wiki": {"href": "/ja/missions/#nova-arrival", "label": "物語導入（ミッション）"}}, "ncca": {"name": "新啓巡察署（NCCA）", "cat": "公的機関", "logo": "/assets/images/factions/ncca.webp", "alt": "新啓巡察署（NCCA） official logo", "w": 54, "h": 64, "variant": "light", "intro": "ライカとリキが関わる新啓の法執行機関（Nova City Crime Agency）。※公式資料はNCCA表記が多数派で、2025年9月23日の英語トレーラー記事のみNCAA表記。", "functions": ["市内パトロール・事件捜査", "違法行為への対処と治安維持", "市民の日常生活の安全確保"], "region": "新啓市", "chars": [{"name": "ライカ", "avatar": "/images/characters/lykaia.webp", "href": "/ja/characters/lykaia.html"}, {"name": "リキ", "avatar": "/images/characters/richie.webp", "href": "/ja/characters/richie.html"}], "wiki": {"href": "/ja/weapons/#visual-richie-handgun", "label": "NCCA刻印ハンドガン（武器）"}}, "cat-express": {"name": "藍猫運輸（Cat Express）", "cat": "企業", "logo": "/assets/images/factions/cat-express.webp", "alt": "藍猫運輸（Cat Express） official logo", "w": 132, "h": 64, "variant": "light", "intro": "拠点と車両フリートで市内全域へ配送を行う物流企業。2025年9月23日の公式トレーラー記事でも依頼元団体として挙げられています。", "functions": ["人員・配送拠点・車両による市内全域の貨物輸送", "ミッション依頼元団体"], "region": "新啓市", "wiki": {"href": "/ja/missions/#mission-clients", "label": "依頼先一覧（ミッション）"}}, "yeet-squad": {"name": "Yeet Squad（踹飛小隊）", "cat": "コミュニティ団体", "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/><\/svg>", "alt": "Yeet Squad（踹飛小隊） — 独立した公式ロゴ未公開", "w": 40, "h": 40, "variant": "placeholder", "intro": "Taffyの公式紹介で「100万フォロワー特典」を目指す創設メンバーとして言及されるグループ。下記メンバーは公式関係図のグループ表記に基づきます（上下関係は未定義）。", "functions": ["Taffy公式紹介および公式関係図の所属グループ"], "region": "新啓市", "chars": [{"name": "Taffy（タフィー）", "avatar": "/images/characters/taffy.webp", "href": "/ja/characters/taffy.html"}, {"name": "キャプテン", "avatar": "/images/characters/captain.webp", "href": "/ja/characters/captain.html"}, {"name": "SHIYE", "avatar": "/images/characters/shi-ye.webp", "href": "/ja/characters/shi-ye.html"}, {"name": "白靖", "avatar": "/images/characters/bai-jing.webp", "href": "/ja/characters/bai-jing.html"}, {"name": "方野", "avatar": "/images/characters/fang-ye.webp", "href": "/ja/characters/fang-ye.html"}, {"name": "柚枝", "avatar": "/images/characters/you-zhi.webp", "href": "/ja/characters/you-zhi.html"}, {"name": "程醸", "avatar": "/images/characters/cheng-niang.webp", "href": "/ja/characters/cheng-niang.html"}], "wiki": {"href": "/ja/characters/relationships/", "label": "キャラクター相関図"}}, "longqi-village": {"name": "凌雲・龍栖村コミュニティ", "cat": "地域コミュニティ", "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/><\/svg>", "alt": "凌雲・龍栖村コミュニティ — 独立した公式ロゴ未公開", "w": 40, "h": 40, "variant": "placeholder", "intro": "魏瓔瓏（凌雲第21代館主）が寺院を管理し、龍栖村の子どもたちと住民を守る地域コミュニティ。", "functions": ["白壁・黒瓦の伝統的な集落文化を継承", "魏瓔瓏が管理する寺院を拠点とする地域連携"], "region": "重霄・龍栖村", "chars": [{"name": "魏瓔瓏", "avatar": "/images/characters/yinglong.webp", "href": "/ja/characters/yinglong.html"}], "wiki": {"href": "/ja/locations/#longqi-village", "label": "龍栖村（マップ・都市）"}}, "dk9": {"name": "Demon Canine（DK9）", "cat": "ストリートギャング", "logo": "/assets/images/factions/dk9.webp", "alt": "Demon Canine（DK9） official logo", "w": 89, "h": 103, "variant": "light", "intro": "行き場のない者たちが集まり、独自の方法で居場所を築く新興ストリートギャング。2025年9月23日のトレーラー記事でも依頼元として挙げられています。", "functions": ["新啓市の新興ストリートギャング", "ミッション依頼元団体"], "region": "新啓市", "wiki": {"href": "/ja/missions/#mission-clients", "label": "依頼先一覧（ミッション）"}}, "lsa": {"name": "霊境管理局（LSA）", "cat": "公的機関", "logo": "/assets/images/factions/lsa.webp", "alt": "霊境管理局（LSA） official logo", "w": 65, "h": 62, "variant": "light", "intro": "重霄・凌雲の明浦区に位置し、カオス事案や霊境記録、異能人材認定を管轄する機関。独立した世界観ポータルも公開されています。", "functions": ["カオス事案対応・霊境調査と記録", "異能人材認定試験・安全ガイド提供", "雇用窓口および市民通報ケース管理"], "region": "重霄・凌雲（明浦区）", "wiki": {"href": "/ja/missions/#lsa-portal-cases", "label": "LSA事例一覧（ミッション）"}}, "vault-security": {"name": "Vault Security", "cat": "民間警備", "logo": "/assets/images/factions/vault-security.webp", "alt": "Vault Security official logo", "w": 134, "h": 33, "variant": "dark", "intro": "独立した世界観ポータルで公開されている、VAULT Dynamics Group傘下の民間警備企業（新啓市拠点）。", "functions": ["//A-1〜//A-3の3段階警備契約プラン", "事前安全評価・倉庫および輸送警備", "200台超の車両フリートによる機動覆蓋"], "region": "新啓市", "wiki": {"href": "/ja/missions/#vault-security-contracts", "label": "契約プラン（ミッション）"}}, "reign": {"name": "Reign Construction / Reign Group", "cat": "企業", "logo": "/assets/images/factions/reign-group.webp", "alt": "Reign Construction / Reign Group official logo", "w": 135, "h": 61, "variant": "light", "intro": "夕速区の紹介枠と公式「Guide to Nova City Factions」で描かれる新啓最大の企業グループ。資料により両表記が使用されます。", "functions": ["不動産投資・開発・販売・取引", "市内全域の建設現場および不動産事業"], "region": "新啓市", "wiki": {"href": "/ja/locations/#veluxity-zone", "label": "夕速区（マップ・都市）"}}, "lakefront-institute": {"name": "鏡湖学院（Lakefront Institute）", "cat": "公的機関", "logo": "/assets/images/factions/lakefront-institute.webp", "alt": "鏡湖学院（Lakefront Institute） official logo", "w": 88, "h": 67, "variant": "light", "intro": "未瀾湖（みらんこ）のほとりに位置し、教育と未来探求の場として知られる凌雲の代表的な学術機関です。", "functions": ["教育・研究・開放性を融合した学術活動"], "region": "重霄・凌雲（未瀾湖）", "wiki": {"href": "/ja/locations/#weilan-lake", "label": "未瀾湖（マップ・都市）"}}, "lingyun-sentinels": {"name": "凌雲城安（Lingyun Sentinels）", "cat": "公的機関", "logo": "/assets/images/factions/lingyun-sentinels.webp", "alt": "凌雲城安（Lingyun Sentinels） official logo", "w": 157, "h": 74, "variant": "light", "intro": "重霄の平和と安定を守るため、市民の安全維持を担う公式機関です。", "functions": ["治安維持と交通管理", "トラブル対応および軽度のカオス事案への初動"], "region": "重霄・凌雲", "wiki": {"href": "/ja/locations/#chongxiao", "label": "重霄（マップ・都市）"}}, "zenith-project": {"name": "雲宙計画（ZENITH PROJECT）", "cat": "企業", "logo": "/assets/images/factions/zenith-project.webp", "alt": "雲宙計画（ZENITH PROJECT） official logo", "w": 130, "h": 123, "variant": "light", "intro": "製品が凌雲の街中に浸透し「近未来的な雰囲気」を生んでいるテック企業。明浦区のZenith Towerにも言及があります。", "functions": ["ロボット・ドローンなどスマートデバイスの研究開発・製造", "YunDi・C3、YunXun・U8、Dubhe・X6、YunZhu・Z5 等の製品を展開"], "region": "重霄・凌雲（明浦区）", "wiki": {"href": "/ja/locations/#mingpu-district", "label": "明浦区（マップ・都市）"}}, "northman-film": {"name": "北方兄弟映画（Northman Film）", "cat": "企業", "logo": "/assets/images/factions/northman-film-nb-studios.webp", "alt": "北方兄弟映画（Northman Film） official logo", "w": 100, "h": 80, "variant": "light", "intro": "映画・テレビ・舞台分野で知られるエンターテインメント企業。表示ロゴは傘下スタジオ／サブブランド「N.B. Studios」の公式ロゴです。", "functions": ["自社撮影所（N.B. Studios）の運営および俳優・タレント管理", "映画・テレビ・舞台作品の制作"], "region": "重霄・凌雲", "chars": [{"name": "方野", "avatar": "/images/characters/fang-ye.webp", "href": "/ja/characters/fang-ye.html"}]}, "eonbug": {"name": "EonBug", "cat": "ハッカー集団", "logo": "/assets/images/factions/eonbug.webp", "alt": "EonBug official logo", "w": 76, "h": 83, "variant": "light", "intro": "オンライン世界で活動し、その動向が新啓市民の注目を集めるハッカー集団。", "functions": ["交流・取引・情報取得のためのオンラインフォーラム運営"], "region": "新啓市"}, "saturn-entertainment": {"name": "Saturn Entertainment", "cat": "企業", "logo": "/assets/images/factions/saturn-entertainment.webp", "alt": "Saturn Entertainment official logo", "w": 149, "h": 60, "variant": "light", "intro": "監督や俳優などのクリエイターが集まり、新啓のポップカルチャーを形づくるメディア企業。", "functions": ["映画・テレビ・音楽・エンターテインメント制作", "人気特撮作品「NeutraMan」を制作"], "region": "新啓市"}, "woolly-workshop": {"name": "Woolly Workshop（子羊工房）", "cat": "企業", "logo": "/assets/images/factions/woolly-workshop.webp", "alt": "Woolly Workshop（子羊工房） official logo", "w": 71, "h": 84, "variant": "light", "intro": "メカニーカと羊の仲間たちが運営し、さまざまな依頼を受け付ける工房。", "functions": ["発明・工作・カスタム／アップグレード"], "region": "新啓市", "chars": [{"name": "メカニーカ", "avatar": "/images/characters/mechanika.webp", "href": "/ja/characters/mechanika.html"}]}, "solution-pawn": {"name": "Solution Pawn", "cat": "企業", "logo": "/assets/images/factions/solution-pawn.webp", "alt": "Solution Pawn official logo", "w": 103, "h": 101, "variant": "light", "intro": "幅広い中古品を取り扱う、新啓ならではの少し変わった質店系ショップ。", "functions": ["中古品販売（親しい客には「面白い品」も案内）"], "region": "新啓市"}, "shannon-dairy": {"name": "Shannon Dairy", "cat": "企業", "logo": "/assets/images/factions/shannon-dairy.webp", "alt": "Shannon Dairy official logo", "w": 103, "h": 101, "variant": "light", "intro": "濃厚でクリーミーな牛乳で新啓に広く知られる乳業会社。", "functions": ["牛乳の販売・配達", "高難度の「Super Delivery」依頼に対応"], "region": "新啓市"}, "marine-mechworks": {"name": "Marine MechWorks", "cat": "企業", "logo": "/assets/images/factions/marine-mechworks.webp", "alt": "Marine MechWorks official logo", "w": 91, "h": 91, "variant": "light", "intro": "新啓の発展を見守ってきた、長い歴史を持つ工業界のリーディング企業。", "functions": ["自立したサプライチェーンを備えた造船・製造事業"], "region": "新啓市"}, "leonas-enterprises": {"name": "Leonas Enterprises", "cat": "企業", "logo": "/assets/images/factions/leonas-enterprises.webp", "alt": "Leonas Enterprises official logo", "w": 91, "h": 90, "variant": "light", "intro": "金融・ビジネス界に大きな影響力を持つレオネス家の財閥グループ。", "functions": ["Aerie Bank などの多様なグループ事業を保有"], "region": "新啓市"}, "youth-employment": {"name": "Youth Employment Agency", "cat": "企業", "logo": "/assets/images/factions/youth-employment.webp", "alt": "Youth Employment Agency official logo", "w": 101, "h": 98, "variant": "light", "intro": "Likkaが運営し、幅広い仕事を紹介する職業紹介所。", "functions": ["街の清掃から未知の領域探索まで各種求人を仲介"], "region": "新啓市", "chars": [{"name": "Likka"}]}}}</script>
+  <script>
+    (function () {
+      var dataEl = document.getElementById("org-modal-data");
+      var backdrop = document.getElementById("org-modal-backdrop");
+      var modal = document.getElementById("org-modal");
+      var closeBtn = document.getElementById("org-modal-close");
+      var logoPlate = document.getElementById("org-modal-logo-plate");
+      var titleEl = document.getElementById("org-modal-title");
+      var catEl = document.getElementById("org-modal-cat");
+      var imgEl = document.getElementById("org-modal-img");
+      var bodyEl = document.getElementById("org-modal-body");
+      if (!dataEl || !backdrop || !modal) return;
+      var parsed = JSON.parse(dataEl.textContent);
+      var lastTrigger = null;
+      function addField(label, node) {
+        var wrap = document.createElement("div");
+        wrap.className = "org-modal-field";
+        var lbl = document.createElement("span");
+        lbl.className = "org-modal-label";
+        lbl.textContent = label;
+        wrap.appendChild(lbl);
+        wrap.appendChild(node);
+        bodyEl.appendChild(wrap);
+      }
+      function openOrg(id, trigger) {
+        var org = parsed.orgs[id];
+        if (!org) return;
+        lastTrigger = trigger || null;
+        titleEl.textContent = org.name;
+        catEl.textContent = org.cat;
+        logoPlate.className = "org-modal-logo" + (org.variant && org.variant !== "light" ? " is-" + org.variant : "");
+        imgEl.src = org.logo;
+        imgEl.alt = org.alt;
+        imgEl.width = org.w;
+        imgEl.height = org.h;
+        bodyEl.textContent = "";
+        if (org.intro) {
+          var p = document.createElement("p");
+          p.textContent = org.intro;
+          addField(parsed.labels.intro, p);
+        }
+        if (org.functions && org.functions.length) {
+          var ul = document.createElement("ul");
+          ul.className = "org-modal-list";
+          org.functions.forEach(function (fn) {
+            var li = document.createElement("li");
+            li.textContent = fn;
+            ul.appendChild(li);
+          });
+          addField(parsed.labels.func, ul);
+        }
+        if (org.chars && org.chars.length) {
+          var row = document.createElement("div");
+          row.className = "org-char-list";
+          org.chars.forEach(function (c) {
+            if (c.href) {
+              var a = document.createElement("a");
+              a.className = "org-char-chip";
+              a.href = c.href;
+              var av = document.createElement("img");
+              av.className = "org-char-avatar";
+              av.src = c.avatar;
+              av.alt = c.name;
+              av.width = 44;
+              av.height = 44;
+              av.loading = "lazy";
+              av.onerror = function () { this.onerror = null; this.src = parsed.fallbackAvatar; };
+              var sp = document.createElement("span");
+              sp.textContent = c.name;
+              a.appendChild(av);
+              a.appendChild(sp);
+              row.appendChild(a);
+            } else {
+              var chip = document.createElement("span");
+              chip.className = "org-char-chip is-static";
+              chip.textContent = c.name;
+              row.appendChild(chip);
+            }
+          });
+          addField(parsed.labels.chars, row);
+        }
+        if (org.region) {
+          var rp = document.createElement("p");
+          rp.textContent = org.region;
+          addField(parsed.labels.region, rp);
+        }
+        if (org.wiki && org.wiki.href) {
+          var wp = document.createElement("p");
+          var wa = document.createElement("a");
+          wa.href = org.wiki.href;
+          wa.textContent = org.wiki.label + " →";
+          wp.appendChild(wa);
+          addField(parsed.labels.wiki, wp);
+        }
+        backdrop.hidden = false;
+        document.body.style.overflow = "hidden";
+        modal.scrollTop = 0;
+        closeBtn.focus();
+      }
+      function closeOrg() {
+        if (backdrop.hidden) return;
+        backdrop.hidden = true;
+        document.body.style.overflow = "";
+        if (lastTrigger) lastTrigger.focus();
+      }
+      document.querySelectorAll("[data-org-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openOrg(btn.getAttribute("data-org-id"), btn);
+        });
+      });
+      closeBtn.addEventListener("click", closeOrg);
+      backdrop.addEventListener("click", function (e) {
+        if (e.target === backdrop) closeOrg();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !backdrop.hidden) closeOrg();
+        if (e.key === "Tab" && !backdrop.hidden) {
+          var focusables = modal.querySelectorAll("button, a[href], [tabindex]:not([tabindex=\"-1\"])");
+          if (!focusables.length) return;
+          var first = focusables[0], last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

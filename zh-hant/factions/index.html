@@ -299,6 +299,452 @@
         grid-template-columns: 1fr;
       }
     }
+
+    .org-logo-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .org-logo-grid.is-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .org-logo-card {
+      appearance: none;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 14px;
+      width: 100%;
+      padding: 18px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, #202024, #151518);
+      border: 1px solid var(--card-border);
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      scroll-margin-top: 96px;
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .org-logo-card:hover,
+    .org-logo-card:focus-visible {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+      outline: none;
+    }
+
+    .org-logo-plate {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 140px;
+      padding: 18px;
+      border-radius: 8px;
+      background: #f2f2ef;
+    }
+
+    .org-logo-plate.is-dark {
+      background: #111216;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .org-logo-plate.is-placeholder {
+      background: #1d1f26;
+      border: 1px dashed rgba(216, 184, 121, 0.42);
+    }
+
+    .org-logo-plate img {
+      max-width: 100%;
+      max-height: 96px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .org-logo-plate.is-placeholder img {
+      width: 52px;
+      height: 52px;
+    }
+
+    .org-logo-card-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .org-card-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.32;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .org-card-cat {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.25px;
+    }
+
+    .org-card-brief {
+      font-size: 12.5px;
+      color: #b7bac4;
+      line-height: 1.45;
+      margin: 2px 0 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .org-xref-bar {
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: #17181d;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      color: #d6d7dc;
+      scroll-margin-top: 96px;
+    }
+
+    .org-xref-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid rgba(216, 184, 121, 0.45);
+      border-radius: 6px;
+      padding: 6px 12px;
+      color: var(--gold);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .org-xref-btn:hover,
+    .org-xref-btn:focus-visible {
+      border-color: var(--gold);
+      background: rgba(216, 184, 121, 0.1);
+      outline: none;
+    }
+
+    .org-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(8, 9, 12, 0.78);
+      backdrop-filter: blur(4px);
+    }
+
+    .org-modal-backdrop[hidden] {
+      display: none !important;
+    }
+
+    .org-modal {
+      position: relative;
+      width: 100%;
+      max-width: 540px;
+      max-height: calc(100vh - 32px);
+      max-height: calc(100dvh - 32px);
+      overflow-y: auto;
+      padding: 24px;
+      border-radius: 14px;
+      background: #17181d;
+      border: 1px solid rgba(216, 184, 121, 0.42);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+
+    .org-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #22242c;
+      color: #ececef;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .org-modal-close:hover,
+    .org-modal-close:focus-visible {
+      border-color: var(--gold);
+      color: var(--gold);
+      outline: none;
+    }
+
+    .org-modal-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-right: 44px;
+      margin-bottom: 16px;
+    }
+
+    .org-modal-logo {
+      flex: 0 0 88px;
+      width: 88px;
+      height: 88px;
+      padding: 10px;
+      border-radius: 10px;
+      background: #f2f2ef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .org-modal-logo.is-dark {
+      background: #111216;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .org-modal-logo.is-placeholder {
+      background: #1d1f26;
+      border: 1px dashed rgba(216, 184, 121, 0.42);
+    }
+
+    .org-modal-logo img {
+      max-width: 100%;
+      max-height: 68px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .org-modal-logo.is-placeholder img {
+      width: 44px;
+      height: 44px;
+    }
+
+    .org-modal-title-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .org-modal-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .org-modal-body {
+      display: grid;
+      gap: 14px;
+      font-size: 14px;
+      color: #d6d7dc;
+      line-height: 1.65;
+    }
+
+    .org-modal-field {
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .org-modal-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .org-modal-field p {
+      margin: 0;
+    }
+
+    .org-modal-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 5px;
+    }
+
+    .org-modal-field a {
+      color: var(--gold);
+      text-decoration: underline;
+      text-decoration-color: rgba(216, 184, 121, 0.45);
+      text-underline-offset: 2px;
+    }
+
+    .org-modal-field a:hover {
+      color: #f3deb3;
+    }
+
+    .org-char-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .org-char-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 8px;
+      width: 108px;
+      padding: 12px 8px 10px;
+      border-radius: 12px;
+      background: #20222a;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #ececef;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      text-align: center;
+      text-decoration: none !important;
+      transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .org-char-chip > span {
+      width: 100%;
+      overflow-wrap: break-word;
+    }
+
+    a.org-char-chip:hover,
+    a.org-char-chip:focus-visible {
+      border-color: var(--gold);
+      background: rgba(216, 184, 121, 0.12);
+      color: var(--gold);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .org-char-chip.is-static {
+      justify-content: center;
+      padding: 10px 8px;
+      cursor: default;
+    }
+
+    .org-char-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      flex-shrink: 0;
+      background: #23252d;
+      border: 1px solid rgba(216, 184, 121, 0.35);
+      display: block;
+    }
+
+    @media (min-width: 901px) {
+      .org-logo-grid {
+        gap: 20px;
+      }
+
+      .org-logo-grid.is-cols-3 {
+        max-width: 860px;
+        margin-inline: auto;
+        gap: 22px;
+      }
+
+      .org-logo-card {
+        padding: 20px 18px 22px;
+        gap: 18px;
+        height: 100%;
+        min-height: 304px;
+      }
+
+      .org-logo-plate {
+        height: 160px;
+        padding: 20px;
+      }
+
+      .org-logo-plate img {
+        max-height: 112px;
+      }
+
+      .org-logo-plate.is-placeholder img {
+        width: 56px;
+        height: 56px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .org-logo-grid,
+      .org-logo-grid.is-cols-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .org-logo-card {
+        padding: 13px;
+        gap: 11px;
+      }
+
+      .org-logo-plate {
+        height: 116px;
+        padding: 14px;
+      }
+
+      .org-logo-plate img {
+        max-height: 82px;
+      }
+
+      .org-card-name {
+        font-size: 14px;
+      }
+
+      .org-modal {
+        padding: 20px 16px;
+      }
+
+      .org-modal-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .org-char-list {
+        gap: 10px;
+      }
+
+      .org-char-chip {
+        width: calc((100% - 20px) / 3);
+        padding: 10px 6px 9px;
+        font-size: 12px;
+      }
+
+      .org-char-avatar {
+        width: 56px;
+        height: 56px;
+      }
+    }
+
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -430,453 +876,289 @@
             <input id="faction-search" type="search" aria-label="依名稱或關鍵字篩選組織" placeholder="篩選混厄對策局、NCCA、LSA、Vault Security...">
           </div>
           <div class="filter-controls" role="group" aria-label="依組織分類篩選">
-            <button type="button" class="filter-pill is-active" data-filter="all">全部 (14)</button>
+            <button type="button" class="filter-pill is-active" data-filter="all">全部 (21)</button>
             <button type="button" class="filter-pill" data-filter="main-orgs">已公布組織 (3)</button>
-            <button type="button" class="filter-pill" data-filter="community-clients">社群與委託 (3)</button>
-            <button type="button" class="filter-pill" data-filter="worldbuilding-portals">網站與展示 (3)</button>
-            <button type="button" class="filter-pill" data-filter="lingyun-orgs">凌雲市 (5)</button>
+            <button type="button" class="filter-pill" data-filter="community-clients">社群與幫派 (3)</button>
+            <button type="button" class="filter-pill" data-filter="worldbuilding-portals">世界觀網站與展示 (3)</button>
+            <button type="button" class="filter-pill" data-filter="lingyun-orgs">凌雲市 (4)</button>
+            <button type="button" class="filter-pill" data-filter="nova-city-guide">其他新啟市 (8)</button>
           </div>
         </div>
         <div class="filter-meta">
-          <span>目前顯示 <strong id="visible-count">14</strong> 筆符合條件之條目，跨 <strong id="visible-sections">4</strong> 個區塊</span>
-          <span><a class="source-link" href="#official-references">查看官方參考來源&nbsp;↓</a></span>
+          <span>目前顯示 <strong id="visible-count">21</strong> 個組織，跨 <strong id="visible-sections">5</strong> 個區塊</span>
+          <span>點擊卡片檢視詳細資料 · <a class="source-link" href="#official-references">查看官方參考來源&nbsp;↓</a></span>
         </div>
       </section>
 
-      <!-- Section 1: Announced Organizations -->
       <section class="dir-section" id="main-orgs" data-section="main-orgs" aria-labelledby="main-orgs-heading">
         <div class="dir-section-head">
           <h2 id="main-orgs-heading">1. 已公布組織</h2>
-          <span>官方公告與角色簡介</span>
+          <span>新啟核心機構與委託方</span>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="acd" data-group="main-orgs" data-search="acd anti-chaos directorate 混厄對策局 隊長 辰宿 昭昭 塔菲 里希 新啟 nova city 特遣隊">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">已公布遊戲資訊</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">混厄對策局（ACD）</h3>
-              <span class="item-qty">新啟特遣隊</span>
-            </div>
-            <p class="item-desc">
-              致力於研究、調查與抑制混厄並保護平民的非政府、非營利組織。當隊長（男性<strong>辰宿</strong>或女性主角<strong>昭昭</strong>）與塔菲抵達新啟時機構正面臨解散危機，透過處理混厄事件、承接任務與累積社群能見度重建 ACD 為核心劇情前提之一。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>關聯角色：</strong><a href="/zh-hant/characters/captain.html">隊長／昭昭</a>、<a href="/zh-hant/characters/taffy.html">塔菲</a>、<a href="/zh-hant/characters/richie.html">里希</a></li>
-              <li><strong>劇情背景：</strong>開場危機詳見<a href="/zh-hant/missions/#nova-arrival">任務與委託</a></li>
-            </ul>
-            <div class="item-card-foot">
-              <span>官方角色簡介與部落格</span>
-              <a href="/zh-hant/characters/captain.html">隊長檔案 →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="ncca" data-group="main-orgs" data-search="ncca ncaa nova city crime agency 里希 執法 治安 拼寫差異">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">已公布遊戲資訊</span>
-              <span class="status-chip is-editorial">已標註拼寫差異</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">NCCA — Nova City Crime Agency</h3>
-              <span class="item-qty">執法機構</span>
-            </div>
-            <p class="item-desc">
-              負責巡邏、偵辦案件與維持治安的新啟執法機關，與<a href="/zh-hant/characters/richie.html">里希</a>關聯（同時協助 ACD 團隊）。多數官方資料（節慶貼文、里希簡介、商店頁面、PlayStation.Blog、2026 年 12 月總覽影片與武器美術圖）使用 <strong>NCCA</strong>，僅 2025 年 9 月 23 日預告貼文寫作 <strong>NCAA</strong>。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>關聯角色：</strong><a href="/zh-hant/characters/lykaia.html">萊卡婭</a>（統理長）、<a href="/zh-hant/characters/richie.html">里希</a>（執法官員）。</li>
-              <li><strong>關聯裝備：</strong>印有 NCCA 標誌之手槍見<a href="/zh-hant/weapons/#visual-richie-handgun">武器與裝備</a></li>
-            </ul>
-            <div class="item-card-foot">
-              <span>如實保留 NCCA / NCAA 拼寫對照</span>
-              <a href="/zh-hant/characters/richie.html">里希檔案 →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="cat-express" data-group="main-orgs" data-search="cat express 藍貓物流 任務 委託 組織 配送 快遞 物流">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">已公布遊戲資訊</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">藍貓物流（Cat Express）</h3>
-              <span class="item-qty">物流企業</span>
-            </div>
-            <p class="item-desc">
-              透過配送據點與車隊提供全城包裹及貨物運輸服務的物流公司。亦於 2025 年 9 月 23 日實機預告公告中與 NCAA、犬魔社（DK9）並列為玩家承接任務的組織之一。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>延伸參考：</strong>委託相關脈絡見<a href="/zh-hant/missions/#mission-clients">任務與委託</a></li>
-            </ul>
-            <div class="item-card-foot">
-              <span>新啟勢力指南・預告公告</span>
-              <a href="/zh-hant/missions/#mission-clients">任務委託方 →</a>
-            </div>
-          </article>
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="acd" data-group="main-orgs" data-search="acd a.c.d. anti-chaos directorate カオス対策局 카오스 대책국 混厄對策局 captain taffy richie nova city" data-org-id="acd" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/acd.webp" alt="混厄對策局（ACD） official logo" width="61" height="58" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">混厄對策局（ACD）</span>
+              <span class="org-card-cat">公部門機構</span>
+              <span class="org-card-brief">抑制混厄、面臨解散危機的非營利組織。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="ncca" data-group="main-orgs" data-search="ncca ncaa nova city crime agency 新啟巡察署 순찰청 richie lykaia law enforcement" data-org-id="ncca" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/ncca.webp" alt="NCCA — Nova City Crime Agency official logo" width="54" height="64" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">NCCA — Nova City Crime Agency</span>
+              <span class="org-card-cat">公部門機構</span>
+              <span class="org-card-brief">新啟巡邏、偵辦與治安維持執法機構。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="cat-express" data-group="main-orgs" data-search="cat express 藍貓運輸 캣 익스프레스 藍貓物流 logistics delivery courier" data-org-id="cat-express" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/cat-express.webp" alt="藍貓物流（Cat Express） official logo" width="132" height="64" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">藍貓物流（Cat Express）</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">覆蓋全城的包裹與貨物物流公司。</span>
+            </span>
+          </button>
         </div>
       </section>
 
-      <!-- Section 2: Community, Street & Name-Level Entries -->
       <section class="dir-section" id="community-clients" data-section="community-clients" aria-labelledby="community-clients-heading">
         <div class="dir-section-head">
-          <h2 id="community-clients-heading">2. 社群團體與名稱層級提及</h2>
-          <span>官方角色簡介與地點介紹</span>
+          <h2 id="community-clients-heading">2. 社群團體與街頭幫派</h2>
+          <span>官方簡介・勢力指南</span>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="yeet-squad" data-group="community-clients" data-search="yeet squad 踹飛小隊 塔菲 創始成員 百萬粉絲 福利">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">角色簡介</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">踹飛小隊（Yeet Squad）</h3>
-              <span class="item-qty">官方簡介團體</span>
-            </div>
-            <p class="item-desc">
-              登場於<a href="/zh-hant/characters/taffy.html">塔菲官方角色簡介</a>中的團體，簡介指出塔菲是創始成員，並希望在達成百萬粉絲後獲得相關福利。以下角色亦列於官方人物關係圖的「踹飛小隊」分組中（未推斷內部上下級關係）。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>官方關係圖成員：</strong><a href="/zh-hant/characters/taffy.html">塔菲</a>（創始成員）、<a href="/zh-hant/characters/captain.html">隊長</a>、<a href="/zh-hant/characters/shi-ye.html">時夜</a>、<a href="/zh-hant/characters/bai-jing.html">白靖</a>、<a href="/zh-hant/characters/fang-ye.html">方野</a>、<a href="/zh-hant/characters/you-zhi.html">柚枝</a>、<a href="/zh-hant/characters/cheng-niang.html">程釀</a>。</li>
-              <li><strong>補充說明：</strong>與 2026 年 12 月 7 日 PlayStation.Blog 所提隊長在網路爆紅的「Yeet Master」綽號為不同概念。</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>官方角色簡介</span>
-              <a href="/zh-hant/characters/taffy.html">塔菲檔案 →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="longqi-village" data-group="community-clients" data-search="longqi village 龍棲村 凌雲 lingyun 廟宇 魏瓔瓏 第21代 社群">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">角色與地點介紹</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">凌雲／龍棲村社群</h3>
-              <span class="item-qty">寺廟與在地社群</span>
-            </div>
-            <p class="item-desc">
-              與<a href="/zh-hant/characters/yinglong.html">魏瓔瓏</a>關聯的傳統聚落與寺廟社群。官方簡介稱她為「凌雲第 21 代主理人（Lingyun's 21st Director）」，負責管理寺廟，並提到村民視她為廟中孩子們的家長與龍棲村的女王。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>地理細節：</strong>景觀與原文用詞說明詳見<a href="/zh-hant/locations/#longqi-village">地圖與地點</a>。</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>官方簡介與地點文案</span>
-              <a href="/zh-hant/locations/#longqi-village">龍棲村 →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="dk9" data-group="community-clients" data-search="dk9 demon canine 犬魔社 街頭幫派 任務 委託 組織">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">已公布遊戲資訊</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">犬魔社（DK9）</h3>
-              <span class="item-qty">街頭幫派</span>
-            </div>
-            <p class="item-desc">
-              由無處可去者組成的新興街頭幫派，以自己的方式在城中立足。2025 年 9 月 23 日實機預告公告中亦列為玩家承接任務的組織之一。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>延伸參考：</strong>委託相關脈絡見<a href="/zh-hant/missions/#mission-clients">任務與委託</a></li>
-            </ul>
-            <div class="item-card-foot">
-              <span>新啟勢力指南・預告公告</span>
-              <a href="/zh-hant/missions/#mission-clients">任務委託方 →</a>
-            </div>
-          </article>
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="yeet-squad" data-group="community-clients" data-search="yeet squad 踹飛小隊 킥 스쿼드 taffy captain shi ye bai jing fang ye you zhi cheng niang" data-org-id="yeet-squad" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-placeholder">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/></svg>" alt="踹飛小隊（Yeet Squad） — 官方尚未發布獨立標誌" width="40" height="40" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">踹飛小隊（Yeet Squad）</span>
+              <span class="org-card-cat">社群團體</span>
+              <span class="org-card-brief">塔菲創始成員身分所屬之團體。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="longqi-village" data-group="community-clients" data-search="longqi village 龍棲村 용서촌 temple yinglong lingyun" data-org-id="longqi-village" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-placeholder">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/></svg>" alt="凌雲／龍棲村社群 — 官方尚未發布獨立標誌" width="40" height="40" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">凌雲／龍棲村社群</span>
+              <span class="org-card-cat">在地社群</span>
+              <span class="org-card-brief">魏瓔瓏守護的傳統茶鄉與寺廟社群。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="dk9" data-group="community-clients" data-search="dk9 demon canine 견마파 犬魔社 street gang mission client" data-org-id="dk9" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/dk9.webp" alt="犬魔社（DK9） official logo" width="89" height="103" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">犬魔社（DK9）</span>
+              <span class="org-card-cat">街頭幫派</span>
+              <span class="org-card-brief">由無處可去者組成的新興街頭幫派。</span>
+            </span>
+          </button>
         </div>
       </section>
 
-      <!-- Section 3: Official In-Universe Worldbuilding Portals & Showcase -->
       <section class="dir-section" id="worldbuilding-portals" data-section="worldbuilding-portals" aria-labelledby="worldbuilding-portals-heading">
         <div class="dir-section-head">
           <h2 id="worldbuilding-portals-heading">3. 世界觀網站與展示內容</h2>
-          <span>官方網站</span>
+          <span>獨立互動網站・展示集團</span>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="lsa" data-group="worldbuilding-portals" data-search="lsa lingjing supervisory agency 靈境管理局 重霄 明浦區 網站 異常人才 混厄事務">
-            <div class="item-card-badges">
-              <span class="status-chip is-lore">世界觀互動網站</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">靈境管理局（LSA）</h3>
-              <span class="item-qty">重霄 · 明浦區</span>
-            </div>
-            <p class="item-desc">
-              以 重霄市異常人才與混厄事務處理平台 形式對外公開。官方明浦區地點文案描述其為重霄的靈境與混厄監管機構，負責靈境調查、混厄事務處理、舉辦異常人才檢定並兼任就業媒合機構。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>網站案件：</strong>全數 10 筆已結案市民通報收錄於<a href="/zh-hant/missions/#lsa-portal-cases">任務與委託</a>。</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>世界觀網站＋地點介紹</span>
-              <a href="/zh-hant/missions/#lsa-portal-cases">LSA 案件通報 →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="vault-security" data-group="worldbuilding-portals" data-search="vault security vault dynamics group 新啟 nova city 防護 合約 a-1 a-2 a-3 網站">
-            <div class="item-card-badges">
-              <span class="status-chip is-lore">世界觀互動網站</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Vault Security</h3>
-              <span class="item-qty">VAULT Dynamics Group</span>
-            </div>
-            <p class="item-desc">
-              官方獨立世界觀網站（anantagame.com/vaultsecurity/）將 Vault Security 定位為 VAULT Dynamics Group 旗下子公司，於新啟經營涵蓋 <code>//A-1</code> 至 <code>//A-3</code> 等級之武裝私人防護業務。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>網站細節：</strong>合約分級詳見<a href="/zh-hant/missions/#vault-security-contracts">任務與委託</a>；裝備相關記載見<a href="/zh-hant/weapons/#vault-security-a3">武器與裝備</a>。</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>世界觀網站素材</span>
-              <a href="/zh-hant/missions/#vault-security-contracts">合約分級 →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="reign" data-group="worldbuilding-portals" data-search="reign construction reign group 新啟 nova city 財團 夕速區 veluxity zone 展示">
-            <div class="item-card-badges">
-              <span class="status-chip is-showcase">世界觀展示內容</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Reign Construction / Reign Group</h3>
-              <span class="item-qty">新啟財團</span>
-            </div>
-            <p class="item-desc">
-              出現於夕速區（Veluxity Zone）展示區塊中，為新啟規模最大的財團，業務涵蓋房地產投資、開發、銷售與交易，以及全市建築工地。官網同時使用「Reign Construction」與「Reign Group」。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>關聯區域：</strong>記載於<a href="/zh-hant/locations/#veluxity-zone">夕速區</a>展示說明中。</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>官方展示文案</span>
-              <a href="/zh-hant/locations/#veluxity-zone">夕速區 →</a>
-            </div>
-          </article>
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="lsa" data-group="worldbuilding-portals" data-search="lsa lingjing supervisory agency 霊境管理局 영경 관리국 靈境管理局 chongxiao mingpu lingyun" data-org-id="lsa" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/lsa.webp" alt="靈境管理局（LSA） official logo" width="65" height="62" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">靈境管理局（LSA）</span>
+              <span class="org-card-cat">公共機構</span>
+              <span class="org-card-brief">凌雲市混厄與靈境專責官方機構。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="vault-security" data-group="worldbuilding-portals" data-search="vault security dynamics group nova city protection contract a-1 a-2 a-3" data-org-id="vault-security" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-dark">
+              <img src="/assets/images/factions/vault-security.webp" alt="Vault Security official logo" width="134" height="33" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Vault Security</span>
+              <span class="org-card-cat">私人保全</span>
+              <span class="org-card-brief">VAULT Dynamics Group 旗下武裝保全部門。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="reign" data-group="worldbuilding-portals" data-search="reign construction reign group nova city conglomerate veluxity zone real estate" data-org-id="reign" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/reign-group.webp" alt="Reign Construction / Reign Group official logo" width="135" height="61" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Reign Construction / Reign Group</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">新啟最大房地產與建設財團。</span>
+            </span>
+          </button>
         </div>
-
         <div class="supporting-note">
-          <strong>其他提及團體與品牌：</strong>
-          <strong>ParaBoar</strong>（<a href="/zh-hant/locations/#veluxity-zone">夕速區</a>）、
-          <strong>Fubao Food</strong>（<a href="/zh-hant/items/#fubao-food">道具與資源</a>）、
-          <strong>Aerie Bank 與 Saturn Entertainment</strong>（<a href="/zh-hant/locations/#landmarks">地點地標</a>），以及
-          <strong>Aura Dynamics</strong>（<a href="/zh-hant/missions/#visual-missions-keyart">任務與委託</a>）。
+          <strong>其他提及團體與子品牌：</strong><strong>ParaBoar</strong>（<a href="/zh-hant/locations/#veluxity-zone">夕速區</a>）、<strong>Fubao Food</strong>（<a href="/zh-hant/items/#fubao-food">道具與資源</a>）、<strong>Aerie Bank</strong>（<strong>Leonas Enterprises</strong> 旗下子品牌）、<strong>Aura Dynamics</strong>（<a href="/zh-hant/missions/#visual-missions-keyart">任務</a>）。
         </div>
       </section>
 
-      <!-- Section 4: Lingyun City Organizations -->
       <section class="dir-section" id="lingyun-orgs" data-section="lingyun-orgs" aria-labelledby="lingyun-orgs-heading">
         <div class="dir-section-head">
-          <h2 id="lingyun-orgs-heading">4. 凌雲市組織（五個組織）</h2>
-          <span>官方英文來源：Guide to Lingyun City Factions</span>
+          <h2 id="lingyun-orgs-heading">4. 凌雲市組織</h2>
+          <span>官方凌雲市勢力指南</span>
         </div>
+        <div class="org-logo-grid">
+          <button type="button" class="org-logo-card" id="lakefront-institute" data-group="lingyun-orgs" data-search="lakefront institute 鏡湖学院 경호학원 weilan lake lingyun city chongxiao" data-org-id="lakefront-institute" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/lakefront-institute.webp" alt="Lakefront Institute official logo" width="88" height="67" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Lakefront Institute</span>
+              <span class="org-card-cat">公共機構</span>
+              <span class="org-card-brief">坐落於未瀾湖畔的知名學術機構。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="lingyun-sentinels" data-group="lingyun-orgs" data-search="lingyun sentinels 凌雲城安 능운 성안 chongxiao lingyun city traffic peace" data-org-id="lingyun-sentinels" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/lingyun-sentinels.webp" alt="Lingyun Sentinels official logo" width="157" height="74" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Lingyun Sentinels</span>
+              <span class="org-card-cat">公共機構</span>
+              <span class="org-card-brief">重霄市治安、交通與輕度混厄應對機構。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="zenith-project" data-group="lingyun-orgs" data-search="zenith project 雲宙計画 제니스 프로젝트 雲宙計劃 mingpu district lingyun robots drones" data-org-id="zenith-project" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/zenith-project.webp" alt="雲宙計劃（ZENITH PROJECT） official logo" width="130" height="123" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">雲宙計劃（ZENITH PROJECT）</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">研發機器人與無人機的科技企業。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="northman-film" data-group="lingyun-orgs" data-search="northman film n.b. studios 北方兄弟映画 노던 브라더스 픽처스 北方兄弟影視 fang ye" data-org-id="northman-film" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/northman-film-nb-studios.webp" alt="北方兄弟影視（Northman Film） official logo" width="100" height="80" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">北方兄弟影視（Northman Film）</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">擁有片場與藝人陣容的影視娛樂公司。</span>
+            </span>
+          </button>
+        </div>
+        <div class="org-xref-bar" id="lingyun-lsa">
+          <span><strong>靈境管理局（LSA）</strong>亦列於凌雲市勢力指南（明浦區）。</span>
+          <button type="button" class="org-xref-btn" data-org-id="lsa">檢視 LSA 詳情 →</button>
+        </div>
+      </section>
 
-        <div class="item-grid">
-          <article class="item-card" id="lakefront-institute" data-group="lingyun-orgs" data-search="lakefront institute public agency 未瀾湖 凌雲 重霄">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">官方英文指南</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Lakefront Institute</h3>
-              <span class="item-qty">凌雲市 · 未瀾湖</span>
-            </div>
-            <p class="item-desc">
-              官方英文「Guide to Lingyun City Factions」介紹為位於<a href="/zh-hant/locations/#weilan-lake">未瀾湖</a>畔、結合教學與研究的知名學術機構（Public Agency）。
-            </p>
-            <div class="item-card-foot"><span>官方英文來源</span></div>
-          </article>
-
-          <article class="item-card" id="lingyun-lsa" data-group="lingyun-orgs" data-search="lsa lingjing supervisory agency 靈境管理局 凌雲 重霄 明浦區">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">公共機構</span>
-              <span class="status-chip is-lore">世界觀互動網站</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">靈境管理局（LSA）</h3>
-              <span class="item-qty">凌雲市 · 明浦區</span>
-            </div>
-            <p class="item-desc">
-              凌雲市負責處理混厄事件、記錄靈境並提供異常人才認證與安全指導的官方機構（官方指南）。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>完整條目：</strong>詳見<a href="#lsa">第 3 區靈境管理局網站條目</a>與<a href="/zh-hant/missions/#lsa-portal-cases">LSA 案件通報</a>。</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>已核對官方網站</span>
-              <a href="#lsa">網站細節 →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="lingyun-sentinels" data-group="lingyun-orgs" data-search="lingyun sentinels public agency 凌雲 重霄 治安">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">官方英文指南</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Lingyun Sentinels</h3>
-              <span class="item-qty">凌雲市 · 重霄</span>
-            </div>
-            <p class="item-desc">
-              官方英文「Guide to Lingyun City Factions」介紹為<a href="/zh-hant/locations/#cities">重霄</a>維護公共安全與秩序、管理交通、處理糾紛並應對輕微混厄事件的官方機構（Public Agency）。
-            </p>
-            <div class="item-card-foot"><span>官方英文來源</span></div>
-          </article>
-
-          <article class="item-card" id="zenith-project" data-group="lingyun-orgs" data-search="zenith project 雲宙計劃 雲宙大樓 宙合園 凌雲 重霄 明浦區 機器人 無人機">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">商業組織</span>
-              <span class="status-chip is-lore">世界觀互動網站</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">雲宙計劃（ZENITH PROJECT）</h3>
-              <span class="item-qty">凌雲市 · 明浦區</span>
-            </div>
-            <p class="item-desc">
-              研發與製造機器人、無人機等智慧設備的科技企業（官方指南）。官方網站展示 <code>雲遞 · C3</code>、<code>雲巡 · U8</code>、<code>天樞 · X6</code>、<code>雲逐 · Z5</code> 與「宙合園」；<a href="/zh-hant/locations/#mingpu-district">明浦區</a>文案亦提及「雲宙大樓」。
-            </p>
-            <div class="item-card-foot"><span>已核對官方網站</span></div>
-          </article>
-
-          <article class="item-card" id="northman-film" data-group="lingyun-orgs" data-search="北方兄弟影視 northman film n.b. studios 方野 fang ye 凌雲 重霄">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">商業組織</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">北方兄弟影視（Northman Film）</h3>
-              <span class="item-qty">凌雲市 · N.B. Studios</span>
-            </div>
-            <p class="item-desc">
-              擁有自有片場並管理藝人陣容的影視娛樂公司（英文：Northman Film）。官方繁體中文角色卡確認<a href="/zh-hant/characters/fang-ye.html">方野（Fang Ye）</a>為旗下大明星。
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>關聯角色：</strong><a href="/zh-hant/characters/fang-ye.html">方野（Fang Ye）</a>（官方尚未公布是否可操作）</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>官方角色卡＋指南</span>
-              <a href="/zh-hant/characters/fang-ye.html">方野檔案 →</a>
-            </div>
-          </article>
+      <section class="dir-section" id="nova-city-guide" data-section="nova-city-guide" aria-labelledby="nova-city-guide-heading">
+        <div class="dir-section-head">
+          <h2 id="nova-city-guide-heading">5. 其他新啟市組織</h2>
+          <span>官方指南・8 個組織</span>
+        </div>
+        <p class="item-desc" style="margin:0 0 16px;">點擊任一卡片即可檢視標誌、主要職能、已確認關聯角色與所屬區域。</p>
+        <div class="org-logo-grid">
+          <button type="button" class="org-logo-card" id="eonbug" data-group="nova-city-guide" data-search="eonbug hacker group forum 駭客 ハッカー 해커" data-org-id="eonbug" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/eonbug.webp" alt="EonBug official logo" width="76" height="83" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">EonBug</span>
+              <span class="org-card-cat">駭客團體</span>
+              <span class="org-card-brief">經營線上論壇的網路駭客團體。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="saturn-entertainment" data-group="nova-city-guide" data-search="saturn entertainment neutraman media film tv music" data-org-id="saturn-entertainment" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/saturn-entertainment.webp" alt="Saturn Entertainment official logo" width="149" height="60" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Saturn Entertainment</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">《NeutraMan》所屬影視娛樂傳媒。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="woolly-workshop" data-group="nova-city-guide" data-search="woolly workshop 子羊工房 mechanika inventions upgrades" data-org-id="woolly-workshop" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/woolly-workshop.webp" alt="Woolly Workshop official logo" width="71" height="84" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Woolly Workshop</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">Mechanika 經營的發明與升級工坊。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="solution-pawn" data-group="nova-city-guide" data-search="solution pawn emporium second-hand shop" data-org-id="solution-pawn" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/solution-pawn.webp" alt="Solution Pawn official logo" width="103" height="101" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Solution Pawn</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">販售特色二手商品的當鋪。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="shannon-dairy" data-group="nova-city-guide" data-search="shannon dairy milk super delivery" data-org-id="shannon-dairy" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/shannon-dairy.webp" alt="Shannon Dairy official logo" width="103" height="101" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Shannon Dairy</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">承接「Super Delivery」的乳業公司。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="marine-mechworks" data-group="nova-city-guide" data-search="marine mechworks shipbuilding heavy industry" data-org-id="marine-mechworks" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/marine-mechworks.webp" alt="Marine MechWorks official logo" width="91" height="91" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Marine MechWorks</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">具備完整供應鏈的老牌造船龍頭。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="leonas-enterprises" data-group="nova-city-guide" data-search="leonas enterprises aerie bank conglomerate finance" data-org-id="leonas-enterprises" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/leonas-enterprises.webp" alt="Leonas Enterprises official logo" width="91" height="90" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Leonas Enterprises</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">旗下擁有 Aerie Bank 的大型集團。</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="youth-employment" data-group="nova-city-guide" data-search="youth employment agency likka jobs cleanup" data-org-id="youth-employment" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="/assets/images/factions/youth-employment.webp" alt="Youth Employment Agency official logo" width="101" height="98" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Youth Employment Agency</span>
+              <span class="org-card-cat">企業</span>
+              <span class="org-card-brief">由 Likka 經營的人力仲介。</span>
+            </span>
+          </button>
         </div>
       </section>
 
       <div id="empty-state" class="empty-state" hidden>
-        <p>目前沒有符合篩選條件的組織。</p>
-        <button type="button" class="reset-btn" id="reset-filters">重設篩選條件</button>
+        <p>找不到符合條件的組織。</p>
+        <button type="button" class="reset-btn" id="reset-filters">重設篩選</button>
       </div>
 
-      <!-- Section 5: FAQ -->
-            <section class="dir-section" id="nova-city-guide" aria-labelledby="nova-city-guide-heading">
-        <div class="dir-section-head">
-          <h2 id="nova-city-guide-heading">新啟勢力指南（官方 13 個組織）</h2>
-          <span>官方指南</span>
-        </div>
-        <p class="item-desc" style="margin:0 0 16px;">完整收錄官方《Guide to Nova City Factions》13 個組織（公部門、企業、駭客團體與街頭幫派）。註：未發布繁中譯名者沿用英文原名，已列於上方區塊之 5 個組織改以索引連結呈現。</p>
-        <div class="item-grid">
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Nova City Crime Agency (NCCA)</h3>
-              <span class="item-qty">公部門機構</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#ncca">檢視完整介紹 ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Anti-Chaos Directorate (ACD)</h3>
-              <span class="item-qty">公部門機構</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#acd">檢視完整介紹 ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Cat Express（藍貓物流）</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#cat-express">檢視完整介紹 ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">EonBug</h3>
-              <span class="item-qty">駭客團體</span>
-            </div>
-            <p class="item-desc">活躍於網路世界的駭客組織，設有供成員交流、交易與取得情報的論壇。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Saturn Entertainment</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">製作影視、音樂與娛樂內容的傳媒公司，特攝作品《NeutraMan》近期相當受歡迎。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Woolly Workshop</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">由 Mechanika 與機械小羊夥伴經營的發明、手作與升級工坊。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Solution Pawn</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">販售各類二手物品的特色當鋪，與老闆熟識後可接觸較「特別」的商品。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Shannon Dairy</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">以香濃牛奶聞名並承接高難度「Super Delivery」訂單的乳業公司。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Marine MechWorks</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">擁有完整供應鏈的老牌造船製造商，為新啟工業領域龍頭。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Leonas Enterprises</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">Leonas 家族旗下大型企業集團，擁有 Aerie Bank 並在金融商界極具影響力。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Youth Employment Agency</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <p class="item-desc">由 Likka 經營的人力仲介，從市容清潔到探索未知邊界的工作皆有媒合。</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Demon Canine (DK9)</h3>
-              <span class="item-qty">街頭幫派</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#dk9">檢視完整介紹 ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Reign Group</h3>
-              <span class="item-qty">企業</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#reign">檢視完整介紹 ↑</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-<section class="dir-section" id="faq" aria-labelledby="faq-heading">
+      <section class="dir-section" id="faq" aria-labelledby="faq-heading">
         <div class="dir-section-head">
           <h2 id="faq-heading">5. 陣營常見問題</h2>
           <span>官方英文證據摘要</span>
@@ -1085,5 +1367,145 @@
     })();
   </script>
   <script src="/assets/search/search.js?v=20261229-rg1" defer></script>
+  <div class="org-modal-backdrop" id="org-modal-backdrop" hidden>
+    <div class="org-modal" id="org-modal" role="dialog" aria-modal="true" aria-labelledby="org-modal-title" tabindex="-1">
+      <button type="button" class="org-modal-close" id="org-modal-close" aria-label="關閉組織詳細資料">×</button>
+      <div class="org-modal-header">
+        <div class="org-modal-logo" id="org-modal-logo-plate"><img id="org-modal-img" src="" alt=""></div>
+        <div class="org-modal-title-wrap">
+          <h3 class="org-modal-title" id="org-modal-title"></h3>
+          <span class="org-card-cat" id="org-modal-cat"></span>
+        </div>
+      </div>
+      <div class="org-modal-body" id="org-modal-body"></div>
+    </div>
+  </div>
+  <script id="org-modal-data" type="application/json">{"labels": {"intro": "簡介", "func": "主要職能", "chars": "已確認關聯角色", "region": "所屬區域", "wiki": "對應頁面"}, "fallbackAvatar": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none'><rect width='48' height='48' rx='24' fill='%2323252d'/><circle cx='24' cy='18' r='8' fill='%23545866'/><path d='M10 42c1.5-8.5 7-13 14-13s12.5 4.5 14 13' fill='%23545866'/><\/svg>", "orgs": {"acd": {"name": "混厄對策局（ACD）", "cat": "公部門機構", "logo": "/assets/images/factions/acd.webp", "alt": "混厄對策局（ACD） official logo", "w": 61, "h": 58, "variant": "light", "intro": "致力於研究、調查與抑制混厄並保護平民的非政府、非營利組織。隊長與塔菲抵達新啟時機構正面臨解散危機。", "functions": ["調查與抑制混厄事件", "保護平民並降低混厄危害", "透過任務與社群能見度推動重建"], "region": "新啟市", "chars": [{"name": "隊長／昭昭", "avatar": "/images/characters/captain.webp", "href": "/zh-hant/characters/captain.html"}, {"name": "塔菲", "avatar": "/images/characters/taffy.webp", "href": "/zh-hant/characters/taffy.html"}, {"name": "里希", "avatar": "/images/characters/richie.webp", "href": "/zh-hant/characters/richie.html"}], "wiki": {"href": "/zh-hant/missions/#nova-arrival", "label": "開場危機（任務）"}}, "ncca": {"name": "NCCA — Nova City Crime Agency", "cat": "公部門機構", "logo": "/assets/images/factions/ncca.webp", "alt": "NCCA — Nova City Crime Agency official logo", "w": 54, "h": 64, "variant": "light", "intro": "與萊卡婭及里希關聯的新啟執法機關（里希同時協助 ACD）。註：多數官方資料使用 NCCA，僅 2025-09-23 預告貼文寫作 NCAA。", "functions": ["執行巡邏與偵辦案件", "處理違法行為並維持治安", "守護市民日常生活安全"], "region": "新啟市", "chars": [{"name": "萊卡婭", "avatar": "/images/characters/lykaia.webp", "href": "/zh-hant/characters/lykaia.html"}, {"name": "里希", "avatar": "/images/characters/richie.webp", "href": "/zh-hant/characters/richie.html"}], "wiki": {"href": "/zh-hant/weapons/#visual-richie-handgun", "label": "NCCA 手槍（武器）"}}, "cat-express": {"name": "藍貓物流（Cat Express）", "cat": "企業", "logo": "/assets/images/factions/cat-express.webp", "alt": "藍貓物流（Cat Express） official logo", "w": 132, "h": 64, "variant": "light", "intro": "透過配送據點與車隊提供全城運輸服務的物流公司，並於 2025-09-23 實機預告列為任務委託組織。", "functions": ["透過人員、據點與車隊配送全城包裹貨物", "任務委託組織之一"], "region": "新啟市", "wiki": {"href": "/zh-hant/missions/#mission-clients", "label": "任務委託方（任務）"}}, "yeet-squad": {"name": "踹飛小隊（Yeet Squad）", "cat": "社群團體", "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/><\/svg>", "alt": "踹飛小隊（Yeet Squad） — 官方尚未發布獨立標誌", "w": 40, "h": 40, "variant": "placeholder", "intro": "記載於塔菲官方簡介中，目標累積百萬粉絲以獲得福利；下方成員依據官方關係圖分組收錄（不推測內部職級）。", "functions": ["塔菲官方簡介與官方關係圖分組團體"], "region": "新啟市", "chars": [{"name": "塔菲", "avatar": "/images/characters/taffy.webp", "href": "/zh-hant/characters/taffy.html"}, {"name": "隊長／昭昭", "avatar": "/images/characters/captain.webp", "href": "/zh-hant/characters/captain.html"}, {"name": "時夜", "avatar": "/images/characters/shi-ye.webp", "href": "/zh-hant/characters/shi-ye.html"}, {"name": "白靖", "avatar": "/images/characters/bai-jing.webp", "href": "/zh-hant/characters/bai-jing.html"}, {"name": "方野", "avatar": "/images/characters/fang-ye.webp", "href": "/zh-hant/characters/fang-ye.html"}, {"name": "柚枝", "avatar": "/images/characters/you-zhi.webp", "href": "/zh-hant/characters/you-zhi.html"}, {"name": "程釀", "avatar": "/images/characters/cheng-niang.webp", "href": "/zh-hant/characters/cheng-niang.html"}], "wiki": {"href": "/zh-hant/characters/relationships/", "label": "角色關係圖譜"}}, "longqi-village": {"name": "凌雲／龍棲村社群", "cat": "在地社群", "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/><\/svg>", "alt": "凌雲／龍棲村社群 — 官方尚未發布獨立標誌", "w": 40, "h": 40, "variant": "placeholder", "intro": "與魏瓔瓏關聯的傳統村落與寺廟社群；官方簡介稱其為「凌雲第 21 代主理人」，負責管理寺廟並守護龍棲村居民與孩童。", "functions": ["保留白磚黑瓦的傳統生活風貌", "以魏瓔瓏管理的寺廟為核心"], "region": "重霄 · 龍棲村", "chars": [{"name": "魏瓔瓏", "avatar": "/images/characters/yinglong.webp", "href": "/zh-hant/characters/yinglong.html"}], "wiki": {"href": "/zh-hant/locations/#longqi-village", "label": "龍棲村（地圖與地點）"}}, "dk9": {"name": "犬魔社（DK9）", "cat": "街頭幫派", "logo": "/assets/images/factions/dk9.webp", "alt": "犬魔社（DK9） official logo", "w": 89, "h": 103, "variant": "light", "intro": "由無處可去者組成、以自身方式在城中立足的新興街頭幫派，並於 2025-09-23 預告列為任務委託組織之一。", "functions": ["新啟市新興街頭幫派", "任務委託組織之一"], "region": "新啟市", "wiki": {"href": "/zh-hant/missions/#mission-clients", "label": "任務委託方（任務）"}}, "lsa": {"name": "靈境管理局（LSA）", "cat": "公共機構", "logo": "/assets/images/factions/lsa.webp", "alt": "靈境管理局（LSA） official logo", "w": 65, "h": 62, "variant": "light", "intro": "位於重霄・凌雲明浦區的官方混厄與靈境監管機構，另設有獨立世界觀互動網站。", "functions": ["處理混厄事件與記錄靈境資料", "辦理異常人才認證考試與安全指引", "提供就業媒合與市民通報案件紀錄"], "region": "重霄・凌雲（明浦區）", "wiki": {"href": "/zh-hant/missions/#lsa-portal-cases", "label": "LSA 通報案件（任務）"}}, "vault-security": {"name": "Vault Security", "cat": "私人保全", "logo": "/assets/images/factions/vault-security.webp", "alt": "Vault Security official logo", "w": 134, "h": 33, "variant": "dark", "intro": "透過獨立世界觀網站呈現的私人保全機構，隸屬於 VAULT Dynamics Group。", "functions": ["提供 //A-1 至 //A-3 三級防護合約", "執行專案前安全評估與倉儲／運輸巡邏", "調度超過 200 輛裝甲與戰術車輛"], "region": "新啟市", "wiki": {"href": "/zh-hant/missions/#vault-security-contracts", "label": "防護合約（任務）"}}, "reign": {"name": "Reign Construction / Reign Group", "cat": "企業", "logo": "/assets/images/factions/reign-group.webp", "alt": "Reign Construction / Reign Group official logo", "w": 135, "h": 61, "variant": "light", "intro": "出現於夕速區展示與官方勢力指南中，為新啟規模最大的企業集團。官方資料同時使用兩種名稱。", "functions": ["房地產投資、開發、銷售與交易", "橫跨新啟市的建築工地與房地產機構"], "region": "新啟市", "wiki": {"href": "/zh-hant/locations/#veluxity-zone", "label": "夕速區（地圖與地點）"}}, "lakefront-institute": {"name": "Lakefront Institute", "cat": "公共機構", "logo": "/assets/images/factions/lakefront-institute.webp", "alt": "Lakefront Institute official logo", "w": 88, "h": 67, "variant": "light", "intro": "位於未瀾湖畔的知名學術機構，是凌雲地區追求教育與探索未來的重要據點。", "functions": ["結合教學、研究與開放理念"], "region": "重霄・凌雲（未瀾湖）", "wiki": {"href": "/zh-hant/locations/#weilan-lake", "label": "未瀾湖（地圖與地點）"}}, "lingyun-sentinels": {"name": "Lingyun Sentinels", "cat": "公共機構", "logo": "/assets/images/factions/lingyun-sentinels.webp", "alt": "Lingyun Sentinels official logo", "w": 157, "h": 74, "variant": "light", "intro": "重霄市負責維護和平與穩定的官方公共安全機構。", "functions": ["維持公共秩序與交通管理", "處理衝突與回應輕度混厄事件"], "region": "重霄・凌雲", "wiki": {"href": "/zh-hant/locations/#chongxiao", "label": "重霄（地圖與地點）"}}, "zenith-project": {"name": "雲宙計劃（ZENITH PROJECT）", "cat": "企業", "logo": "/assets/images/factions/zenith-project.webp", "alt": "雲宙計劃（ZENITH PROJECT） official logo", "w": 130, "h": 123, "variant": "light", "intro": "產品遍布凌雲街頭、形塑都市未來感的科技公司；明浦區介紹亦提及 Zenith Tower。", "functions": ["研發並製造機器人與無人機等智慧裝置", "展示 YunDi · C3、YunXun · U8、Dubhe · X6、YunZhu · Z5 與 Zenith Park"], "region": "重霄・凌雲（明浦區）", "wiki": {"href": "/zh-hant/locations/#mingpu-district", "label": "明浦區（地圖與地點）"}}, "northman-film": {"name": "北方兄弟影視（Northman Film）", "cat": "企業", "logo": "/assets/images/factions/northman-film-nb-studios.webp", "alt": "北方兄弟影視（Northman Film） official logo", "w": 100, "h": 80, "variant": "light", "intro": "活躍於電影、電視與表演藝術的娛樂公司；此處顯示標誌為其旗下製作片場子品牌「N.B. Studios」之官方標誌。", "functions": ["擁有自有片場（N.B. Studios）並經營藝人陣容", "從事影視製作與表演藝術"], "region": "重霄・凌雲", "chars": [{"name": "方野", "avatar": "/images/characters/fang-ye.webp", "href": "/zh-hant/characters/fang-ye.html"}]}, "eonbug": {"name": "EonBug", "cat": "駭客團體", "logo": "/assets/images/factions/eonbug.webp", "alt": "EonBug official logo", "w": 76, "h": 83, "variant": "light", "intro": "活躍於網路世界、動向常受新啟市民關注的駭客團體。", "functions": ["經營供成員交流、交易與取得情報的線上論壇"], "region": "新啟市"}, "saturn-entertainment": {"name": "Saturn Entertainment", "cat": "企業", "logo": "/assets/images/factions/saturn-entertainment.webp", "alt": "Saturn Entertainment official logo", "w": 149, "h": 60, "variant": "light", "intro": "匯聚導演、演員等創作者、塑造新啟流行文化風貌的傳媒公司。", "functions": ["製作影視、音樂與娛樂內容", "代表熱門特攝作品《NeutraMan》"], "region": "新啟市"}, "woolly-workshop": {"name": "Woolly Workshop", "cat": "企業", "logo": "/assets/images/factions/woolly-workshop.webp", "alt": "Woolly Workshop official logo", "w": 71, "h": 84, "variant": "light", "intro": "由 Mechanika 與機械小羊夥伴共同經營、承接各類委託的工坊。", "functions": ["發明、手作與升級改造"], "region": "新啟市", "chars": [{"name": "Mechanika", "avatar": "/images/characters/mechanika.webp", "href": "/zh-hant/characters/mechanika.html"}]}, "solution-pawn": {"name": "Solution Pawn", "cat": "企業", "logo": "/assets/images/factions/solution-pawn.webp", "alt": "Solution Pawn official logo", "w": 103, "h": 101, "variant": "light", "intro": "販售各式二手物品、作風獨特的新啟特色當鋪。", "functions": ["二手商品交易（與老闆熟識後可接觸較「特別」的商品）"], "region": "新啟市"}, "shannon-dairy": {"name": "Shannon Dairy", "cat": "企業", "logo": "/assets/images/factions/shannon-dairy.webp", "alt": "Shannon Dairy official logo", "w": 103, "h": 101, "variant": "light", "intro": "以香濃牛奶聞名新啟的乳業公司。", "functions": ["乳品銷售與配送", "承接高難度「Super Delivery」訂單"], "region": "新啟市"}, "marine-mechworks": {"name": "Marine MechWorks", "cat": "企業", "logo": "/assets/images/factions/marine-mechworks.webp", "alt": "Marine MechWorks official logo", "w": 91, "h": 91, "variant": "light", "intro": "見證新啟發展的老牌工業龍頭企業。", "functions": ["擁有完整自主供應鏈的造船與製造業務"], "region": "新啟市"}, "leonas-enterprises": {"name": "Leonas Enterprises", "cat": "企業", "logo": "/assets/images/factions/leonas-enterprises.webp", "alt": "Leonas Enterprises official logo", "w": 91, "h": 90, "variant": "light", "intro": "在金融與商界具高度影響力的 Leonas 家族大型集團。", "functions": ["旗下擁有多角化企業，包含 Aerie Bank"], "region": "新啟市"}, "youth-employment": {"name": "Youth Employment Agency", "cat": "企業", "logo": "/assets/images/factions/youth-employment.webp", "alt": "Youth Employment Agency official logo", "w": 101, "h": 98, "variant": "light", "intro": "由 Likka 經營的人力仲介，媒合新啟各類工作機會。", "functions": ["從市容清潔到探索未知邊界的工作皆有媒合"], "region": "新啟市", "chars": [{"name": "Likka"}]}}}</script>
+  <script>
+    (function () {
+      var dataEl = document.getElementById("org-modal-data");
+      var backdrop = document.getElementById("org-modal-backdrop");
+      var modal = document.getElementById("org-modal");
+      var closeBtn = document.getElementById("org-modal-close");
+      var logoPlate = document.getElementById("org-modal-logo-plate");
+      var titleEl = document.getElementById("org-modal-title");
+      var catEl = document.getElementById("org-modal-cat");
+      var imgEl = document.getElementById("org-modal-img");
+      var bodyEl = document.getElementById("org-modal-body");
+      if (!dataEl || !backdrop || !modal) return;
+      var parsed = JSON.parse(dataEl.textContent);
+      var lastTrigger = null;
+      function addField(label, node) {
+        var wrap = document.createElement("div");
+        wrap.className = "org-modal-field";
+        var lbl = document.createElement("span");
+        lbl.className = "org-modal-label";
+        lbl.textContent = label;
+        wrap.appendChild(lbl);
+        wrap.appendChild(node);
+        bodyEl.appendChild(wrap);
+      }
+      function openOrg(id, trigger) {
+        var org = parsed.orgs[id];
+        if (!org) return;
+        lastTrigger = trigger || null;
+        titleEl.textContent = org.name;
+        catEl.textContent = org.cat;
+        logoPlate.className = "org-modal-logo" + (org.variant && org.variant !== "light" ? " is-" + org.variant : "");
+        imgEl.src = org.logo;
+        imgEl.alt = org.alt;
+        imgEl.width = org.w;
+        imgEl.height = org.h;
+        bodyEl.textContent = "";
+        if (org.intro) {
+          var p = document.createElement("p");
+          p.textContent = org.intro;
+          addField(parsed.labels.intro, p);
+        }
+        if (org.functions && org.functions.length) {
+          var ul = document.createElement("ul");
+          ul.className = "org-modal-list";
+          org.functions.forEach(function (fn) {
+            var li = document.createElement("li");
+            li.textContent = fn;
+            ul.appendChild(li);
+          });
+          addField(parsed.labels.func, ul);
+        }
+        if (org.chars && org.chars.length) {
+          var row = document.createElement("div");
+          row.className = "org-char-list";
+          org.chars.forEach(function (c) {
+            if (c.href) {
+              var a = document.createElement("a");
+              a.className = "org-char-chip";
+              a.href = c.href;
+              var av = document.createElement("img");
+              av.className = "org-char-avatar";
+              av.src = c.avatar;
+              av.alt = c.name;
+              av.width = 44;
+              av.height = 44;
+              av.loading = "lazy";
+              av.onerror = function () { this.onerror = null; this.src = parsed.fallbackAvatar; };
+              var sp = document.createElement("span");
+              sp.textContent = c.name;
+              a.appendChild(av);
+              a.appendChild(sp);
+              row.appendChild(a);
+            } else {
+              var chip = document.createElement("span");
+              chip.className = "org-char-chip is-static";
+              chip.textContent = c.name;
+              row.appendChild(chip);
+            }
+          });
+          addField(parsed.labels.chars, row);
+        }
+        if (org.region) {
+          var rp = document.createElement("p");
+          rp.textContent = org.region;
+          addField(parsed.labels.region, rp);
+        }
+        if (org.wiki && org.wiki.href) {
+          var wp = document.createElement("p");
+          var wa = document.createElement("a");
+          wa.href = org.wiki.href;
+          wa.textContent = org.wiki.label + " →";
+          wp.appendChild(wa);
+          addField(parsed.labels.wiki, wp);
+        }
+        backdrop.hidden = false;
+        document.body.style.overflow = "hidden";
+        modal.scrollTop = 0;
+        closeBtn.focus();
+      }
+      function closeOrg() {
+        if (backdrop.hidden) return;
+        backdrop.hidden = true;
+        document.body.style.overflow = "";
+        if (lastTrigger) lastTrigger.focus();
+      }
+      document.querySelectorAll("[data-org-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openOrg(btn.getAttribute("data-org-id"), btn);
+        });
+      });
+      closeBtn.addEventListener("click", closeOrg);
+      backdrop.addEventListener("click", function (e) {
+        if (e.target === backdrop) closeOrg();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !backdrop.hidden) closeOrg();
+        if (e.key === "Tab" && !backdrop.hidden) {
+          var focusables = modal.querySelectorAll("button, a[href], [tabindex]:not([tabindex=\"-1\"])");
+          if (!focusables.length) return;
+          var first = focusables[0], last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -302,6 +302,452 @@
         grid-template-columns: 1fr;
       }
     }
+
+    .org-logo-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .org-logo-grid.is-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .org-logo-card {
+      appearance: none;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 14px;
+      width: 100%;
+      padding: 18px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, #202024, #151518);
+      border: 1px solid var(--card-border);
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      scroll-margin-top: 96px;
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .org-logo-card:hover,
+    .org-logo-card:focus-visible {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+      outline: none;
+    }
+
+    .org-logo-plate {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 140px;
+      padding: 18px;
+      border-radius: 8px;
+      background: #f2f2ef;
+    }
+
+    .org-logo-plate.is-dark {
+      background: #111216;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .org-logo-plate.is-placeholder {
+      background: #1d1f26;
+      border: 1px dashed rgba(216, 184, 121, 0.42);
+    }
+
+    .org-logo-plate img {
+      max-width: 100%;
+      max-height: 96px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .org-logo-plate.is-placeholder img {
+      width: 52px;
+      height: 52px;
+    }
+
+    .org-logo-card-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .org-card-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.32;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .org-card-cat {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.25px;
+    }
+
+    .org-card-brief {
+      font-size: 12.5px;
+      color: #b7bac4;
+      line-height: 1.45;
+      margin: 2px 0 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .org-xref-bar {
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: #17181d;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      color: #d6d7dc;
+      scroll-margin-top: 96px;
+    }
+
+    .org-xref-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid rgba(216, 184, 121, 0.45);
+      border-radius: 6px;
+      padding: 6px 12px;
+      color: var(--gold);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .org-xref-btn:hover,
+    .org-xref-btn:focus-visible {
+      border-color: var(--gold);
+      background: rgba(216, 184, 121, 0.1);
+      outline: none;
+    }
+
+    .org-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(8, 9, 12, 0.78);
+      backdrop-filter: blur(4px);
+    }
+
+    .org-modal-backdrop[hidden] {
+      display: none !important;
+    }
+
+    .org-modal {
+      position: relative;
+      width: 100%;
+      max-width: 540px;
+      max-height: calc(100vh - 32px);
+      max-height: calc(100dvh - 32px);
+      overflow-y: auto;
+      padding: 24px;
+      border-radius: 14px;
+      background: #17181d;
+      border: 1px solid rgba(216, 184, 121, 0.42);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+
+    .org-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #22242c;
+      color: #ececef;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .org-modal-close:hover,
+    .org-modal-close:focus-visible {
+      border-color: var(--gold);
+      color: var(--gold);
+      outline: none;
+    }
+
+    .org-modal-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-right: 44px;
+      margin-bottom: 16px;
+    }
+
+    .org-modal-logo {
+      flex: 0 0 88px;
+      width: 88px;
+      height: 88px;
+      padding: 10px;
+      border-radius: 10px;
+      background: #f2f2ef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .org-modal-logo.is-dark {
+      background: #111216;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .org-modal-logo.is-placeholder {
+      background: #1d1f26;
+      border: 1px dashed rgba(216, 184, 121, 0.42);
+    }
+
+    .org-modal-logo img {
+      max-width: 100%;
+      max-height: 68px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .org-modal-logo.is-placeholder img {
+      width: 44px;
+      height: 44px;
+    }
+
+    .org-modal-title-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .org-modal-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .org-modal-body {
+      display: grid;
+      gap: 14px;
+      font-size: 14px;
+      color: #d6d7dc;
+      line-height: 1.65;
+    }
+
+    .org-modal-field {
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .org-modal-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .org-modal-field p {
+      margin: 0;
+    }
+
+    .org-modal-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 5px;
+    }
+
+    .org-modal-field a {
+      color: var(--gold);
+      text-decoration: underline;
+      text-decoration-color: rgba(216, 184, 121, 0.45);
+      text-underline-offset: 2px;
+    }
+
+    .org-modal-field a:hover {
+      color: #f3deb3;
+    }
+
+    .org-char-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .org-char-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 8px;
+      width: 108px;
+      padding: 12px 8px 10px;
+      border-radius: 12px;
+      background: #20222a;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #ececef;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      text-align: center;
+      text-decoration: none !important;
+      transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .org-char-chip > span {
+      width: 100%;
+      overflow-wrap: break-word;
+    }
+
+    a.org-char-chip:hover,
+    a.org-char-chip:focus-visible {
+      border-color: var(--gold);
+      background: rgba(216, 184, 121, 0.12);
+      color: var(--gold);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .org-char-chip.is-static {
+      justify-content: center;
+      padding: 10px 8px;
+      cursor: default;
+    }
+
+    .org-char-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      flex-shrink: 0;
+      background: #23252d;
+      border: 1px solid rgba(216, 184, 121, 0.35);
+      display: block;
+    }
+
+    @media (min-width: 901px) {
+      .org-logo-grid {
+        gap: 20px;
+      }
+
+      .org-logo-grid.is-cols-3 {
+        max-width: 860px;
+        margin-inline: auto;
+        gap: 22px;
+      }
+
+      .org-logo-card {
+        padding: 20px 18px 22px;
+        gap: 18px;
+        height: 100%;
+        min-height: 304px;
+      }
+
+      .org-logo-plate {
+        height: 160px;
+        padding: 20px;
+      }
+
+      .org-logo-plate img {
+        max-height: 112px;
+      }
+
+      .org-logo-plate.is-placeholder img {
+        width: 56px;
+        height: 56px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .org-logo-grid,
+      .org-logo-grid.is-cols-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .org-logo-card {
+        padding: 13px;
+        gap: 11px;
+      }
+
+      .org-logo-plate {
+        height: 116px;
+        padding: 14px;
+      }
+
+      .org-logo-plate img {
+        max-height: 82px;
+      }
+
+      .org-card-name {
+        font-size: 14px;
+      }
+
+      .org-modal {
+        padding: 20px 16px;
+      }
+
+      .org-modal-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .org-char-list {
+        gap: 10px;
+      }
+
+      .org-char-chip {
+        width: calc((100% - 20px) / 3);
+        padding: 10px 6px 9px;
+        font-size: 12px;
+      }
+
+      .org-char-avatar {
+        width: 56px;
+        height: 56px;
+      }
+    }
+
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -425,460 +871,296 @@
         </div>
       </section>
 
-      <section aria-label="Filter organizations reference">
+            <section aria-label="Filter organizations reference">
         <div class="filter-bar">
           <div class="filter-search">
             <span aria-hidden="true">⌕</span>
-            <input id="faction-search" type="search" aria-label="Filter organizations by name or keyword" placeholder="Filter ACD, NCCA, LSA, Vault Security...">
+            <input id="faction-search" type="search" aria-label="Filter organizations by name or keyword" placeholder="ACD, NCCA, LSA, EonBug...">
           </div>
           <div class="filter-controls" role="group" aria-label="Filter by organization category">
-            <button type="button" class="filter-pill is-active" data-filter="all">All (14)</button>
+            <button type="button" class="filter-pill is-active" data-filter="all">All (21)</button>
             <button type="button" class="filter-pill" data-filter="main-orgs">Announced Orgs (3)</button>
-            <button type="button" class="filter-pill" data-filter="community-clients">Community &amp; Clients (3)</button>
-            <button type="button" class="filter-pill" data-filter="worldbuilding-portals">Portals &amp; Showcase (3)</button>
-            <button type="button" class="filter-pill" data-filter="lingyun-orgs">Lingyun City (5)</button>
+            <button type="button" class="filter-pill" data-filter="community-clients">Community & Gangs (3)</button>
+            <button type="button" class="filter-pill" data-filter="worldbuilding-portals">Portals & Showcase (3)</button>
+            <button type="button" class="filter-pill" data-filter="lingyun-orgs">Lingyun City (4)</button>
+            <button type="button" class="filter-pill" data-filter="nova-city-guide">Other Nova City (8)</button>
           </div>
         </div>
         <div class="filter-meta">
-          <span>Showing <strong id="visible-count">14</strong> matching entries across <strong id="visible-sections">4</strong> sections</span>
-          <span>Scope: Official English materials only · <a class="source-link" href="#official-references">View Official References&nbsp;↓</a></span>
+          <span>Showing <strong id="visible-count">21</strong> matching entries across <strong id="visible-sections">5</strong> sections</span>
+          <span>Click any card to view details · <a class="source-link" href="#official-references">View Official References&nbsp;↓</a></span>
         </div>
       </section>
 
-      <!-- Section 1: Announced Organizations -->
       <section class="dir-section" id="main-orgs" data-section="main-orgs" aria-labelledby="main-orgs-heading">
         <div class="dir-section-head">
           <h2 id="main-orgs-heading">1. Announced Organizations</h2>
-          <span>Official Announcements &amp; Character Bios</span>
+          <span>Nova City Core & Clients</span>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="acd" data-group="main-orgs" data-search="acd anti-chaos directorate captain chenxiu zhaozhao taffy richie nova city task force">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Announced Game Info</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Anti-Chaos Directorate (ACD)</h3>
-              <span class="item-qty">Nova City Task Force</span>
-            </div>
-            <p class="item-desc">
-              Non-governmental, non-profit organization dedicated to investigating and containing Chaos. Facing closure when Captain (male <strong>Chenxiu</strong> or female protagonist <strong>Zhaozhao</strong>) arrives in Nova City with Taffy, rebuilding the ACD through resolving Chaos incidents, taking on missions, and gaining social media visibility forms a central stated premise.
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Linked Characters:</strong> <a href="../characters/captain.html">Captain / Zhaozhao</a>, <a href="../characters/taffy.html">Taffy</a>, <a href="../characters/richie.html">Richie</a></li>
-              <li><strong>Story Context:</strong> Opening crisis covered in <a href="../missions/#nova-arrival">Missions &amp; Quests</a></li>
-            </ul>
-            <div class="item-card-foot">
-              <span>Official Character &amp; Blog Copy</span>
-              <a href="../characters/captain.html">Captain Profile →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="ncca" data-group="main-orgs" data-search="ncca ncaa nova city crime agency richie law enforcement officer patrol spelling difference">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Announced Game Info</span>
-              <span class="status-chip is-editorial">Spelling Difference Noted</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">NCCA — Nova City Crime Agency</h3>
-              <span class="item-qty">Law Enforcement</span>
-            </div>
-            <p class="item-desc">
-              Official law-enforcement agency tied to <a href="../characters/richie.html">Richie</a>, described as an NCCA officer who also assists the ACD team. Official English materials show a spelling difference: the 2024 holiday post, Richie's profile, store pages, PlayStation Blog, the December 2026 overview video, and weapon artwork use <strong>NCCA</strong>, whereas the September 23, 2025 trailer post writes <strong>NCAA</strong>.
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Confirmed Members:</strong> <a href="../characters/lykaia.html">Lykaia</a> (Director) and <a href="../characters/richie.html">Richie</a> (officer).</li>
-              <li><strong>Related Gear:</strong> NCCA-marked sidearm in <a href="../weapons/#visual-richie-handgun">Weapons &amp; Gear</a></li>
-            </ul>
-            <div class="item-card-foot">
-              <span>Both Official Spellings Preserved</span>
-              <a href="../characters/richie.html">Richie Profile →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="cat-express" data-group="main-orgs" data-search="cat express mission client organization delivery courier logistics">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Announced Game Info</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Cat Express</h3>
-              <span class="item-qty">Logistics Business</span>
-            </div>
-            <p class="item-desc">
-              Logistics company providing city-wide package and cargo delivery via hubs and vehicle fleets. Named in the September 23, 2025 Gameplay Trailer announcement as one of the organizations players carry out missions for alongside NCAA and DK9.
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Deeper Reference:</strong> Client context listed in <a href="../missions/#mission-clients">Missions &amp; Quests</a></li>
-            </ul>
-            <div class="item-card-foot">
-              <span>Guide to Nova City Factions · Trailer</span>
-              <a href="../missions/#mission-clients">Mission Clients →</a>
-            </div>
-          </article>
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="acd" data-group="main-orgs" data-search="acd a.c.d. anti-chaos directorate カオス対策局 카오스 대책국 混厄對策局 captain taffy richie nova city" data-org-id="acd" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/acd.webp" alt="Anti-Chaos Directorate (ACD) official logo" width="61" height="58" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Anti-Chaos Directorate (ACD)</span>
+              <span class="org-card-cat">Public Agency</span>
+              <span class="org-card-brief">Non-profit Chaos containment org facing closure.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="ncca" data-group="main-orgs" data-search="ncca ncaa nova city crime agency 新啓巡察署 순찰청 richie lykaia law enforcement" data-org-id="ncca" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/ncca.webp" alt="Nova City Crime Agency (NCCA) official logo" width="54" height="64" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Nova City Crime Agency (NCCA)</span>
+              <span class="org-card-cat">Public Agency</span>
+              <span class="org-card-brief">Nova City law enforcement and public safety.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="cat-express" data-group="main-orgs" data-search="cat express 藍貓運輸 캣 익스프레스 藍貓物流 logistics delivery courier" data-org-id="cat-express" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/cat-express.webp" alt="Cat Express official logo" width="132" height="64" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Cat Express</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">City-wide logistics and parcel delivery fleets.</span>
+            </span>
+          </button>
         </div>
       </section>
 
-      <!-- Section 2: Community, Street & Name-Level Entries -->
       <section class="dir-section" id="community-clients" data-section="community-clients" aria-labelledby="community-clients-heading">
         <div class="dir-section-head">
-          <h2 id="community-clients-heading">2. Community Groups &amp; Name-Level Mentions</h2>
-          <span>Official Character Bios &amp; Location Descriptions</span>
+          <h2 id="community-clients-heading">2. Community Groups & Street Gangs</h2>
+          <span>Bios & Official Guide</span>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="yeet-squad" data-group="community-clients" data-search="yeet squad taffy founding member million fans perks">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Character Description</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Yeet Squad</h3>
-              <span class="item-qty">Official Bio Group</span>
-            </div>
-            <p class="item-desc">
-              Group named in <a href="../characters/taffy.html">Taffy's official character description</a>, which identifies her as a founding member hoping to earn perks once reaching one million fans. Other characters listed under the Yeet Squad grouping on official character relationship charts appear below without asserting internal ranks.
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Official Chart Members:</strong> <a href="../characters/taffy.html">Taffy</a> (founding member per official bio), <a href="../characters/captain.html">Captain</a>, <a href="../characters/shi-ye.html">Shi Ye</a>, <a href="../characters/bai-jing.html">Bai Jing</a>, <a href="../characters/fang-ye.html">Fang Ye</a>, <a href="../characters/you-zhi.html">You Zhi</a>, and <a href="../characters/cheng-niang.html">Cheng Niang</a>.</li>
-              <li><strong>Note:</strong> Separate from Captain's viral "Yeet Master" nickname mentioned in the December 7, 2026 PlayStation Blog post.</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>Official Character Description</span>
-              <a href="../characters/taffy.html">Taffy Profile →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="longqi-village" data-group="community-clients" data-search="longqi village lingyun temple wei yinglong 21st director community">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Character &amp; Location Copy</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Lingyun / Longqi Village Community</h3>
-              <span class="item-qty">Temple &amp; Local Community</span>
-            </div>
-            <p class="item-desc">
-              Traditional town and temple community linked to <a href="../characters/yinglong.html">Wei Yinglong</a>, whose official biography introduces her as "Lingyun's 21st Director," states she manages the temple, and notes villagers call her the matriarch of the children at the temple and the queen of Longqi.
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Geographic Detail:</strong> Scenery &amp; wording notes live in <a href="../locations/#longqi-village">Locations &amp; Cities</a>.</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>Official Bio &amp; Location Copy</span>
-              <a href="../locations/#longqi-village">Longqi Village →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="dk9" data-group="community-clients" data-search="dk9 demon canine street gang mission client organization">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Announced Game Info</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Demon Canine (DK9)</h3>
-              <span class="item-qty">Street Gang</span>
-            </div>
-            <p class="item-desc">
-              Rising street gang made up of folks with nowhere else to go. Listed in the September 23, 2025 Gameplay Trailer announcement among organizations players carry out missions for alongside NCAA and Cat Express.
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Deeper Reference:</strong> Client context listed in <a href="../missions/#mission-clients">Missions &amp; Quests</a></li>
-            </ul>
-            <div class="item-card-foot">
-              <span>Guide to Nova City Factions · Trailer</span>
-              <a href="../missions/#mission-clients">Mission Clients →</a>
-            </div>
-          </article>
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="yeet-squad" data-group="community-clients" data-search="yeet squad 踹飛小隊 킥 스쿼드 taffy captain shi ye bai jing fang ye you zhi cheng niang" data-org-id="yeet-squad" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-placeholder">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/></svg>" alt="Yeet Squad — No official standalone logo published yet" width="40" height="40" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Yeet Squad</span>
+              <span class="org-card-cat">Community Group</span>
+              <span class="org-card-brief">Group founded with Taffy; 1M-fan goal.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="longqi-village" data-group="community-clients" data-search="longqi village 龍棲村 龍栖村 용서촌 temple yinglong lingyun" data-org-id="longqi-village" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-placeholder">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/></svg>" alt="Lingyun / Longqi Village Community — No official standalone logo published yet" width="40" height="40" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Lingyun / Longqi Village Community</span>
+              <span class="org-card-cat">Local Community</span>
+              <span class="org-card-brief">Traditional town and temple linked to Wei Yinglong.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="dk9" data-group="community-clients" data-search="dk9 demon canine 견마파 犬魔社 street gang mission client" data-org-id="dk9" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/dk9.webp" alt="Demon Canine (DK9) official logo" width="89" height="103" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Demon Canine (DK9)</span>
+              <span class="org-card-cat">Street Gang</span>
+              <span class="org-card-brief">Rising Nova City street gang &amp; client.</span>
+            </span>
+          </button>
         </div>
       </section>
 
-      <!-- Section 3: Official In-Universe Worldbuilding Portals & Showcase -->
       <section class="dir-section" id="worldbuilding-portals" data-section="worldbuilding-portals" aria-labelledby="worldbuilding-portals-heading">
         <div class="dir-section-head">
-          <h2 id="worldbuilding-portals-heading">3. Worldbuilding Portals &amp; Showcase Content</h2>
-          <span>Official Portals</span>
+          <h2 id="worldbuilding-portals-heading">3. Worldbuilding Portals & Showcase</h2>
+          <span>Official Portals & Brands</span>
         </div>
-
-        <div class="item-grid">
-          <article class="item-card" id="lsa" data-group="worldbuilding-portals" data-search="lsa lingjing supervisory agency chongxiao mingpu district portal atypical talent chaos affairs">
-            <div class="item-card-badges">
-              <span class="status-chip is-lore">In-Universe Worldbuilding Portal</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Lingjing Supervisory Agency (LSA)</h3>
-              <span class="item-qty">Chongxiao · Mingpu District</span>
-            </div>
-            <p class="item-desc">
-              Hosted as the Chongxiao City Atypical Talent and Chaos Affairs Handling Platform. Official Mingpu District location copy describes it as Chongxiao's Lingjing and Chaos supervisory agency, conducting Lingjing surveys, handling Chaos affairs, running atypical talent exams, and acting as an employment agency.
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Portal Filings:</strong> All 10 closed citizen reports are indexed in <a href="../missions/#lsa-portal-cases">Missions &amp; Quests</a>.</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>Portal + Location Description</span>
-              <a href="../missions/#lsa-portal-cases">LSA Case Filings →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="vault-security" data-group="worldbuilding-portals" data-search="vault security vault dynamics group nova city protection contract a-1 a-2 a-3 portal">
-            <div class="item-card-badges">
-              <span class="status-chip is-lore">In-Universe Worldbuilding Portal</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Vault Security</h3>
-              <span class="item-qty">VAULT Dynamics Group</span>
-            </div>
-            <p class="item-desc">
-              Official standalone portal (anantagame.com/vaultsecurity/) presenting Vault Security as a subsidiary of the VAULT Dynamics Group operating an armed private-protection division in Nova City across tiers <code>//A-1</code> through <code>//A-3</code>.
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Portal Details:</strong> Contract tiers live in <a href="../missions/#vault-security-contracts">Missions &amp; Quests</a>; equipment notes live in <a href="../weapons/#vault-security-a3">Weapons &amp; Gear</a>.</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>In-Universe Portal Material</span>
-              <a href="../missions/#vault-security-contracts">Contract Tiers →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="reign" data-group="worldbuilding-portals" data-search="reign construction reign group nova city conglomerate veluxity zone showcase">
-            <div class="item-card-badges">
-              <span class="status-chip is-showcase">Worldbuilding Showcase Content</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Reign Construction / Reign Group</h3>
-              <span class="item-qty">Nova City Conglomerate</span>
-            </div>
-            <p class="item-desc">
-              Featured inside the official Veluxity Zone showcase callout, which identifies Reign Group as the largest conglomerate in Nova City focused on property investment, real estate development, sales, and transactions across construction sites and agencies in the city. Both "Reign Construction" and "Reign Group" appear in official site copy.
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Related Area:</strong> Featured in <a href="../locations/#veluxity-zone">Veluxity Zone</a> showcase notes.</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>Official Showcase Copy</span>
-              <a href="../locations/#veluxity-zone">Veluxity Zone →</a>
-            </div>
-          </article>
+        <div class="org-logo-grid is-cols-3">
+          <button type="button" class="org-logo-card" id="lsa" data-group="worldbuilding-portals" data-search="lsa lingjing supervisory agency 霊境管理局 영경 관리국 靈境管理局 chongxiao mingpu lingyun" data-org-id="lsa" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/lsa.webp" alt="Lingjing Supervisory Agency (LSA) official logo" width="65" height="62" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Lingjing Supervisory Agency (LSA)</span>
+              <span class="org-card-cat">Public Agency</span>
+              <span class="org-card-brief">Lingyun’s Chaos &amp; Lingjing supervisory agency.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="vault-security" data-group="worldbuilding-portals" data-search="vault security dynamics group nova city protection contract a-1 a-2 a-3" data-org-id="vault-security" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate is-dark">
+              <img src="../assets/images/factions/vault-security.webp" alt="Vault Security official logo" width="134" height="33" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Vault Security</span>
+              <span class="org-card-cat">Private Security</span>
+              <span class="org-card-brief">VAULT Dynamics Group armed security division.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="reign" data-group="worldbuilding-portals" data-search="reign construction reign group nova city conglomerate veluxity zone real estate" data-org-id="reign" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/reign-group.webp" alt="Reign Construction / Reign Group official logo" width="135" height="61" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Reign Construction / Reign Group</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">Nova City’s largest real estate conglomerate.</span>
+            </span>
+          </button>
         </div>
-
         <div class="supporting-note">
-          <strong>Other Mentioned Groups &amp; Brands:</strong>
-          <strong>ParaBoar</strong> (<a href="../locations/#veluxity-zone">Veluxity Zone</a>),
-          <strong>Fubao Food</strong> (<a href="../items/#fubao-food">Items &amp; Resources</a>),
-          <strong>Aerie Bank &amp; Saturn Entertainment</strong> (<a href="../locations/#landmarks">Locations Landmarks</a>), and
-          <strong>Aura Dynamics</strong> (<a href="../missions/#visual-missions-keyart">Missions</a>).
+          <strong>Other Mentioned Groups &amp; Sub-Brands:</strong> <strong>ParaBoar</strong> (<a href="../locations/#veluxity-zone">Veluxity Zone</a>), <strong>Fubao Food</strong> (<a href="../items/#fubao-food">Items &amp; Resources</a>), <strong>Aerie Bank</strong> (sub-brand of <strong>Leonas Enterprises</strong>), and <strong>Aura Dynamics</strong> (<a href="../missions/#visual-missions-keyart">Missions</a>).
         </div>
       </section>
 
-      <!-- Section 4: Lingyun City Organizations -->
       <section class="dir-section" id="lingyun-orgs" data-section="lingyun-orgs" aria-labelledby="lingyun-orgs-heading">
         <div class="dir-section-head">
           <h2 id="lingyun-orgs-heading">4. Lingyun City Organizations</h2>
-          <span>Official Guide to Lingyun City Factions</span>
+          <span>Official Lingyun City Guide</span>
         </div>
+        <div class="org-logo-grid">
+          <button type="button" class="org-logo-card" id="lakefront-institute" data-group="lingyun-orgs" data-search="lakefront institute 鏡湖学院 경호학원 weilan lake lingyun city chongxiao" data-org-id="lakefront-institute" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/lakefront-institute.webp" alt="Lakefront Institute official logo" width="88" height="67" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Lakefront Institute</span>
+              <span class="org-card-cat">Public Agency</span>
+              <span class="org-card-brief">Renowned academic institute on Weilan Lake.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="lingyun-sentinels" data-group="lingyun-orgs" data-search="lingyun sentinels 凌雲城安 능운 성안 chongxiao lingyun city traffic peace" data-org-id="lingyun-sentinels" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/lingyun-sentinels.webp" alt="Lingyun Sentinels official logo" width="157" height="74" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Lingyun Sentinels</span>
+              <span class="org-card-cat">Public Agency</span>
+              <span class="org-card-brief">Chongxiao’s peace &amp; mild-Chaos authority.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="zenith-project" data-group="lingyun-orgs" data-search="zenith project 雲宙計画 제니스 프로젝트 雲宙計劃 mingpu district lingyun robots drones" data-org-id="zenith-project" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/zenith-project.webp" alt="Zenith Project official logo" width="130" height="123" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Zenith Project</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">Smart-device, robotics &amp; drone tech company.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="northman-film" data-group="lingyun-orgs" data-search="northman film n.b. studios 北方兄弟映画 노던 브라더스 픽처스 北方兄弟影視 fang ye" data-org-id="northman-film" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/northman-film-nb-studios.webp" alt="Northman Film official logo" width="100" height="80" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Northman Film</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">Entertainment company · N.B. Studios.</span>
+            </span>
+          </button>
+        </div>
+        <div class="org-xref-bar" id="lingyun-lsa">
+          <span><strong>Lingjing Supervisory Agency (LSA)</strong> is also listed in the Lingyun City Factions Guide (Mingpu District).</span>
+          <button type="button" class="org-xref-btn" data-org-id="lsa">View LSA Details →</button>
+        </div>
+      </section>
 
-        <div class="item-grid">
-          <article class="item-card" id="lakefront-institute" data-group="lingyun-orgs" data-search="lakefront institute public agency weilan lake lingyun city chongxiao">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Public Agency</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Lakefront Institute</h3>
-              <span class="item-qty">Lingyun City · Weilan Lake</span>
-            </div>
-            <p class="item-desc">
-              Described in the official Guide to Lingyun City Factions as a well-known academic institution situated on the shore of <a href="../locations/#weilan-lake">Weilan Lake</a>, integrating teaching, research, and openness.
-            </p>
-            <div class="item-card-foot"><span>Official Guide Card</span></div>
-          </article>
-
-          <article class="item-card" id="lingyun-lsa" data-group="lingyun-orgs" data-search="lsa lingjing supervisory agency public agency lingyun city chongxiao mingpu district chaos">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Public Agency</span>
-              <span class="status-chip is-lore">Worldbuilding Portal</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Lingjing Supervisory Agency (LSA)</h3>
-              <span class="item-qty">Lingyun City · Mingpu District</span>
-            </div>
-            <p class="item-desc">
-              Lingyun’s official institution for Chaos-related matters, mainly focusing on handling Chaos incidents, documenting Lingjing, and providing atypical talent certifications and safety guidance (official guide).
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Full Entry:</strong> See <a href="#lsa">Section 3: LSA Worldbuilding Portal</a> and <a href="../missions/#lsa-portal-cases">LSA Case Filings</a>.</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>Official Guide + Portal</span>
-              <a href="#lsa">Portal Details →</a>
-            </div>
-          </article>
-
-          <article class="item-card" id="lingyun-sentinels" data-group="lingyun-orgs" data-search="lingyun sentinels public agency chongxiao lingyun city traffic chaos">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Public Agency</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Lingyun Sentinels</h3>
-              <span class="item-qty">Lingyun City · Chongxiao</span>
-            </div>
-            <p class="item-desc">
-              Described in the official Guide to Lingyun City Factions as the official <a href="../locations/#cities">Chongxiao</a> institution for protecting public peace—maintaining public order, managing traffic, handling conflicts, and responding to mild Chaos incidents.
-            </p>
-            <div class="item-card-foot"><span>Official Guide Card</span></div>
-          </article>
-
-          <article class="item-card" id="zenith-project" data-group="lingyun-orgs" data-search="zenith project business tech company robots drones zenith tower zenith park lingyun city mingpu district">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Business</span>
-              <span class="status-chip is-lore">Worldbuilding Portal</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Zenith Project</h3>
-              <span class="item-qty">Lingyun City · Mingpu District</span>
-            </div>
-            <p class="item-desc">
-              Tech company known for researching and manufacturing smart devices such as robots and drones seen across Lingyun (official guide). Its portal lists <code>YunDi · C3</code>, <code>YunXun · U8</code>, <code>Dubhe · X6</code>, <code>YunZhu · Z5</code>, and Zenith Park. <a href="../locations/#mingpu-district">Mingpu District</a> copy references Zenith Tower.
-            </p>
-            <div class="item-card-foot"><span>Official Guide + Portal</span></div>
-          </article>
-
-          <article class="item-card" id="northman-film" data-group="lingyun-orgs" data-search="northman film n.b. studios business entertainment fang ye lingyun city chongxiao">
-            <div class="item-card-badges">
-              <span class="status-chip is-confirmed">Business</span>
-            </div>
-            <div class="item-head">
-              <h3 class="item-name">Northman Film</h3>
-              <span class="item-qty">Lingyun City · N.B. Studios</span>
-            </div>
-            <p class="item-desc">
-              Entertainment company that owns production studios and manages a roster of artists involved in film, television, and performing arts. <a href="../characters/fang-ye.html">Fang Ye</a> is introduced as a Northman Film star.
-            </p>
-            <ul class="item-meta-list">
-              <li><strong>Linked Character:</strong> <a href="../characters/fang-ye.html">Fang Ye</a> (playability status not announced)</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>Official Guide + Card</span>
-              <a href="../characters/fang-ye.html">Fang Ye Profile →</a>
-            </div>
-          </article>
+      <section class="dir-section" id="nova-city-guide" data-section="nova-city-guide" aria-labelledby="nova-city-guide-heading">
+        <div class="dir-section-head">
+          <h2 id="nova-city-guide-heading">5. Other Nova City Organizations</h2>
+          <span>Official Guide · 8 Organizations</span>
+        </div>
+        <p class="item-desc" style="margin:0 0 16px;">Click any organization card to view logo, functions, confirmed linked characters, and region.</p>
+        <div class="org-logo-grid">
+          <button type="button" class="org-logo-card" id="eonbug" data-group="nova-city-guide" data-search="eonbug hacker group forum 駭客 ハッカー 해커" data-org-id="eonbug" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/eonbug.webp" alt="EonBug official logo" width="76" height="83" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">EonBug</span>
+              <span class="org-card-cat">Hacker Group</span>
+              <span class="org-card-brief">Online hacker collective &amp; forum.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="saturn-entertainment" data-group="nova-city-guide" data-search="saturn entertainment neutraman media film tv music" data-org-id="saturn-entertainment" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/saturn-entertainment.webp" alt="Saturn Entertainment official logo" width="149" height="60" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Saturn Entertainment</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">Media studio behind tokusatsu “NeutraMan.”</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="woolly-workshop" data-group="nova-city-guide" data-search="woolly workshop 子羊工房 mechanika inventions upgrades" data-org-id="woolly-workshop" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/woolly-workshop.webp" alt="Woolly Workshop official logo" width="71" height="84" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Woolly Workshop</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">Mechanika’s invention &amp; upgrade workshop.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="solution-pawn" data-group="nova-city-guide" data-search="solution pawn emporium second-hand shop" data-org-id="solution-pawn" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/solution-pawn.webp" alt="Solution Pawn official logo" width="103" height="101" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Solution Pawn</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">Specialty second-hand pawn emporium.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="shannon-dairy" data-group="nova-city-guide" data-search="shannon dairy milk super delivery" data-org-id="shannon-dairy" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/shannon-dairy.webp" alt="Shannon Dairy official logo" width="103" height="101" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Shannon Dairy</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">Dairy company offering “Super Delivery.”</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="marine-mechworks" data-group="nova-city-guide" data-search="marine mechworks shipbuilding heavy industry" data-org-id="marine-mechworks" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/marine-mechworks.webp" alt="Marine MechWorks official logo" width="91" height="91" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Marine MechWorks</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">Industrial shipbuilder with own supply chain.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="leonas-enterprises" data-group="nova-city-guide" data-search="leonas enterprises aerie bank conglomerate finance" data-org-id="leonas-enterprises" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/leonas-enterprises.webp" alt="Leonas Enterprises official logo" width="91" height="90" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Leonas Enterprises</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">Conglomerate owning Aerie Bank.</span>
+            </span>
+          </button>
+          <button type="button" class="org-logo-card" id="youth-employment" data-group="nova-city-guide" data-search="youth employment agency likka jobs cleanup" data-org-id="youth-employment" aria-haspopup="dialog" aria-controls="org-modal">
+            <span class="org-logo-plate">
+              <img src="../assets/images/factions/youth-employment.webp" alt="Youth Employment Agency official logo" width="101" height="98" loading="lazy" decoding="async">
+            </span>
+            <span class="org-logo-card-meta">
+              <span class="org-card-name">Youth Employment Agency</span>
+              <span class="org-card-cat">Business</span>
+              <span class="org-card-brief">Employment agency run by Likka.</span>
+            </span>
+          </button>
         </div>
       </section>
 
       <div id="empty-state" class="empty-state" hidden>
-        <p>No organizations match your current filter.</p>
-        <button type="button" class="reset-btn" id="reset-filters">Reset Filters</button>
+        <p>No matching organizations found.</p>
+        <button type="button" class="reset-btn" id="reset-filters">Reset</button>
       </div>
 
-      <!-- Section 5: FAQ -->
-            <section class="dir-section" id="nova-city-guide" aria-labelledby="nova-city-guide-heading">
-        <div class="dir-section-head">
-          <h2 id="nova-city-guide-heading">Nova City Factions Guide (13 Official Organizations)</h2>
-          <span>Official Guide</span>
-        </div>
-        <p class="item-desc" style="margin:0 0 16px;">Complete roster of the 13 organizations featured in the official Guide to Nova City Factions. Organizations already detailed above link back to their primary entries.</p>
-        <div class="item-grid">
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Nova City Crime Agency (NCCA)</h3>
-              <span class="item-qty">Public Agency</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#ncca">View full entry ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Anti-Chaos Directorate (ACD)</h3>
-              <span class="item-qty">Public Agency</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#acd">View full entry ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Cat Express</h3>
-              <span class="item-qty">Business</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#cat-express">View full entry ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">EonBug</h3>
-              <span class="item-qty">Hacker Group</span>
-            </div>
-            <p class="item-desc">Online hacker group hosting a forum for communication, transactions, and information access.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Saturn Entertainment</h3>
-              <span class="item-qty">Business</span>
-            </div>
-            <p class="item-desc">Media company producing film, TV, and music, including the popular tokusatsu “NeutraMan.”</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Woolly Workshop</h3>
-              <span class="item-qty">Business</span>
-            </div>
-            <p class="item-desc">Workshop run by Mechanika and her woolly friends for inventions, crafts, and upgrades.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Solution Pawn</h3>
-              <span class="item-qty">Business</span>
-            </div>
-            <p class="item-desc">Second-hand specialty shop offering unusual items and “interesting” products to trusted customers.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Shannon Dairy</h3>
-              <span class="item-qty">Business</span>
-            </div>
-            <p class="item-desc">Dairy company known for rich milk and accepting difficult “Super Delivery” orders.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Marine MechWorks</h3>
-              <span class="item-qty">Business</span>
-            </div>
-            <p class="item-desc">Long-established shipbuilder and Nova City’s industrial leader with a self-sufficient supply chain.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Leonas Enterprises</h3>
-              <span class="item-qty">Business</span>
-            </div>
-            <p class="item-desc">Conglomerate of the Leonas family owning Aerie Bank with wide influence in finance and business.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Youth Employment Agency</h3>
-              <span class="item-qty">Business</span>
-            </div>
-            <p class="item-desc">Employment agency run by Likka offering jobs from city cleanup to exploring unknown boundaries.</p>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Demon Canine (DK9)</h3>
-              <span class="item-qty">Street Gang</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#dk9">View full entry ↑</a>
-            </div>
-          </article>
-          <article class="item-card">
-            <div class="item-head">
-              <h3 class="item-name">Reign Group</h3>
-              <span class="item-qty">Business</span>
-            </div>
-            <div class="item-card-foot">
-              <a href="#reign">View full entry ↑</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-<section class="dir-section" id="faq" aria-labelledby="faq-heading">
+      <section class="dir-section" id="faq" aria-labelledby="faq-heading">
         <div class="dir-section-head">
           <h2 id="faq-heading">5. Factions FAQ</h2>
           <span>Official English Evidence Summary</span>
@@ -1087,5 +1369,145 @@
     })();
   </script>
   <script src="../assets/search/search.js?v=20261229-rg1" defer></script>
+  <div class="org-modal-backdrop" id="org-modal-backdrop" hidden>
+    <div class="org-modal" id="org-modal" role="dialog" aria-modal="true" aria-labelledby="org-modal-title" tabindex="-1">
+      <button type="button" class="org-modal-close" id="org-modal-close" aria-label="Close organization details">×</button>
+      <div class="org-modal-header">
+        <div class="org-modal-logo" id="org-modal-logo-plate"><img id="org-modal-img" src="" alt=""></div>
+        <div class="org-modal-title-wrap">
+          <h3 class="org-modal-title" id="org-modal-title"></h3>
+          <span class="org-card-cat" id="org-modal-cat"></span>
+        </div>
+      </div>
+      <div class="org-modal-body" id="org-modal-body"></div>
+    </div>
+  </div>
+  <script id="org-modal-data" type="application/json">{"labels": {"intro": "Overview", "func": "Primary Functions", "chars": "Confirmed Linked Characters", "region": "Region", "wiki": "Wiki Details"}, "fallbackAvatar": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none'><rect width='48' height='48' rx='24' fill='%2323252d'/><circle cx='24' cy='18' r='8' fill='%23545866'/><path d='M10 42c1.5-8.5 7-13 14-13s12.5 4.5 14 13' fill='%23545866'/><\/svg>", "orgs": {"acd": {"name": "Anti-Chaos Directorate (ACD)", "cat": "Public Agency", "logo": "../assets/images/factions/acd.webp", "alt": "Anti-Chaos Directorate (ACD) official logo", "w": 61, "h": 58, "variant": "light", "intro": "A non-governmental, non-profit organization facing closure when Captain arrives in Nova City with Taffy.", "functions": ["Investigates, understands, and contains Chaos incidents", "Protects civilians and reduces Chaos-related harm", "Rebuilt through missions, incident response, and social visibility"], "region": "Nova City", "chars": [{"name": "Captain / Zhaozhao", "avatar": "../images/characters/captain.webp", "href": "../characters/captain.html"}, {"name": "Taffy", "avatar": "../images/characters/taffy.webp", "href": "../characters/taffy.html"}, {"name": "Richie", "avatar": "../images/characters/richie.webp", "href": "../characters/richie.html"}], "wiki": {"href": "../missions/#nova-arrival", "label": "Opening Crisis (Missions)"}}, "ncca": {"name": "Nova City Crime Agency (NCCA)", "cat": "Public Agency", "logo": "../assets/images/factions/ncca.webp", "alt": "Nova City Crime Agency (NCCA) official logo", "w": 54, "h": 64, "variant": "light", "intro": "Nova City’s law enforcement agency tied to Lykaia and Richie (who also assists the ACD). Note: official materials use NCCA; only the 2025-09-23 trailer post writes NCAA.", "functions": ["Conducts patrols and investigates cases", "Handles illegal conduct and maintains public order", "Secures citizens’ daily lives"], "region": "Nova City", "chars": [{"name": "Lykaia", "avatar": "../images/characters/lykaia.webp", "href": "../characters/lykaia.html"}, {"name": "Richie", "avatar": "../images/characters/richie.webp", "href": "../characters/richie.html"}], "wiki": {"href": "../weapons/#visual-richie-handgun", "label": "NCCA Sidearm (Weapons)"}}, "cat-express": {"name": "Cat Express", "cat": "Business", "logo": "../assets/images/factions/cat-express.webp", "alt": "Cat Express official logo", "w": 132, "h": 64, "variant": "light", "intro": "A logistics company providing delivery and transport services across Nova City, also named as a mission client in the 2025-09-23 trailer announcement.", "functions": ["City-wide package and cargo delivery via hubs, staff, and vehicle fleets", "Client organization issuing missions"], "region": "Nova City", "wiki": {"href": "../missions/#mission-clients", "label": "Mission Clients (Missions)"}}, "yeet-squad": {"name": "Yeet Squad", "cat": "Community Group", "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/><\/svg>", "alt": "Yeet Squad — No official standalone logo published yet", "w": 40, "h": 40, "variant": "placeholder", "intro": "Group named in Taffy’s official bio, which identifies her as a founding member hoping to earn perks at one million fans. Other members listed below appear under this grouping on official relationship charts without asserting internal ranks.", "functions": ["Featured group in Taffy’s bio and official relationship charts", "Separate from Captain’s “Yeet Master” nickname"], "region": "Nova City", "chars": [{"name": "Taffy", "avatar": "../images/characters/taffy.webp", "href": "../characters/taffy.html"}, {"name": "Captain / Zhaozhao", "avatar": "../images/characters/captain.webp", "href": "../characters/captain.html"}, {"name": "Shi Ye", "avatar": "../images/characters/shi-ye.webp", "href": "../characters/shi-ye.html"}, {"name": "Bai Jing", "avatar": "../images/characters/bai-jing.webp", "href": "../characters/bai-jing.html"}, {"name": "Fang Ye", "avatar": "../images/characters/fang-ye.webp", "href": "../characters/fang-ye.html"}, {"name": "You Zhi", "avatar": "../images/characters/you-zhi.webp", "href": "../characters/you-zhi.html"}, {"name": "Cheng Niang", "avatar": "../images/characters/cheng-niang.webp", "href": "../characters/cheng-niang.html"}], "wiki": {"href": "../characters/relationships/", "label": "Relationship Graph"}}, "longqi-village": {"name": "Lingyun / Longqi Village Community", "cat": "Local Community", "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.65' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/><\/svg>", "alt": "Lingyun / Longqi Village Community — No official standalone logo published yet", "w": 40, "h": 40, "variant": "placeholder", "intro": "Traditional town and temple community linked to Wei Yinglong, whose official bio introduces her as “Lingyun’s 21st Director,” temple manager, and guardian of Longqi’s children and villagers.", "functions": ["Preserves traditional white-brick, black-tiled village life", "Centers around the temple managed by Wei Yinglong"], "region": "Chongxiao · Longqi Village", "chars": [{"name": "Wei Yinglong", "avatar": "../images/characters/yinglong.webp", "href": "../characters/yinglong.html"}], "wiki": {"href": "../locations/#longqi-village", "label": "Longqi Village (Locations)"}}, "dk9": {"name": "Demon Canine (DK9)", "cat": "Street Gang", "logo": "../assets/images/factions/dk9.webp", "alt": "Demon Canine (DK9) official logo", "w": 89, "h": 103, "variant": "light", "intro": "A rising street gang made up of folks with nowhere else to go, carving out a place using their own methods. Also named as a mission client in the 2025-09-23 trailer announcement.", "functions": ["Rising street gang in Nova City", "Client organization issuing missions"], "region": "Nova City", "wiki": {"href": "../missions/#mission-clients", "label": "Mission Clients (Missions)"}}, "lsa": {"name": "Lingjing Supervisory Agency (LSA)", "cat": "Public Agency", "logo": "../assets/images/factions/lsa.webp", "alt": "Lingjing Supervisory Agency (LSA) official logo", "w": 65, "h": 62, "variant": "light", "intro": "Official Chongxiao / Lingyun institution for Chaos-related matters and atypical talent affairs, featured in both the Lingyun Factions Guide and a standalone in-universe portal.", "functions": ["Handles Chaos incidents and documents Lingjing", "Runs atypical talent certifications and exams", "Provides safety guidance, employment services, and citizen case filings"], "region": "Chongxiao · Lingyun (Mingpu District)", "wiki": {"href": "../missions/#lsa-portal-cases", "label": "LSA Case Filings (Missions)"}}, "vault-security": {"name": "Vault Security", "cat": "Private Security", "logo": "../assets/images/factions/vault-security.webp", "alt": "Vault Security official logo", "w": 134, "h": 33, "variant": "dark", "intro": "Standalone in-universe portal presenting Vault Security as a subsidiary of VAULT Dynamics Group operating an armed private-protection division in Nova City.", "functions": ["Offers tiered protection contracts //A-1 through //A-3", "Pre-project security assessments and transport patrols", "Operates an armored fleet of over 200 vehicles"], "region": "Nova City", "wiki": {"href": "../missions/#vault-security-contracts", "label": "Contract Tiers (Missions)"}}, "reign": {"name": "Reign Construction / Reign Group", "cat": "Business", "logo": "../assets/images/factions/reign-group.webp", "alt": "Reign Construction / Reign Group official logo", "w": 135, "h": 61, "variant": "light", "intro": "Featured in the Veluxity Zone showcase and official Nova City Factions Guide as Nova City’s largest conglomerate. Official copy uses both “Reign Construction” and “Reign Group.”", "functions": ["Property investment, real estate development, sales, and transactions", "Construction sites and real estate agencies across Nova City"], "region": "Nova City", "wiki": {"href": "../locations/#veluxity-zone", "label": "Veluxity Zone (Locations)"}}, "lakefront-institute": {"name": "Lakefront Institute", "cat": "Public Agency", "logo": "../assets/images/factions/lakefront-institute.webp", "alt": "Lakefront Institute official logo", "w": 88, "h": 67, "variant": "light", "intro": "A well-known academic institution situated on the shore of Weilan Lake, an important Lingyun destination for pursuing education and exploring the future.", "functions": ["Integrates teaching, research, and openness"], "region": "Chongxiao · Lingyun (Weilan Lake)", "wiki": {"href": "../locations/#weilan-lake", "label": "Weilan Lake (Locations)"}}, "lingyun-sentinels": {"name": "Lingyun Sentinels", "cat": "Public Agency", "logo": "../assets/images/factions/lingyun-sentinels.webp", "alt": "Lingyun Sentinels official logo", "w": 157, "h": 74, "variant": "light", "intro": "The official Chongxiao institution dedicated to protecting public peace and upholding stability across the city.", "functions": ["Maintains public order and manages traffic", "Handles conflicts and responds to mild Chaos incidents"], "region": "Chongxiao · Lingyun", "wiki": {"href": "../locations/#cities", "label": "Chongxiao (Locations)"}}, "zenith-project": {"name": "Zenith Project", "cat": "Business", "logo": "../assets/images/factions/zenith-project.webp", "alt": "Zenith Project official logo", "w": 130, "h": 123, "variant": "light", "intro": "A tech company whose products can be found throughout the streets of Lingyun, shaping the city’s futuristic vibe. Associated with Zenith Tower in Mingpu District.", "functions": ["Researches and manufactures smart devices such as robots and drones", "Portal showcases YunDi · C3, YunXun · U8, Dubhe · X6, YunZhu · Z5, and Zenith Park"], "region": "Chongxiao · Lingyun (Mingpu District)", "wiki": {"href": "../locations/#mingpu-district", "label": "Mingpu District (Locations)"}}, "northman-film": {"name": "Northman Film", "cat": "Business", "logo": "../assets/images/factions/northman-film-nb-studios.webp", "alt": "Northman Film official logo", "w": 100, "h": 80, "variant": "light", "intro": "An entertainment company familiar to fans of stars and the silver screen. Logo shown belongs to its production studio sub-brand, N.B. Studios.", "functions": ["Owns production studios (N.B. Studios) and manages a roster of artists", "Active in film, television, and performing arts"], "region": "Chongxiao · Lingyun", "chars": [{"name": "Fang Ye", "avatar": "../images/characters/fang-ye.webp", "href": "../characters/fang-ye.html"}]}, "eonbug": {"name": "EonBug", "cat": "Hacker Group", "logo": "../assets/images/factions/eonbug.webp", "alt": "EonBug official logo", "w": 76, "h": 83, "variant": "light", "intro": "A group of hackers from the online world whose activities often attract the attention of Nova citizens.", "functions": ["Runs an online forum for communication, transactions, and information access"], "region": "Nova City"}, "saturn-entertainment": {"name": "Saturn Entertainment", "cat": "Business", "logo": "../assets/images/factions/saturn-entertainment.webp", "alt": "Saturn Entertainment official logo", "w": 149, "h": 60, "variant": "light", "intro": "A media company gathering creatives—such as directors and actors—to shape pop culture in Nova.", "functions": ["Produces film, television, music, and entertainment", "Notable hit tokusatsu series: “NeutraMan”"], "region": "Nova City"}, "woolly-workshop": {"name": "Woolly Workshop", "cat": "Business", "logo": "../assets/images/factions/woolly-workshop.webp", "alt": "Woolly Workshop official logo", "w": 71, "h": 84, "variant": "light", "intro": "A workshop run by Mechanika and her woolly friends, accepting all kinds of orders.", "functions": ["Inventions, crafting, and upgrades"], "region": "Nova City", "chars": [{"name": "Mechanika", "avatar": "../images/characters/mechanika.webp", "href": "../characters/mechanika.html"}]}, "solution-pawn": {"name": "Solution Pawn", "cat": "Business", "logo": "../assets/images/factions/solution-pawn.webp", "alt": "Solution Pawn official logo", "w": 103, "h": 101, "variant": "light", "intro": "A distinctive Nova specialty pawn emporium carrying a wide variety of second-hand items.", "functions": ["Second-hand goods trade; shows more “interesting” items to trusted customers"], "region": "Nova City"}, "shannon-dairy": {"name": "Shannon Dairy", "cat": "Business", "logo": "../assets/images/factions/shannon-dairy.webp", "alt": "Shannon Dairy official logo", "w": 103, "h": 101, "variant": "light", "intro": "A dairy company known across Nova for its rich and creamy milk.", "functions": ["Milk sales and delivery", "Accepts extremely difficult “Super Delivery” orders"], "region": "Nova City"}, "marine-mechworks": {"name": "Marine MechWorks", "cat": "Business", "logo": "../assets/images/factions/marine-mechworks.webp", "alt": "Marine MechWorks official logo", "w": 91, "h": 91, "variant": "light", "intro": "A long-established industrial sector leader that has witnessed Nova’s development.", "functions": ["Shipbuilding and heavy manufacturing with a self-sufficient supply chain"], "region": "Nova City"}, "leonas-enterprises": {"name": "Leonas Enterprises", "cat": "Business", "logo": "../assets/images/factions/leonas-enterprises.webp", "alt": "Leonas Enterprises official logo", "w": 91, "h": 90, "variant": "light", "intro": "A conglomerate of the Leonas family holding wide influence in finance and business.", "functions": ["Owns and operates multiple businesses including Aerie Bank"], "region": "Nova City"}, "youth-employment": {"name": "Youth Employment Agency", "cat": "Business", "logo": "../assets/images/factions/youth-employment.webp", "alt": "Youth Employment Agency official logo", "w": 101, "h": 98, "variant": "light", "intro": "An employment agency run by Likka connecting workers with varied jobs across Nova.", "functions": ["Job placement ranging from city cleanup to exploring unknown boundaries"], "region": "Nova City", "chars": [{"name": "Likka"}]}}}</script>
+  <script>
+    (function () {
+      var dataEl = document.getElementById("org-modal-data");
+      var backdrop = document.getElementById("org-modal-backdrop");
+      var modal = document.getElementById("org-modal");
+      var closeBtn = document.getElementById("org-modal-close");
+      var logoPlate = document.getElementById("org-modal-logo-plate");
+      var titleEl = document.getElementById("org-modal-title");
+      var catEl = document.getElementById("org-modal-cat");
+      var imgEl = document.getElementById("org-modal-img");
+      var bodyEl = document.getElementById("org-modal-body");
+      if (!dataEl || !backdrop || !modal) return;
+      var parsed = JSON.parse(dataEl.textContent);
+      var lastTrigger = null;
+      function addField(label, node) {
+        var wrap = document.createElement("div");
+        wrap.className = "org-modal-field";
+        var lbl = document.createElement("span");
+        lbl.className = "org-modal-label";
+        lbl.textContent = label;
+        wrap.appendChild(lbl);
+        wrap.appendChild(node);
+        bodyEl.appendChild(wrap);
+      }
+      function openOrg(id, trigger) {
+        var org = parsed.orgs[id];
+        if (!org) return;
+        lastTrigger = trigger || null;
+        titleEl.textContent = org.name;
+        catEl.textContent = org.cat;
+        logoPlate.className = "org-modal-logo" + (org.variant && org.variant !== "light" ? " is-" + org.variant : "");
+        imgEl.src = org.logo;
+        imgEl.alt = org.alt;
+        imgEl.width = org.w;
+        imgEl.height = org.h;
+        bodyEl.textContent = "";
+        if (org.intro) {
+          var p = document.createElement("p");
+          p.textContent = org.intro;
+          addField(parsed.labels.intro, p);
+        }
+        if (org.functions && org.functions.length) {
+          var ul = document.createElement("ul");
+          ul.className = "org-modal-list";
+          org.functions.forEach(function (fn) {
+            var li = document.createElement("li");
+            li.textContent = fn;
+            ul.appendChild(li);
+          });
+          addField(parsed.labels.func, ul);
+        }
+        if (org.chars && org.chars.length) {
+          var row = document.createElement("div");
+          row.className = "org-char-list";
+          org.chars.forEach(function (c) {
+            if (c.href) {
+              var a = document.createElement("a");
+              a.className = "org-char-chip";
+              a.href = c.href;
+              var av = document.createElement("img");
+              av.className = "org-char-avatar";
+              av.src = c.avatar;
+              av.alt = c.name;
+              av.width = 44;
+              av.height = 44;
+              av.loading = "lazy";
+              av.onerror = function () { this.onerror = null; this.src = parsed.fallbackAvatar; };
+              var sp = document.createElement("span");
+              sp.textContent = c.name;
+              a.appendChild(av);
+              a.appendChild(sp);
+              row.appendChild(a);
+            } else {
+              var chip = document.createElement("span");
+              chip.className = "org-char-chip is-static";
+              chip.textContent = c.name;
+              row.appendChild(chip);
+            }
+          });
+          addField(parsed.labels.chars, row);
+        }
+        if (org.region) {
+          var rp = document.createElement("p");
+          rp.textContent = org.region;
+          addField(parsed.labels.region, rp);
+        }
+        if (org.wiki && org.wiki.href) {
+          var wp = document.createElement("p");
+          var wa = document.createElement("a");
+          wa.href = org.wiki.href;
+          wa.textContent = org.wiki.label + " →";
+          wp.appendChild(wa);
+          addField(parsed.labels.wiki, wp);
+        }
+        backdrop.hidden = false;
+        document.body.style.overflow = "hidden";
+        modal.scrollTop = 0;
+        closeBtn.focus();
+      }
+      function closeOrg() {
+        if (backdrop.hidden) return;
+        backdrop.hidden = true;
+        document.body.style.overflow = "";
+        if (lastTrigger) lastTrigger.focus();
+      }
+      document.querySelectorAll("[data-org-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openOrg(btn.getAttribute("data-org-id"), btn);
+        });
+      });
+      closeBtn.addEventListener("click", closeOrg);
+      backdrop.addEventListener("click", function (e) {
+        if (e.target === backdrop) closeOrg();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !backdrop.hidden) closeOrg();
+        if (e.key === "Tab" && !backdrop.hidden) {
+          var focusables = modal.querySelectorAll("button, a[href], [tabindex]:not([tabindex=\"-1\"])");
+          if (!focusables.length) return;
+          var first = focusables[0], last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
