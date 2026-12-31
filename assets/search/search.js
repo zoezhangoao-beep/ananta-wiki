@@ -635,6 +635,252 @@
   var closeLangMenuFn = function () {};
   var dismissAllPrimaryFn = function () {};
 
+  // Progressive Enhancement: Nested Weapons & Combat Equipment Submenu inside Database Dropdown
+  var WEAPONS_SUBMENU_CONFIG = {
+    en: {
+      parentLabel: 'Weapons & Combat Equipment',
+      toggleLabel: 'Toggle Weapons & Combat Equipment submenu',
+      menuLabel: 'Weapons & Combat Equipment submenu',
+      hubPath: '/weapons/',
+      items: [
+        { label: 'Weapons', href: '/weapons/arsenal/' },
+        { label: 'Modules', href: '/weapons/modules/' },
+        { label: 'Items Index', href: '/weapons/items/' },
+        { label: 'Vehicles', href: '/weapons/vehicles/' },
+        { label: 'Combat Systems', href: '/weapons/combat-systems/' }
+      ]
+    },
+    ja: {
+      parentLabel: '武器・装備',
+      toggleLabel: '武器・装備サブメニューを開閉',
+      menuLabel: '武器・装備サブメニュー',
+      hubPath: '/ja/weapons/',
+      items: [
+        { label: '武器', href: '/ja/weapons/arsenal/' },
+        { label: 'モジュール', href: '/ja/weapons/modules/' },
+        { label: 'アイテム索引', href: '/ja/weapons/items/' },
+        { label: '車両', href: '/ja/weapons/vehicles/' },
+        { label: '戦闘システム', href: '/ja/weapons/combat-systems/' }
+      ]
+    },
+    ko: {
+      parentLabel: '무기·장비',
+      toggleLabel: '무기·장비 하위 메뉴 열기 및 닫기',
+      menuLabel: '무기·장비 하위 메뉴',
+      hubPath: '/ko/weapons/',
+      items: [
+        { label: '무기', href: '/ko/weapons/arsenal/' },
+        { label: '모듈', href: '/ko/weapons/modules/' },
+        { label: '아이템 색인', href: '/ko/weapons/items/' },
+        { label: '차량', href: '/ko/weapons/vehicles/' },
+        { label: '전투 시스템', href: '/ko/weapons/combat-systems/' }
+      ]
+    },
+    'zh-hant': {
+      parentLabel: '武器與戰鬥裝備',
+      toggleLabel: '切換武器與戰鬥裝備子選單',
+      menuLabel: '武器與戰鬥裝備子選單',
+      hubPath: '/zh-hant/weapons/',
+      items: [
+        { label: '武器', href: '/zh-hant/weapons/arsenal/' },
+        { label: '模組', href: '/zh-hant/weapons/modules/' },
+        { label: '道具索引', href: '/zh-hant/weapons/items/' },
+        { label: '載具', href: '/zh-hant/weapons/vehicles/' },
+        { label: '戰鬥系統', href: '/zh-hant/weapons/combat-systems/' }
+      ]
+    }
+  };
+
+  function normNavPath(p) {
+    var clean = String(p || '/').split('?')[0].split('#')[0];
+    if (!clean || clean.charAt(0) !== '/') clean = '/' + clean;
+    if (clean === '/index.html') return '/';
+    if (clean.slice(-11) === '/index.html') return clean.slice(0, -10);
+    if (clean.charAt(clean.length - 1) !== '/' && !/\.[a-z0-9]+$/i.test(clean)) clean += '/';
+    return clean;
+  }
+
+  var enhancedSubGroups = [];
+  (function enhanceWeaponsSubmenu() {
+    var cfg = WEAPONS_SUBMENU_CONFIG[lang];
+    if (!cfg || !dropdownItems.length) return;
+    var curNorm = normNavPath(window.location.pathname);
+    var isOnWeaponsSub = cfg.items.some(function (entry) { return normNavPath(entry.href) === curNorm; });
+    var isOnWeaponsTree = isOnWeaponsSub || curNorm === cfg.hubPath;
+    var hoverMediaSub = window.matchMedia('(hover: hover)');
+
+    function canHoverSub() {
+      return window.innerWidth > 900 && hoverMediaSub.matches;
+    }
+
+    dropdownItems.forEach(function (item) {
+      var menu = item.querySelector('.nav-dropdown');
+      if (!menu || menu.querySelector('.nav-sub-group')) return;
+
+      var candidates = Array.prototype.slice.call(menu.querySelectorAll(':scope > a[role="menuitem"]'));
+      var targetLink = null;
+      candidates.forEach(function (a) {
+        if (targetLink) return;
+        var rawHref = (a.getAttribute('href') || '').trim();
+        if (!rawHref) return;
+        try {
+          var resolved = new URL(rawHref, window.location.href);
+          if (normNavPath(resolved.pathname) === cfg.hubPath) {
+            targetLink = a;
+          }
+        } catch (err) {}
+      });
+      if (!targetLink) return;
+
+      var group = document.createElement('div');
+      group.className = 'nav-sub-group';
+      group.setAttribute('role', 'none');
+
+      var row = document.createElement('div');
+      row.className = 'nav-sub-row';
+
+      targetLink.textContent = cfg.parentLabel;
+      targetLink.setAttribute('href', cfg.hubPath);
+      if (isOnWeaponsTree) {
+        targetLink.classList.add('is-current');
+        if (curNorm !== cfg.hubPath) {
+          targetLink.removeAttribute('aria-current');
+        }
+      }
+
+      var subToggle = document.createElement('button');
+      subToggle.type = 'button';
+      subToggle.className = 'nav-sub-toggle';
+      subToggle.setAttribute('aria-label', cfg.toggleLabel);
+      subToggle.setAttribute('aria-haspopup', 'true');
+      subToggle.setAttribute('aria-expanded', 'false');
+      subToggle.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+
+      var subMenu = document.createElement('div');
+      subMenu.className = 'nav-sub-menu';
+      subMenu.setAttribute('role', 'menu');
+      subMenu.setAttribute('aria-label', cfg.menuLabel);
+
+      cfg.items.forEach(function (entry) {
+        var link = document.createElement('a');
+        link.href = entry.href;
+        link.setAttribute('role', 'menuitem');
+        link.textContent = entry.label;
+        if (normNavPath(entry.href) === curNorm) {
+          link.classList.add('is-current');
+          link.setAttribute('aria-current', 'page');
+        }
+        subMenu.appendChild(link);
+      });
+
+      targetLink.parentNode.insertBefore(group, targetLink);
+      row.appendChild(targetLink);
+      row.appendChild(subToggle);
+      group.appendChild(row);
+      group.appendChild(subMenu);
+
+      var closeTimer = null;
+      var subPinned = false;
+
+      function updateFlipSide() {
+        if (window.innerWidth <= 900) {
+          group.classList.remove('is-flip-left');
+          return;
+        }
+        var rect = menu.getBoundingClientRect();
+        if (rect.width > 0 && rect.right + 220 > window.innerWidth - 12) {
+          group.classList.add('is-flip-left');
+        } else {
+          group.classList.remove('is-flip-left');
+        }
+      }
+
+      function setSubOpen(open, pinned) {
+        if (closeTimer) {
+          clearTimeout(closeTimer);
+          closeTimer = null;
+        }
+        if (open) {
+          updateFlipSide();
+          group.classList.add('is-sub-open');
+          subToggle.setAttribute('aria-expanded', 'true');
+          if (typeof pinned === 'boolean') subPinned = pinned;
+        } else {
+          group.classList.remove('is-sub-open');
+          subToggle.setAttribute('aria-expanded', 'false');
+          subPinned = false;
+        }
+      }
+
+      function scheduleSubClose() {
+        if (closeTimer) clearTimeout(closeTimer);
+        closeTimer = setTimeout(function () {
+          closeTimer = null;
+          if (!subPinned && !group.matches(':hover')) {
+            setSubOpen(false, false);
+          }
+        }, 180);
+      }
+
+      subToggle.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var willOpen = !group.classList.contains('is-sub-open');
+        setSubOpen(willOpen, willOpen);
+      });
+
+      group.addEventListener('mouseenter', function () {
+        if (canHoverSub()) {
+          setSubOpen(true, subPinned);
+        }
+      });
+
+      group.addEventListener('mouseleave', function () {
+        if (canHoverSub() && !subPinned) {
+          scheduleSubClose();
+        }
+      });
+
+      subMenu.addEventListener('mouseenter', function () {
+        if (closeTimer) {
+          clearTimeout(closeTimer);
+          closeTimer = null;
+        }
+      });
+
+      group.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && group.classList.contains('is-sub-open')) {
+          if (subMenu.contains(document.activeElement) || document.activeElement === subToggle) {
+            e.preventDefault();
+            e.stopPropagation();
+            setSubOpen(false, false);
+            subToggle.focus();
+          }
+        }
+      });
+
+      enhancedSubGroups.push({
+        parentItem: item,
+        group: group,
+        isOnWeaponsTree: isOnWeaponsTree,
+        close: function () { setSubOpen(false, false); },
+        syncMobileDefault: function () {
+          if (window.innerWidth <= 900 && isOnWeaponsTree) {
+            setSubOpen(true, false);
+          } else if (window.innerWidth > 900) {
+            setSubOpen(false, false);
+          }
+        }
+      });
+    });
+  })();
+
+  function closeAllSubGroups(exceptParent) {
+    enhancedSubGroups.forEach(function (entry) {
+      if (entry.parentItem !== exceptParent) entry.close();
+    });
+  }
+
   if (dropdownItems.length) {
     var hoverMedia = window.matchMedia('(hover: hover)');
 
@@ -644,7 +890,18 @@
 
     function setDropdownState(item, open) {
       item.classList.toggle('is-open', !!open);
-      if (open) item.classList.remove('is-dismissed');
+      if (open) {
+        item.classList.remove('is-dismissed');
+        enhancedSubGroups.forEach(function (entry) {
+          if (entry.parentItem === item && window.innerWidth <= 900 && entry.isOnWeaponsTree) {
+            entry.syncMobileDefault();
+          }
+        });
+      } else {
+        enhancedSubGroups.forEach(function (entry) {
+          if (entry.parentItem === item) entry.close();
+        });
+      }
       var toggle = item.querySelector('.nav-drop-toggle');
       if (toggle) toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     }
@@ -652,6 +909,9 @@
     function dismissDropdown(item) {
       var hovered = canHoverDesktop() && item.matches(':hover');
       item.classList.remove('is-open');
+      enhancedSubGroups.forEach(function (entry) {
+        if (entry.parentItem === item) entry.close();
+      });
       if (hovered) {
         item.classList.add('is-dismissed');
       } else {
@@ -665,6 +925,7 @@
       dropdownItems.forEach(function (item) {
         if (item !== exceptItem) setDropdownState(item, false);
       });
+      closeAllSubGroups(exceptItem);
     }
 
     function dismissAllDropdowns() {

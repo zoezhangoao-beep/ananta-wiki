@@ -84,8 +84,8 @@
 }
   </script>
   <link rel="stylesheet" href="/weapons/weapons.css?v=20270101-grp1">
-  <link rel="stylesheet" href="/weapons/weapons-sub.css?v=20270101-rs1">
-  <link rel="stylesheet" href="/assets/search/search.css?v=20261225-zh1">
+  <link rel="stylesheet" href="/weapons/weapons-sub.css?v=20270101-img2">
+  <link rel="stylesheet" href="/assets/search/search.css?v=20270101-locui1">
   <style>
     .b1-panel { scroll-margin-top: 96px; margin: 22px 0 28px; padding: 24px; background: linear-gradient(145deg, #202024, #151518); border: 1px solid var(--card-border); border-radius: 10px; }
     .b1-panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
@@ -135,7 +135,7 @@
           <button type="button" class="nav-drop-toggle" aria-label="切換資料庫選單" aria-haspopup="true" aria-expanded="false">▾</button>
           <div class="nav-dropdown" role="menu" aria-label="資料庫子選單">
             <a href="/zh-hant/locations/" role="menuitem">地圖與地點</a>
-            <a href="/zh-hant/weapons/" role="menuitem" class="is-current">武器</a>
+            <a href="/zh-hant/weapons/" role="menuitem" class="is-current">武器與戰鬥裝備</a>
             <a href="/zh-hant/items/" role="menuitem">道具</a>
             <a href="/zh-hant/missions/" role="menuitem">任務</a>
             <a href="/zh-hant/mechanics/" role="menuitem">遊戲機制</a>
@@ -206,41 +206,25 @@
         </div>
         <h1>無限大 ANANTA 道具研究索引</h1>
         <p class="guide-intro">本頁為去重後的道具研究索引（已排除與武器重複的 387 筆及與模組重複的 109 筆），與正式「道具與資源」資料庫（18 項官方確認內容）明確區隔。</p>
-        <nav class="sub-nav-strip" aria-label="Weapons database sections"><a class="sub-nav-pill" href="/zh-hant/weapons/">總入口</a><a class="sub-nav-pill" href="/zh-hant/weapons/arsenal/">武器</a><a class="sub-nav-pill" href="/zh-hant/weapons/modules/">模組</a><a class="sub-nav-pill is-current" href="/zh-hant/weapons/items/" aria-current="page">道具索引</a><a class="sub-nav-pill" href="/zh-hant/weapons/vehicles/">載具</a><a class="sub-nav-pill" href="/zh-hant/weapons/combat-systems/">戰鬥系統</a></nav>
+        
       </section>
-      <div class="sub-notice"><strong>與正式頁面區別：</strong>若欲查詢官方已公布的貨幣、PS5 預購補給包與事前登錄獎勵，請前往正式<a href="/zh-hant/items/">道具與資源資料庫（18 項）</a>。本頁僅為去重後的研究索引。</div>
-      <section class="b1-panel" aria-labelledby="item-cat-heading">
-        <div class="b1-panel-head">
-          <h2 id="item-cat-heading">道具研究分類</h2>
-          <span class="badge-lore">去重後共 2,229 筆</span>
+      <nav class="sub-db-nav" aria-label="武器與戰鬥裝備子資料庫導覽">
+        <div class="sub-db-nav-list">
+          <a class="sub-db-tab" href="/zh-hant/weapons/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>總覽</span></a>
+          <a class="sub-db-tab" href="/zh-hant/weapons/arsenal/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10h16l3 2v2h-5l-1 4h-4l1-4H7l-2 4H2v-3l2-2V10Z"/><path d="M18 10V7h2"/></svg><span>武器</span></a>
+          <a class="sub-db-tab" href="/zh-hant/weapons/modules/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg><span>模組</span></a>
+          <a class="sub-db-tab is-current" href="/zh-hant/weapons/items/" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span>道具索引</span></a>
+          <a class="sub-db-tab" href="/zh-hant/weapons/vehicles/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"/><path d="M7 14h.01"/><path d="M17 14h.01"/><rect width="18" height="8" x="3" y="10" rx="2"/><path d="M5 18v2"/><path d="M19 18v2"/></svg><span>載具</span></a>
+          <a class="sub-db-tab" href="/zh-hant/weapons/combat-systems/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" x2="19" y1="19" y2="13"/><line x1="16" x2="20" y1="16" y2="20"/><line x1="19" x2="21" y1="21" y2="19"/><polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5"/><line x1="5" x2="9" y1="14" y2="18"/><line x1="7" x2="4" y1="17" y2="20"/><line x1="3" x2="5" y1="19" y2="21"/></svg><span>戰鬥系統</span></a>
         </div>
-        <div class="cat-overview-grid">
-          <div class="cat-overview-card">
-            <strong><span>貨幣（Currency）</span><span class="co-count">20</span></strong>
-            <p>遊戲貨幣、兌換券與票券。</p>
-          </div>
-          <div class="cat-overview-card">
-            <strong><span>消耗品（Consumables）</span><span class="co-count">222</span></strong>
-            <p>消耗品、食材、調味料與禮包。</p>
-          </div>
-          <div class="cat-overview-card">
-            <strong><span>材料（Materials）</span><span class="co-count">252</span></strong>
-            <p>製作材料、藍圖、維修材料與組件。</p>
-          </div>
-          <div class="cat-overview-card">
-            <strong><span>強化道具（Upgrade Items）</span><span class="co-count">24</span></strong>
-            <p>防護裝置、擴容組件與彈藥。</p>
-          </div>
-          <div class="cat-overview-card">
-            <strong><span>收藏品（Collectibles）</span><span class="co-count">1271</span></strong>
-            <p>服裝、家具、情報、贈禮、魚類與美術擺設。</p>
-          </div>
-          <div class="cat-overview-card">
-            <strong><span>其他工具（Utility）</span><span class="co-count">440</span></strong>
-            <p>鑰匙卡、特殊道具與其他雜項。</p>
-          </div>
-        </div>
-      </section>
+      </nav>
+      <section class="off-section"><div class="off-section-head"><h2>官方公開獎勵與道具精選</h2><span class="off-section-tag">官方網站 · 事前登錄</span></div><div class="sub-notice" style="margin:0 0 16px;"><strong>官方事前登錄獎勵精選：</strong>下方卡片僅展示官網已公布的事前登錄獎勵代表項目，<strong>並非</strong>完整遊戲道具清單。完整 18 項官方已確認道具請前往正式<a href="/zh-hant/items/">道具與資源資料庫 →</a></div><div class="off-grid">
+<button type="button" class="off-card" id="golvent" data-weapon-id="golvent"><div class="off-card-media is-contain"><img src="/assets/images/items/reward-core_13d16e0e.webp" alt="金約幣（Golvent）官方圖示" loading="eager" decoding="async"><span class="off-card-badge">事前登錄獎勵</span></div><div class="off-card-body"><div class="off-card-kicker"><span class="off-card-type">貨幣</span><span class="off-card-meta">1,500 萬里程碑 · PS5 禮包</span></div><h3 class="off-card-name">金約幣</h3><p class="off-card-brief">於全球 1,500 萬事前登錄獎勵（×10,000）及 PS5 預購補給禮包（×100,000）確認的核心遊戲貨幣。</p></div><div class="off-card-foot"><span class="off-card-source">官方網站 / PS Store</span><span>查看詳情 →</span></div></button>
+<button type="button" class="off-card" id="clothing-dye" data-weapon-id="clothing-dye"><div class="off-card-media is-contain"><img src="/assets/images/items/reward-massage_7408b565.webp" alt="服飾染色劑（Clothing Dye）官方圖示" loading="eager" decoding="async"><span class="off-card-badge">事前登錄獎勵</span></div><div class="off-card-body"><div class="off-card-kicker"><span class="off-card-type">外觀自訂</span><span class="off-card-meta">×10 · 2,000 萬里程碑</span></div><h3 class="off-card-name">服飾染色劑</h3><p class="off-card-brief">全球 2,000 萬事前登錄里程碑獎勵（×10），以白色滴管瓶圖示呈現的服裝染色道具。</p></div><div class="off-card-foot"><span class="off-card-source">官方網站</span><span>查看詳情 →</span></div></button>
+<button type="button" class="off-card" id="profile-card" data-weapon-id="profile-card"><div class="off-card-media is-contain"><img src="/assets/images/items/reward-red_37b8b6b0.webp" alt="個人空間名片（Profile Card）官方圖示" loading="eager" decoding="async"><span class="off-card-badge">事前登錄獎勵</span></div><div class="off-card-body"><div class="off-card-kicker"><span class="off-card-type">外觀自訂</span><span class="off-card-meta">×1 · 2,500 萬里程碑</span></div><h3 class="off-card-name">個人空間名片</h3><p class="off-card-brief">全球 2,500 萬事前登錄里程碑獎勵（×1），採用深藍星空設計的玩家個人檔案名片。</p></div><div class="off-card-foot"><span class="off-card-source">官方網站</span><span>查看詳情 →</span></div></button>
+<button type="button" class="off-card" id="jillion-vouchers" data-weapon-id="jillion-vouchers"><div class="off-card-media is-contain"><img src="/assets/images/items/reward-blue_4e251459.webp" alt="萬象券（Jillion Vouchers）官方圖示" loading="eager" decoding="async"><span class="off-card-badge">事前登錄獎勵</span></div><div class="off-card-body"><div class="off-card-kicker"><span class="off-card-type">禮券</span><span class="off-card-meta">×100 · 3,000 萬里程碑</span></div><h3 class="off-card-name">萬象券</h3><p class="off-card-brief">全球 3,000 萬事前登錄里程碑獎勵（×100），以虹彩雷射卡面呈現的官方票券獎勵。</p></div><div class="off-card-foot"><span class="off-card-source">官方網站</span><span>查看詳情 →</span></div></button>
+<button type="button" class="off-card" id="character-outfit" data-weapon-id="character-outfit"><div class="off-card-media is-contain"><img src="/assets/images/items/reward-green_99eddef2.webp" alt="角色服裝套件（Character Outfit）官方圖示" loading="eager" decoding="async"><span class="off-card-badge">事前登錄獎勵</span></div><div class="off-card-body"><div class="off-card-kicker"><span class="off-card-type">服裝</span><span class="off-card-meta">3,500 萬里程碑</span></div><h3 class="off-card-name">角色服裝套件</h3><p class="off-card-brief">全球 3,500 萬事前登錄里程碑獎勵的可穿戴服裝，官方圖示為藍白配色短袖 Polo 衫。</p></div><div class="off-card-foot"><span class="off-card-source">官方網站</span><span>查看詳情 →</span></div></button>
+</div></section>
       <section class="fra-section" id="field-research-archive" aria-labelledby="fra-heading">
         <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="false" aria-controls="panel-fra">
           <span class="fra-title-left">
@@ -350,7 +334,7 @@
     </div>
   </footer>
 
-  <script src="/assets/search/search.js?v=20261229-rg1" defer></script>
+  <script src="/assets/search/search.js?v=20270101-locui1" defer></script>
   <div class="fra-modal-backdrop" id="fra-modal-backdrop" hidden>
     <div class="fra-modal" id="fra-modal" role="dialog" aria-modal="true" aria-labelledby="fra-modal-title">
       <button type="button" class="fra-modal-close" id="fra-modal-close" aria-label="關閉詳情">×</button>
@@ -362,6 +346,24 @@
     </div>
   </div>
   <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/data/items.json?v=20270101-rs1", "assetBase": "/", "labels": {"expand": "展開", "collapse": "收合", "cats": {"all": "全部", "currency": "貨幣（Currency）", "consumables": "消耗品（Consumables）", "materials": "材料（Materials）", "upgrades": "強化道具（Upgrade Items）", "collectibles": "收藏品（Collectibles）", "utility": "其他工具（Utility）"}, "groups": {"gun": "槍械", "heavy": "重型武器", "special": "專屬／特殊裝備", "prop": "工具／環境", "license": "證照／資料", "outfit": "服裝", "vehicle": "載具", "character": "角色", "neutral": "一般"}, "showing": "符合 {matched} 筆，目前顯示 {shown} 筆", "loadMore": "載入更多", "descLabel": "說明", "attrsLabel": "詳細資訊", "loadError": "公開部署環境不包含本地預覽用的調查資料。", "unnamed": "未命名項目"}}</script>
-  <script src="/weapons/weapons-archive.js?v=20270101-grp1" defer></script>
+  <script src="/weapons/weapons-archive.js?v=20270101-img2" defer></script>
+<div class="wpn-modal-backdrop" id="wpn-modal-backdrop" hidden>
+  <div class="wpn-modal" id="wpn-modal" role="dialog" aria-modal="true" aria-labelledby="wpn-modal-title">
+    <button type="button" class="wpn-modal-close" id="wpn-modal-close" aria-label="關閉視窗">&times;</button>
+    <div class="wpn-modal-media" id="wpn-modal-media"></div>
+    <div class="wpn-modal-content">
+      <div class="wpn-modal-badges" id="wpn-modal-badges"></div>
+      <div class="wpn-modal-title-row">
+        <h2 class="wpn-modal-title" id="wpn-modal-title"></h2>
+        <span class="wpn-modal-en" id="wpn-modal-en" hidden></span>
+      </div>
+      <p class="wpn-modal-quote" id="wpn-modal-quote" hidden></p>
+      <div class="wpn-modal-meta-grid" id="wpn-modal-meta"></div>
+      <div id="wpn-modal-body"></div>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="wpn-modal-data">{"labels": {"category": "分類", "evidence": "官方狀態", "tag": "主要重點", "source": "主要來源", "officialSources": "官方來源", "overview": "官方介紹", "details": "已確認資訊", "related": "相關頁面", "noImage": "官方圖片待公開"}, "icons": {"cpu": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/><rect x=\"9\" y=\"9\" width=\"6\" height=\"6\"/><path d=\"M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4\"/></svg>", "bike": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"18.5\" cy=\"17.5\" r=\"3.5\"/><circle cx=\"5.5\" cy=\"17.5\" r=\"3.5\"/><circle cx=\"15\" cy=\"5\" r=\"1\"/><path d=\"M12 17.5V14l-3-3 4-3 2 3h2\"/></svg>", "train": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M4 11h16\"/><path d=\"M12 3v8\"/><path d=\"m8 19-2 3\"/><path d=\"m18 22-2-3\"/><path d=\"M8 15h.01\"/><path d=\"M16 15h.01\"/></svg>", "swap": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m17 2 4 4-4 4\"/><path d=\"M3 11v-1a4 4 0 0 1 4-4h14\"/><path d=\"m7 22-4-4 4-4\"/><path d=\"M21 13v1a4 4 0 0 1-4 4H3\"/></svg>", "shield": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/><path d=\"m9 12 2 2 4-4\"/></svg>"}, "entries": {"golvent": {"name": "金約幣", "badges": [{"text": "事前登錄獎勵", "cls": "is-confirmed"}], "image": "/assets/images/items/reward-core_13d16e0e.webp", "mediaMode": "contain", "imgPos": "", "alt": "金約幣（Golvent）官方圖示", "placeholderIcon": "cpu", "placeholderLabel": "", "quote": "", "categoryLabel": "貨幣", "evidenceLabel": "事前登錄獎勵", "tag": "1,500 萬里程碑 · PS5 禮包", "sourceShort": "官方網站 / PS Store", "overview": "以四角星徽章青銅硬幣呈現的核心貨幣，官方目前尚未公布完整商店定價與消耗明細。", "details": ["全球 1,500 萬事前登錄里程碑獎勵：金約幣 ×10,000。", "可選購的 PS5 預購補給禮包內含金約幣 ×100,000。", "亦曾於塔菲的官方角色台詞中出現。"], "sources": [{"label": "ANANTA 全球官網", "href": "https://www.anantagame.com/en/"}, {"label": "PlayStation.Blog（2026-12-07）", "href": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/"}], "links": [{"label": "正式道具與資源", "href": "/zh-hant/items/#golvent"}]}, "clothing-dye": {"name": "服飾染色劑", "badges": [{"text": "事前登錄獎勵", "cls": "is-confirmed"}], "image": "/assets/images/items/reward-massage_7408b565.webp", "mediaMode": "contain", "imgPos": "", "alt": "服飾染色劑（Clothing Dye）官方圖示", "placeholderIcon": "cpu", "placeholderLabel": "", "quote": "", "categoryLabel": "外觀自訂", "evidenceLabel": "事前登錄獎勵", "tag": "×10 · 2,000 萬里程碑", "sourceShort": "官方網站", "overview": "用於角色服裝配色的官方事前登錄獎勵道具。完整色盤數量與取得管道尚待官方後續公開。", "details": ["全球 2,000 萬事前登錄里程碑獎勵：服飾染色劑 ×10。", "事前登錄獎勵僅為開服特色項目，不代表完整外觀道具總表。"], "sources": [{"label": "ANANTA 全球官網", "href": "https://www.anantagame.com/en/"}], "links": [{"label": "正式道具與資源", "href": "/zh-hant/items/#clothing-dye"}]}, "profile-card": {"name": "個人空間名片", "badges": [{"text": "事前登錄獎勵", "cls": "is-confirmed"}], "image": "/assets/images/items/reward-red_37b8b6b0.webp", "mediaMode": "contain", "imgPos": "", "alt": "個人空間名片（Profile Card）官方圖示", "placeholderIcon": "cpu", "placeholderLabel": "", "quote": "", "categoryLabel": "外觀自訂", "evidenceLabel": "事前登錄獎勵", "tag": "×1 · 2,500 萬里程碑", "sourceShort": "官方網站", "overview": "用於裝飾玩家個人檔案介面的官方里程碑外觀獎勵。", "details": ["全球 2,500 萬事前登錄里程碑獎勵：個人空間名片 ×1。"], "sources": [{"label": "ANANTA 全球官網", "href": "https://www.anantagame.com/en/"}], "links": [{"label": "正式道具與資源", "href": "/zh-hant/items/#profile-card"}]}, "jillion-vouchers": {"name": "萬象券", "badges": [{"text": "事前登錄獎勵", "cls": "is-confirmed"}], "image": "/assets/images/items/reward-blue_4e251459.webp", "mediaMode": "contain", "imgPos": "", "alt": "萬象券（Jillion Vouchers）官方圖示", "placeholderIcon": "cpu", "placeholderLabel": "", "quote": "", "categoryLabel": "禮券", "evidenceLabel": "事前登錄獎勵", "tag": "×100 · 3,000 萬里程碑", "sourceShort": "官方網站", "overview": "3,000 萬事前登錄達成後發放的官方券類道具。具體兌換品項與比例尚未正式公開。", "details": ["全球 3,000 萬事前登錄里程碑獎勵：萬象券 ×100。"], "sources": [{"label": "ANANTA 全球官網", "href": "https://www.anantagame.com/en/"}], "links": [{"label": "正式道具與資源", "href": "/zh-hant/items/#jillion-vouchers"}]}, "character-outfit": {"name": "角色服裝套件", "badges": [{"text": "事前登錄獎勵", "cls": "is-confirmed"}], "image": "/assets/images/items/reward-green_99eddef2.webp", "mediaMode": "contain", "imgPos": "", "alt": "角色服裝套件（Character Outfit）官方圖示", "placeholderIcon": "cpu", "placeholderLabel": "", "quote": "", "categoryLabel": "服裝", "evidenceLabel": "事前登錄獎勵", "tag": "3,500 萬里程碑", "sourceShort": "官方網站", "overview": "事前登錄最終階段達成後贈送的角色外觀服裝。官方實機預告另展示更衣與髮型自訂功能。", "details": ["全球 3,500 萬事前登錄里程碑獎勵：角色服裝套件。"], "sources": [{"label": "ANANTA 全球官網", "href": "https://www.anantagame.com/en/"}], "links": [{"label": "正式道具與資源", "href": "/zh-hant/items/#character-outfit"}]}}}</script>
+<script src="/weapons/weapons.js?v=20270101-img2" defer></script>
 </body>
 </html>

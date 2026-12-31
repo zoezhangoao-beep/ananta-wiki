@@ -5,9 +5,13 @@
 (function () {
   "use strict";
 
-  var sec = document.getElementById("field-research-archive");
-  var cfgEl = document.getElementById("fra-config");
-  if (!sec || !cfgEl) return;
+  var activeFraKeyHandler = null;
+
+  function initArchive(root) {
+    var scope = root || document;
+    var sec = scope.querySelector("#field-research-archive");
+    var cfgEl = scope.querySelector("#fra-config");
+    if (!sec || !cfgEl) return;
 
   var cfg = {};
   try {
@@ -67,26 +71,26 @@
 
   var BAD_DISPLAY = { "": 1, "0": 1, "[]": 1, "{}": 1, "none": 1, "n/a": 1, "-": 1, "—": 1, "–": 1 };
 
-  var toggleBtn = document.getElementById("fra-toggle-btn");
-  var toggleLabel = document.getElementById("fra-toggle-label");
-  var countBadge = document.getElementById("fra-count");
-  var panel = document.getElementById("panel-fra");
-  var searchInput = document.getElementById("fra-search");
-  var devToggle = document.getElementById("fra-dev-toggle");
-  var catsEl = document.getElementById("fra-cats");
-  var statusEl = document.getElementById("fra-status");
-  var loadingEl = document.getElementById("fra-loading");
-  var gridEl = document.getElementById("fra-grid");
-  var emptyEl = document.getElementById("fra-empty");
-  var moreWrap = document.getElementById("fra-more-wrap");
-  var moreBtn = document.getElementById("fra-more-btn");
+  var toggleBtn = scope.querySelector("#fra-toggle-btn");
+  var toggleLabel = scope.querySelector("#fra-toggle-label");
+  var countBadge = scope.querySelector("#fra-count");
+  var panel = scope.querySelector("#panel-fra");
+  var searchInput = scope.querySelector("#fra-search");
+  var devToggle = scope.querySelector("#fra-dev-toggle");
+  var catsEl = scope.querySelector("#fra-cats");
+  var statusEl = scope.querySelector("#fra-status");
+  var loadingEl = scope.querySelector("#fra-loading");
+  var gridEl = scope.querySelector("#fra-grid");
+  var emptyEl = scope.querySelector("#fra-empty");
+  var moreWrap = scope.querySelector("#fra-more-wrap");
+  var moreBtn = scope.querySelector("#fra-more-btn");
 
-  var backdrop = document.getElementById("fra-modal-backdrop");
-  var modal = document.getElementById("fra-modal");
-  var closeBtn = document.getElementById("fra-modal-close");
-  var mIcon = document.getElementById("fra-modal-icon");
-  var mTitle = document.getElementById("fra-modal-title");
-  var mBody = document.getElementById("fra-modal-body");
+  var backdrop = scope.querySelector("#fra-modal-backdrop");
+  var modal = scope.querySelector("#fra-modal");
+  var closeBtn = scope.querySelector("#fra-modal-close");
+  var mIcon = scope.querySelector("#fra-modal-icon");
+  var mTitle = scope.querySelector("#fra-modal-title");
+  var mBody = scope.querySelector("#fra-modal-body");
 
   var allRecords = [];
   var filteredRecords = [];
@@ -492,15 +496,91 @@
       });
   }
 
+  function openLightbox(src, alt) {
+    if (!src) return;
+    var lb = document.getElementById("wiki-lightbox");
+    if (!lb) {
+      lb = document.createElement("div");
+      lb.id = "wiki-lightbox";
+      lb.className = "wiki-lightbox";
+      lb.setAttribute("role", "dialog");
+      lb.setAttribute("aria-modal", "true");
+      lb.setAttribute("aria-label", alt || "Image preview");
+      lb.hidden = true;
+      var cb = document.createElement("button");
+      cb.type = "button";
+      cb.className = "wiki-lightbox-close";
+      cb.setAttribute("aria-label", "Close image preview");
+      cb.innerHTML = "&times;";
+      var img = document.createElement("img");
+      img.addEventListener("click", function (ev) { ev.stopPropagation(); });
+      cb.addEventListener("click", closeLightbox);
+      lb.addEventListener("click", closeLightbox);
+      lb.appendChild(cb);
+      lb.appendChild(img);
+      document.body.appendChild(lb);
+    }
+    var lbImg = lb.querySelector("img");
+    lbImg.src = src;
+    lbImg.alt = alt || "";
+    lb.hidden = false;
+    lb.querySelector(".wiki-lightbox-close").focus();
+  }
+
+  function closeLightbox() {
+    var lb = document.getElementById("wiki-lightbox");
+    if (lb && !lb.hidden) {
+      lb.hidden = true;
+      var hero = modal && modal.querySelector("#fra-modal-hero");
+      if (hero && !hero.hidden) hero.focus();
+    }
+  }
+
   function openModal(rec, trigger) {
     var k = resolveColorGroup(rec);
     var stLabel = rec.st ? cleanCategoryText(rec.st) : (groupLabel(k) || catLabel(rec.c));
     var descTxt = cleanDescText(rec.d);
     lastTrigger = trigger || null;
+
+    var headEl = modal.querySelector(".fra-modal-head");
+    var heroBtn = modal.querySelector("#fra-modal-hero");
+    if (!heroBtn) {
+      heroBtn = document.createElement("button");
+      heroBtn.type = "button";
+      heroBtn.id = "fra-modal-hero";
+      heroBtn.className = "fra-modal-hero";
+      heroBtn.setAttribute("aria-label", "View larger image");
+      heroBtn.hidden = true;
+      if (headEl && headEl.parentNode) {
+        headEl.parentNode.insertBefore(heroBtn, headEl);
+      }
+    }
+
+    var imgUrl = rec.img ? (cfg.assetBase ? (cfg.assetBase + rec.img.replace(/^\//, "")) : rec.img) : "";
+    heroBtn.textContent = "";
+    if (imgUrl) {
+      var hImg = document.createElement("img");
+      hImg.src = imgUrl;
+      hImg.alt = safeName(rec.n);
+      hImg.decoding = "async";
+      var zHint = document.createElement("span");
+      zHint.className = "fra-modal-zoom-hint";
+      zHint.textContent = "⊕";
+      heroBtn.appendChild(hImg);
+      heroBtn.appendChild(zHint);
+      heroBtn.onclick = function () { openLightbox(imgUrl, safeName(rec.n)); };
+      heroBtn.hidden = false;
+      if (headEl) headEl.classList.add("has-hero");
+    } else {
+      heroBtn.onclick = null;
+      heroBtn.hidden = true;
+      if (headEl) headEl.classList.remove("has-hero");
+    }
+
     mIcon.textContent = "";
     var inner = buildThumb(rec, "fra-modal-icon-inner");
     while (inner.firstChild) mIcon.appendChild(inner.firstChild);
-    mIcon.className = "fra-modal-icon is-k-" + k;
+    mIcon.className = "fra-modal-icon is-compact is-k-" + k;
 
     mTitle.textContent = safeName(rec.n);
     mBody.textContent = "";
@@ -577,8 +657,18 @@
       if (e.target === backdrop) closeModal();
     });
   }
-  document.addEventListener("keydown", function (e) {
-    if (backdrop.hidden) return;
+  if (activeFraKeyHandler) {
+    document.removeEventListener("keydown", activeFraKeyHandler);
+  }
+  activeFraKeyHandler = function (e) {
+    var lb = document.getElementById("wiki-lightbox");
+    if (e.key === "Escape" && lb && !lb.hidden) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      closeLightbox();
+      return;
+    }
+    if (!backdrop || backdrop.hidden) return;
     if (e.key === "Escape") {
       e.preventDefault();
       closeModal();
@@ -597,7 +687,8 @@
         first.focus();
       }
     }
-  });
+  };
+  document.addEventListener("keydown", activeFraKeyHandler);
 
   if (searchInput) {
     var timer = null;
@@ -626,7 +717,13 @@
   setExpanded(false);
   // Silently probe availability so public deployments without local JSON auto-hide the Archive cleanly
   loadCatalog();
-  if (window.location.hash === "#field-research-archive") {
+  if (scope === document && window.location.hash === "#field-research-archive") {
     setExpanded(true);
+  }
+  }
+
+  window.AnantaArchiveInit = initArchive;
+  if (!document.documentElement.hasAttribute("data-weapons-hub")) {
+    initArchive(document);
   }
 })();

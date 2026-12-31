@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-weapons-hub="true">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -105,7 +105,7 @@
           "name": "Are older links like /weapons/#urban-props or /weapons/#visual-richie-handgun still valid?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Compatibility anchor cards below preserve all legacy IDs and link directly to their new canonical locations inside Combat Systems and Weapons."
+            "text": "Yes. All legacy anchor IDs are preserved silently on this page and automatically route to their canonical locations inside Combat Systems and Weapons."
           }
         }
       ]
@@ -114,8 +114,8 @@
 }
   </script>
   <link rel="stylesheet" href="weapons.css?v=20270101-fix3">
-  <link rel="stylesheet" href="weapons-sub.css?v=20270101-rs1">
-  <link rel="stylesheet" href="../assets/search/search.css?v=20261225-zh1">
+  <link rel="stylesheet" href="weapons-sub.css?v=20270101-img2">
+  <link rel="stylesheet" href="../assets/search/search.css?v=20270101-locui1">
   <style>
     .b1-panel { scroll-margin-top: 96px; margin: 22px 0 28px; padding: 24px; background: linear-gradient(145deg, #202024, #151518); border: 1px solid var(--card-border); border-radius: 10px; }
     .b1-panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
@@ -228,111 +228,46 @@
       </nav>
       <section class="guide-hero">
         <div class="guide-hero-top">
-          <span class="guide-eyebrow">Game Database · Central Hub</span>
-          <span class="status-pill">5 Sub-Databases</span>
+          <span class="guide-eyebrow">Game Database · Unified Browser</span>
+          <span class="status-pill">5 Databases</span>
         </div>
         <h1>Weapons &amp; Combat Equipment</h1>
-        <p class="guide-intro">Central directory for ANANTA combat arsenal and field systems. Browse five dedicated databases covering weapons, weapon modules, deduplicated item records, vehicles, and officially confirmed combat mechanics. Research archive tables live strictly inside their matching subpages.</p>
-        <nav class="sub-nav-strip" aria-label="Weapons database sections"><a class="sub-nav-pill is-current" href="./" aria-current="page">Overview</a><a class="sub-nav-pill" href="./arsenal/">Weapons</a><a class="sub-nav-pill" href="./modules/">Modules</a><a class="sub-nav-pill" href="./items/">Items Index</a><a class="sub-nav-pill" href="./vehicles/">Vehicles</a><a class="sub-nav-pill" href="./combat-systems/">Combat Systems</a></nav>
+        <p class="guide-intro">Switch between Weapons, Modules, Items Index, Vehicles, and Combat Systems directly below, or open any section as an independent page from the top Database menu.</p>
       </section>
-      <section class="b1-panel" id="sub-databases" aria-labelledby="sub-db-heading">
-        <div class="b1-panel-head">
-          <h2 id="sub-db-heading">Browse Dedicated Databases</h2>
-          <span class="badge-lore">5 Independent Sections</span>
-        </div>
-        <div class="hub-grid">
-        <a class="hub-card" href="arsenal/">
-          <div class="hub-card-top">
-            <span class="hub-icon is-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16l2.5-3H22"/><path d="M2 16v2.2l3.2-1.7 1.3-3.5"/><path d="M22 11.8v2.4"/><path d="M9.8 13l-.7 3.4h2.1l.6-3.4"/><path d="M17.2 13l-1.3 4.4"/><path d="M18.6 13l1.3 4.4"/><rect x="6.5" y="7.5" width="7.2" height="2.8" rx="0.9"/><path d="M5.4 8.1v1.6M15 7.4v3"/><path d="M8.5 10.3V13M12 10.3V13"/></svg></span>
-            <span class="hub-count-chip">525</span>
-          </div>
-          <h3>Weapons</h3>
-          <p>Firearms, melee weapons, heavy launchers, special gear, improvised weapons, and official firearm sightings.</p>
-          <span class="hub-card-cta"><span>Open Database →</span></span>
-        </a>
-        <a class="hub-card" href="modules/">
-          <div class="hub-card-top">
-            <span class="hub-icon "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span>
-            <span class="hub-count-chip">109</span>
-          </div>
-          <h3>Modules</h3>
-          <p>Weapon chips and upgrade modules split into Assault, Posture, Energy, and Ranged slots.</p>
-          <span class="hub-card-cta"><span>Open Database →</span></span>
-        </a>
-        <a class="hub-card" href="items/">
-          <div class="hub-card-top">
-            <span class="hub-icon is-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
-            <span class="hub-count-chip">2,229</span>
-          </div>
-          <h3>Items Index</h3>
-          <p>Deduplicated item index across Currency, Consumables, Materials, Upgrade Items, Collectibles, and Utility.</p>
-          <span class="hub-card-cta"><span>Open Database →</span></span>
-        </a>
-        <a class="hub-card" href="vehicles/">
-          <div class="hub-card-top">
-            <span class="hub-icon is-sky"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14v-5l-2-5H7l-2 5z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg></span>
-            <span class="hub-count-chip">49</span>
-          </div>
-          <h3>Vehicles</h3>
-          <p>Cars, four-wheel vehicles, motorcycles, and scooters — dev/test prototypes hidden by default.</p>
-          <span class="hub-card-cta"><span>Open Database →</span></span>
-        </a>
-        <a class="hub-card" href="combat-systems/">
-          <div class="hub-card-top">
-            <span class="hub-icon is-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></span>
-            <span class="hub-count-chip">4</span>
-          </div>
-          <h3>Combat Systems</h3>
-          <p>Officially confirmed environmental combat, martial arts counters, dodging, blocking, and disarming.</p>
-          <span class="hub-card-cta"><span>Open Database →</span></span>
-        </a>
-        </div>
-        <div class="sub-notice"><strong>Field Research Archive Policy:</strong> Datamined research catalogs live exclusively inside the Weapons, Modules, Items, and Vehicles subpages (collapsed by default, dev/test records hidden by default). Raw export files remain outside the public site repository.</div>
-      </section>
-      <section class="b1-panel" id="legacy-anchors" aria-labelledby="legacy-heading">
-        <div class="b1-panel-head">
-          <h2 id="legacy-heading">Legacy Reference Anchors</h2>
-          <span class="badge-lore">Direct links preserved for existing wiki URLs</span>
-        </div>
-        <div class="legacy-grid">
-          <div class="legacy-anchor-card" id="urban-props">
-            <div><strong>Urban Prop Weaponization</strong><small>#urban-props</small></div>
-            <a href="combat-systems/#urban-props">Open Database →</a>
-          </div>
-          <div class="legacy-anchor-card" id="martial-arts-counters">
-            <div><strong>Unarmed Martial Arts &amp; Counters</strong><small>#martial-arts-counters</small></div>
-            <a href="combat-systems/#martial-arts-counters">Open Database →</a>
-          </div>
-          <div class="legacy-anchor-card" id="disarming-weapons">
-            <div><strong>Disarming &amp; Enemy Weapons</strong><small>#disarming-weapons</small></div>
-            <a href="combat-systems/#disarming-weapons">Open Database →</a>
-          </div>
-          <div class="legacy-anchor-card" id="steel-pipe-dumpster">
-            <div><strong>Steel Pipe &amp; Dumpster Throw</strong><small>#steel-pipe-dumpster</small></div>
-            <a href="combat-systems/#steel-pipe-dumpster">Open Database →</a>
-          </div>
-          <div class="legacy-anchor-card" id="visual-richie-handgun">
-            <div><strong>NCCA-Marked Handgun &amp; Gear</strong><small>#visual-richie-handgun</small></div>
-            <a href="arsenal/#visual-richie-handgun">Open Database →</a>
-          </div>
-          <div class="legacy-anchor-card" id="visual-scoped-rifle">
-            <div><strong>Scoped Long-Barrel Rifle</strong><small>#visual-scoped-rifle</small></div>
-            <a href="arsenal/#visual-scoped-rifle">Open Database →</a>
-          </div>
-          <div class="legacy-anchor-card" id="visual-tame-chaos">
-            <div><strong>&quot;Tame the Chaos&quot; Combat Props</strong><small>#visual-tame-chaos</small></div>
-            <a href="arsenal/#visual-tame-chaos">Open Database →</a>
-          </div>
-          <div class="legacy-anchor-card" id="agency-lore">
-            <div><strong>Agency &amp; Security Lore (Separated Reference)</strong><small>#agency-lore</small></div>
-            <a href="combat-systems/#agency-lore">Open Database →</a>
-          </div>
-          <div class="legacy-anchor-card" id="vault-security-a3">
-            <div><strong>Vault Security — //A-3 Lethal Threats</strong><small>#vault-security-a3</small></div>
-            <a href="combat-systems/#vault-security-a3">Open Database →</a>
-          </div>
-        </div>
-      </section>
+      <div class="hub-tab-bar" role="tablist" aria-label="Weapons &amp; Combat Equipment databases">
+        <button type="button" class="hub-tab-btn is-active" role="tab" id="hub-tab-weapons" data-tab="weapons" data-src="./arsenal/" aria-selected="true" aria-controls="hub-tab-panel" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10h16l3 2v2h-5l-1 4h-4l1-4H7l-2 4H2v-3l2-2V10Z"/><path d="M18 10V7h2"/></svg><span>Weapons</span></button>
+        <button type="button" class="hub-tab-btn" role="tab" id="hub-tab-modules" data-tab="modules" data-src="./modules/" aria-selected="false" aria-controls="hub-tab-panel" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg><span>Modules</span></button>
+        <button type="button" class="hub-tab-btn" role="tab" id="hub-tab-items" data-tab="items" data-src="./items/" aria-selected="false" aria-controls="hub-tab-panel" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span>Items Index</span></button>
+        <button type="button" class="hub-tab-btn" role="tab" id="hub-tab-vehicles" data-tab="vehicles" data-src="./vehicles/" aria-selected="false" aria-controls="hub-tab-panel" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"/><path d="M7 14h.01"/><path d="M17 14h.01"/><rect width="18" height="8" x="3" y="10" rx="2"/><path d="M5 18v2"/><path d="M19 18v2"/></svg><span>Vehicles</span></button>
+        <button type="button" class="hub-tab-btn" role="tab" id="hub-tab-combat-systems" data-tab="combat-systems" data-src="./combat-systems/" aria-selected="false" aria-controls="hub-tab-panel" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" x2="19" y1="19" y2="13"/><line x1="16" x2="20" y1="16" y2="20"/><line x1="19" x2="21" y1="21" y2="19"/><polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5"/><line x1="5" x2="9" y1="14" y2="18"/><line x1="7" x2="4" y1="17" y2="20"/><line x1="3" x2="5" y1="19" y2="21"/></svg><span>Combat Systems</span></button>
+      </div>
+      <div class="hub-tab-panel" id="hub-tab-panel" role="tabpanel" aria-labelledby="hub-tab-weapons" data-active-tab="weapons">
+        <div class="hub-loading-box">Loading database...</div>
+      </div>
+      <div class="legacy-anchor-targets" id="legacy-anchors" aria-hidden="true">
+        <span id="urban-props" data-legacy-target="combat-systems/#urban-props"></span>
+        <span id="martial-arts-counters" data-legacy-target="combat-systems/#martial-arts-counters"></span>
+        <span id="disarming-weapons" data-legacy-target="combat-systems/#disarming-weapons"></span>
+        <span id="steel-pipe-dumpster" data-legacy-target="combat-systems/#steel-pipe-dumpster"></span>
+        <span id="visual-richie-handgun" data-legacy-target="arsenal/#visual-richie-handgun"></span>
+        <span id="visual-scoped-rifle" data-legacy-target="arsenal/#visual-scoped-rifle"></span>
+        <span id="visual-tame-chaos" data-legacy-target="arsenal/#visual-tame-chaos"></span>
+        <span id="agency-lore" data-legacy-target="combat-systems/#agency-lore"></span>
+        <span id="vault-security-a3" data-legacy-target="combat-systems/#vault-security-a3"></span>
+      </div>
+      <script>
+        (function () {
+          function routeLegacyHash() {
+            var h = (window.location.hash || '').slice(1);
+            if (!h) return;
+            var el = document.getElementById(h);
+            var target = el && el.getAttribute('data-legacy-target');
+            if (target) window.location.replace(target);
+          }
+          routeLegacyHash();
+          window.addEventListener('hashchange', routeLegacyHash);
+        })();
+      </script>
       <section class="b1-panel" id="sec-faq" aria-labelledby="weapons-faq-heading">
         <div class="b1-panel-head">
           <h2 id="weapons-faq-heading">FAQ</h2>
@@ -348,7 +283,7 @@
           </div>
           <div class="b1-faq-entry">
             <h3>Are older links like /weapons/#urban-props or /weapons/#visual-richie-handgun still valid?</h3>
-            <p>Yes. Compatibility anchor cards below preserve all legacy IDs and link directly to their new canonical locations inside Combat Systems and Weapons.</p>
+            <p>Yes. All legacy anchor IDs are preserved silently on this page and automatically route to their canonical locations inside Combat Systems and Weapons.</p>
           </div>
         </div>
       </section>
@@ -435,6 +370,9 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/search/search.js?v=20261229-rg1" defer></script>
+  <script src="weapons.js?v=20270101-img2" defer></script>
+  <script src="weapons-archive.js?v=20270101-img2" defer></script>
+  <script src="weapons-hub.js?v=20270101-hub2" defer></script>
+  <script src="../assets/search/search.js?v=20270101-locui1" defer></script>
 </body>
 </html>

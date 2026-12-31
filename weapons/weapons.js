@@ -4,15 +4,21 @@
 (function () {
   "use strict";
 
-  var searchInput = document.getElementById("weapon-search");
-  var filterBtns = Array.prototype.slice.call(document.querySelectorAll(".filter-pill[data-filter]"));
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".weapon-card[data-weapon-id]"));
-  var sections = Array.prototype.slice.call(document.querySelectorAll(".dir-section[data-section]"));
-  var countEl = document.getElementById("visible-count");
-  var sectionsCountEl = document.getElementById("visible-sections");
-  var emptyEl = document.getElementById("empty-state");
-  var resetBtn = document.getElementById("reset-filters-btn");
-  var jumpLinks = Array.prototype.slice.call(document.querySelectorAll(".quick-pill"));
+  var activeWpnModalKeyHandler = null;
+
+  function initWeapons(root) {
+    var scope = root || document;
+    var searchInput = scope.querySelector("#weapon-search");
+    var filterBtns = Array.prototype.slice.call(scope.querySelectorAll(".filter-pill[data-filter]"));
+    var cards = Array.prototype.slice.call(scope.querySelectorAll(".weapon-card[data-weapon-id], .off-card[data-weapon-id]"));
+    var sections = Array.prototype.slice.call(scope.querySelectorAll(".dir-section[data-section]"));
+    var countEl = scope.querySelector("#visible-count");
+    var sectionsCountEl = scope.querySelector("#visible-sections");
+    var emptyEl = scope.querySelector("#empty-state");
+    var resetBtn = scope.querySelector("#reset-filters-btn");
+    var jumpLinks = Array.prototype.slice.call(scope.querySelectorAll(".quick-pill"));
+
+    if (!cards.length && !scope.querySelector("#wpn-modal-data")) return;
 
   var DEFAULT_OPEN = {
     "confirmed-systems": true,
@@ -134,7 +140,7 @@
     } catch (err) {
       return;
     }
-    var target = document.getElementById(targetId);
+    var target = (scope.querySelector ? scope.querySelector("#" + CSS.escape(targetId)) : null) || document.getElementById(targetId);
     if (!target) return;
     var parentSec = target.closest(".dir-section[data-section]");
     if (parentSec) {
@@ -159,17 +165,17 @@
   });
 
   /* ================= Reusable Accessible Weapon Detail Modal ================= */
-  var dataEl = document.getElementById("wpn-modal-data");
-  var backdrop = document.getElementById("wpn-modal-backdrop");
-  var modal = document.getElementById("wpn-modal");
-  var closeBtn = document.getElementById("wpn-modal-close");
-  var mediaEl = document.getElementById("wpn-modal-media");
-  var badgesEl = document.getElementById("wpn-modal-badges");
-  var titleEl = document.getElementById("wpn-modal-title");
-  var enEl = document.getElementById("wpn-modal-en");
-  var quoteEl = document.getElementById("wpn-modal-quote");
-  var metaGridEl = document.getElementById("wpn-modal-meta");
-  var bodyEl = document.getElementById("wpn-modal-body");
+  var dataEl = scope.querySelector("#wpn-modal-data");
+  var backdrop = scope.querySelector("#wpn-modal-backdrop");
+  var modal = scope.querySelector("#wpn-modal");
+  var closeBtn = scope.querySelector("#wpn-modal-close");
+  var mediaEl = scope.querySelector("#wpn-modal-media");
+  var badgesEl = scope.querySelector("#wpn-modal-badges");
+  var titleEl = scope.querySelector("#wpn-modal-title");
+  var enEl = scope.querySelector("#wpn-modal-en");
+  var quoteEl = scope.querySelector("#wpn-modal-quote");
+  var metaGridEl = scope.querySelector("#wpn-modal-meta");
+  var bodyEl = scope.querySelector("#wpn-modal-body");
 
   var parsed = {};
   if (dataEl) {
@@ -217,6 +223,42 @@
     bodyEl.appendChild(wrap);
   }
 
+  function openWpnLightbox(src, alt) {
+    if (!src) return;
+    var lb = document.getElementById("wiki-lightbox");
+    if (!lb) {
+      lb = document.createElement("div");
+      lb.id = "wiki-lightbox";
+      lb.className = "wiki-lightbox";
+      lb.setAttribute("role", "dialog");
+      lb.setAttribute("aria-modal", "true");
+      lb.setAttribute("aria-label", alt || "Image preview");
+      lb.hidden = true;
+      var cb = document.createElement("button");
+      cb.type = "button";
+      cb.className = "wiki-lightbox-close";
+      cb.setAttribute("aria-label", "Close image preview");
+      cb.innerHTML = "&times;";
+      var img = document.createElement("img");
+      img.addEventListener("click", function (ev) { ev.stopPropagation(); });
+      cb.addEventListener("click", closeWpnLightbox);
+      lb.addEventListener("click", closeWpnLightbox);
+      lb.appendChild(cb);
+      lb.appendChild(img);
+      document.body.appendChild(lb);
+    }
+    var lbImg = lb.querySelector("img");
+    lbImg.src = src;
+    lbImg.alt = alt || "";
+    lb.hidden = false;
+    lb.querySelector(".wiki-lightbox-close").focus();
+  }
+
+  function closeWpnLightbox() {
+    var lb = document.getElementById("wiki-lightbox");
+    if (lb && !lb.hidden) lb.hidden = true;
+  }
+
   function openWeapon(id, trigger) {
     if (!backdrop || !modal || !closeBtn) return;
     var w = entries[id];
@@ -225,8 +267,14 @@
 
     mediaEl.textContent = "";
     mediaEl.className = "wpn-modal-media";
+    mediaEl.onclick = null;
     if (w.image) {
-      mediaEl.classList.add(w.mediaMode === "icon" ? "is-icon" : "is-artwork");
+      if (w.mediaMode === "contain") {
+        mediaEl.classList.add("is-contain");
+      } else {
+        mediaEl.classList.add(w.mediaMode === "icon" ? "is-icon" : "is-artwork");
+      }
+      mediaEl.classList.add("is-zoomable");
       var img = document.createElement("img");
       img.src = w.image;
       img.alt = w.alt || w.name;
@@ -234,16 +282,11 @@
       if (w.w) img.width = w.w;
       if (w.h) img.height = w.h;
       mediaEl.appendChild(img);
+      mediaEl.onclick = function () { openWpnLightbox(img.src, img.alt); };
+      mediaEl.hidden = false;
     } else {
       mediaEl.classList.add("is-placeholder");
-      var iconMarkup = icons[w.placeholderIcon || "shield"] || icons.shield || "";
-      if (iconMarkup) {
-        var svg = makeSvgNode(iconMarkup);
-        if (svg) mediaEl.appendChild(svg);
-      }
-      var ph = document.createElement("span");
-      ph.textContent = w.placeholderLabel || labels.noImage || "";
-      mediaEl.appendChild(ph);
+      mediaEl.hidden = true;
     }
 
     badgesEl.textContent = "";
@@ -299,6 +342,21 @@
         ul.appendChild(li);
       });
       addField(labels.details || "Verified Details", ul);
+    }
+
+    if (w.sources && w.sources.length) {
+      var srow = document.createElement("div");
+      srow.className = "wpn-modal-links";
+      w.sources.forEach(function (src) {
+        var sa = document.createElement("a");
+        sa.className = "wpn-modal-link-chip";
+        sa.href = src.href;
+        sa.target = "_blank";
+        sa.rel = "noopener noreferrer";
+        sa.textContent = src.label + " ↗";
+        srow.appendChild(sa);
+      });
+      addField(labels.officialSources || labels.source || "Official Source", srow);
     }
 
     if (w.links && w.links.length) {
@@ -357,7 +415,17 @@
       if (e.target === backdrop) closeWeapon();
     });
   }
-  document.addEventListener("keydown", function (e) {
+  if (activeWpnModalKeyHandler) {
+    document.removeEventListener("keydown", activeWpnModalKeyHandler);
+  }
+  activeWpnModalKeyHandler = function (e) {
+    var lb = document.getElementById("wiki-lightbox");
+    if (e.key === "Escape" && lb && !lb.hidden) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      closeWpnLightbox();
+      return;
+    }
     if (!backdrop || backdrop.hidden) return;
     if (e.key === "Escape") {
       e.preventDefault();
@@ -377,14 +445,23 @@
         first.focus();
       }
     }
-  });
+  };
+  document.addEventListener("keydown", activeWpnModalKeyHandler);
 
   updatePillStates();
   restoreDefaultCollapse();
-  if (window.location.hash) {
+  if (scope === document && window.location.hash) {
     expandForHash(window.location.hash);
   }
-  window.addEventListener("hashchange", function () {
-    expandForHash(window.location.hash);
-  });
+  if (scope === document) {
+    window.addEventListener("hashchange", function () {
+      expandForHash(window.location.hash);
+    });
+  }
+  }
+
+  window.AnantaWeaponsInit = initWeapons;
+  if (!document.documentElement.hasAttribute("data-weapons-hub")) {
+    initWeapons(document);
+  }
 })();
