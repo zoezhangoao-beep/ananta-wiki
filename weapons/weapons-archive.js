@@ -359,11 +359,13 @@
 
     var dSec = document.createElement("div");
     dSec.className = "fra-modal-section";
-    var dP = document.createElement("p");
-    dP.className = "fra-modal-desc";
-    dP.textContent = L.unlocNote || "These records do not have localized names or English descriptions in the current research export, so they are grouped by category and subtype to reduce duplicate placeholder cards.";
-    dSec.appendChild(dP);
-    mBody.appendChild(dSec);
+    if (L.unlocNote) {
+      var dP = document.createElement("p");
+      dP.className = "fra-modal-desc";
+      dP.textContent = L.unlocNote;
+      dSec.appendChild(dP);
+      mBody.appendChild(dSec);
+    }
 
     backdrop.hidden = false;
     document.body.style.overflow = "hidden";
@@ -486,6 +488,11 @@
         loaded = true;
         loading = false;
         if (loadingEl) loadingEl.hidden = true;
+        // Hide Dev/Test toggle when display layer contains strictly non-dev records
+        var hasDev = allRecords.some(function (r) { return r.t === 1; });
+        var devWrap = devToggle ? devToggle.closest(".fra-dev-toggle") : null;
+        if (devWrap) devWrap.hidden = !hasDev;
+        if (!hasDev && devToggle) devToggle.checked = false;
         sec.hidden = false;
         applyFilter();
       })
@@ -714,8 +721,9 @@
   }
 
   decorateFilterPills();
-  setExpanded(false);
-  // Silently probe availability so public deployments without local JSON auto-hide the Archive cleanly
+  // Default expanded so search, category filters, counts, and detail cards are immediately visible
+  setExpanded(true);
+  // Silently probe availability so public deployments without JSON auto-hide the Archive cleanly
   loadCatalog();
   if (scope === document && window.location.hash === "#field-research-archive") {
     setExpanded(true);

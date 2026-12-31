@@ -288,20 +288,19 @@
         <div class="sub-notice">Looking for the officially confirmed steel pipe &amp; dumpster throw mechanic? <a href="../combat-systems/#steel-pipe-dumpster">See official PlayStation.Blog confirmation in Combat Systems →</a></div>
       </section>
       <section class="fra-section" id="field-research-archive" aria-labelledby="fra-heading">
-        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="false" aria-controls="panel-fra">
+        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="true" aria-controls="panel-fra">
           <span class="fra-title-left">
             <span class="fra-notebook-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg></span>
             <h2 id="fra-heading">Field Research Archive</h2>
             <span class="dir-section-count" id="fra-count">525</span>
           </span>
           <span class="fra-toggle-right">
-            <span class="fra-toggle-btn-label" id="fra-toggle-label">Expand</span>
+            <span class="fra-toggle-btn-label" id="fra-toggle-label">Collapse</span>
             <svg class="wpn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </span>
         </button>
-        <div class="wpn-collapse" id="panel-fra" inert aria-hidden="true">
+        <div class="wpn-collapse is-expanded" id="panel-fra" aria-hidden="false">
           <div class="wpn-collapse-inner">
-            <div class="sub-notice" style="margin:0 0 12px;">Includes 32 removed non-weapon entries (18 ammo records, 9 flashlights/phone lights, 2 radios, 3 farming tools). Default view shows 525 non-dev weapons; toggle Dev / Test to view all 606.</div>
             <div class="fra-toolbar">
               <div class="fra-toolbar-top">
                 <div class="fra-search">
@@ -441,7 +440,7 @@
       <div id="fra-modal-body"></div>
     </div>
   </div>
-  <script type="application/json" id="fra-config">{"catalogUrl": "../data/weapons.json?v=20270101-fix3", "assetBase": "../../", "labels": {"expand": "Expand", "collapse": "Collapse", "cats": {"all": "All", "firearms": "Firearms", "melee": "Melee Weapons", "heavy": "Heavy Weapons", "special": "Special Weapons", "improvised": "Improvised Weapons"}, "groups": {"gun": "Firearm", "heavy": "Heavy Weapon", "special": "Special Gear", "prop": "Tool / Prop", "license": "Credential", "outfit": "Outfit", "vehicle": "Vehicle", "character": "Character", "neutral": "General"}, "showing": "Showing {shown} of {matched} matched records", "loadMore": "Load More", "descLabel": "Description", "attrsLabel": "Details", "loadError": "Local preview archive data is not included on this public deployment.", "unnamed": "Unnamed Entry"}}</script>
-  <script src="../weapons-archive.js?v=20270101-img2" defer></script>
+  <script type="application/json" id="fra-config">{"catalogUrl": "../public-data/weapons.json?v=20270101-pd1", "assetBase": "../../", "labels": {"expand": "Expand", "collapse": "Collapse", "cats": {"all": "All", "firearms": "Firearms", "melee": "Melee Weapons", "heavy": "Heavy Weapons", "special": "Special Weapons", "improvised": "Improvised Weapons"}, "groups": {"gun": "Firearm", "heavy": "Heavy Weapon", "special": "Special Gear", "prop": "Tool / Prop", "license": "Credential", "outfit": "Outfit", "vehicle": "Vehicle", "character": "Character", "neutral": "General"}, "showing": "Showing {shown} of {matched} matched records", "loadMore": "Load More", "descLabel": "Description", "attrsLabel": "Details", "unnamed": "Unnamed Entry"}}</script>
+  <script src="../weapons-archive.js?v=20270101-pd1" defer></script>
 </body>
 </html>

@@ -227,20 +227,19 @@
 <button type="button" class="off-card" id="character-outfit" data-weapon-id="character-outfit"><div class="off-card-media is-contain"><img src="/assets/images/items/reward-green_99eddef2.webp" alt="캐릭터 코스튬 세트 공식 아이콘" loading="eager" decoding="async"><span class="off-card-badge">사전예약 보상</span></div><div class="off-card-body"><div class="off-card-kicker"><span class="off-card-type">의상</span><span class="off-card-meta">3,500만 달성</span></div><h3 class="off-card-name">캐릭터 코스튬 세트</h3><p class="off-card-brief">사전예약 3,500만 달성 보상으로 지급되는 착용 의상 세트입니다. 흰색과 파란색 폴로 셔츠 아이콘으로 공개되었습니다.</p></div><div class="off-card-foot"><span class="off-card-source">공식 사이트</span><span>상세 보기 →</span></div></button>
 </div></section>
       <section class="fra-section" id="field-research-archive" aria-labelledby="fra-heading">
-        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="false" aria-controls="panel-fra">
+        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="true" aria-controls="panel-fra">
           <span class="fra-title-left">
             <span class="fra-notebook-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg></span>
             <h2 id="fra-heading">현장 조사 기록</h2>
             <span class="dir-section-count" id="fra-count">2229</span>
           </span>
           <span class="fra-toggle-right">
-            <span class="fra-toggle-btn-label" id="fra-toggle-label">펼치기</span>
+            <span class="fra-toggle-btn-label" id="fra-toggle-label">접기</span>
             <svg class="wpn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </span>
         </button>
-        <div class="wpn-collapse" id="panel-fra" inert aria-hidden="true">
+        <div class="wpn-collapse is-expanded" id="panel-fra" aria-hidden="false">
           <div class="wpn-collapse-inner">
-            <div class="sub-notice" style="margin:0 0 12px;">무기 387건, 모듈 109건의 중복 항목을 제외했습니다.</div>
             <div class="fra-toolbar">
               <div class="fra-toolbar-top">
                 <div class="fra-search">
@@ -329,8 +328,8 @@
       <div id="fra-modal-body"></div>
     </div>
   </div>
-  <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/data/items.json?v=20270101-rs1", "assetBase": "/", "labels": {"expand": "펼치기", "collapse": "접기", "cats": {"all": "전체", "currency": "재화 (Currency)", "consumables": "소비 (Consumables)", "materials": "재료 (Materials)", "upgrades": "강화 (Upgrade Items)", "collectibles": "수집 (Collectibles)", "utility": "기타 (Utility)"}, "groups": {"gun": "총기", "heavy": "중화기", "special": "특수 장비", "prop": "도구·환경", "license": "자격·자료", "outfit": "의상", "vehicle": "차량", "character": "캐릭터", "neutral": "일반"}, "showing": "{matched}건 중 {shown}건 표시", "loadMore": "더 보기", "descLabel": "설명", "attrsLabel": "상세 정보", "loadError": "공개 배포 환경에는 로컬 미리보기용 조사 데이터가 포함되지 않습니다.", "unnamed": "이름 미정 항목", "unlocTpl": "미번역 항목 {count}건", "showingGrouped": "총 {totalCards}장 중 {cards}장 표시 (일치 기록 {matched}건)", "unlocNote": "현재 조사 데이터에 현지화된 이름이나 영문 설명이 없는 항목은 중복 카드 방지를 위해 분류·하위 유형별로 묶어 표시합니다. 전체 기록 수는 그대로 유지됩니다."}, "groupUnlocalized": true}</script>
-  <script src="/weapons/weapons-archive.js?v=20270101-img2" defer></script>
+  <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/public-data/items.json?v=20270101-pd1", "assetBase": "/", "labels": {"expand": "펼치기", "collapse": "접기", "cats": {"all": "전체", "currency": "재화 (Currency)", "consumables": "소비 (Consumables)", "materials": "재료 (Materials)", "upgrades": "강화 (Upgrade Items)", "collectibles": "수집 (Collectibles)", "utility": "기타 (Utility)"}, "groups": {"gun": "총기", "heavy": "중화기", "special": "특수 장비", "prop": "도구·환경", "license": "자격·자료", "outfit": "의상", "vehicle": "차량", "character": "캐릭터", "neutral": "일반"}, "showing": "{matched}건 중 {shown}건 표시", "loadMore": "더 보기", "descLabel": "설명", "attrsLabel": "상세 정보", "unnamed": "이름 미정 항목", "unlocTpl": "미번역 항목 {count}건", "showingGrouped": "총 {totalCards}장 중 {cards}장 표시 (일치 기록 {matched}건)"}, "groupUnlocalized": true}</script>
+  <script src="/weapons/weapons-archive.js?v=20270101-pd1" defer></script>
 <div class="wpn-modal-backdrop" id="wpn-modal-backdrop" hidden>
   <div class="wpn-modal" id="wpn-modal" role="dialog" aria-modal="true" aria-labelledby="wpn-modal-title">
     <button type="button" class="wpn-modal-close" id="wpn-modal-close" aria-label="닫기">&times;</button>

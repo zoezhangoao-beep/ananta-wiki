@@ -228,20 +228,19 @@
 <button type="button" class="off-card" id="character-outfit" data-weapon-id="character-outfit"><div class="off-card-media is-contain"><img src="/assets/images/items/reward-green_99eddef2.webp" alt="Official ANANTA icon for Character Outfit polo shirt" loading="eager" decoding="async"><span class="off-card-badge">Pre-Reg Reward</span></div><div class="off-card-body"><div class="off-card-kicker"><span class="off-card-type">Cosmetic</span><span class="off-card-meta">35M Tier</span></div><h3 class="off-card-name">Character Outfit</h3><p class="off-card-brief">Wearable cosmetic outfit reward tied to the 35,000,000 global pre-registration milestone, illustrated as a white-and-blue polo shirt.</p></div><div class="off-card-foot"><span class="off-card-source">Official Site</span><span>View Details →</span></div></button>
 </div></section>
       <section class="fra-section" id="field-research-archive" aria-labelledby="fra-heading">
-        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="false" aria-controls="panel-fra">
+        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="true" aria-controls="panel-fra">
           <span class="fra-title-left">
             <span class="fra-notebook-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg></span>
             <h2 id="fra-heading">Field Research Archive</h2>
             <span class="dir-section-count" id="fra-count">2229</span>
           </span>
           <span class="fra-toggle-right">
-            <span class="fra-toggle-btn-label" id="fra-toggle-label">Expand</span>
+            <span class="fra-toggle-btn-label" id="fra-toggle-label">Collapse</span>
             <svg class="wpn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </span>
         </button>
-        <div class="wpn-collapse" id="panel-fra" inert aria-hidden="true">
+        <div class="wpn-collapse is-expanded" id="panel-fra" aria-hidden="false">
           <div class="wpn-collapse-inner">
-            <div class="sub-notice" style="margin:0 0 12px;">Excluded 387 duplicate Weapon entries and 109 duplicate Weapon Module entries to keep each database clean.</div>
             <div class="fra-toolbar">
               <div class="fra-toolbar-top">
                 <div class="fra-search">
@@ -347,8 +346,8 @@
       <div id="fra-modal-body"></div>
     </div>
   </div>
-  <script type="application/json" id="fra-config">{"catalogUrl": "../data/items.json?v=20270101-rs1", "assetBase": "../../", "labels": {"expand": "Expand", "collapse": "Collapse", "cats": {"all": "All", "currency": "Currency", "consumables": "Consumables", "materials": "Materials", "upgrades": "Upgrade Items", "collectibles": "Collectibles", "utility": "Other Utility Items"}, "groups": {"gun": "Firearm", "heavy": "Heavy Weapon", "special": "Special Gear", "prop": "Tool / Prop", "license": "Credential", "outfit": "Outfit", "vehicle": "Vehicle", "character": "Character", "neutral": "General"}, "showing": "Showing {shown} of {matched} matched records", "loadMore": "Load More", "descLabel": "Description", "attrsLabel": "Details", "loadError": "Local preview archive data is not included on this public deployment.", "unnamed": "Unnamed Entry", "unlocTpl": "{count} unlocalized entries", "showingGrouped": "Showing {cards} of {totalCards} cards ({matched} matched records)", "unlocNote": "These entries do not yet have localized names or English descriptions in the current research export. They are grouped by category and subtype to avoid duplicate placeholder cards; full record counts remain preserved."}, "groupUnlocalized": true}</script>
-  <script src="../weapons-archive.js?v=20270101-img2" defer></script>
+  <script type="application/json" id="fra-config">{"catalogUrl": "../public-data/items.json?v=20270101-pd1", "assetBase": "../../", "labels": {"expand": "Expand", "collapse": "Collapse", "cats": {"all": "All", "currency": "Currency", "consumables": "Consumables", "materials": "Materials", "upgrades": "Upgrade Items", "collectibles": "Collectibles", "utility": "Other Utility Items"}, "groups": {"gun": "Firearm", "heavy": "Heavy Weapon", "special": "Special Gear", "prop": "Tool / Prop", "license": "Credential", "outfit": "Outfit", "vehicle": "Vehicle", "character": "Character", "neutral": "General"}, "showing": "Showing {shown} of {matched} matched records", "loadMore": "Load More", "descLabel": "Description", "attrsLabel": "Details", "unnamed": "Unnamed Entry", "unlocTpl": "{count} unlocalized entries", "showingGrouped": "Showing {cards} of {totalCards} cards ({matched} matched records)"}, "groupUnlocalized": true}</script>
+  <script src="../weapons-archive.js?v=20270101-pd1" defer></script>
 <div class="wpn-modal-backdrop" id="wpn-modal-backdrop" hidden>
   <div class="wpn-modal" id="wpn-modal" role="dialog" aria-modal="true" aria-labelledby="wpn-modal-title">
     <button type="button" class="wpn-modal-close" id="wpn-modal-close" aria-label="Close details">&times;</button>

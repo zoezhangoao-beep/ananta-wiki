@@ -226,20 +226,19 @@
 <button type="button" class="off-card is-compact" id="public-transportation" data-weapon-id="public-transportation"><div class="off-card-compact-head"><span class="off-card-compact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="16" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/><path d="M8 15h.01"/><path d="M16 15h.01"/></svg></span><div class="off-card-compact-titles"><div class="off-card-kicker"><span class="off-card-type">大眾運輸</span><span class="off-card-meta">地鐵 · 公車</span></div><h3 class="off-card-name">大眾運輸系統（地鐵與公車）</h3></div></div><div class="off-card-body"><p class="off-card-brief">NetEase Games 官方新聞稿直接確認玩家可使用地鐵與公車等大眾運輸工具在城市中移動。</p></div><div class="off-card-foot"><span class="off-card-source">NetEase News · 2025-09-22</span><span>查看詳情 →</span></div></button>
 </div></section>
       <section class="fra-section" id="field-research-archive" aria-labelledby="fra-heading">
-        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="false" aria-controls="panel-fra">
+        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="true" aria-controls="panel-fra">
           <span class="fra-title-left">
             <span class="fra-notebook-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg></span>
             <h2 id="fra-heading">實地調查檔案</h2>
             <span class="dir-section-count" id="fra-count">49</span>
           </span>
           <span class="fra-toggle-right">
-            <span class="fra-toggle-btn-label" id="fra-toggle-label">展開</span>
+            <span class="fra-toggle-btn-label" id="fra-toggle-label">收合</span>
             <svg class="wpn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </span>
         </button>
-        <div class="wpn-collapse" id="panel-fra" inert aria-hidden="true">
+        <div class="wpn-collapse is-expanded" id="panel-fra" aria-hidden="false">
           <div class="wpn-collapse-inner">
-            <div class="sub-notice" style="margin:0 0 12px;">預設顯示 49 筆非開發載具（四輪 41 + 二輪 8）；無效的「0」標籤已清理為「Other」。</div>
             <div class="fra-toolbar">
               <div class="fra-toolbar-top">
                 <div class="fra-search">
@@ -348,8 +347,8 @@
       <div id="fra-modal-body"></div>
     </div>
   </div>
-  <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/data/vehicles.json?v=20270101-rs1", "assetBase": "/", "labels": {"expand": "展開", "collapse": "收合", "cats": {"all": "全部", "cars": "汽車與四輪車", "motorcycles": "機車與速克達", "other": "其他載具"}, "groups": {"gun": "槍械", "heavy": "重型武器", "special": "專屬／特殊裝備", "prop": "工具／環境", "license": "證照／資料", "outfit": "服裝", "vehicle": "載具", "character": "角色", "neutral": "一般"}, "showing": "符合 {matched} 筆，目前顯示 {shown} 筆", "loadMore": "載入更多", "descLabel": "說明", "attrsLabel": "詳細資訊", "loadError": "公開部署環境不包含本地預覽用的調查資料。", "unnamed": "未命名項目"}}</script>
-  <script src="/weapons/weapons-archive.js?v=20270101-img2" defer></script>
+  <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/public-data/vehicles.json?v=20270101-pd1", "assetBase": "/", "labels": {"expand": "展開", "collapse": "收合", "cats": {"all": "全部", "cars": "汽車與四輪車", "motorcycles": "機車與速克達", "other": "其他載具"}, "groups": {"gun": "槍械", "heavy": "重型武器", "special": "專屬／特殊裝備", "prop": "工具／環境", "license": "證照／資料", "outfit": "服裝", "vehicle": "載具", "character": "角色", "neutral": "一般"}, "showing": "符合 {matched} 筆，目前顯示 {shown} 筆", "loadMore": "載入更多", "descLabel": "說明", "attrsLabel": "詳細資訊", "unnamed": "未命名項目"}}</script>
+  <script src="/weapons/weapons-archive.js?v=20270101-pd1" defer></script>
 <div class="wpn-modal-backdrop" id="wpn-modal-backdrop" hidden>
   <div class="wpn-modal" id="wpn-modal" role="dialog" aria-modal="true" aria-labelledby="wpn-modal-title">
     <button type="button" class="wpn-modal-close" id="wpn-modal-close" aria-label="關閉視窗">&times;</button>

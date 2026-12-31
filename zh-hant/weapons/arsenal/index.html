@@ -286,20 +286,19 @@
         <div class="sub-notice">官方確認的「鋼管與垃圾箱投擲」機制已歸類於戰鬥系統頁面：<a href="/zh-hant/weapons/combat-systems/#steel-pipe-dumpster">查看 PlayStation.Blog 官方確認的鋼管與垃圾箱投擲 →</a></div>
       </section>
       <section class="fra-section" id="field-research-archive" aria-labelledby="fra-heading">
-        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="false" aria-controls="panel-fra">
+        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="true" aria-controls="panel-fra">
           <span class="fra-title-left">
             <span class="fra-notebook-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg></span>
             <h2 id="fra-heading">實地調查檔案</h2>
             <span class="dir-section-count" id="fra-count">525</span>
           </span>
           <span class="fra-toggle-right">
-            <span class="fra-toggle-btn-label" id="fra-toggle-label">展開</span>
+            <span class="fra-toggle-btn-label" id="fra-toggle-label">收合</span>
             <svg class="wpn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </span>
         </button>
-        <div class="wpn-collapse" id="panel-fra" inert aria-hidden="true">
+        <div class="wpn-collapse is-expanded" id="panel-fra" aria-hidden="false">
           <div class="wpn-collapse-inner">
-            <div class="sub-notice" style="margin:0 0 12px;">已移除 32 筆非武器紀錄（彈藥 18、手電筒與手機燈 9、無線電 2、農務工具 3）。預設顯示 525 筆非開發武器（開啟開發／測試後為 606 筆）。</div>
             <div class="fra-toolbar">
               <div class="fra-toolbar-top">
                 <div class="fra-search">
@@ -439,7 +438,7 @@
       <div id="fra-modal-body"></div>
     </div>
   </div>
-  <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/data/weapons.json?v=20270101-fix3", "assetBase": "/", "labels": {"expand": "展開", "collapse": "收合", "cats": {"all": "全部", "firearms": "槍械（Firearms）", "melee": "近戰武器（Melee）", "heavy": "重型武器（Heavy）", "special": "特殊武器（Special）", "improvised": "即興武器（Improvised）"}, "groups": {"gun": "槍械", "heavy": "重型武器", "special": "專屬／特殊裝備", "prop": "工具／環境", "license": "證照／資料", "outfit": "服裝", "vehicle": "載具", "character": "角色", "neutral": "一般"}, "showing": "符合 {matched} 筆，目前顯示 {shown} 筆", "loadMore": "載入更多", "descLabel": "說明", "attrsLabel": "詳細資訊", "loadError": "公開部署環境不包含本地預覽用的調查資料。", "unnamed": "未命名項目"}}</script>
-  <script src="/weapons/weapons-archive.js?v=20270101-img2" defer></script>
+  <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/public-data/weapons.json?v=20270101-pd1", "assetBase": "/", "labels": {"expand": "展開", "collapse": "收合", "cats": {"all": "全部", "firearms": "槍械（Firearms）", "melee": "近戰武器（Melee）", "heavy": "重型武器（Heavy）", "special": "特殊武器（Special）", "improvised": "即興武器（Improvised）"}, "groups": {"gun": "槍械", "heavy": "重型武器", "special": "專屬／特殊裝備", "prop": "工具／環境", "license": "證照／資料", "outfit": "服裝", "vehicle": "載具", "character": "角色", "neutral": "一般"}, "showing": "符合 {matched} 筆，目前顯示 {shown} 筆", "loadMore": "載入更多", "descLabel": "說明", "attrsLabel": "詳細資訊", "unnamed": "未命名項目"}}</script>
+  <script src="/weapons/weapons-archive.js?v=20270101-pd1" defer></script>
 </body>
 </html>

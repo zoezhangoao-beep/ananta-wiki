@@ -228,20 +228,19 @@
 <button type="button" class="off-card is-compact" id="public-transportation" data-weapon-id="public-transportation"><div class="off-card-compact-head"><span class="off-card-compact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="16" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/><path d="M8 15h.01"/><path d="M16 15h.01"/></svg></span><div class="off-card-compact-titles"><div class="off-card-kicker"><span class="off-card-type">Public Transit</span><span class="off-card-meta">Subways &amp; Buses</span></div><h3 class="off-card-name">Public Transportation</h3></div></div><div class="off-card-body"><p class="off-card-brief">NetEase Games officially confirms functional urban public transit including subways and buses for getting across ANANTA&#x27;s open-world cities.</p></div><div class="off-card-foot"><span class="off-card-source">NetEase News · 2025-09-22</span><span>View Details →</span></div></button>
 </div></section>
       <section class="fra-section" id="field-research-archive" aria-labelledby="fra-heading">
-        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="false" aria-controls="panel-fra">
+        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="true" aria-controls="panel-fra">
           <span class="fra-title-left">
             <span class="fra-notebook-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg></span>
             <h2 id="fra-heading">Field Research Archive</h2>
             <span class="dir-section-count" id="fra-count">49</span>
           </span>
           <span class="fra-toggle-right">
-            <span class="fra-toggle-btn-label" id="fra-toggle-label">Expand</span>
+            <span class="fra-toggle-btn-label" id="fra-toggle-label">Collapse</span>
             <svg class="wpn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </span>
         </button>
-        <div class="wpn-collapse" id="panel-fra" inert aria-hidden="true">
+        <div class="wpn-collapse is-expanded" id="panel-fra" aria-hidden="false">
           <div class="wpn-collapse-inner">
-            <div class="sub-notice" style="margin:0 0 12px;">Default view shows 49 non-dev vehicles (41 cars + 8 motorcycles/scooters). Invalid &quot;0&quot; class tags are cleaned to &quot;Other&quot;.</div>
             <div class="fra-toolbar">
               <div class="fra-toolbar-top">
                 <div class="fra-search">
@@ -350,8 +349,8 @@
       <div id="fra-modal-body"></div>
     </div>
   </div>
-  <script type="application/json" id="fra-config">{"catalogUrl": "../data/vehicles.json?v=20270101-rs1", "assetBase": "../../", "labels": {"expand": "Expand", "collapse": "Collapse", "cats": {"all": "All", "cars": "Cars & Four-Wheel", "motorcycles": "Motorcycles & Scooters", "other": "Other Vehicles"}, "groups": {"gun": "Firearm", "heavy": "Heavy Weapon", "special": "Special Gear", "prop": "Tool / Prop", "license": "Credential", "outfit": "Outfit", "vehicle": "Vehicle", "character": "Character", "neutral": "General"}, "showing": "Showing {shown} of {matched} matched records", "loadMore": "Load More", "descLabel": "Description", "attrsLabel": "Details", "loadError": "Local preview archive data is not included on this public deployment.", "unnamed": "Unnamed Entry"}}</script>
-  <script src="../weapons-archive.js?v=20270101-img2" defer></script>
+  <script type="application/json" id="fra-config">{"catalogUrl": "../public-data/vehicles.json?v=20270101-pd1", "assetBase": "../../", "labels": {"expand": "Expand", "collapse": "Collapse", "cats": {"all": "All", "cars": "Cars & Four-Wheel", "motorcycles": "Motorcycles & Scooters", "other": "Other Vehicles"}, "groups": {"gun": "Firearm", "heavy": "Heavy Weapon", "special": "Special Gear", "prop": "Tool / Prop", "license": "Credential", "outfit": "Outfit", "vehicle": "Vehicle", "character": "Character", "neutral": "General"}, "showing": "Showing {shown} of {matched} matched records", "loadMore": "Load More", "descLabel": "Description", "attrsLabel": "Details", "unnamed": "Unnamed Entry"}}</script>
+  <script src="../weapons-archive.js?v=20270101-pd1" defer></script>
 <div class="wpn-modal-backdrop" id="wpn-modal-backdrop" hidden>
   <div class="wpn-modal" id="wpn-modal" role="dialog" aria-modal="true" aria-labelledby="wpn-modal-title">
     <button type="button" class="wpn-modal-close" id="wpn-modal-close" aria-label="Close details">&times;</button>

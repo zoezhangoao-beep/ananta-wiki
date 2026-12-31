@@ -287,20 +287,19 @@
         <div class="sub-notice">公式発表の「鉄パイプ＆大型ゴミ箱アクション」は戦闘システムページへ移動しました：<a href="/ja/weapons/combat-systems/#steel-pipe-dumpster">PlayStation.Blog公式発表の鉄パイプ＆ゴミ箱アクションを見る →</a></div>
       </section>
       <section class="fra-section" id="field-research-archive" aria-labelledby="fra-heading">
-        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="false" aria-controls="panel-fra">
+        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="true" aria-controls="panel-fra">
           <span class="fra-title-left">
             <span class="fra-notebook-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg></span>
             <h2 id="fra-heading">フィールド調査記録</h2>
             <span class="dir-section-count" id="fra-count">525</span>
           </span>
           <span class="fra-toggle-right">
-            <span class="fra-toggle-btn-label" id="fra-toggle-label">展開</span>
+            <span class="fra-toggle-btn-label" id="fra-toggle-label">折りたたむ</span>
             <svg class="wpn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </span>
         </button>
-        <div class="wpn-collapse" id="panel-fra" inert aria-hidden="true">
+        <div class="wpn-collapse is-expanded" id="panel-fra" aria-hidden="false">
           <div class="wpn-collapse-inner">
-            <div class="sub-notice" style="margin:0 0 12px;">弾薬18件・懐中電灯系9件・無線機2件・農作業道具3件（計32件）の非武器データを除外済み。初期表示は通常武器525件（開発・テスト表示で全606件）。</div>
             <div class="fra-toolbar">
               <div class="fra-toolbar-top">
                 <div class="fra-search">
@@ -423,7 +422,7 @@
       <div id="fra-modal-body"></div>
     </div>
   </div>
-  <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/data/weapons.json?v=20270101-fix3", "assetBase": "/", "labels": {"expand": "展開", "collapse": "折りたたむ", "cats": {"all": "すべて", "firearms": "銃器（Firearms）", "melee": "近接武器（Melee）", "heavy": "重火器（Heavy）", "special": "特殊武器（Special）", "improvised": "即席武器（Improvised）"}, "groups": {"gun": "銃器", "heavy": "重火器", "special": "専用・特殊装備", "prop": "道具・環境", "license": "証照・資料", "outfit": "衣装", "vehicle": "車両", "character": "キャラ", "neutral": "一般"}, "showing": "{matched} 件中 {shown} 件を表示", "loadMore": "さらに表示", "descLabel": "説明", "attrsLabel": "詳細情報", "loadError": "公開環境にはローカルプレビュー用の調査データは含まれていません。", "unnamed": "名称未設定の項目"}}</script>
-  <script src="/weapons/weapons-archive.js?v=20270101-img2" defer></script>
+  <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/public-data/weapons.json?v=20270101-pd1", "assetBase": "/", "labels": {"expand": "展開", "collapse": "折りたたむ", "cats": {"all": "すべて", "firearms": "銃器（Firearms）", "melee": "近接武器（Melee）", "heavy": "重火器（Heavy）", "special": "特殊武器（Special）", "improvised": "即席武器（Improvised）"}, "groups": {"gun": "銃器", "heavy": "重火器", "special": "専用・特殊装備", "prop": "道具・環境", "license": "証照・資料", "outfit": "衣装", "vehicle": "車両", "character": "キャラ", "neutral": "一般"}, "showing": "{matched} 件中 {shown} 件を表示", "loadMore": "さらに表示", "descLabel": "説明", "attrsLabel": "詳細情報", "unnamed": "名称未設定の項目"}}</script>
+  <script src="/weapons/weapons-archive.js?v=20270101-pd1" defer></script>
 </body>
 </html>

@@ -227,20 +227,19 @@
 <button type="button" class="off-card" id="character-outfit" data-weapon-id="character-outfit"><div class="off-card-media is-contain"><img src="/assets/images/items/reward-green_99eddef2.webp" alt="キャラクター衣装（Character Outfit）公式アイコン" loading="eager" decoding="async"><span class="off-card-badge">事前登録報酬</span></div><div class="off-card-body"><div class="off-card-kicker"><span class="off-card-type">衣装</span><span class="off-card-meta">3,500万達成</span></div><h3 class="off-card-name">キャラクター衣装</h3><p class="off-card-brief">事前登録3,500万人達成報酬の着用可能な衣装特典。白と青のポロシャツデザインで公開されています。</p></div><div class="off-card-foot"><span class="off-card-source">公式サイト</span><span>詳細を見る →</span></div></button>
 </div></section>
       <section class="fra-section" id="field-research-archive" aria-labelledby="fra-heading">
-        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="false" aria-controls="panel-fra">
+        <button type="button" class="fra-section-toggle" id="fra-toggle-btn" aria-expanded="true" aria-controls="panel-fra">
           <span class="fra-title-left">
             <span class="fra-notebook-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg></span>
             <h2 id="fra-heading">フィールド調査記録</h2>
             <span class="dir-section-count" id="fra-count">2229</span>
           </span>
           <span class="fra-toggle-right">
-            <span class="fra-toggle-btn-label" id="fra-toggle-label">展開</span>
+            <span class="fra-toggle-btn-label" id="fra-toggle-label">折りたたむ</span>
             <svg class="wpn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </span>
         </button>
-        <div class="wpn-collapse" id="panel-fra" inert aria-hidden="true">
+        <div class="wpn-collapse is-expanded" id="panel-fra" aria-hidden="false">
           <div class="wpn-collapse-inner">
-            <div class="sub-notice" style="margin:0 0 12px;">武器387件・モジュール109件の重複レコードを除外しています。</div>
             <div class="fra-toolbar">
               <div class="fra-toolbar-top">
                 <div class="fra-search">
@@ -329,8 +328,8 @@
       <div id="fra-modal-body"></div>
     </div>
   </div>
-  <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/data/items.json?v=20270101-rs1", "assetBase": "/", "labels": {"expand": "展開", "collapse": "折りたたむ", "cats": {"all": "すべて", "currency": "通貨（Currency）", "consumables": "消費（Consumables）", "materials": "素材（Materials）", "upgrades": "強化（Upgrade Items）", "collectibles": "収集（Collectibles）", "utility": "その他（Utility）"}, "groups": {"gun": "銃器", "heavy": "重火器", "special": "専用・特殊装備", "prop": "道具・環境", "license": "証照・資料", "outfit": "衣装", "vehicle": "車両", "character": "キャラ", "neutral": "一般"}, "showing": "{matched} 件中 {shown} 件を表示", "loadMore": "さらに表示", "descLabel": "説明", "attrsLabel": "詳細情報", "loadError": "公開環境にはローカルプレビュー用の調査データは含まれていません。", "unnamed": "名称未設定の項目", "unlocTpl": "未ローカライズ項目 {count} 件", "showingGrouped": "{totalCards} 枚中 {cards} 枚を表示（一致レコード計 {matched} 件）", "unlocNote": "これらのレコードは現在の調査データにローカライズ済みの名称・英語説明がないため、重複カードを防ぐ目的で分類・サブタイプ別にまとめて表示しています。総件数の集計は保持されています。"}, "groupUnlocalized": true}</script>
-  <script src="/weapons/weapons-archive.js?v=20270101-img2" defer></script>
+  <script type="application/json" id="fra-config">{"catalogUrl": "/weapons/public-data/items.json?v=20270101-pd1", "assetBase": "/", "labels": {"expand": "展開", "collapse": "折りたたむ", "cats": {"all": "すべて", "currency": "通貨（Currency）", "consumables": "消費（Consumables）", "materials": "素材（Materials）", "upgrades": "強化（Upgrade Items）", "collectibles": "収集（Collectibles）", "utility": "その他（Utility）"}, "groups": {"gun": "銃器", "heavy": "重火器", "special": "専用・特殊装備", "prop": "道具・環境", "license": "証照・資料", "outfit": "衣装", "vehicle": "車両", "character": "キャラ", "neutral": "一般"}, "showing": "{matched} 件中 {shown} 件を表示", "loadMore": "さらに表示", "descLabel": "説明", "attrsLabel": "詳細情報", "unnamed": "名称未設定の項目", "unlocTpl": "未ローカライズ項目 {count} 件", "showingGrouped": "{totalCards} 枚中 {cards} 枚を表示（一致レコード計 {matched} 件）"}, "groupUnlocalized": true}</script>
+  <script src="/weapons/weapons-archive.js?v=20270101-pd1" defer></script>
 <div class="wpn-modal-backdrop" id="wpn-modal-backdrop" hidden>
   <div class="wpn-modal" id="wpn-modal" role="dialog" aria-modal="true" aria-labelledby="wpn-modal-title">
     <button type="button" class="wpn-modal-close" id="wpn-modal-close" aria-label="詳細を閉じる">&times;</button>

@@ -1118,6 +1118,10 @@ html:lang(zh-Hant) .db-main .guide-hero h1 {
   }
 }
 
+.fra-dev-toggle[hidden] {
+  display: none !important;
+}
+
 /* Clean containment for official faction logo inside combat-lore cards */
 .item-media.is-logo-pad {
   display: flex;
