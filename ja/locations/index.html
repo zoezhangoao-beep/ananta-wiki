@@ -80,22 +80,17 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="/locations/locations.css">
+  <link rel="stylesheet" href="/locations/locations.css?v=20261231-loc5">
   <link rel="stylesheet" href="/assets/search/search.css?v=20261225-zh1">
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
     .nav-upcoming-item { display: block; padding: 9px 14px; font-size: 13px; color: #9699a6; cursor: default; white-space: nowrap; }
     .nav-upcoming-item small { font-size: 11px; color: #7e818e; margin-left: 4px; }
     @media (max-width: 640px) { .navbar nav.primary-nav > a:first-child { margin-right: 4px; } }
-    .b3-act-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
-    .b3-act-box { padding: 14px 16px; border-radius: 8px; background: #141519; border: 1px solid var(--border); }
-    .b3-act-box h4 { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; color: var(--gold); margin: 0 0 8px; }
-    .b3-act-list { margin: 0 0 0 18px; display: grid; gap: 6px; font-size: 13px; color: #d6d7dc; line-height: 1.6; }
-    .b1-faq-list { display: grid; gap: 12px; }
-    .b1-faq-entry { padding: 14px 16px; border-radius: 8px; background: #141519; border: 1px solid var(--border); }
-    .b1-faq-entry h3 { font-size: 15px; color: #ffffff; margin: 0 0 6px; }
-    .b1-faq-entry p { font-size: 13.5px; color: #d4d6dd; line-height: 1.65; margin: 0; }
-    @media (max-width: 720px) { .b3-act-grid { grid-template-columns: 1fr; } }
+
+
+
+    @media (max-width: 720px) {
     footer .footer-links span.footer-upcoming { display: inline-flex; align-items: center; min-height: 36px; padding: 3px 0; font-size: 13px; color: #7f828e; }
   </style>
   <!-- Google tag (gtag.js) -->
@@ -189,10 +184,12 @@
     </div>
   </header>
 
-  <main class="db-main" id="top">
+            <main class="db-main" id="top">
     <div class="container">
       <nav class="breadcrumb" aria-label="パンくずリスト">
         <a href="/ja/">トップ</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="/ja/#database">データベース</a>
         <span class="sep" aria-hidden="true">/</span>
         <span class="current" aria-current="page">マップ・都市</span>
       </nav>
@@ -200,60 +197,88 @@
       <section class="guide-hero">
         <div class="guide-hero-top">
           <span class="guide-eyebrow">ゲームデータベース · マップ・都市</span>
-          <span class="status-pill">2都市・5エリア公開</span>
+          <span class="status-pill">2都市・5エリア・全36件</span>
         </div>
         <h1>無限大ANANTA マップ・都市一覧</h1>
-        <p class="guide-intro">
-          公式サイトで公開されている2つの都市（<strong>新啓</strong>・<strong>重霄</strong>）と5つのエリア・ランドマークを整理したデータベースです。移動手段や乗り物の詳細は<a class="inline-link" href="/ja/guides/exploration-guide.html">探索・移動手段ガイド</a>、物語や世界観設定は<a class="inline-link" href="/ja/worldview/">世界観・ストーリー</a>をご覧ください。
-        </p>
+        <p class="guide-subtitle">都市・主要エリア・ランドマーク・公式街歩きガイド収録スポット</p>
+        <p class="guide-intro">公式サイトおよび公式ガイドで公開された2つの都市（<strong>新啓</strong>・<strong>重霄</strong>）、5つの主要エリア、ランドマーク、各商業・飲食施設を統一データベースとして整理しています。カードをクリックすると詳細情報や関連キャラクター・組織を確認できます。</p>
         <div class="quick-nav-links">
-          <a class="quick-pill" href="#cities">2つの都市</a>
-          <a class="quick-pill" href="#districts">エリア一覧（5箇所）</a>
-          <a class="quick-pill" href="#landmarks">ランドマーク・施設</a>
-          <a class="quick-pill" href="#details">各エリア詳細</a>
+          <a class="quick-pill" href="#cities">都市（2）</a>
+          <a class="quick-pill" href="#districts">主要エリア（5）</a>
+          <a class="quick-pill" href="#landmarks">ランドマーク（10）</a>
+          <a class="quick-pill" href="#visitor-guides">店舗・施設（19）</a>
+          <a class="quick-pill" href="#sec-faq">FAQ</a>
+          <a class="quick-pill" href="#official-references">公式ソース</a>
         </div>
       </section>
 
-      <section class="dir-section" id="cities" aria-labelledby="cities-heading">
-        <div class="dir-section-head">
-          <h2 id="cities-heading">都市と地域</h2>
-          <span>2つの都市・対照的な街並み</span>
+      <section aria-label="カテゴリで絞り込む">
+        <div class="filter-bar">
+          <div class="filter-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="loc-search" type="search" aria-label="地点名やキーワードで絞り込む" placeholder="新啓、未瀾湖、Gather Inn などで検索...">
+          </div>
+          <div class="filter-controls-wrap">
+            <div class="filter-controls" role="group" aria-label="カテゴリで絞り込む">
+              <button type="button" class="filter-pill is-active" data-filter="all">すべて (36)</button>
+              <button type="button" class="filter-pill" data-filter="cities">都市 (2)</button>
+              <button type="button" class="filter-pill" data-filter="areas">主要エリア (5)</button>
+              <button type="button" class="filter-pill" data-filter="landmarks">ランドマーク (10)</button>
+              <button type="button" class="filter-pill" data-filter="shops">店舗・施設 (19)</button>
+            </div>
+            <div class="filter-city-row" role="group" aria-label="都市">
+              <span class="filter-city-label">都市:</span>
+              <button type="button" class="filter-pill is-city is-active" data-city-filter="all">すべて (36)</button>
+              <button type="button" class="filter-pill is-city" data-city-filter="nova">新啓 (11)</button>
+              <button type="button" class="filter-pill is-city" data-city-filter="chongxiao">重霄 (25)</button>
+            </div>
+          </div>
         </div>
-
-        <div class="faction-grid">
-          <article class="faction-card" id="nova-city">
-            <div class="city-media">
-              <img src="/assets/images/characters/full_0005_519ea938.webp" alt="新啓の屋上から街並みを眺めるキャプテン" loading="eager" fetchpriority="high" decoding="async" width="1280" height="720">
-              <span class="char-badge">公開済み・主要都市</span>
-            </div>
-            <div class="faction-top">
-              <h3>新啓（しんけい）</h3>
-              <span class="faction-tag">公式都市</span>
-            </div>
-            <p>主人公が新人キャプテンとして足を踏み入れる現代的な大都市。<strong>屋上・中層・地上</strong>の3層構造からなる高密度な建築と、Reign Groupをはじめとする企業・各種組織が息づく舞台です。</p>
-            <p class="faction-members"><strong>主なエリア：</strong>城中区（Downtown）・夕速区（Veluxity Zone）</p>
-          </article>
-
-          <article class="faction-card" id="chongxiao">
-            <div class="city-media">
-              <img src="/assets/images/locations/left-city-full_38464a29.webp" alt="湖の向こうに塔と街並みが広がる重霄の全景" loading="eager" width="1280" height="628">
-              <span class="char-badge">公開済み・第2の都市</span>
-            </div>
-            <div class="faction-top">
-              <h3>重霄（ちょうしょう）</h3>
-              <span class="faction-tag">公式都市</span>
-            </div>
-            <p>PlayStation.Blog（2026年12月7日）および約8分紹介映像で公開された第2の主要都市。伝統的な歴史建築と現代的な都市生活が融合し、<a class="inline-link" href="/ja/characters/yinglong.html">魏瓔瓏（ウェイエイリュウ）</a>（凌雲・龍栖村）とも深く関わります。</p>
-            <p class="faction-members"><strong>主な要素：</strong>Bachong Pagoda（未瀾湖）、Lingjing Supervisory Agency（明浦区）、水上バイク・手漕ぎボート、伝統的な街のアクティビティ</p>
-          </article>
+        <div class="filter-meta">
+          <span><strong id="visible-sections">4</strong>セクション・<strong id="visible-count">36</strong>件を表示中</span>
+          <span>カードをクリックして詳細表示 · <a class="source-link" href="#official-references">公式参考ソース&nbsp;↓</a></span>
         </div>
+      </section>
 
-        <article class="content-card" id="city-traversal-activities" style="margin-top: 18px;">
+      <section class="dir-section" id="cities" data-section="cities" aria-labelledby="cities-heading">
+        <button type="button" class="dir-section-toggle" aria-expanded="true" aria-controls="panel-cities">
+          <span class="dir-section-toggle-left">
+            <h2 id="cities-heading">1. 都市（Cities）</h2>
+            <span class="dir-section-count">2</span>
+          </span>
+          <span class="dir-section-toggle-right">
+            <span class="dir-section-kicker">2つの都市・2つの冒険</span>
+            <svg class="loc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </button>
+        <div class="loc-collapse is-expanded" id="panel-cities" aria-hidden="false">
+          <div class="loc-collapse-inner">
+            <div class="loc-grid is-cols-2">
+          <button type="button" class="loc-card" id="nova-city" data-loc-id="nova-city" data-group="cities" data-city="nova" data-search="nova city 新啓 신계 신계시 新啟 metropolitan vertical rooftop downtown veluxity reign acd ncca 新啓（しんけい） Nova City 新啓 主要都市  屋上・中層・地上の3層構造を持つ現代的な大都市。新人キャプテンがカオス対策局（ACD）再建の第一歩を踏み出す舞台です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/characters/full_0005_519ea938.webp" alt="新啓の屋上から街並みを眺めるキャプテン — 公式アートワーク" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async" style="object-position:center 35%"><span class="loc-card-badge">主要都市</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">主要都市</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">新啓（しんけい）</h3>
+              <span class="loc-card-brief">屋上・中層・地上の3層構造を持つ現代的な大都市。新人キャプテンがカオス対策局（ACD）再建の第一歩を踏み出す舞台です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="chongxiao" data-loc-id="chongxiao" data-group="cities" data-city="chongxiao" data-search="chongxiao 重霄 중소 lingyun 凌雲 능운 凌云 weilan mingpu longqi bachong pagoda 重霄（ちょうしょう） Chongxiao 重霄 主要都市  伝統的な歴史建築や湖畔の景観と、現代的な都市生活が融合する『無限大ANANTA』第2の主要都市です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/left-city-full_38464a29.webp" alt="湖の向こうに塔と街並みが広がる重霄の全景 — 公式アートワーク" width="1280" height="628" loading="eager" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">第2の主要都市</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">主要都市</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">重霄（ちょうしょう）</h3>
+              <span class="loc-card-brief">伝統的な歴史建築や湖畔の景観と、現代的な都市生活が融合する『無限大ANANTA』第2の主要都市です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span></span>
+            </span>
+          </button>
+            </div>
+        <article class="content-card" id="city-traversal-activities" style="margin-top: 22px;">
           <div class="content-card-head">
             <h3>2都市の乗り物と街で遊べるミニゲーム</h3>
-            <span class="badge-confirmed">新啓・重霄</span>
+            <span class="badge-confirmed">公式テキスト・映像区分</span>
           </div>
-          <p>公式テキスト発表と、2026年12月8日公開の約8分ゲーム紹介映像で示された要素を整理しています。</p>
+          <p>公式テキスト発表と、2026年12月8日公開の<a href="/ja/news/ps5-8-minute-gameplay-overview.html">約8分ゲーム紹介映像</a>で確認された内容を整理しています。</p>
           <div class="b3-act-grid">
             <div class="b3-act-box">
               <h4>A. 移動手段・乗り物</h4>
@@ -265,416 +290,382 @@
             <div class="b3-act-box">
               <h4>B. アクティビティ・ミニゲーム</h4>
               <ul class="b3-act-list">
-                <li><strong>公式テキスト：</strong>公園で猫をなでる、通行人のスマホ確認、ストリートレース、ご近所訪問、ローカル市場、茶摘み、カンフー映画風の体験。</li>
+                <li><strong>公式テキスト：</strong>公園で猫をなでる、通行人のスマホ確認、ストリートレース、ご近所訪問、ローカル市場、茶摘み、カンフー映画風体験。</li>
                 <li><strong>公式映像（2026-12-08）：</strong>衣装・髪型変更、食事、ダンス、輪投げ、焼き栗、五目並べ。</li>
               </ul>
             </div>
           </div>
         </article>
-      </section>
-
-      <section class="dir-section" id="districts" aria-labelledby="districts-heading">
-        <div class="dir-section-head">
-          <h2 id="districts-heading">エリア・地区一覧</h2>
-          <span>公式紹介エリア：5箇所</span>
-        </div>
-
-        <div class="filter-bar" aria-label="エリア絞り込み">
-          <div class="filter-search">
-            <span aria-hidden="true">⌕</span>
-            <input id="loc-search" type="search" aria-label="エリア名で絞り込む" placeholder="エリア検索（例：新啓、未瀾湖）...">
-          </div>
-          <div class="filter-controls" role="group" aria-label="都市で絞り込む">
-            <button type="button" class="filter-pill is-active" data-filter="all">すべて (5)</button>
-            <button type="button" class="filter-pill" data-filter="nova">新啓（1）</button>
-            <button type="button" class="filter-pill" data-filter="chongxiao-lingyun">重霄・凌雲関連（3）</button>
           </div>
         </div>
-
-        <div class="filter-meta">
-          <span><strong id="visible-count">5</strong> / <strong>5</strong> エリアを表示中</span>
-          <span><a class="source-link" href="#official-references">公式参考ソース ↓</a></span>
+      </section>
+      <section class="dir-section" id="districts" data-section="areas" aria-labelledby="districts-heading">
+        <button type="button" class="dir-section-toggle" aria-expanded="true" aria-controls="panel-districts">
+          <span class="dir-section-toggle-left">
+            <h2 id="districts-heading">2. 主要エリア（Major Areas）</h2>
+            <span class="dir-section-count">5</span>
+          </span>
+          <span class="dir-section-toggle-right">
+            <span class="dir-section-kicker">公式紹介エリア：5箇所</span>
+            <svg class="loc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </button>
+        <div class="loc-collapse is-expanded" id="panel-districts" aria-hidden="false">
+          <div class="loc-collapse-inner">
+            <div class="loc-grid">
+          <button type="button" class="loc-card" id="downtown" data-loc-id="downtown" data-group="areas" data-city="nova" data-search="downtown 城中区 성중구 城中區 nova city 新啓 신계 新啟 ferris wheel 観覧車 대관람차 摩天輪 frank forker victor 城中区 Downtown 新啓 主要エリア 城中区 大型ビジョン、高級店、ライブ音楽、そして赤い大観覧車が目印となる新啓中心部の繁華街です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/main_fbd302c5.webp" alt="赤い観覧車と高層ビルが並ぶ城中区（新啓） — 公式アートワーク" width="1280" height="722" loading="eager" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">新啓 · 公式公開</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">主要エリア</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">城中区</h3>
+              <span class="loc-card-brief">大型ビジョン、高級店、ライブ音楽、そして赤い大観覧車が目印となる新啓中心部の繁華街です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">城中区</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="veluxity-zone" data-loc-id="veluxity-zone" data-group="areas" data-city="nova" data-search="veluxity zone 夕速区 석속구 夕速區 nova city racing fight club paraboar reign group stunt 夕速区 Veluxity Zone 新啓 主要エリア 夕速区 ストリートレースや格闘クラブ、巨大なスタントランプ、ParaBoarの活動で知られる刺激的なエリアです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/scene-3-full_676096a2.webp" alt="夕速区の垂直ランプとオフロード車、イノシシのグラフィティ — 公式アートワーク" width="1280" height="720" loading="eager" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">新啓関連 · 公式公開</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">主要エリア</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">夕速区</h3>
+              <span class="loc-card-brief">ストリートレースや格闘クラブ、巨大なスタントランプ、ParaBoarの活動で知られる刺激的なエリアです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">夕速区</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="weilan-lake" data-loc-id="weilan-lake" data-group="areas" data-city="chongxiao" data-search="weilan lake 未瀾湖 みらんこ 미란호 chongxiao lingyun bachong pagoda joy cart market broadcast goose lakefront institute zhiwei house 未瀾湖（みらんこ） Weilan Lake 重霄 主要エリア 未瀾湖 緑豊かな丘陵と八重塔が水面に映り、湖畔に鏡湖学院（Lakefront Institute）を擁する重霄を代表する景勝地です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/main_217a36bd.webp" alt="緑の丘と塔に囲まれた未瀾湖（みらんこ）の全景 — 公式アートワーク" width="1280" height="722" loading="eager" decoding="async" style="object-position:center 46%"><span class="loc-card-badge">重霄 · 凌雲関連</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">主要エリア</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">未瀾湖（みらんこ）</h3>
+              <span class="loc-card-brief">緑豊かな丘陵と八重塔が水面に映り、湖畔に鏡湖学院（Lakefront Institute）を擁する重霄を代表する景勝地です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">未瀾湖</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="mingpu-district" data-loc-id="mingpu-district" data-group="areas" data-city="chongxiao" data-search="mingpu district 明浦区 명포구 明浦區 chongxiao lingyun lsa zenith tower 霊境管理局 영경 관리국 靈境管理局 雲宙 明浦区 Mingpu District 重霄 主要エリア 明浦区 天頂塔（Zenith Tower）の下に高層ガラスビルと煉瓦造りの街並みが混在する、重霄の霊境管理局（LSA）所在地です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media is-placeholder"><svg class="loc-placeholder-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="18" width="12" height="22" rx="1.5"/><rect x="19" y="10" width="13" height="30" rx="1.5"/><rect x="32" y="22" width="9" height="18" rx="1.5"/><path d="M12 24h2M12 30h2M24 16h3M24 22h3M24 28h3M36 28h2"/></svg><span class="loc-placeholder-label">重霄 · 凌雲関連</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">主要エリア</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">明浦区</h3>
+              <span class="loc-card-brief">天頂塔（Zenith Tower）の下に高層ガラスビルと煉瓦造りの街並みが混在する、重霄の霊境管理局（LSA）所在地です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">明浦区</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="longqi-village" data-loc-id="longqi-village" data-group="areas" data-city="chongxiao" data-search="longqi village 龍栖村 りゅうせいそん 용서촌 龍棲村 chongxiao lingyun tea temple yinglong 魏瓔瓏 위영롱 tie shan 鐵山 龍栖村（りゅうせいそん） Longqi Village 重霄 主要エリア 龍栖村 白い壁と黒瓦、段々畑の茶園に囲まれた伝統的な村落。魏瓔瓏が管理する虎侍禅院がある地域です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/main_f43d9493.webp" alt="段々畑の茶畑と瓦屋根の民家が広がる龍栖村 — 公式アートワーク" width="1280" height="722" loading="eager" decoding="async" style="object-position:center 48%"><span class="loc-card-badge">重霄 · 凌雲関連</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">主要エリア</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">龍栖村（りゅうせいそん）</h3>
+              <span class="loc-card-brief">白い壁と黒瓦、段々畑の茶園に囲まれた伝統的な村落。魏瓔瓏が管理する虎侍禅院がある地域です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">龍栖村</span></span>
+            </span>
+          </button>
+            </div>
+          </div>
         </div>
-
-        <section class="char-grid" aria-label="公式エリアカード一覧">
-          <a class="char-card" href="#downtown" data-search="城中区 downtown 新啓 観覧車 ferris wheel" data-group="nova">
-            <div class="char-media">
-              <img src="/assets/images/locations/main_fbd302c5.webp" alt="赤い観覧車と高層ビルが並ぶ城中区（新啓）" loading="eager" width="1280" height="722">
-              <span class="char-badge">新啓 · 公式公開</span>
+      </section>
+      <section class="dir-section" id="landmarks" data-section="landmarks" aria-labelledby="landmarks-heading">
+        <button type="button" class="dir-section-toggle" aria-expanded="false" aria-controls="panel-landmarks">
+          <span class="dir-section-toggle-left">
+            <h2 id="landmarks-heading">3. ランドマーク・主要地点</h2>
+            <span class="dir-section-count">10</span>
+          </span>
+          <span class="dir-section-toggle-right">
+            <span class="dir-section-kicker">公式資料に登場する10スポット</span>
+            <svg class="loc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </button>
+        <div class="loc-collapse" id="panel-landmarks" inert aria-hidden="true">
+          <div class="loc-collapse-inner">
+            <div class="loc-grid">
+          <button type="button" class="loc-card" id="bachong-pagoda" data-loc-id="bachong-pagoda" data-group="landmarks" data-city="chongxiao" data-search="bachong pagoda 八重塔 팔숭탑 weilan lake 未瀾湖 미란호 chongxiao lingjing martial arts 八重塔 Bachong Pagoda 重霄 ランドマーク 未瀾湖 未瀾湖畔にそびえる重霄の名所。伝説の「Lingjing」が眠ると噂される歴史的な塔です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/scene-2-full_48463831.webp" alt="水面から見た未瀾湖の石灯籠・手漕ぎボート・八重塔 — 公式アートワーク" width="1280" height="720" loading="lazy" decoding="async" style="object-position:center 40%"><span class="loc-card-badge">未瀾湖 · ランドマーク</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">ランドマーク</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">八重塔</h3>
+              <span class="loc-card-brief">未瀾湖畔にそびえる重霄の名所。伝説の「Lingjing」が眠ると噂される歴史的な塔です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">未瀾湖</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="longqi-temple" data-loc-id="longqi-temple" data-group="landmarks" data-city="chongxiao" data-search="temple longqi village 龍栖村の寺院 虎侍禅院 호시선원 龍棲村寺廟 yinglong 魏瓔瓏 위영롱 虎侍禅院（龍栖村の寺院） Temple in Longqi Village 重霄 ランドマーク 龍栖村 魏瓔瓏が管理する龍栖村の寺院。子どもたちや村人たちを守り導く地域の中核拠点です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media is-placeholder"><svg class="loc-placeholder-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 7v6"/><path d="M14 19l10-6 10 6"/><path d="M17 19v13M31 19v13M24 19v13"/><path d="M11 32h26M8 38h32"/></svg><span class="loc-placeholder-label">龍栖村 · ランドマーク</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">ランドマーク</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">虎侍禅院（龍栖村の寺院）</h3>
+              <span class="loc-card-brief">魏瓔瓏が管理する龍栖村の寺院。子どもたちや村人たちを守り導く地域の中核拠点です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">龍栖村</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="zenith-tower" data-loc-id="zenith-tower" data-group="landmarks" data-city="chongxiao" data-search="zenith tower 天頂塔 제니스 빌딩 mingpu 明浦区 명포구 明浦區 chongxiao zenith project 天頂塔（Zenith Tower） Zenith Tower 重霄 ランドマーク 明浦区 明浦区の空にそびえ立つ象徴的な超高層タワー。雲宙計画（ZENITH PROJECT）と深く関連します。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media is-placeholder"><svg class="loc-placeholder-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="18" width="12" height="22" rx="1.5"/><rect x="19" y="10" width="13" height="30" rx="1.5"/><rect x="32" y="22" width="9" height="18" rx="1.5"/><path d="M12 24h2M12 30h2M24 16h3M24 22h3M24 28h3M36 28h2"/></svg><span class="loc-placeholder-label">明浦区 · ランドマーク</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">ランドマーク</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">天頂塔（Zenith Tower）</h3>
+              <span class="loc-card-brief">明浦区の空にそびえ立つ象徴的な超高層タワー。雲宙計画（ZENITH PROJECT）と深く関連します。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">明浦区</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="lsa-hq" data-loc-id="lsa-hq" data-group="landmarks" data-city="chongxiao" data-search="lsa lingjing supervisory agency 霊境管理局 영경 관리국 靈境管理局 mingpu 明浦区 명포구 明浦區 chongxiao 霊境管理局（LSA） Lingjing Supervisory Agency 重霄 公的機関 明浦区 明浦区に位置する重霄の公式機関。霊境調査・カオス事案対応・異能試験・雇用窓口を担います。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media is-placeholder"><svg class="loc-placeholder-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 7l14 6v10c0 9-6 15-14 18C16 38 10 32 10 23V13l14-6z"/><path d="M19 24l3.5 3.5L30 20"/></svg><span class="loc-placeholder-label">明浦区 · 公的機関</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">公的機関</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">霊境管理局（LSA）</h3>
+              <span class="loc-card-brief">明浦区に位置する重霄の公式機関。霊境調査・カオス事案対応・異能試験・雇用窓口を担います。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">明浦区</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="downtown-ferris-wheel" data-loc-id="downtown-ferris-wheel" data-group="landmarks" data-city="nova" data-search="ferris wheel 観覧車 대관람차 摩天輪 downtown nova city 城中区 성중구 城中區 commercial core 赤い大観覧車 Giant Red Ferris Wheel 新啓 ランドマーク 城中区 新啓・城中区のキーアート中心を飾る象徴的な大型観覧車と商業エリアのランドマークです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/main_fbd302c5.webp" alt="新啓・城中区の商業ビル群にそびえる赤い大観覧車 — 公式アートワーク" width="1280" height="722" loading="lazy" decoding="async" style="object-position:25% 42%"><span class="loc-card-badge">城中区 · ランドマーク</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">ランドマーク</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">赤い大観覧車</h3>
+              <span class="loc-card-brief">新啓・城中区のキーアート中心を飾る象徴的な大型観覧車と商業エリアのランドマークです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">城中区</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="paraboar-stage" data-loc-id="paraboar-stage" data-group="landmarks" data-city="nova" data-search="paraboar stage concert veluxity zone 夕速区 석속구 夕速區 nova city music flames ParaBoar 屋外音楽ステージ ParaBoar Concert Stage 新啓 ランドマーク 夕速区 巨大な歯車と噴き上がる炎の演出、ParaBoarの旗が彩る夕速区の屋外ライブ会場です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/scene-5-full_d882c278.webp" alt="炎の演出と歯車が目を引く夕速区の屋外音楽ステージ — 公式アートワーク" width="1280" height="711" loading="lazy" decoding="async" style="object-position:center 35%"><span class="loc-card-badge">夕速区 · ランドマーク</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">ランドマーク</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">ParaBoar 屋外音楽ステージ</h3>
+              <span class="loc-card-brief">巨大な歯車と噴き上がる炎の演出、ParaBoarの旗が彩る夕速区の屋外ライブ会場です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">夕速区</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="diurnal-port" data-loc-id="diurnal-port" data-group="landmarks" data-city="chongxiao" data-search="diurnal port lingyun chongxiao waterfront lights 凌雲 능운 凌云 Diurnal Port Diurnal Port 重霄 水辺・街区 凌雲 商業とくつろぎが集まる川沿いのエリア。夜になると両岸が多彩な灯りで彩られます。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/diurnal-port.webp" alt="Diurnal Port" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">凌雲 · 水辺エリア</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">水辺・街区</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Diurnal Port</h3>
+              <span class="loc-card-brief">商業とくつろぎが集まる川沿いのエリア。夜になると両岸が多彩な灯りで彩られます。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="riptide-hotel" data-loc-id="riptide-hotel" data-group="landmarks" data-city="chongxiao" data-search="riptide hotel lingyun chongxiao golden sphere 黄金の球体 황금 구체 金色球體 Riptide Hotel Riptide Hotel 重霄 ホテル 凌雲 目を引く「黄金の球体」デザインで広く知られる凌雲のランドマークホテルです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/riptide-hotel.webp" alt="Riptide Hotel" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 35%"><span class="loc-card-badge">凌雲 · ホテル</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">ホテル</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Riptide Hotel</h3>
+              <span class="loc-card-brief">目を引く「黄金の球体」デザインで広く知られる凌雲のランドマークホテルです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="wutong-building" data-loc-id="wutong-building" data-group="landmarks" data-city="chongxiao" data-search="wutong building lingyun chongxiao residential apartment 集合住宅 주거 住宅 Wutong Building Wutong Building 重霄 集合住宅 凌雲 住民たちの温かい日常が息づく凌雲の集合住宅です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/wutong-building.webp" alt="Wutong Building" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 40%"><span class="loc-card-badge">凌雲 · 集合住宅</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">集合住宅</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Wutong Building</h3>
+              <span class="loc-card-brief">住民たちの温かい日常が息づく凌雲の集合住宅です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="glimmergold-lane" data-loc-id="glimmergold-lane" data-group="landmarks" data-city="nova" data-search="glimmergold lane nova city shopping street 商店街 상점가 商店街 merchant Glimmergold Lane Glimmergold Lane 新啓 商店街  地元商店会がイベントや設備改善で活気を取り戻した新啓の老舗商店街です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/glimmergold-lane.webp" alt="Glimmergold Lane" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">新啓 · 商店街</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">商店街</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">Glimmergold Lane</h3>
+              <span class="loc-card-brief">地元商店会がイベントや設備改善で活気を取り戻した新啓の老舗商店街です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span></span>
+            </span>
+          </button>
             </div>
-            <div class="char-head">
-              <h3 class="char-name">城中区（Downtown）</h3>
-              <span class="char-status">公式公開</span>
+          </div>
+        </div>
+      </section>
+      <section class="dir-section" id="visitor-guides" data-section="shops" aria-labelledby="visitor-guides-heading">
+        <button type="button" class="dir-section-toggle" aria-expanded="false" aria-controls="panel-visitor-guides">
+          <span class="dir-section-toggle-left">
+            <h2 id="visitor-guides-heading">4. 店舗・施設（Shops &amp; Facilities）</h2>
+            <span class="dir-section-count">19</span>
+          </span>
+          <span class="dir-section-toggle-right">
+            <span class="dir-section-kicker">公式街歩きガイド・グルメ19店舗</span>
+            <svg class="loc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </button>
+        <div class="loc-collapse" id="panel-visitor-guides" inert aria-hidden="true">
+          <div class="loc-collapse-inner">
+            <div class="loc-grid">
+          <button type="button" class="loc-card" id="zero-gravity-bowling" data-loc-id="zero-gravity-bowling" data-group="shops" data-city="nova" data-search="zero gravity bowling nova city sports leisure ボウリング 볼링 保齡球 Zero Gravity Bowling Zero Gravity Bowling 新啓 スポーツ・レジャー  友人同士でレーンを競えるボウリング中心のカジュアルスポーツ施設です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/zero-gravity-bowling.webp" alt="Zero Gravity Bowling" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">新啓 · レジャー</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">スポーツ・レジャー</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">Zero Gravity Bowling</h3>
+              <span class="loc-card-brief">友人同士でレーンを競えるボウリング中心のカジュアルスポーツ施設です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="smokey-drift" data-loc-id="smokey-drift" data-group="shops" data-city="nova" data-search="smokey drift nova city car shop mods repair tuning カーショップ 정비 改裝 Smokey Drift Smokey Drift 新啓 カー・修理ショップ  スピードとカスタムに特化したカーショップ。修理・部品調達・カスタマイズに対応。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/smokey-drift.webp" alt="Smokey Drift" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 48%"><span class="loc-card-badge">新啓 · カーショップ</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">カー・修理ショップ</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">Smokey Drift</h3>
+              <span class="loc-card-brief">スピードとカスタムに特化したカーショップ。修理・部品調達・カスタマイズに対応。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="gale-riders-shop" data-loc-id="gale-riders-shop" data-group="shops" data-city="nova" data-search="gale riders shop nova city northern coast repair 修理 정비 維修 Gale Riders Shop Gale Riders Shop 新啓 カー・修理ショップ 北部沿岸 接客の悪さで有名な修理店。修理より街で騒ぎを起こすことを好むスタッフが集まります。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/gale-riders-shop.webp" alt="Gale Riders Shop" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">新啓北部沿岸 · 修理店</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">カー・修理ショップ</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">Gale Riders Shop</h3>
+              <span class="loc-card-brief">接客の悪さで有名な修理店。修理より街で騒ぎを起こすことを好むスタッフが集まります。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">北部沿岸</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="glitch-coast" data-loc-id="glitch-coast" data-group="shops" data-city="nova" data-search="glitch coast nova city club nightlife music クラブ 클럽 夜店 Glitch Coast Glitch Coast 新啓 クラブ・ナイトライフ  リズムに没頭できる人気のクラブ・ナイトライフスポットです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/glitch-coast.webp" alt="Glitch Coast" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">新啓 · ナイトライフ</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">クラブ・ナイトライフ</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">Glitch Coast</h3>
+              <span class="loc-card-brief">リズムに没頭できる人気のクラブ・ナイトライフスポットです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="reservoir-hounds-club" data-loc-id="reservoir-hounds-club" data-group="shops" data-city="nova" data-search="reservoir hounds club paradox plaza nova city bar competition バー 바 酒吧 Reservoir Hounds Club Reservoir Hounds Club 新啓 クラブ・ナイトライフ Paradox Plaza バーと一風変わった「競技」が融合したクラブ。度胸・強さ・ルール遵守が重視されます。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/reservoir-hounds-club.webp" alt="Reservoir Hounds Club" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">Paradox Plaza · クラブ</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">クラブ・ナイトライフ</span><span class="loc-card-city">新啓</span></span>
+              <h3 class="loc-card-name">Reservoir Hounds Club</h3>
+              <span class="loc-card-brief">バーと一風変わった「競技」が融合したクラブ。度胸・強さ・ルール遵守が重視されます。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">Paradox Plaza</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="n8-mall" data-loc-id="n8-mall" data-group="shops" data-city="chongxiao" data-search="n.8 n8 mall shopping lingyun chongxiao trendy pop-up 商業施設 쇼핑몰 商場 N.8 N.8 重霄 商業施設 凌雲 トレンドショップやグッズ、ポップアップストアが集まる人気商業施設です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/n8-mall.webp" alt="N.8" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">凌雲 · 商業施設</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">商業施設</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">N.8</h3>
+              <span class="loc-card-brief">トレンドショップやグッズ、ポップアップストアが集まる人気商業施設です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="tabletop-game-corner" data-loc-id="tabletop-game-corner" data-group="shops" data-city="chongxiao" data-search="tabletop game corner lingyun chongxiao gomoku mahjong chess 五目並べ 오목 麻將 Tabletop Game Corner Tabletop Game Corner 重霄 ボードゲーム 凌雲 五目並べや重霄将棋、麻雀などを気軽に楽しめるテーブルゲームコーナーです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/tabletop-game-corner.webp" alt="Tabletop Game Corner" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">凌雲 · ボードゲーム</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">ボードゲーム</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Tabletop Game Corner</h3>
+              <span class="loc-card-brief">五目並べや重霄将棋、麻雀などを気軽に楽しめるテーブルゲームコーナーです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="red-panda-workshop" data-loc-id="red-panda-workshop" data-group="shops" data-city="chongxiao" data-search="red panda workshop toy shop lingyun chongxiao mascot 玩具 장난감 小熊貓 Red Panda Workshop Toy Shop Red Panda Workshop Toy Shop 重霄 玩具専門店 凌雲 レッサーパンダのマスコットが目印で、思わず目を引く品揃えの玩具専門店です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/red-panda-workshop.webp" alt="Red Panda Workshop Toy Shop" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 40%"><span class="loc-card-badge">凌雲 · 玩具専門店</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">玩具専門店</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Red Panda Workshop Toy Shop</h3>
+              <span class="loc-card-brief">レッサーパンダのマスコットが目印で、思わず目を引く品揃えの玩具専門店です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="smart-salon" data-loc-id="smart-salon" data-group="shops" data-city="chongxiao" data-search="smart salon yanli lane lingyun chongxiao barbershop 理髪店 이발소 理髮店 Smart Salon Smart Salon 重霄 理髪店 Yanli Lane 会員勧誘や過剰な宣伝をせず、昔ながらの技術で親しまれてきた老舗理髪店です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/smart-salon.webp" alt="Smart Salon" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">Yanli Lane · 理髪店</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">理髪店</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Smart Salon</h3>
+              <span class="loc-card-brief">会員勧誘や過剰な宣伝をせず、昔ながらの技術で親しまれてきた老舗理髪店です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">Yanli Lane</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="melodic-ktv" data-loc-id="melodic-ktv" data-group="shops" data-city="chongxiao" data-search="melodic ktv karaoke lingyun chongxiao カラオケ 노래방 KTV Melodic Melodic (MELODIC KTV) 重霄 カラオケ 凌雲 個室で友人と思い切り歌えるカラオケ施設（MELODIC KTV）です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/melodic-ktv.webp" alt="Melodic" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">凌雲 · カラオケ</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">カラオケ</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Melodic</h3>
+              <span class="loc-card-brief">個室で友人と思い切り歌えるカラオケ施設（MELODIC KTV）です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="tea-time" data-loc-id="tea-time" data-group="shops" data-city="chongxiao" data-search="tea time lingyun chongxiao drink toppings ティー 차 茶飲 Tea Time Tea Time 重霄 ティーショップ 凌雲 上質なお茶とトッピングにこだわる人気ティースタンドです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/tea-time.webp" alt="Tea Time" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">凌雲 · ドリンク</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">ティーショップ</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Tea Time</h3>
+              <span class="loc-card-brief">上質なお茶とトッピングにこだわる人気ティースタンドです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="fuli-milk-tea" data-loc-id="fuli-milk-tea" data-group="shops" data-city="chongxiao" data-search="fuli milk tea lingyun chongxiao koi fortune ミルクティー 밀크티 奶茶 錦鯉 Fuli Milk Tea Fuli Milk Tea 重霄 ティーショップ 凌雲 鯉と縁起物をテーマにした人気ミルクティーショップです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/fuli-milk-tea.webp" alt="Fuli Milk Tea" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">凌雲 · ドリンク</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">ティーショップ</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Fuli Milk Tea</h3>
+              <span class="loc-card-brief">鯉と縁起物をテーマにした人気ミルクティーショップです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="serene-cloud" data-loc-id="serene-cloud" data-group="shops" data-city="chongxiao" data-search="serene cloud lingyun chongxiao restaurant cuisine 料理 식당 餐廳 Serene Cloud Serene Cloud 重霄 レストラン 凌雲 心安らぐ凌雲料理を提供するレストランです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/serene-cloud.webp" alt="Serene Cloud" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 50%"><span class="loc-card-badge">凌雲 · グルメ</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">レストラン</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Serene Cloud</h3>
+              <span class="loc-card-brief">心安らぐ凌雲料理を提供するレストランです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="gather-inn" data-loc-id="gather-inn" data-group="shops" data-city="chongxiao" data-search="gather inn yanli lane lingyun chongxiao cheng niang 程釀 程醸 정양 都来飯店 함께반점 都來餐廳 Gather Inn（都来飯店） Gather Inn 重霄 レストラン Yanli Lane 温かい家庭料理で地元に愛される小さなお店。程醸の公式相関図にも掲載されています。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/gather-inn.webp" alt="Gather Inn（都来飯店）" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">Yanli Lane · グルメ</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">レストラン</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Gather Inn（都来飯店）</h3>
+              <span class="loc-card-brief">温かい家庭料理で地元に愛される小さなお店。程醸の公式相関図にも掲載されています。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">Yanli Lane</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="boreas-restaurant" data-loc-id="boreas-restaurant" data-group="shops" data-city="chongxiao" data-search="boreas restaurant lingyun chongxiao hearty home-cooked 家庭料理 가정식 家常菜 Boreas Restaurant Boreas Restaurant 重霄 レストラン 凌雲 大きな鍋と器で熱々の家庭料理を振る舞うボリューム満点のお店です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/boreas-restaurant.webp" alt="Boreas Restaurant" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">凌雲 · グルメ</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">レストラン</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Boreas Restaurant</h3>
+              <span class="loc-card-brief">大きな鍋と器で熱々の家庭料理を振る舞うボリューム満点のお店です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="jade-essence" data-loc-id="jade-essence" data-group="shops" data-city="chongxiao" data-search="jade essence lingyun chongxiao tea delicacies お茶 차 點心 Jade Essence Jade Essence 重霄 レストラン 凌雲 お茶と点心・珍味にこだわる人気レストランです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/jade-essence.webp" alt="Jade Essence" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">凌雲 · グルメ</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">レストラン</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Jade Essence</h3>
+              <span class="loc-card-brief">お茶と点心・珍味にこだわる人気レストランです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="tides-edge" data-loc-id="tides-edge" data-group="shops" data-city="chongxiao" data-search="tides edge tide&#x27;s edge riverside lingyun chongxiao western 洋食 양식 西式 Tide’s Edge Tide’s Edge 重霄 レストラン 凌雲（川沿い） 水面に反射する光を眺めながら食事ができる洋食レストランです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/tides-edge.webp" alt="Tide’s Edge" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 55%"><span class="loc-card-badge">川沿い · グルメ</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">レストラン</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Tide’s Edge</h3>
+              <span class="loc-card-brief">水面に反射する光を眺めながら食事ができる洋食レストランです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">凌雲（川沿い）</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="zhiwei-house" data-loc-id="zhiwei-house" data-group="shops" data-city="chongxiao" data-search="zhiwei house weilan lake 未瀾湖 미란호 lingyun chongxiao century-old 老舗 百年 Zhiwei House Zhiwei House 重霄 レストラン 未瀾湖 未瀾湖の美しい景色を望む百年の歴史を持つ老舗料理店です。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/zhiwei-house.webp" alt="Zhiwei House" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 45%"><span class="loc-card-badge">未瀾湖 · 老舗</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">レストラン</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Zhiwei House</h3>
+              <span class="loc-card-brief">未瀾湖の美しい景色を望む百年の歴史を持つ老舗料理店です。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">未瀾湖</span></span>
+            </span>
+          </button>
+          <button type="button" class="loc-card" id="ayus-noodle-shop" data-loc-id="ayus-noodle-shop" data-group="shops" data-city="chongxiao" data-search="ayu&#x27;s noodle shop yanli lane lingyun chongxiao noodles 麺 비빔면 拌麵 Ayu’s Noodle Shop Ayu’s Noodle Shop 重霄 麺料理店 Yanli Lane 独特のマスコット看板が目印の和え麺ショップです。" aria-haspopup="dialog" aria-controls="loc-modal">
+            <span class="loc-card-media"><img src="/assets/images/locations/ayus-noodle-shop.webp" alt="Ayu’s Noodle Shop" width="960" height="540" loading="lazy" decoding="async" style="object-position:center 35%"><span class="loc-card-badge">Yanli Lane · 麺料理</span></span>
+            <span class="loc-card-body">
+              <span class="loc-card-kicker"><span class="loc-card-type">麺料理店</span><span class="loc-card-city">重霄</span></span>
+              <h3 class="loc-card-name">Ayu’s Noodle Shop</h3>
+              <span class="loc-card-brief">独特のマスコット看板が目印の和え麺ショップです。</span>
+              <span class="loc-card-foot"><span>詳細を見る →</span><span class="loc-card-area">Yanli Lane</span></span>
+            </span>
+          </button>
             </div>
-            <p class="char-tagline">「地元民に愛される街の中心」</p>
-            <p class="char-desc">新啓の中心部に位置する繁華街。大型ビジョン、高級店、ライブ音楽、赤い観覧車が象徴的です。</p>
-            <div class="char-cta"><span>詳細を見る ↓</span><span class="cta-note">新啓</span></div>
-          </a>
-
-          <a class="char-card" href="#weilan-lake" data-search="未瀾湖 みらんこ weilan lake 重霄 凌雲 bachong pagoda" data-group="chongxiao-lingyun">
-            <div class="char-media">
-              <img src="/assets/images/locations/main_217a36bd.webp" alt="緑の丘と塔に囲まれた未瀾湖（みらんこ）の全景" loading="eager" width="1280" height="722">
-              <span class="char-badge">重霄のランドマーク · 凌雲関連</span>
-            </div>
-            <div class="char-head">
-              <h3 class="char-name">未瀾湖（みらんこ）</h3>
-              <span class="char-status">公式公開</span>
-            </div>
-            <p class="char-tagline">「神秘の波に浮かぶ真珠」</p>
-            <p class="char-desc">緑豊かな丘陵とBachong Pagodaが水面に映える、重霄を代表する景勝地。</p>
-            <div class="char-cta"><span>詳細を見る ↓</span><span class="cta-note">Bachong Pagoda</span></div>
-          </a>
-
-          <a class="char-card" href="#longqi-village" data-search="龍栖村 りゅうせいそん longqi village 凌雲 茶畑 yinglong" data-group="chongxiao-lingyun">
-            <div class="char-media">
-              <img src="/assets/images/locations/main_f43d9493.webp" alt="段々畑の茶畑と瓦屋根の民家が広がる龍栖村（りゅうせいそん）" loading="eager" width="1280" height="722">
-            </div>
-            <div class="char-head">
-              <h3 class="char-name">龍栖村（りゅうせいそん）</h3>
-              <span class="char-status">公式公開</span>
-            </div>
-            <p class="char-tagline">「お茶が受け継ぐ暮らし」</p>
-            <p class="char-desc">白い壁と黒瓦の建築が残る伝統的な村落。魏瓔瓏（ウェイエイリュウ）が管理する虎侍禅院（こじぜんいん）がある地域。</p>
-            <div class="char-cta"><span>詳細を見る ↓</span></div>
-          </a>
-
-          <a class="char-card is-no-media" href="#veluxity-zone" data-search="夕速区 veluxity zone レース スタント paraboar reign group" data-group="nova">
-            <div class="char-head">
-              <h3 class="char-name">夕速区（Veluxity Zone）</h3>
-              <span class="char-status">公式公開</span>
-            </div>
-            <p class="char-tagline">「スリルの中心地」</p>
-            <p class="char-desc">ストリートレースや格闘クラブ、ParaBoarの活動で知られる刺激的なエリア。</p>
-            <div class="char-cta"><span>詳細を見る ↓</span></div>
-          </a>
-
-          <a class="char-card is-no-media" href="#mingpu-district" data-search="明浦区 mingpu district 重霄 凌雲 lsa zenith tower" data-group="chongxiao-lingyun">
-            <span class="region-inline-badge">重霄 · 凌雲関連</span>
-            <div class="char-head">
-              <h3 class="char-name">明浦区（Mingpu District）</h3>
-              <span class="char-status">公式公開</span>
-            </div>
-            <p class="char-tagline">「未来は誰も待ってくれない」</p>
-            <p class="char-desc">Zenith Towerの下にガラス張りの高層ビルと煉瓦造りの街並みが混在する、重霄のLSA所在地。</p>
-            <div class="char-cta"><span>詳細を見る ↓</span></div>
-          </a>
-        </section>
-
-        <div id="empty-state" class="empty-state" hidden>
-          条件に一致するエリアが見つかりません。検索ワードをクリアするか「すべて (5)」を選択してください。
+          </div>
         </div>
       </section>
 
-      <section class="dir-section" id="landmarks" aria-labelledby="landmarks-heading">
-        <div class="dir-section-head">
-          <h2 id="landmarks-heading">ランドマーク・主な施設</h2>
-          <span>公式資料に登場する名称</span>
-        </div>
+      <div id="empty-state" class="empty-state" hidden>
+        <p>条件に一致する地点が見つかりません。検索ワードをクリアするかリセットしてください。</p>
+        <button type="button" class="reset-btn" id="reset-filters">リセット</button>
+      </div>
 
-        <div class="quick-ref-wrap">
-          <table class="quick-ref-table">
-            <thead>
-              <tr>
-                <th scope="col">ランドマーク・名称</th>
-                <th scope="col">エリア</th>
-                <th scope="col">公式資料での説明</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td data-label="ランドマーク・名称"><strong>Bachong Pagoda</strong></td>
-                <td data-label="エリア">未瀾湖（みらんこ）</td>
-                <td data-label="公式資料での説明">重霄を代表する名所。伝説の「Lingjing」が眠ると噂され、流派に属する者のみ立ち入り可能とされる。</td>
-              </tr>
-              <tr>
-                <td data-label="ランドマーク・名称"><strong>Joy Cart Market / Broadcast Goose</strong></td>
-                <td data-label="エリア">未瀾湖（みらんこ）</td>
-                <td data-label="公式資料での説明">公式サイト紹介でチップス半額をアナウンスするユニークな要素。</td>
-              </tr>
-              <tr>
-                <td data-label="ランドマーク・名称"><strong>Lingjing Supervisory Agency（LSA）</strong></td>
-                <td data-label="エリア">明浦区</td>
-                <td data-label="公式資料での説明">重霄における調査・カオス事案対応・異能試験・雇用窓口を担う機関。</td>
-              </tr>
-              <tr>
-                <td data-label="ランドマーク・名称"><strong>Zenith Tower</strong></td>
-                <td data-label="エリア">明浦区</td>
-                <td data-label="公式資料での説明">明浦区の紹介文で言及される象徴的なタワー。</td>
-              </tr>
-              <tr>
-                <td data-label="ランドマーク・名称"><strong>赤い大観覧車・商業エリア</strong></td>
-                <td data-label="エリア">城中区（新啓）</td>
-                <td data-label="公式資料での説明">新啓キーアートの中心を飾るランドマーク。Frank ForkerやVictorらの紹介台詞もあり。</td>
-              </tr>
-              <tr>
-                <td data-label="ランドマーク・名称"><strong>龍栖村の寺院</strong></td>
-                <td data-label="エリア">龍栖村（りゅうせいそん）</td>
-                <td data-label="公式資料での説明">魏瓔瓏（ウェイエイリュウ）が管理し、地域の住民を見守る拠点。</td>
-              </tr>
-              <tr>
-                <td data-label="ランドマーク・名称"><strong>Tie Shan</strong></td>
-                <td data-label="エリア">龍栖村（りゅうせいそん）</td>
-                <td data-label="公式資料での説明">龍栖村のインタラクティブ紹介に登場し、動きを通じた鍛錬を勧める記述で言及。</td>
-              </tr>
-              <tr>
-                <td data-label="ランドマーク・名称"><strong>Reign Group / Reign Construction</strong></td>
-                <td data-label="エリア">夕速区紹介枠</td>
-                <td data-label="公式資料での説明">新啓最大のコングロマリットとして建設現場や不動産事業に関連して言及。</td>
-              </tr>
-              <tr>
-                <td data-label="ランドマーク・名称"><strong>ParaBoar</strong></td>
-                <td data-label="エリア">夕速区</td>
-                <td data-label="公式資料での説明">エンジン音を轟かせる夕速区の名物グループ。</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="note-box" style="margin-top: 16px;">
-          <strong>関連企業・ポータル情報：</strong>公式サイトには Aerie Bank、Saturn Entertainment、Vault Security、Fubao Food などの関連名称も掲載されています。主要組織の整理は<a class="inline-link" href="/ja/factions/">組織・勢力一覧 →</a>をご覧ください。
-        </div>
-      </section>
-
-      <section class="dir-section" id="details" aria-labelledby="details-heading">
-        <div class="dir-section-head">
-          <h2 id="details-heading">各エリア詳細</h2>
-          <span>公式アートワークと設定メモ</span>
-        </div>
-
-        <div class="details-stack">
-          <article class="content-card" id="downtown">
-            <div class="content-card-head">
-              <h3>城中区（Downtown）</h3>
-              <span class="badge-confirmed">新啓 · 公式公開</span>
-            </div>
-            <p>新啓の中心街として公式サイトで紹介されており、赤い大観覧車（FERRIS WHEEL）や高層商業ビル、大型ビジョン、ライブバンドなどが彩る活気あるエリアです。<a class="inline-link" href="/ja/characters/captain.html">キャプテン</a>、<a class="inline-link" href="/ja/characters/taffy.html">Taffy（タフィー）</a>、<a class="inline-link" href="/ja/characters/richie.html">リキ</a>の活動舞台としても関わります。</p>
-            <div class="gallery-grid is-single">
-              <figure class="gallery-card">
-                <div class="gallery-thumb">
-                  <img src="/assets/images/locations/main_fbd302c5.webp" alt="新啓・城中区の赤い観覧車と高層ビル群" loading="lazy" width="1280" height="722">
-                </div>
-                <figcaption class="gallery-caption">城中区（新啓）公式キーアート。</figcaption>
-              </figure>
-            </div>
-          </article>
-
-          <article class="content-card" id="weilan-lake">
-            <div class="content-card-head">
-              <h3>未瀾湖（みらんこ）</h3>
-              <span class="badge-confirmed">重霄 · 凌雲関連</span>
-            </div>
-            <p>緑の丘陵に囲まれた湖にBachong Pagodaが映る景勝地。手漕ぎボートや石灯籠など穏やかな水辺の風景が描かれており、重霄を代表する観光名所であると同時に、古代の伝説が語り継がれています。</p>
-            <div class="gallery-grid">
-              <figure class="gallery-card">
-                <div class="gallery-thumb">
-                  <img src="/assets/images/locations/main_217a36bd.webp" alt="未瀾湖（みらんこ）と周囲の島々・塔の全景" loading="lazy" width="1280" height="722">
-                </div>
-                <figcaption class="gallery-caption">未瀾湖の俯瞰アートワーク。</figcaption>
-              </figure>
-              <figure class="gallery-card">
-                <div class="gallery-thumb">
-                  <img src="/assets/images/locations/scene-2-full_48463831.webp" alt="水面から見た未瀾湖の石灯籠・手漕ぎボート・塔" loading="lazy" width="1280" height="720">
-                </div>
-                <figcaption class="gallery-caption">水辺視点の石灯籠・手漕ぎボート・Bachong Pagoda。</figcaption>
-              </figure>
-            </div>
-          </article>
-
-          <article class="content-card" id="mingpu-district">
-            <div class="content-card-head">
-              <h3>明浦区（Mingpu District）</h3>
-              <span class="badge-confirmed">重霄 · 凌雲関連</span>
-            </div>
-            <p>ガラスと鉄骨の超高層ビルと低層の煉瓦造り家屋が並び、歴史ある<strong>Lingjing Supervisory Agency（LSA）</strong>と先端テック企業が共存する川辺の地区。そびえ立つZenith Towerの下で、過去と未来が交錯しています。</p>
-          </article>
-
-          <article class="content-card" id="longqi-village">
-            <div class="content-card-head">
-              <h3>龍栖村（りゅうせいそん）</h3>
-              <span class="badge-confirmed">重霄 · 凌雲関連</span>
-            </div>
-            <p>白い壁と黒い瓦屋根が並び、段々畑の茶畑に囲まれた伝統的な町並み。<a class="inline-link" href="/ja/characters/yinglong.html">魏瓔瓏（ウェイエイリュウ）</a>（凌雲市第21代局長）が管理する虎侍禅院（こじぜんいん）があり、村人たちを守る拠点として描かれています。</p>
-            <div class="gallery-grid is-single">
-              <figure class="gallery-card">
-                <div class="gallery-thumb">
-                  <img src="/assets/images/locations/main_f43d9493.webp" alt="茶畑と瓦屋根が連なる龍栖村（りゅうせいそん）の谷間" loading="lazy" width="1280" height="722">
-                </div>
-                <figcaption class="gallery-caption">龍栖村の茶畑と伝統建築。</figcaption>
-              </figure>
-            </div>
-          </article>
-
-          <article class="content-card" id="veluxity-zone">
-            <div class="content-card-head">
-              <h3>夕速区（Veluxity Zone）</h3>
-              <span class="badge-confirmed">新啓関連 · 公式公開</span>
-            </div>
-            <p>整然とした商店街とは対照的に、ストリートレースや格闘クラブ、豪快なスタントランプ、屋外コンサートステージなどスリルと活気に満ちたエリアです。紹介枠では新啓最大の企業グループ<strong>Reign Group</strong>や、地元で名高い<strong>ParaBoar</strong>にも触れられています。</p>
-            <div class="gallery-grid">
-              <figure class="gallery-card">
-                <div class="gallery-thumb">
-                  <img src="/assets/images/locations/scene-3-full_676096a2.webp" alt="夕速区の垂直ランプとオフロード車" loading="lazy" width="1280" height="720">
-                </div>
-                <figcaption class="gallery-caption">夕速区のスタントヤード。</figcaption>
-              </figure>
-              <figure class="gallery-card">
-                <div class="gallery-thumb">
-                  <img src="/assets/images/locations/scene-5-full_d882c278.webp" alt="炎の演出が光る夕速区の屋外音楽ステージ" loading="lazy" width="1280" height="711">
-                </div>
-                <figcaption class="gallery-caption">屋外音楽ステージ。</figcaption>
-              </figure>
-            </div>
-          </article>
-        </div>
-      </section>
-
-            <section class="dir-section" id="visitor-guides" aria-labelledby="visitor-guides-heading">
-        <div class="dir-section-head">
-          <h2 id="visitor-guides-heading">公式街歩きガイド（新啓・凌雲）</h2>
-          <span>公式カード</span>
-        </div>
-        <p class="section-note" style="font-size:0.84375rem;line-height:1.6;color:#c8cad2;margin:0 0 16px;">公式YouTubeの「Nova City Visitor’s Guide」「凌雲街歩きガイド」「人気グルメ特集」で確認されたスポット・飲食店を整理しています（既掲載の蔚藍湖・八重塔を除く）。</p>
-        <h3 class="guide-sub-h" style="font-size:0.95rem;font-weight:700;color:#fff;margin:18px 0 10px;">Nova City Visitor’s Guide（6スポット）</h3>
-        <div class="quick-ref-wrap">
-          <table class="quick-ref-table">
-            <thead><tr><th scope="col">スポット・店舗</th><th scope="col">都市・エリア</th><th scope="col">公式紹介概要</th></tr></thead>
-            <tbody>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Zero Gravity Bowling</strong></td>
-                <td data-label="都市・エリア">新啓</td>
-                <td data-label="公式紹介概要">友人同士でレーンを競えるボウリング中心のカジュアルスポーツ施設。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Smokey Drift</strong></td>
-                <td data-label="都市・エリア">新啓</td>
-                <td data-label="公式紹介概要">スピードとカスタムに特化したカーショップ。修理・部品調達・カスタマイズに対応。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Gale Riders Shop</strong></td>
-                <td data-label="都市・エリア">新啓（北部沿岸）</td>
-                <td data-label="公式紹介概要">接客の悪さで有名な修理店。修理より街で騒ぎを起こすことを好む。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Glitch Coast</strong></td>
-                <td data-label="都市・エリア">新啓</td>
-                <td data-label="公式紹介概要">リズムに没頭できる人気のクラブ・ナイトライフスポット。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Reservoir Hounds Club</strong></td>
-                <td data-label="都市・エリア">新啓・Paradox Plaza</td>
-                <td data-label="公式紹介概要">バーと一風変わった「競技」が融合したクラブ。度胸・強さ・ルール遵守が重視される。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Glimmergold Lane</strong></td>
-                <td data-label="都市・エリア">新啓</td>
-                <td data-label="公式紹介概要">地元商店会がイベントや設備改善で活気を取り戻した老舗商店街。</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <h3 class="guide-sub-h" style="font-size:0.95rem;font-weight:700;color:#fff;margin:24px 0 10px;">凌雲街歩きガイド（新規8スポット）</h3>
-        <div class="quick-ref-wrap">
-          <table class="quick-ref-table">
-            <thead><tr><th scope="col">スポット・店舗</th><th scope="col">都市・エリア</th><th scope="col">公式紹介概要</th></tr></thead>
-            <tbody>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Diurnal Port</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">商業とくつろぎが集まる川沿いのエリア。夜は両岸が多彩な灯りで彩られる。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>N.8</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">トレンドショップやグッズ、ポップアップストアが集まる人気商業施設。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Tabletop Game Corner</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">五目並べや重霄将棋、麻雀などを気軽に楽しめるテーブルゲームコーナー。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Red Panda Workshop Toy Shop</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">レッサーパンダのマスコットが目印の玩具専門店。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Smart Salon</strong></td>
-                <td data-label="都市・エリア">凌雲・Yanli Lane</td>
-                <td data-label="公式紹介概要">会員勧誘や過剰な宣伝をせず、昔ながらの技術で親しまれてきた老舗理髪店。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Riptide Hotel</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">目を引く「黄金の球体」デザインで知られるランドマークホテル。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Wutong Building</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">住民の日常が息づく集合住宅。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Melodic</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">個室で友人と思い切り歌えるカラオケ施設（MELODIC KTV）。</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <h3 class="guide-sub-h" style="font-size:0.95rem;font-weight:700;color:#fff;margin:24px 0 10px;">凌雲街歩きガイド・人気グルメ特集（9店舗）</h3>
-        <div class="quick-ref-wrap">
-          <table class="quick-ref-table">
-            <thead><tr><th scope="col">スポット・店舗</th><th scope="col">都市・エリア</th><th scope="col">公式紹介概要</th></tr></thead>
-            <tbody>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Tea Time</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">上質なお茶とトッピングにこだわるティースタンド。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Fuli Milk Tea</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">鯉と縁起物をテーマにした人気ミルクティーショップ。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Serene Cloud</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">心安らぐ凌雲料理を提供するレストラン。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Gather Inn（都来飯店）</strong></td>
-                <td data-label="都市・エリア">凌雲・Yanli Lane</td>
-                <td data-label="公式紹介概要">温かい家庭料理で地元に愛される小さなお店（<a class="inline-link" href="/ja/characters/cheng-niang.html">程醸</a>の公式相関図に掲載）。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Boreas Restaurant</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">大きな鍋と器で熱々の家庭料理を振る舞うお店。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Jade Essence</strong></td>
-                <td data-label="都市・エリア">凌雲</td>
-                <td data-label="公式紹介概要">お茶と点心・珍味にこだわる人気レストラン。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Tide’s Edge</strong></td>
-                <td data-label="都市・エリア">凌雲（川沿い）</td>
-                <td data-label="公式紹介概要">水面に反射する光を眺めながら食事ができる洋食レストラン。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Zhiwei House</strong></td>
-                <td data-label="都市・エリア">凌雲・蔚藍湖</td>
-                <td data-label="公式紹介概要">蔚藍湖の景色を望む百年の歴史を持つ老舗料理店。</td>
-              </tr>
-              <tr>
-                <td data-label="スポット・店舗"><strong>Ayu’s Noodle Shop</strong></td>
-                <td data-label="都市・エリア">凌雲・Yanli Lane</td>
-                <td data-label="公式紹介概要">独特のマスコット看板が目印の和え麺ショップ。</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-<section class="dir-section" id="sec-faq" aria-labelledby="locations-faq-heading">
+      <section class="dir-section" id="sec-faq" aria-labelledby="locations-faq-heading">
         <div class="dir-section-head">
           <h2 id="locations-faq-heading">マップ・都市のよくある質問</h2>
           <span>公式公開基準</span>
@@ -698,15 +689,19 @@
         </div>
         <div class="content-card">
           <ul class="fact-list">
-              <li><a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-decoration-color:rgba(216,184,121,0.45);text-underline-offset:2px;">ANANTA 公式サイト（anantagame.com） ↗</a></li>
-              <li><a href="https://www.anantagame.com/lsa/index.html" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-decoration-color:rgba(216,184,121,0.45);text-underline-offset:2px;">霊境管理局（LSA）公式ポータル（anantagame.com/lsa/） ↗</a></li>
-              <li><a href="https://www.youtube.com/post/UgkxFPNZ_euPh_NEat1oaQDyyDj68-TH4MLc" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-decoration-color:rgba(216,184,121,0.45);text-underline-offset:2px;">公式 YouTube（@Ananta_Game）— Nova City Visitor’s Guide ↗</a></li>
-              <li><a href="https://www.youtube.com/post/UgkxHSbUhJXLtC-l2IEw49Roi4MHi2-ikrdJ" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-decoration-color:rgba(216,184,121,0.45);text-underline-offset:2px;">公式 YouTube — 凌雲観光ガイド ↗</a></li>
-              <li><a href="https://www.youtube.com/post/Ugkxy4tJvdAiBDaD7oOkbg7XN7LSAlPTGqqq" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-decoration-color:rgba(216,184,121,0.45);text-underline-offset:2px;">公式 YouTube — 凌雲グルメ案内 ↗</a></li>
+            <li><a href="https://www.anantagame.com/" target="_blank" rel="noopener noreferrer">ANANTA 公式サイト（anantagame.com） ↗</a></li>
+            <li><a href="https://www.anantagame.com/lsa/index.html" target="_blank" rel="noopener noreferrer">霊境管理局（LSA）公式ポータル（anantagame.com/lsa/） ↗</a></li>
+            <li><a href="https://www.youtube.com/post/UgkxFPNZ_euPh_NEat1oaQDyyDj68-TH4MLc" target="_blank" rel="noopener noreferrer">公式 YouTube（@Ananta_Game）— Nova City Visitor’s Guide ↗</a></li>
+            <li><a href="https://www.youtube.com/post/UgkxHSbUhJXLtC-l2IEw49Roi4MHi2-ikrdJ" target="_blank" rel="noopener noreferrer">公式 YouTube — 凌雲観光ガイド ↗</a></li>
+            <li><a href="https://www.youtube.com/post/Ugkxy4tJvdAiBDaD7oOkbg7XN7LSAlPTGqqq" target="_blank" rel="noopener noreferrer">公式 YouTube — 凌雲グルメ案内 ↗</a></li>
           </ul>
         </div>
+        <div class="loc-related-strip">
+          <a class="loc-related-mini" href="/ja/factions/"><strong>組織・勢力一覧 →</strong><span>全21組織の公式ロゴ・概要・関連キャラクターを整理。</span></a>
+          <a class="loc-related-mini" href="/ja/characters/"><strong>キャラ一覧 →</strong><span>新啓・重霄に登場するキャラクタープロフィールと相関図。</span></a>
+          <a class="loc-related-mini" href="/ja/guides/exploration-guide.html"><strong>探索・移動手段ガイド →</strong><span>スイング移動や多彩な乗り物の詳細解説。</span></a>
+        </div>
       </section>
-
 
       <div class="back-top-row">
         <a class="back-link" href="/ja/guides/exploration-guide.html">← 探索・移動手段ガイドへ</a>
@@ -764,41 +759,25 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var searchInput = document.getElementById('loc-search');
-      var filterBtns = document.querySelectorAll('.filter-pill');
-      var cards = document.querySelectorAll('.char-card');
-      var countEl = document.getElementById('visible-count');
-      var emptyEl = document.getElementById('empty-state');
-      var activeGroup = 'all';
-
-      function applyFilters() {
-        var q = (searchInput.value || '').trim().toLowerCase();
-        var visible = 0;
-        cards.forEach(function (card) {
-          var searchData = (card.getAttribute('data-search') || '').toLowerCase();
-          var group = card.getAttribute('data-group') || '';
-          var matchesQuery = !q || searchData.indexOf(q) !== -1;
-          var matchesGroup = activeGroup === 'all' || group === activeGroup;
-          var show = matchesQuery && matchesGroup;
-          card.hidden = !show;
-          if (show) visible++;
-        });
-        if (countEl) countEl.textContent = String(visible);
-        if (emptyEl) emptyEl.hidden = visible > 0;
-      }
-      if (searchInput) searchInput.addEventListener('input', applyFilters);
-      filterBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          activeGroup = btn.getAttribute('data-filter') || 'all';
-          filterBtns.forEach(function (b) { b.classList.remove('is-active'); });
-          btn.classList.add('is-active');
-          applyFilters();
-        });
-      });
-    })();
-  </script>
+  <div class="loc-modal-backdrop" id="loc-modal-backdrop" hidden>
+    <div class="loc-modal" id="loc-modal" role="dialog" aria-modal="true" aria-labelledby="loc-modal-title" tabindex="-1">
+      <button type="button" class="loc-modal-close" id="loc-modal-close" aria-label="地点詳細を閉じる">×</button>
+      <div class="loc-modal-media" id="loc-modal-media"></div>
+      <div class="loc-modal-content">
+        <div class="loc-modal-head">
+          <div class="loc-modal-title-row">
+            <h3 class="loc-modal-title" id="loc-modal-title"></h3>
+            <span class="loc-modal-en" id="loc-modal-en" hidden></span>
+          </div>
+          <p class="loc-modal-tagline" id="loc-modal-tagline" hidden></p>
+        </div>
+        <div class="loc-modal-meta-grid" id="loc-modal-meta"></div>
+        <div class="loc-modal-body" id="loc-modal-body"></div>
+      </div>
+    </div>
+  </div>
+  <script id="loc-modal-data" type="application/json">{"labels": {"city": "所属都市", "area": "所属エリア", "type": "地点タイプ", "overview": "概要", "detailsHeading": "地点の特色", "features": "特徴・見どころ", "landmarks": "主なランドマーク", "activities": "公開アクティビティ", "explore": "探索要素", "chars": "関連キャラクター", "orgs": "関連組織", "noPhoto": "公式個別シーン画像は未掲載"}, "fallbackAvatar": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none'><rect width='48' height='48' rx='24' fill='%2323252d'/><circle cx='24' cy='18' r='8' fill='%23545866'/><path d='M10 42c1.5-8.5 7-13 14-13s12.5 4.5 14 13' fill='%23545866'/><\/svg>", "icons": {"district": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"18\" width=\"12\" height=\"22\" rx=\"1.5\"/><rect x=\"19\" y=\"10\" width=\"13\" height=\"30\" rx=\"1.5\"/><rect x=\"32\" y=\"22\" width=\"9\" height=\"18\" rx=\"1.5\"/><path d=\"M12 24h2M12 30h2M24 16h3M24 22h3M24 28h3M36 28h2\"/><\/svg>", "landmark": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M24 7v6\"/><path d=\"M14 19l10-6 10 6\"/><path d=\"M17 19v13M31 19v13M24 19v13\"/><path d=\"M11 32h26M8 38h32\"/><\/svg>", "agency": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M24 7l14 6v10c0 9-6 15-14 18C16 38 10 32 10 23V13l14-6z\"/><path d=\"M19 24l3.5 3.5L30 20\"/><\/svg>", "dining": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 9v13a4 4 0 0 0 4 4v13M19 9v11M11 9v11a4 4 0 0 0 4 4\"/><path d=\"M32 9c-3 3-4 8-4 13h4v17\"/><\/svg>", "tea": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21h20v8a9 9 0 0 1-9 9h-2a9 9 0 0 1-9-9v-8z\"/><path d=\"M32 23h3a4 4 0 0 1 0 8h-3\"/><path d=\"M18 15c0-2 2-2 2-4M24 15c0-2 2-2 2-4\"/><\/svg>", "shop": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 19l3-9h22l3 9\"/><path d=\"M10 19a4 4 0 0 0 7 2 4 4 0 0 0 7 0 4 4 0 0 0 7 0 4 4 0 0 0 7-2\"/><path d=\"M13 22v16h22V22\"/><path d=\"M21 38v-8h6v8\"/><\/svg>", "entertainment": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"24\" cy=\"24\" r=\"14\"/><path d=\"M18 28c1.5 2.5 3.6 3.8 6 3.8s4.5-1.3 6-3.8\"/><circle cx=\"19\" cy=\"20\" r=\"1.5\" fill=\"currentColor\"/><circle cx=\"29\" cy=\"20\" r=\"1.5\" fill=\"currentColor\"/><\/svg>", "service": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M30 10a8 8 0 0 0-9.6 10.6L11 30l7 7 9.4-9.4A8 8 0 0 0 38 18l-4.5 4.5-5-5L33 13a8 8 0 0 0-3-3z\"/><\/svg>", "port": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 31c4-3 8 3 12 0s8 3 12 0 6 1 8 0\"/><path d=\"M8 38c4-3 8 3 12 0s8 3 12 0 6 1 8 0\"/><path d=\"M24 28V11\"/><path d=\"M24 12l11 10H24\"/><\/svg>", "hotel": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"11\" y=\"10\" width=\"26\" height=\"29\" rx=\"2\"/><path d=\"M17 16h3M24 16h3M31 16h0M17 22h3M24 22h3M17 28h3M24 28h3\"/><path d=\"M21 39v-6h6v6\"/><\/svg>"}, "characters": {"captain": {"name": "キャプテン", "avatar": "/images/characters/captain.webp", "href": "/ja/characters/captain.html"}, "taffy": {"name": "Taffy（タフィー）", "avatar": "/images/characters/taffy.webp", "href": "/ja/characters/taffy.html"}, "richie": {"name": "リキ", "avatar": "/images/characters/richie.webp", "href": "/ja/characters/richie.html"}, "lykaia": {"name": "ライカ", "avatar": "/images/characters/lykaia.webp", "href": "/ja/characters/lykaia.html"}, "mimiko": {"name": "ミミコ", "avatar": "/images/characters/mimiko.webp", "href": "/ja/characters/mimiko.html"}, "ringo": {"name": "リンゴ", "avatar": "/images/characters/ringo.webp", "href": "/ja/characters/ringo.html"}, "anonym": {"name": "アノニム", "avatar": "/images/characters/anonym.webp", "href": "/ja/characters/anonym.html"}, "alan": {"name": "アラン", "avatar": "/images/characters/alan.webp", "href": "/ja/characters/alan.html"}, "garm": {"name": "ガーム", "avatar": "/images/characters/garm.webp", "href": "/ja/characters/garm.html"}, "hendrick": {"name": "ヘンドリック", "avatar": "/images/characters/hendrick.webp", "href": "/ja/characters/hendrick.html"}, "mechanika": {"name": "メカニーカ", "avatar": "/images/characters/mechanika.webp", "href": "/ja/characters/mechanika.html"}, "yinglong": {"name": "魏瓔瓏", "avatar": "/images/characters/yinglong.webp", "href": "/ja/characters/yinglong.html"}, "bai-jing": {"name": "白靖", "avatar": "/images/characters/bai-jing.webp", "href": "/ja/characters/bai-jing.html"}, "fang-ye": {"name": "方野", "avatar": "/images/characters/fang-ye.webp", "href": "/ja/characters/fang-ye.html"}, "you-zhi": {"name": "柚枝", "avatar": "/images/characters/you-zhi.webp", "href": "/ja/characters/you-zhi.html"}, "cheng-niang": {"name": "程醸", "avatar": "/images/characters/cheng-niang.webp", "href": "/ja/characters/cheng-niang.html"}}, "organizations": {"acd": {"name": "カオス対策局（ACD）", "logo": "/assets/images/factions/acd.webp", "variant": "light", "href": "/ja/factions/#acd"}, "ncca": {"name": "新啓巡察署（NCCA）", "logo": "/assets/images/factions/ncca.webp", "variant": "light", "href": "/ja/factions/#ncca"}, "cat-express": {"name": "藍猫運輸（Cat Express）", "logo": "/assets/images/factions/cat-express.webp", "variant": "light", "href": "/ja/factions/#cat-express"}, "dk9": {"name": "Demon Canine（DK9）", "logo": "/assets/images/factions/dk9.webp", "variant": "light", "href": "/ja/factions/#dk9"}, "vault-security": {"name": "Vault Security", "logo": "/assets/images/factions/vault-security.webp", "variant": "dark", "href": "/ja/factions/#vault-security"}, "reign": {"name": "Reign Construction / Reign Group", "logo": "/assets/images/factions/reign-group.webp", "variant": "light", "href": "/ja/factions/#reign"}, "lsa": {"name": "霊境管理局（LSA）", "logo": "/assets/images/factions/lsa.webp", "variant": "light", "href": "/ja/factions/#lsa"}, "lakefront-institute": {"name": "鏡湖学院（Lakefront Institute）", "logo": "/assets/images/factions/lakefront-institute.webp", "variant": "light", "href": "/ja/factions/#lakefront-institute"}, "lingyun-sentinels": {"name": "凌雲城安（Lingyun Sentinels）", "logo": "/assets/images/factions/lingyun-sentinels.webp", "variant": "light", "href": "/ja/factions/#lingyun-sentinels"}, "zenith-project": {"name": "雲宙計画（ZENITH PROJECT）", "logo": "/assets/images/factions/zenith-project.webp", "variant": "light", "href": "/ja/factions/#zenith-project"}, "northman-film": {"name": "北方兄弟映画（Northman Film）", "logo": "/assets/images/factions/northman-film-nb-studios.webp", "variant": "light", "href": "/ja/factions/#northman-film"}, "longqi-village": {"name": "凌雲・龍栖村コミュニティ", "logo": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23d8b879' stroke-opacity='0.7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='8' width='32' height='32' rx='8' stroke-dasharray='4 3'/><circle cx='24' cy='20' r='4.5'/><path d='M16 32c0-4.2 3.6-7 8-7s8 2.8 8 7'/><\/svg>", "variant": "placeholder", "href": "/ja/factions/#longqi-village"}}, "locations": {"nova-city": {"name": "新啓（しんけい）", "officialName": "Nova City", "tagline": "「新啓に足を踏み入れた瞬間、あなたの名が広まり始める。」", "cityLabel": "新啓", "areaLabel": "", "typeLabel": "主要都市", "icon": "district", "overview": "『無限大ANANTA』の物語が始まる現代的な大都市。高密度な高層ビル群と3層構造の立体的マップを備え、各種公的機関・企業・ストリート集団が息づく主要エリアです。", "image": "/assets/images/characters/full_0005_519ea938.webp", "alt": "新啓の屋上から街並みを眺めるキャプテン — 公式アートワーク", "w": 1280, "h": 720, "imgPos": "center 35%", "features": ["屋上・中層・地上の3層からなる立体的な都市構造", "「2つの都市、2つの冒険」の片翼として重霄と対比される現代都市", "ACD・NCCA・Reign Group・Vault Securityなどの拠点が集結"], "landmarks": ["城中区の商業エリアと赤い大観覧車", "夕速区のスタントヤード・屋外音楽ステージ", "Glimmergold Lane・Paradox Plaza"], "activities": ["猫をなでる、スマホ確認、ストリートレース、ご近所訪問", "スイング移動、ウイングスーツ、車・バイク・地下鉄・バス・ヘリコプター"], "chars": ["captain", "taffy", "richie", "lykaia", "mimiko", "ringo", "anonym", "alan", "garm", "hendrick", "mechanika"], "orgs": ["acd", "ncca", "reign", "vault-security", "dk9", "cat-express"]}, "chongxiao": {"name": "重霄（ちょうしょう）", "officialName": "Chongxiao", "tagline": "「2つの都市、2つの冒険」", "cityLabel": "重霄", "areaLabel": "", "typeLabel": "主要都市", "icon": "landmark", "overview": "PlayStation.Blog（2026年12月7日）および約8分紹介映像で正式公開された第2の都市。新啓と対比される存在として、未瀾湖・明浦区・龍栖村など多彩な風景と食文化を有しています。", "image": "/assets/images/locations/left-city-full_38464a29.webp", "alt": "湖の向こうに塔と街並みが広がる重霄の全景 — 公式アートワーク", "w": 1280, "h": 628, "imgPos": "center 45%", "features": ["歴史的ランドマークと近代的な河畔ビル群が共存する街並み", "凌雲地域、未瀾湖、明浦区、龍栖村を内包", "霊境管理局（LSA）・凌雲城安・鏡湖学院・雲宙計画・北方兄弟映画が拠点"], "landmarks": ["未瀾湖畔にそびえる八重塔（Bachong Pagoda）", "明浦区の霊境管理局（LSA）と天頂塔（Zenith Tower）", "龍栖村の虎侍禅院・Diurnal Port"], "activities": ["水上バイク、手漕ぎボート、茶摘み、ローカル市場、カンフー映画体験", "五目並べ、重霄将棋、麻雀、輪投げ、焼き栗、グルメ巡り"], "chars": ["yinglong", "bai-jing", "fang-ye", "you-zhi", "cheng-niang"], "orgs": ["lsa", "lingyun-sentinels", "lakefront-institute", "zenith-project", "northman-film", "longqi-village"]}, "downtown": {"name": "城中区", "officialName": "Downtown", "tagline": "「地元民に愛される街の中心」", "cityLabel": "新啓", "areaLabel": "城中区", "typeLabel": "主要エリア", "icon": "district", "overview": "公式サイトで新啓の中心エリアとして紹介される賑やかな商業地区。最先端のスクリーンや話題のバンド、多彩な店舗が立ち並び、誰でも気軽に溶け込める街並みが広がっています。", "image": "/assets/images/locations/main_fbd302c5.webp", "alt": "赤い観覧車と高層ビルが並ぶ城中区（新啓） — 公式アートワーク", "w": 1280, "h": 722, "imgPos": "center 45%", "features": ["大型ビジョンやショッピングモールが密集する高層商業エリア", "公式紹介のインタラクティブ要素に Frank Forker や Victor の台詞が登場"], "landmarks": ["赤い大観覧車（FERRIS WHEEL）", "城中区商業コア"], "explore": ["賑やかな地上商店街から湾岸を望む高層屋上までの立体的な景観"]}, "veluxity-zone": {"name": "夕速区", "officialName": "Veluxity Zone", "tagline": "「スリルの中心地」", "cityLabel": "新啓", "areaLabel": "夕速区", "typeLabel": "主要エリア", "icon": "entertainment", "overview": "整然とした商店街とは一線を画し、スリルを求める人々で賑わうエネルギッシュな区域。紹介枠では新啓最大の企業グループ Reign Group にも言及されています。", "image": "/assets/images/locations/scene-3-full_676096a2.webp", "alt": "夕速区の垂直ランプとオフロード車、イノシシのグラフィティ — 公式アートワーク", "w": 1280, "h": 720, "imgPos": "center 45%", "features": ["グラフィティや工業設備が並ぶ豪快なロケーション", "エンジン音を轟かせる ParaBoar の本拠地として紹介"], "landmarks": ["垂直スタントランプ付きヤード", "ParaBoar 屋外コンサートステージ"], "activities": ["ストリートレース、格闘クラブ、スタント、屋外音楽イベント"], "orgs": ["reign"]}, "weilan-lake": {"name": "未瀾湖（みらんこ）", "officialName": "Weilan Lake", "tagline": "「神秘の波に浮かぶ真珠」", "cityLabel": "重霄", "areaLabel": "未瀾湖", "typeLabel": "主要エリア", "icon": "port", "overview": "凌雲へ多くの観光客を惹きつける重霄の名所。水面に浮かぶ緑の小島や石灯籠、古くから語り継がれる伝説が人々を魅了します。", "image": "/assets/images/locations/main_217a36bd.webp", "alt": "緑の丘と塔に囲まれた未瀾湖（みらんこ）の全景 — 公式アートワーク", "w": 1280, "h": 722, "imgPos": "center 46%", "features": ["公式説明で重霄・凌雲の両方に結び付く象徴的な水辺エリア", "湖畔には著名な学術機関「鏡湖学院（Lakefront Institute）」が立地", "木々に覆われた小島・東屋・石灯籠が織りなす風光明媚な風景"], "landmarks": ["八重塔（Bachong Pagoda）", "Joy Cart Market（Broadcast Goose）", "Zhiwei House（百年の老舗料理店）"], "activities": ["手漕ぎボート散策、湖畔の観光、伝説ゆかりのスポット探索"], "orgs": ["lakefront-institute"]}, "mingpu-district": {"name": "明浦区", "officialName": "Mingpu District", "tagline": "「未来は誰も待ってくれない」", "cityLabel": "重霄", "areaLabel": "明浦区", "typeLabel": "主要エリア", "icon": "district", "overview": "歴史ある霊境管理局と最先端のテック企業が川沿いに並び立つ、凌雲ならではのユニークなエリア。古き良き煉瓦造りの家並みと未来志向の摩天楼が対比を成しています。", "features": ["低層の煉瓦住宅とガラス・鉄骨の超高層ビルが共存する河畔地区", "霊境管理局（LSA）と雲宙計画（ZENITH PROJECT）の関連拠点"], "landmarks": ["霊境管理局（LSA）", "天頂塔（Zenith Tower）"], "orgs": ["lsa", "zenith-project"]}, "longqi-village": {"name": "龍栖村（りゅうせいそん）", "officialName": "Longqi Village", "tagline": "「お茶が受け継ぐ暮らし」", "cityLabel": "重霄", "areaLabel": "龍栖村", "typeLabel": "主要エリア", "icon": "landmark", "overview": "昔ながらの習慣と穏やかな暮らしを守り続ける山あいの町。霧の谷と茶畑に包まれた風景の中、魏瓔瓏が村人たちと寺院を見守っています。", "image": "/assets/images/locations/main_f43d9493.webp", "alt": "段々畑の茶畑と瓦屋根の民家が広がる龍栖村 — 公式アートワーク", "w": 1280, "h": 722, "imgPos": "center 48%", "features": ["白壁・黒瓦屋根の伝統建築と斜面に広がる茶畑", "公式紹介のインタラクティブ要素に動きを通じた鍛錬を語る Tie Shan が登場"], "landmarks": ["虎侍禅院（龍栖村の寺院）"], "activities": ["茶摘みや伝統的な村落の暮らしの体験"], "chars": ["yinglong"], "orgs": ["longqi-village"]}, "bachong-pagoda": {"name": "八重塔", "officialName": "Bachong Pagoda", "tagline": "", "cityLabel": "重霄", "areaLabel": "未瀾湖", "typeLabel": "ランドマーク", "icon": "landmark", "overview": "緑に覆われた未瀾湖の岸辺に立つ重霄を代表するランドマーク。伝説の「Lingjing」を秘めているという噂から、多くの武術修行者が憧れを抱いています。", "image": "/assets/images/locations/scene-2-full_48463831.webp", "alt": "水面から見た未瀾湖の石灯籠・手漕ぎボート・八重塔 — 公式アートワーク", "w": 1280, "h": 720, "imgPos": "center 40%", "features": ["公式説明では流派に所属する者のみ立ち入りが許されると記載", "石灯籠や手漕ぎボート越しに湖面へ映る姿が象徴的"], "explore": ["湖畔の水面視点から望む高台の塔と山並みの景色"]}, "longqi-temple": {"name": "虎侍禅院（龍栖村の寺院）", "officialName": "Temple in Longqi Village", "tagline": "", "cityLabel": "重霄", "areaLabel": "龍栖村", "typeLabel": "ランドマーク", "icon": "landmark", "overview": "魏瓔瓏の公式プロフィールで管理拠点として紹介される龍栖村の寺院。村の平和と子どもたちの暮らしを支える象徴的な場所です。", "features": ["龍栖村コミュニティと住民を見守る精神的・生活的拠点", "凌雲市第21代局長・魏瓔瓏が管理を担当"], "chars": ["yinglong"], "orgs": ["longqi-village"]}, "zenith-tower": {"name": "天頂塔（Zenith Tower）", "officialName": "Zenith Tower", "tagline": "", "cityLabel": "重霄", "areaLabel": "明浦区", "typeLabel": "ランドマーク", "icon": "district", "overview": "明浦区の公式紹介文で街のスカイラインを象徴する建物として言及されるタワー。歴史的街並みから未来へと向かう凌雲のシンボルです。", "features": ["低層の煉瓦住宅と高層ビルが交錯する明浦区のランドマーク", "ロボットやドローンを手がける雲宙計画と関連"], "orgs": ["zenith-project"]}, "lsa-hq": {"name": "霊境管理局（LSA）", "officialName": "Lingjing Supervisory Agency", "tagline": "", "cityLabel": "重霄", "areaLabel": "明浦区", "typeLabel": "公的機関", "icon": "agency", "overview": "先端テック企業が並ぶ明浦区に佇む歴史ある機関。独立した公式ポータルサイトでも案件申請や業務内容が紹介されています。", "features": ["霊境の記録調査およびカオス関連事案への対応", "非典型人材の認定試験および就業支援サービスを提供"], "orgs": ["lsa"]}, "downtown-ferris-wheel": {"name": "赤い大観覧車", "officialName": "Giant Red Ferris Wheel", "tagline": "", "cityLabel": "新啓", "areaLabel": "城中区", "typeLabel": "ランドマーク", "icon": "landmark", "overview": "城中区の高層商業ビルや大型ビジョンの間にそびえ立つ赤い大観覧車。新啓の活気ある都会景観を一目で象徴するスポットです。", "image": "/assets/images/locations/main_fbd302c5.webp", "alt": "新啓・城中区の商業ビル群にそびえる赤い大観覧車 — 公式アートワーク", "w": 1280, "h": 722, "imgPos": "25% 42%", "features": ["公式サイト城中区アートワークの中央に描かれた象徴的構造物", "周囲を商業ビル・広告看板・飲食店街が囲む"]}, "paraboar-stage": {"name": "ParaBoar 屋外音楽ステージ", "officialName": "ParaBoar Concert Stage", "tagline": "", "cityLabel": "新啓", "areaLabel": "夕速区", "typeLabel": "ランドマーク", "icon": "entertainment", "overview": "夕速区の公式アートワークで公開されているエネルギッシュな屋外ステージ。熱狂的な観客と重厚な工業デザインが刺激的な雰囲気を演出しています。", "image": "/assets/images/locations/scene-5-full_d882c278.webp", "alt": "炎の演出と歯車が目を引く夕速区の屋外音楽ステージ — 公式アートワーク", "w": 1280, "h": 711, "imgPos": "center 35%", "features": ["歯車・鎖・パイロ演出（炎）を組み合わせた工業風ステージ", "夕速区の名物グループ ParaBoar の存在感を象徴"]}, "diurnal-port": {"name": "Diurnal Port", "officialName": "Diurnal Port", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "水辺・街区", "icon": "port", "overview": "公式「凌雲街歩きガイド」で紹介されている水辺のスポット。日中の賑わいと夜のライトアップがどちらも魅力です。", "image": "/assets/images/locations/diurnal-port.webp", "alt": "Diurnal Port", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["商業施設とリラクゼーションが調和した川辺の空間", "夜間は両岸の照明が水面に映える美しい景観"]}, "riptide-hotel": {"name": "Riptide Hotel", "officialName": "Riptide Hotel", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "ホテル", "icon": "hotel", "overview": "公式「凌雲街歩きガイド」で紹介されている特徴的な建築物。街中でもひと際目を引く外観が目印です。", "image": "/assets/images/locations/riptide-hotel.webp", "alt": "Riptide Hotel", "w": 960, "h": 540, "imgPos": "center 35%", "features": ["象徴的な「黄金の球体」を取り入れた建築デザイン"]}, "wutong-building": {"name": "Wutong Building", "officialName": "Wutong Building", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "集合住宅", "icon": "hotel", "overview": "公式「凌雲街歩きガイド」で紹介されている生活感あふれる居住エリアの建物です。", "image": "/assets/images/locations/wutong-building.webp", "alt": "Wutong Building", "w": 960, "h": 540, "imgPos": "center 40%", "features": ["地域住民のリアルな日常の空気が感じられる集合住宅"]}, "glimmergold-lane": {"name": "Glimmergold Lane", "officialName": "Glimmergold Lane", "tagline": "", "cityLabel": "新啓", "areaLabel": "", "typeLabel": "商店街", "icon": "shop", "overview": "公式「Nova City Visitor’s Guide」で紹介された歴史ある商店街。地域ぐるみの取り組みにより再び賑わいをみせています。", "image": "/assets/images/locations/glimmergold-lane.webp", "alt": "Glimmergold Lane", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["地元商店会主導のイベント・リニューアルで活性化"]}, "zero-gravity-bowling": {"name": "Zero Gravity Bowling", "officialName": "Zero Gravity Bowling", "tagline": "", "cityLabel": "新啓", "areaLabel": "", "typeLabel": "スポーツ・レジャー", "icon": "entertainment", "overview": "公式「Nova City Visitor’s Guide」に掲載された、気軽に立ち寄ってリフレッシュできるボウリングスポットです。", "image": "/assets/images/locations/zero-gravity-bowling.webp", "alt": "Zero Gravity Bowling", "w": 960, "h": 540, "imgPos": "center 45%", "activities": ["友人とのボウリング対戦"]}, "smokey-drift": {"name": "Smokey Drift", "officialName": "Smokey Drift", "tagline": "", "cityLabel": "新啓", "areaLabel": "", "typeLabel": "カー・修理ショップ", "icon": "service", "overview": "公式「Nova City Visitor’s Guide」に掲載された、車好きに知られる整備・カスタム専門店です。", "image": "/assets/images/locations/smokey-drift.webp", "alt": "Smokey Drift", "w": 960, "h": 540, "imgPos": "center 48%", "features": ["車両修理・パーツ調達・カスタマイズ対応"]}, "gale-riders-shop": {"name": "Gale Riders Shop", "officialName": "Gale Riders Shop", "tagline": "", "cityLabel": "新啓", "areaLabel": "北部沿岸", "typeLabel": "カー・修理ショップ", "icon": "service", "overview": "公式「Nova City Visitor’s Guide」で北部沿岸エリアにあるとして紹介された個性派修理店です。", "image": "/assets/images/locations/gale-riders-shop.webp", "alt": "Gale Riders Shop", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["新啓・北部沿岸に立地", "修理の腕よりトラブルメーカーぶりで有名"]}, "glitch-coast": {"name": "Glitch Coast", "officialName": "Glitch Coast", "tagline": "", "cityLabel": "新啓", "areaLabel": "", "typeLabel": "クラブ・ナイトライフ", "icon": "entertainment", "overview": "公式「Nova City Visitor’s Guide」に掲載された、夜を盛り上げる音楽系クラブです。", "image": "/assets/images/locations/glitch-coast.webp", "alt": "Glitch Coast", "w": 960, "h": 540, "imgPos": "center 45%", "activities": ["音楽とリズムを楽しむナイトライフ"]}, "reservoir-hounds-club": {"name": "Reservoir Hounds Club", "officialName": "Reservoir Hounds Club", "tagline": "", "cityLabel": "新啓", "areaLabel": "Paradox Plaza", "typeLabel": "クラブ・ナイトライフ", "icon": "entertainment", "overview": "公式「Nova City Visitor’s Guide」で Paradox Plaza にあると紹介されたユニークなバー＆クラブです。", "image": "/assets/images/locations/reservoir-hounds-club.webp", "alt": "Reservoir Hounds Club", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["Paradox Plaza に立地", "度胸・強さ・独自ルールを重んじるカルチャー"], "activities": ["バーでの交流や個性的なクラブ競技"]}, "n8-mall": {"name": "N.8", "officialName": "N.8", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "商業施設", "icon": "shop", "overview": "公式「凌雲街歩きガイド」で紹介される、最新の流行とグッズが集うショッピングスポットです。", "image": "/assets/images/locations/n8-mall.webp", "alt": "N.8", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["トレンド店舗・コレクション雑貨・ポップアップイベント"]}, "tabletop-game-corner": {"name": "Tabletop Game Corner", "officialName": "Tabletop Game Corner", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "ボードゲーム", "icon": "entertainment", "overview": "公式「凌雲街歩きガイド」に掲載された、地元らしいのんびりした対局スポットです。", "image": "/assets/images/locations/tabletop-game-corner.webp", "alt": "Tabletop Game Corner", "w": 960, "h": 540, "imgPos": "center 45%", "activities": ["五目並べ・重霄将棋・麻雀"]}, "red-panda-workshop": {"name": "Red Panda Workshop Toy Shop", "officialName": "Red Panda Workshop Toy Shop", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "玩具専門店", "icon": "shop", "overview": "公式「凌雲街歩きガイド」に掲載された個性あふれるおもちゃ屋さんです。", "image": "/assets/images/locations/red-panda-workshop.webp", "alt": "Red Panda Workshop Toy Shop", "w": 960, "h": 540, "imgPos": "center 40%", "features": ["レッサーパンダのマスコットとユニークな玩具"]}, "smart-salon": {"name": "Smart Salon", "officialName": "Smart Salon", "tagline": "", "cityLabel": "重霄", "areaLabel": "Yanli Lane", "typeLabel": "理髪店", "icon": "service", "overview": "凌雲の Yanli Lane にある、気取らない確かな腕前が愛される理髪店です。", "image": "/assets/images/locations/smart-salon.webp", "alt": "Smart Salon", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["勧誘なし・伝統の確かな技術を守り続ける老舗"]}, "melodic-ktv": {"name": "Melodic", "officialName": "Melodic (MELODIC KTV)", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "カラオケ", "icon": "entertainment", "overview": "公式「凌雲街歩きガイド」で紹介されている、仲間と盛り上がれる音楽スポットです。", "image": "/assets/images/locations/melodic-ktv.webp", "alt": "Melodic", "w": 960, "h": 540, "imgPos": "center 45%", "activities": ["個室カラオケ（MELODIC KTV）"]}, "tea-time": {"name": "Tea Time", "officialName": "Tea Time", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "ティーショップ", "icon": "tea", "overview": "公式「凌雲人気グルメ特集」に掲載されたドリンクショップです。", "image": "/assets/images/locations/tea-time.webp", "alt": "Tea Time", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["厳選茶葉と豊富なトッピング"]}, "fuli-milk-tea": {"name": "Fuli Milk Tea", "officialName": "Fuli Milk Tea", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "ティーショップ", "icon": "tea", "overview": "公式「凌雲人気グルメ特集」で紹介された縁起の良いテーマが魅力のドリンク店です。", "image": "/assets/images/locations/fuli-milk-tea.webp", "alt": "Fuli Milk Tea", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["鯉と幸運をモチーフにしたデザイン"]}, "serene-cloud": {"name": "Serene Cloud", "officialName": "Serene Cloud", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "レストラン", "icon": "dining", "overview": "公式「凌雲人気グルメ特集」で紹介された地元料理のお店です。", "image": "/assets/images/locations/serene-cloud.webp", "alt": "Serene Cloud", "w": 960, "h": 540, "imgPos": "center 50%", "features": ["温かみのある凌雲の定番料理を提供"]}, "gather-inn": {"name": "Gather Inn（都来飯店）", "officialName": "Gather Inn", "tagline": "", "cityLabel": "重霄", "areaLabel": "Yanli Lane", "typeLabel": "レストラン", "icon": "dining", "overview": "公式「凌雲人気グルメ特集」および程醸の公式相関図の双方で言及される、Yanli Lane のアットホームな食堂です。", "image": "/assets/images/locations/gather-inn.webp", "alt": "Gather Inn（都来飯店）", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["程醸の公式相関図に掲載された関連店舗", "温かな家庭料理で地元客に親しまれる雰囲気"], "chars": ["cheng-niang"]}, "boreas-restaurant": {"name": "Boreas Restaurant", "officialName": "Boreas Restaurant", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "レストラン", "icon": "dining", "overview": "公式「凌雲人気グルメ特集」で紹介された食べ応え抜群の食堂です。", "image": "/assets/images/locations/boreas-restaurant.webp", "alt": "Boreas Restaurant", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["大鍋・大盛りの熱々家庭料理"]}, "jade-essence": {"name": "Jade Essence", "officialName": "Jade Essence", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲", "typeLabel": "レストラン", "icon": "tea", "overview": "公式「凌雲人気グルメ特集」に掲載された、茶文化と料理を楽しめるお店です。", "image": "/assets/images/locations/jade-essence.webp", "alt": "Jade Essence", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["上質なお茶と繊細な料理の組み合わせ"]}, "tides-edge": {"name": "Tide’s Edge", "officialName": "Tide’s Edge", "tagline": "", "cityLabel": "重霄", "areaLabel": "凌雲（川沿い）", "typeLabel": "レストラン", "icon": "dining", "overview": "公式「凌雲人気グルメ特集」で紹介されたロケーション抜群の川沿いダイニングです。", "image": "/assets/images/locations/tides-edge.webp", "alt": "Tide’s Edge", "w": 960, "h": 540, "imgPos": "center 55%", "features": ["水辺の景色を楽しめる洋食スタイル"]}, "zhiwei-house": {"name": "Zhiwei House", "officialName": "Zhiwei House", "tagline": "", "cityLabel": "重霄", "areaLabel": "未瀾湖", "typeLabel": "レストラン", "icon": "dining", "overview": "公式「凌雲人気グルメ特集」で紹介された、湖畔に佇む歴史ある名店です。", "image": "/assets/images/locations/zhiwei-house.webp", "alt": "Zhiwei House", "w": 960, "h": 540, "imgPos": "center 45%", "features": ["未瀾湖を望む百年続く老舗レストラン"]}, "ayus-noodle-shop": {"name": "Ayu’s Noodle Shop", "officialName": "Ayu’s Noodle Shop", "tagline": "", "cityLabel": "重霄", "areaLabel": "Yanli Lane", "typeLabel": "麺料理店", "icon": "dining", "overview": "公式「凌雲人気グルメ特集」で紹介された Yanli Lane の個性的な麺料理店です。", "image": "/assets/images/locations/ayus-noodle-shop.webp", "alt": "Ayu’s Noodle Shop", "w": 960, "h": 540, "imgPos": "center 35%", "features": ["印象的なマスコット看板と和え麺メニュー"]}}}</script>
+  <script src="/locations/locations.js?v=20261231-loc5" defer></script>
   <script src="/assets/search/search.js?v=20261229-rg1" defer></script>
 </body>
 </html>

@@ -1319,3 +1319,951 @@ footer .footer-notice .footer-contact a:focus-visible {
     min-height: 44px;
   }
 }
+
+/* ==========================================================================
+   Unified Locations & Maps Database — Factions-Aligned Card Grid & Modal
+   ========================================================================== */
+
+.guide-subtitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gold);
+  margin: -4px 0 12px;
+  letter-spacing: 0.25px;
+}
+
+.filter-controls-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.filter-bar {
+  align-items: flex-start;
+}
+
+.filter-bar .filter-search {
+  align-self: flex-start;
+  flex: 0 1 320px;
+  max-width: 340px;
+}
+
+.filter-city-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-city-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-right: 2px;
+}
+
+.filter-pill.is-city {
+  padding: 6px 11px;
+  font-size: 11.5px;
+}
+
+.loc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.loc-grid.is-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.loc-card {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  padding: 16px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #202024, #151518);
+  border: 1px solid var(--card-border);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  scroll-margin-top: 104px;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.loc-card:hover,
+.loc-card:focus-visible {
+  border-color: var(--gold);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.38);
+  outline: none;
+}
+
+.loc-card:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.loc-card[hidden] {
+  display: none !important;
+}
+
+.loc-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #14151a;
+  margin-bottom: 14px;
+  flex-shrink: 0;
+}
+
+.loc-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 44%;
+  transition: transform 0.3s ease;
+}
+
+.loc-card:hover .loc-card-media img {
+  transform: scale(1.03);
+}
+
+.loc-card-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 52%, rgba(12, 13, 16, 0.78) 100%);
+  pointer-events: none;
+}
+
+.loc-card-media.is-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(145deg, #191b20, #131418);
+  border: 1px dashed rgba(216, 184, 121, 0.20);
+  padding: 16px;
+}
+
+.loc-card-media.is-placeholder::after {
+  display: none;
+}
+
+.loc-placeholder-icon {
+  width: 38px;
+  height: 38px;
+  color: var(--gold);
+  opacity: 0.50;
+}
+
+.loc-placeholder-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.85px;
+  text-transform: uppercase;
+  color: rgba(196, 199, 209, 0.62);
+  text-align: center;
+  line-height: 1.3;
+}
+
+.loc-card-badge {
+  position: absolute;
+  left: 10px;
+  bottom: 9px;
+  z-index: 1;
+  display: inline-block;
+  max-width: calc(100% - 20px);
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(16, 17, 20, 0.88);
+  border: 1px solid rgba(216, 184, 121, 0.45);
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.75px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.loc-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.loc-card-kicker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.loc-card-type {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.loc-card-city {
+  font-size: 11px;
+  font-weight: 600;
+  color: #aeb1bc;
+}
+
+.loc-card-name {
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.loc-card-brief {
+  font-size: 13px;
+  color: #c2c5cf;
+  line-height: 1.55;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+
+.loc-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(48, 50, 58, 0.75);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.loc-card-area {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Traversal / Activities Compact Summary */
+.b3-act-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.b3-act-box {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #141519;
+  border: 1px solid var(--border);
+}
+
+.b3-act-box h4 {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.65px;
+  color: var(--gold);
+  margin: 0 0 8px;
+}
+
+.b3-act-list {
+  margin: 0 0 0 18px;
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: #d6d7dc;
+  line-height: 1.55;
+}
+
+/* FAQ & References */
+.b1-faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.b1-faq-entry {
+  padding: 16px 18px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #202024, #151518);
+  border: 1px solid var(--card-border);
+}
+
+.b1-faq-entry h3 {
+  font-size: 15.5px;
+  color: #ffffff;
+  margin: 0 0 6px;
+  line-height: 1.4;
+}
+
+.b1-faq-entry p {
+  font-size: 13.5px;
+  color: #d4d6dd;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.section-note {
+  font-size: 13.5px;
+  color: #c8cad2;
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+
+.reset-btn {
+  margin-top: 12px;
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: 1px solid var(--gold);
+  background: rgba(216, 184, 121, 0.14);
+  color: var(--gold);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.reset-btn:hover,
+.reset-btn:focus-visible {
+  background: rgba(216, 184, 121, 0.24);
+  outline: none;
+}
+
+.loc-related-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.loc-related-mini {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #191b20;
+  border: 1px solid var(--card-border);
+  transition: border-color 0.2s ease;
+}
+
+.loc-related-mini:hover {
+  border-color: var(--gold);
+}
+
+.loc-related-mini strong {
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.loc-related-mini span {
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+/* ==========================================================================
+   Reusable Location Detail Modal (Aligned with Factions Modal)
+   ========================================================================== */
+
+.loc-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(8, 9, 12, 0.80);
+  backdrop-filter: blur(5px);
+}
+
+.loc-modal-backdrop[hidden] {
+  display: none !important;
+}
+
+.loc-modal {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  border-radius: 14px;
+  background: #17181d;
+  border: 1px solid rgba(216, 184, 121, 0.44);
+  box-shadow: 0 26px 68px rgba(0, 0, 0, 0.7);
+  scrollbar-width: thin;
+  scrollbar-color: #464854 #17181d;
+}
+
+.loc-modal::-webkit-scrollbar {
+  width: 8px;
+}
+
+.loc-modal::-webkit-scrollbar-track {
+  background: #17181d;
+  border-radius: 0 14px 14px 0;
+}
+
+.loc-modal::-webkit-scrollbar-thumb {
+  background: #464854;
+  border-radius: 999px;
+  border: 2px solid #17181d;
+}
+
+.loc-modal::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
+
+.loc-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 3;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(16, 17, 20, 0.86);
+  color: #f4f3ef;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+
+.loc-modal-close:hover,
+.loc-modal-close:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(24, 26, 32, 0.96);
+  outline: none;
+}
+
+.loc-modal-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #101114;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+
+.loc-modal-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 44%;
+}
+
+.loc-modal-media.is-placeholder {
+  aspect-ratio: 16 / 5.5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 18px;
+  background: linear-gradient(145deg, #191b20, #121317);
+}
+
+.loc-modal-media.is-placeholder svg {
+  width: 40px;
+  height: 40px;
+  color: var(--gold);
+  opacity: 0.52;
+}
+
+.loc-modal-media.is-placeholder span {
+  font-size: 11.5px;
+  color: #9da0ad;
+  text-align: center;
+}
+
+.loc-modal-content {
+  padding: 22px 24px 24px;
+}
+
+.loc-modal-head {
+  margin-bottom: 14px;
+}
+
+.loc-modal-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 12px;
+}
+
+.loc-modal-title {
+  font-size: 23px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.25;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.loc-modal-en {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.loc-modal-tagline {
+  margin: 8px 0 0;
+  padding-left: 10px;
+  border-left: 2px solid var(--gold);
+  font-size: 13px;
+  font-style: italic;
+  color: #e6d3aa;
+  line-height: 1.45;
+}
+
+.loc-modal-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  margin: 14px 0 16px;
+}
+
+.loc-modal-meta-item {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #121318;
+  border: 1px solid var(--border);
+  min-width: 0;
+}
+
+.loc-modal-meta-key {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.65px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 3px;
+}
+
+.loc-modal-meta-val {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #f4f3ef;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.loc-modal-body {
+  display: grid;
+  gap: 14px;
+  font-size: 14px;
+  color: #d6d7dc;
+  line-height: 1.65;
+}
+
+.loc-modal-field {
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.loc-modal-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 9px;
+}
+
+.loc-modal-field p {
+  margin: 0;
+}
+
+.loc-modal-list {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+  font-size: 13.5px;
+  color: #d6d7dc;
+}
+
+.loc-modal-subhead {
+  font-size: 12px;
+  font-weight: 700;
+  color: #e6d3aa;
+  margin: 10px 0 5px;
+}
+
+.loc-modal-subhead:first-child {
+  margin-top: 0;
+}
+
+/* Related Characters — horizontal row, matching Factions modal (no heavy avatar frames) */
+.loc-char-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 16px;
+}
+
+.loc-char-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px;
+  width: 84px;
+  padding: 4px 2px;
+  background: transparent;
+  border: none;
+  color: #ececef;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none !important;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.loc-char-chip > span {
+  width: 100%;
+  overflow-wrap: break-word;
+}
+
+.loc-char-chip:hover,
+.loc-char-chip:focus-visible {
+  color: var(--gold);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+.loc-char-avatar {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.loc-char-chip:hover .loc-char-avatar,
+.loc-char-chip:focus-visible .loc-char-avatar {
+  transform: scale(1.04);
+}
+
+/* Related Organizations — compact logo chips reusing Factions logo assets */
+.loc-org-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.loc-org-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: #121318;
+  border: 1px solid var(--border);
+  color: #ececef;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none !important;
+  min-width: 0;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.loc-org-chip:hover,
+.loc-org-chip:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.loc-org-logo {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 5px;
+  border-radius: 6px;
+  background: #f2f2ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loc-org-logo.is-dark {
+  background: #111216;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.loc-org-logo.is-placeholder {
+  background: #1d1f26;
+  border: 1px dashed rgba(216, 184, 121, 0.42);
+}
+
+.loc-org-logo img {
+  max-width: 100%;
+  max-height: 34px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.loc-org-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Responsive Overrides */
+@media (max-width: 959px) {
+  .loc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .filter-bar .filter-search {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .loc-related-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .b3-act-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .loc-grid,
+  .loc-grid.is-cols-2 {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .loc-card {
+    padding: 14px;
+  }
+
+  .loc-modal-backdrop {
+    padding: 10px;
+  }
+
+  .loc-modal-content {
+    padding: 18px 16px 20px;
+  }
+
+  .loc-modal-title {
+    font-size: 20px;
+  }
+
+  .loc-modal-meta-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .loc-org-list {
+    grid-template-columns: 1fr;
+  }
+
+  .loc-char-list {
+    gap: 12px;
+  }
+
+  .loc-char-chip {
+    width: calc((100% - 24px) / 3);
+    min-width: 72px;
+  }
+
+  .loc-char-avatar {
+    width: 54px;
+    height: 54px;
+  }
+
+  .filter-pill {
+    min-height: 40px;
+  }
+}
+
+/* ==========================================================================
+   Accessible Collapsible Category Sections (Default: Cities & Areas open)
+   ========================================================================== */
+
+.dir-section-toggle {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  width: 100%;
+  padding: 12px 14px;
+  margin: -6px 0 0;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.02);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.dir-section-toggle:hover {
+  background: rgba(216, 184, 121, 0.06);
+  border-color: rgba(216, 184, 121, 0.30);
+}
+
+.dir-section-toggle:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-color: rgba(216, 184, 121, 0.45);
+}
+
+.dir-section-toggle-left {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  min-width: 0;
+}
+
+.dir-section-toggle-left h2 {
+  font-size: 21px;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.25;
+}
+
+.dir-section-count {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(216, 184, 121, 0.14);
+  border: 1px solid rgba(216, 184, 121, 0.38);
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.dir-section-toggle-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.dir-section-kicker {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.loc-chevron {
+  width: 20px;
+  height: 20px;
+  color: var(--gold);
+  flex-shrink: 0;
+  transition: transform 0.28s ease;
+}
+
+.dir-section-toggle[aria-expanded="true"] .loc-chevron {
+  transform: rotate(180deg);
+}
+
+.loc-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.30s ease, opacity 0.22s ease, margin-top 0.28s ease;
+  margin-top: 0;
+}
+
+.loc-collapse.is-expanded {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  margin-top: 16px;
+}
+
+.loc-collapse-inner {
+  overflow: hidden;
+  padding: 2px 1px;
+}
+
+@media (max-width: 640px) {
+  .dir-section-toggle {
+    padding: 11px 12px;
+    gap: 10px;
+  }
+
+  .dir-section-toggle-left h2 {
+    font-size: 16px;
+  }
+
+  .dir-section-kicker {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loc-chevron,
+  .loc-collapse {
+    transition: none !important;
+  }
+}
