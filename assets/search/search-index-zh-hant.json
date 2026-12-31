@@ -969,5 +969,183 @@
       "預購補給包"
     ],
     "rank": 2
+  },
+  {
+    "title": "都市道具武器化",
+    "category": "武器",
+    "summary": "官方確認可於都市戰鬥中運用高爾夫球桿與垃圾桶等日常物件作為武器。",
+    "url": "weapons/combat-systems/#urban-props",
+    "keywords": [
+      "高爾夫球桿",
+      "垃圾桶",
+      "環境物件",
+      "urban prop"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "徒手武術與防禦反擊",
+    "category": "武器",
+    "summary": "以徒手拳腳對決搭配精準閃避、格擋與反擊的官方確認戰鬥系統。",
+    "url": "weapons/combat-systems/#martial-arts-counters",
+    "keywords": [
+      "徒手",
+      "武術",
+      "閃避",
+      "格擋",
+      "反擊",
+      "里希"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "繳械與敵人武器",
+    "category": "武器",
+    "summary": "戰鬥中可解除敵人武裝並奪取對手武器，即時切換不同戰鬥風格。",
+    "url": "weapons/combat-systems/#disarming-weapons",
+    "keywords": [
+      "繳械",
+      "奪取",
+      "敵人武器",
+      "disarming"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "鋼管與垃圾箱投擲",
+    "category": "武器",
+    "summary": "PlayStation.Blog（2026-12-07）明確記載抄起鋼管與將敵人丟進大型垃圾箱。",
+    "url": "weapons/combat-systems/#steel-pipe-dumpster",
+    "keywords": [
+      "鋼管",
+      "垃圾箱",
+      "steel pipe",
+      "dumpster"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "NCCA 標記手槍與裝備（視覺觀察）",
+    "category": "武器",
+    "summary": "官方美術圖中里希手持的 NCCA 藍黑手槍與手銬。官方尚未公布型號與數值。",
+    "url": "weapons/arsenal/#visual-richie-handgun",
+    "keywords": [
+      "ncca",
+      "手槍",
+      "里希",
+      "護腕",
+      "手銬"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "帶鏡長管步槍（視覺觀察）",
+    "category": "武器",
+    "summary": "官網藝廊中里希於直升機內舉起的藍橘帶鏡長管步槍。規格尚未公布。",
+    "url": "weapons/arsenal/#visual-scoped-rifle",
+    "keywords": [
+      "步槍",
+      "長管步槍",
+      "瞄準鏡",
+      "里希",
+      "acd"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "「Tame the Chaos」戰鬥道具（視覺觀察）",
+    "category": "武器",
+    "summary": "宣傳主視覺中隊長投擲藍光輪胎與敵方手持巨型槌子、棍棒之畫面。",
+    "url": "weapons/arsenal/#visual-tame-chaos",
+    "keywords": [
+      "輪胎",
+      "槌子",
+      "棍棒",
+      "隊長",
+      "tame the chaos"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Vault Security — //A-3 致命威脅",
+    "category": "武器",
+    "summary": "新啟私人保全旗艦合約設定，提及 12 人武裝小隊、防禦性武器、重型防彈衣與逾 200 輛載具。",
+    "url": "weapons/combat-systems/#vault-security-a3",
+    "keywords": [
+      "vault security",
+      "a-3",
+      "防禦性武器",
+      "防彈衣",
+      "新啟"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "武器與槍械列表",
+    "category": "Weapons",
+    "summary": "槍械、近戰、重型、特殊與即興武器，以及官方美術圖視覺觀察資料。",
+    "url": "weapons/arsenal/",
+    "keywords": [
+      "武器",
+      "槍械",
+      "近戰",
+      "狙擊步槍",
+      "火箭發射器",
+      "weapons"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "武器模組列表",
+    "category": "Weapons",
+    "summary": "依 Assault、Posture、Energy、Ranged 四大插槽整理的武器強化模組。",
+    "url": "weapons/modules/",
+    "keywords": [
+      "模組",
+      "武器強化",
+      "晶片",
+      "modules"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "道具研究索引",
+    "category": "Items",
+    "summary": "排除武器與模組重複後的貨幣、消耗品、材料、強化、收藏與工具道具索引。",
+    "url": "weapons/items/",
+    "keywords": [
+      "道具",
+      "研究索引",
+      "材料",
+      "items"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "載具列表",
+    "category": "Vehicles",
+    "summary": "轎車、越野車、廂型車、超跑、機車與速克達紀錄列表。",
+    "url": "weapons/vehicles/",
+    "keywords": [
+      "載具",
+      "汽車",
+      "機車",
+      "vehicles"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "戰鬥系統與機制",
+    "category": "Mechanics",
+    "summary": "官方確認的環境戰鬥、徒手武術、閃避格擋、反擊與繳械系統。",
+    "url": "weapons/combat-systems/",
+    "keywords": [
+      "戰鬥系統",
+      "徒手武術",
+      "繳械",
+      "閃避",
+      "combat"
+    ],
+    "rank": 2
   }
 ]

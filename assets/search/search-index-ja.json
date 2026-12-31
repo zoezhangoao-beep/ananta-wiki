@@ -692,51 +692,6 @@
     "rank": 1
   },
   {
-    "title": "環境オブジェクト武器（ゴルフクラブ・ゴミ箱・鉄パイプ）",
-    "category": "武器・装備",
-    "summary": "街中にあるゴルフクラブ・ゴミ箱・鉄パイプ等を拾って戦う公式ゲームプレイ確認済みアクション。",
-    "url": "weapons/#urban-props",
-    "keywords": [
-      "ゴルフクラブ",
-      "ゴミ箱",
-      "鉄パイプ",
-      "扇風機",
-      "環境武器",
-      "オブジェクト",
-      "小道具"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "武器奪取（武装解除）・格闘カウンター",
-    "category": "武器・装備",
-    "summary": "敵の所持武器を奪って反撃する武装解除や、近接格闘の回避・カウンター表現まとめ。",
-    "url": "weapons/#disarming-weapons",
-    "keywords": [
-      "武器奪取",
-      "武装解除",
-      "格闘",
-      "カウンター",
-      "近接戦闘"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "銃器ビジュアル確認（リキのハンドガン・ライフル）",
-    "category": "武器・装備",
-    "summary": "公式スチルや映像で確認できるハンドガンおよびスコープ付きライフルのビジュアル参照。正式な武器名や性能は発売後に更新予定。",
-    "url": "weapons/#visual-references",
-    "keywords": [
-      "銃",
-      "拳銃",
-      "ハンドガン",
-      "スコープ",
-      "ライフル",
-      "リキ"
-    ],
-    "rank": 2
-  },
-  {
     "title": "無限大ANANTA アイテム・通貨一覧（ハブリットコイン・衣装・報酬）",
     "category": "アイテム・通貨",
     "summary": "ハブリットコイン、Jillion Vouchers、Yuntong、衣装カラー変更・車両塗装、PS5予約特典パック・公式証明書などのアイテムDB。",
@@ -1769,6 +1724,186 @@
       "素材",
       "ps5",
       "予約特典"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "街の環境オブジェクト武器",
+    "category": "武器・装備",
+    "summary": "ゴルフクラブやゴミ箱など街の日常物を武器として活用できる公式確認要素。",
+    "url": "weapons/combat-systems/#urban-props",
+    "keywords": [
+      "環境",
+      "ゴルフクラブ",
+      "ゴミ箱",
+      "urban prop"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "素手格闘・回避・カウンター",
+    "category": "武器・装備",
+    "summary": "素手の格闘アクションに精密な回避・防御・カウンターを組み合わせる戦闘スタイル。",
+    "url": "weapons/combat-systems/#martial-arts-counters",
+    "keywords": [
+      "素手",
+      "格闘",
+      "回避",
+      "防御",
+      "カウンター",
+      "リキ"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "敵の武器奪取・スタイル変更",
+    "category": "武器・装備",
+    "summary": "戦闘中に敵から武器を奪って即座に戦闘スタイルを切り替える公式確認アクション。",
+    "url": "weapons/combat-systems/#disarming-weapons",
+    "keywords": [
+      "武器奪取",
+      "武装解除",
+      "敵武器",
+      "disarming"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "鉄パイプ＆大型ゴミ箱アクション",
+    "category": "武器・装備",
+    "summary": "PlayStation.Blog（2026-12-07）で明記された鉄パイプ使用と大型ゴミ箱への投げ込み。",
+    "url": "weapons/combat-systems/#steel-pipe-dumpster",
+    "keywords": [
+      "鉄パイプ",
+      "ゴミ箱",
+      "ダンプスター",
+      "steel pipe"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "NCCA刻印ハンドガン・装備（ビジュアル確認）",
+    "category": "武器・装備",
+    "summary": "公式アートでリキが構えるNCCA刻印入りの青黒ハンドガンと手錠。名称・性能は未公開。",
+    "url": "weapons/arsenal/#visual-richie-handgun",
+    "keywords": [
+      "ncca",
+      "ハンドガン",
+      "拳銃",
+      "リキ",
+      "手錠"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "スコープ付き長銃身ライフル（ビジュアル確認）",
+    "category": "武器・装備",
+    "summary": "ACD装備のリキがヘリから構える青×オレンジ長銃身ライフル。名称・性能は未公開。",
+    "url": "weapons/arsenal/#visual-scoped-rifle",
+    "keywords": [
+      "ライフル",
+      "スコープ",
+      "リキ",
+      "acd",
+      "ヘリ"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "キーアート上のタイヤ・敵装備（ビジュアル確認）",
+    "category": "武器・装備",
+    "summary": "キャプテンが投げる青い光のタイヤと敵の大型ハンマー・バット類の描写。",
+    "url": "weapons/arsenal/#visual-tame-chaos",
+    "keywords": [
+      "タイヤ",
+      "ハンマー",
+      "バット",
+      "キャプテン",
+      "tame the chaos"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Vault Security — //A-3 Lethal Threats",
+    "category": "武器・装備",
+    "summary": "新啓の民間警備契約ロア。12名の武装チーム・防衛武器・重装甲・200台超の車両を記載。",
+    "url": "weapons/combat-systems/#vault-security-a3",
+    "keywords": [
+      "vault security",
+      "a-3",
+      "防衛武器",
+      "重装甲",
+      "新啓"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "武器・銃器一覧",
+    "category": "Weapons",
+    "summary": "銃器・近接・重火器・特殊・即席武器および公式アート上のビジュアル参照。",
+    "url": "weapons/arsenal/",
+    "keywords": [
+      "武器",
+      "銃",
+      "銃器",
+      "近接",
+      "スナイパー",
+      "ロケットランチャー",
+      "weapons"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "武器モジュール一覧",
+    "category": "Weapons",
+    "summary": "Assault・Posture・Energy・Rangedスロット別の武器強化モジュール。",
+    "url": "weapons/modules/",
+    "keywords": [
+      "モジュール",
+      "強化",
+      "チップ",
+      "modules",
+      "weapon upgrades"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "アイテム調査索引",
+    "category": "Items",
+    "summary": "武器・モジュール重複を除外した通貨・消費・素材・強化・収集アイテム索引。",
+    "url": "weapons/items/",
+    "keywords": [
+      "アイテム",
+      "調査索引",
+      "素材",
+      "items"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "車両一覧",
+    "category": "Vehicles",
+    "summary": "セダン、オフロード、バン、スーパーカー、バイク・スクーター一覧。",
+    "url": "weapons/vehicles/",
+    "keywords": [
+      "車両",
+      "車",
+      "バイク",
+      "vehicles"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "戦闘システム一覧",
+    "category": "Mechanics",
+    "summary": "環境コンバット、素手格闘、回避・防御・カウンター、武装解除など公式確認システム。",
+    "url": "weapons/combat-systems/",
+    "keywords": [
+      "戦闘システム",
+      "素手格闘",
+      "カウンター",
+      "武装解除",
+      "combat"
     ],
     "rank": 2
   }

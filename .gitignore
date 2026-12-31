@@ -1,0 +1,3 @@
+# Local preview display catalogs — excluded from Git & public GitHub Pages deployment
+weapons/archive-catalog.json
+weapons/data/

@@ -558,7 +558,7 @@
     "title": "Urban Prop Weaponization",
     "category": "Weapons",
     "summary": "Using interactive city items like golf clubs and trash bins during fast-paced urban skirmishes.",
-    "url": "weapons/#urban-props",
+    "url": "weapons/combat-systems/#urban-props",
     "keywords": [
       "golf clubs",
       "trash bins",
@@ -571,7 +571,7 @@
     "title": "Disarming & Enemy Weapons",
     "category": "Weapons",
     "summary": "Taking defeated or engaged enemies' weapons mid-combat to experience varied combat styles.",
-    "url": "weapons/#disarming-weapons",
+    "url": "weapons/combat-systems/#disarming-weapons",
     "keywords": [
       "disarming",
       "enemy weapons",
@@ -584,7 +584,7 @@
     "title": "Unarmed Martial Arts & Counters",
     "category": "Weapons",
     "summary": "Close-quarters martial arts strikes combined with precise dodging and blocking to counterattack.",
-    "url": "weapons/#martial-arts-counters",
+    "url": "weapons/combat-systems/#martial-arts-counters",
     "keywords": [
       "martial arts",
       "unarmed",
@@ -599,7 +599,7 @@
     "title": "Steel Pipe & Dumpster Throw",
     "category": "Weapons",
     "summary": "PlayStation.Blog (December 7, 2026) describes grabbing a steel pipe, stealing an enemy's weapon, and throwing foes into a dumpster during combat.",
-    "url": "weapons/#steel-pipe-dumpster",
+    "url": "weapons/combat-systems/#steel-pipe-dumpster",
     "keywords": [
       "steel pipe",
       "dumpster",
@@ -614,7 +614,7 @@
     "title": "NCCA-Marked Handgun & Gear",
     "category": "Weapons",
     "summary": "Promotional art depicting Richie with a blue-and-black sidearm stamped NCCA, forearm gear, and handcuffs.",
-    "url": "weapons/#visual-richie-handgun",
+    "url": "weapons/arsenal/#visual-richie-handgun",
     "keywords": [
       "ncca",
       "handgun",
@@ -629,7 +629,7 @@
     "title": "Scoped Long-Barrel Rifle",
     "category": "Weapons",
     "summary": "Official gallery scene depicting Richie aiming a scoped blue-and-orange long-barrel rifle from a helicopter.",
-    "url": "weapons/#visual-scoped-rifle",
+    "url": "weapons/arsenal/#visual-scoped-rifle",
     "keywords": [
       "rifle",
       "scoped",
@@ -644,7 +644,7 @@
     "title": "\"Tame the Chaos\" Combat Props",
     "category": "Weapons",
     "summary": "Promotional artwork showing Captain throwing a tire with glowing blue hand energy against foes wielding improvised props.",
-    "url": "weapons/#visual-tame-chaos",
+    "url": "weapons/arsenal/#visual-tame-chaos",
     "keywords": [
       "tame the chaos",
       "captain",
@@ -658,7 +658,7 @@
     "title": "Vault Security — Flagship Contract //A-3 Combat Hardware",
     "category": "Weapons",
     "summary": "In-universe //A-3 Lethal Threats unit equipping 12 armed officers with heavy body armor, tactical comms, and armored vehicles.",
-    "url": "weapons/#vault-security-a3",
+    "url": "weapons/combat-systems/#vault-security-a3",
     "keywords": [
       "vault security",
       "a-3",
@@ -1799,6 +1799,84 @@
       "pre-order",
       "supply pack",
       "items"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Weapons & Guns List (Arsenal)",
+    "category": "Weapons",
+    "summary": "Firearms, melee, heavy, special, and improvised weapons plus official firearm visual references.",
+    "url": "weapons/arsenal/",
+    "keywords": [
+      "weapons",
+      "guns",
+      "firearms",
+      "melee",
+      "sniper",
+      "rocket launcher",
+      "weapon list"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Weapon Modules & Upgrades",
+    "category": "Weapons",
+    "summary": "Assault, Posture, Energy, and Ranged weapon modules and reinforcement chips.",
+    "url": "weapons/modules/",
+    "keywords": [
+      "modules",
+      "weapon modules",
+      "upgrades",
+      "chips",
+      "assault",
+      "posture",
+      "energy",
+      "ranged"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Items Database (Research Index)",
+    "category": "Items",
+    "summary": "Deduplicated research item index across Currency, Consumables, Materials, Upgrade Items, Collectibles, and Utility.",
+    "url": "weapons/items/",
+    "keywords": [
+      "items",
+      "item database",
+      "research index",
+      "materials",
+      "consumables",
+      "currency"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Vehicles List (Cars & Motorcycles)",
+    "category": "Vehicles",
+    "summary": "Sedans, off-roaders, vans, supercars, motorcycles, and urban scooters.",
+    "url": "weapons/vehicles/",
+    "keywords": [
+      "vehicles",
+      "cars",
+      "motorcycles",
+      "scooters",
+      "vehicle list"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Combat Systems & Mechanics",
+    "category": "Mechanics",
+    "summary": "Officially confirmed environmental combat, martial arts counters, dodging, blocking, and disarming.",
+    "url": "weapons/combat-systems/",
+    "keywords": [
+      "combat system",
+      "martial arts",
+      "combat mechanics",
+      "disarming",
+      "dodging",
+      "blocking",
+      "environmental combat"
     ],
     "rank": 2
   }

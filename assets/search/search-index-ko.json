@@ -899,49 +899,6 @@
     "rank": 1
   },
   {
-    "title": "환경 오브젝트 무기 (골프 클럽·쓰레기통·철 파이프)",
-    "category": "무기·장비",
-    "summary": "거리에 있는 골프 클럽, 쓰레기통, 철 파이프 등을 집어 싸우는 공식 확인 액션.",
-    "url": "weapons/#urban-props",
-    "keywords": [
-      "골프 클럽",
-      "쓰레기통",
-      "철 파이프",
-      "선풍기",
-      "환경 무기",
-      "오브젝트"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "무기 탈취 (무장 해제)·근접 카운터",
-    "category": "무기·장비",
-    "summary": "적의 무기를 빼앗아 반격하는 무장 해제 및 근접 회피·카운터 연출 정리.",
-    "url": "weapons/#disarming-weapons",
-    "keywords": [
-      "무기 탈취",
-      "무장 해제",
-      "격투",
-      "카운터",
-      "근접 전투"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "총기 비주얼 확인 (리키 권총·스코프 라이플)",
-    "category": "무기·장비",
-    "summary": "공식 스틸 및 영상에서 확인 가능한 권총과 스코프 장착 라이플 비주얼 자료. 정식 명칭 및 스탯은 출시 후 업데이트 예정.",
-    "url": "weapons/#visual-references",
-    "keywords": [
-      "총",
-      "권총",
-      "스코프",
-      "라이플",
-      "리키"
-    ],
-    "rank": 2
-  },
-  {
     "title": "무한대 ANANTA 아이템·재화 목록 (골벤 코인·만상권·코스튬)",
     "category": "아이템·재화",
     "summary": "골벤 코인, 만상권, 코스튬 염색제, 개인 공간 명함, 페인팅 커스텀 패키지 등 공식 재화·보상 아이템 DB.",
@@ -1750,6 +1707,184 @@
       "소재",
       "ps5",
       "보급 패키지"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "도심 환경 오브젝트 무기화",
+    "category": "무기·장비",
+    "summary": "골프채와 쓰레기통 등 주변 도심 물건을 전투 무기로 활용하는 공식 확인 요소.",
+    "url": "weapons/combat-systems/#urban-props",
+    "keywords": [
+      "환경 오브젝트",
+      "골프채",
+      "쓰레기통",
+      "urban prop"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "맨손 격투·회피·카운터",
+    "category": "무기·장비",
+    "summary": "맨손 격투 액션과 정밀한 회피·방어·카운터를 결합한 전투 스타일.",
+    "url": "weapons/combat-systems/#martial-arts-counters",
+    "keywords": [
+      "맨손",
+      "격투",
+      "회피",
+      "방어",
+      "카운터",
+      "리키"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "적 무기 탈취·스타일 전환",
+    "category": "무기·장비",
+    "summary": "전투 중 적의 무기를 빼앗아 전투 스타일을 전환하는 공식 확인 액션.",
+    "url": "weapons/combat-systems/#disarming-weapons",
+    "keywords": [
+      "무기 탈취",
+      "무장 해제",
+      "적 무기",
+      "disarming"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "쇠파이프 & 대형 쓰레기통 투척",
+    "category": "무기·장비",
+    "summary": "PlayStation.Blog(2026-12-07)에 명시된 쇠파이프 사용과 대형 쓰레기통 투척.",
+    "url": "weapons/combat-systems/#steel-pipe-dumpster",
+    "keywords": [
+      "쇠파이프",
+      "쓰레기통",
+      "덤스터",
+      "steel pipe"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "순찰청(NCCA) 각인 권총·장비 (시각 확인)",
+    "category": "무기·장비",
+    "summary": "공식 아트에 등장하는 리키의 NCCA 각인 권총과 수갑. 정식 명칭·성능 미공개.",
+    "url": "weapons/arsenal/#visual-richie-handgun",
+    "keywords": [
+      "ncca",
+      "순찰청",
+      "권총",
+      "리키",
+      "수갑"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "조준경 장착 장총신 라이플 (시각 확인)",
+    "category": "무기·장비",
+    "summary": "ACD 장비를 착용한 리키가 헬기에서 겨누는 장총신 라이플. 정식 명칭·성능 미공개.",
+    "url": "weapons/arsenal/#visual-scoped-rifle",
+    "keywords": [
+      "라이플",
+      "소총",
+      "조준경",
+      "리키",
+      "acd"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "키 아트 속 타이어·적 장비 (시각 확인)",
+    "category": "무기·장비",
+    "summary": "캡틴이 던지는 푸른 에너지 타이어와 적의 대형 망치·방망이류 묘사.",
+    "url": "weapons/arsenal/#visual-tame-chaos",
+    "keywords": [
+      "타이어",
+      "망치",
+      "배트",
+      "캡틴",
+      "tame the chaos"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Vault Security — //A-3 Lethal Threats",
+    "category": "무기·장비",
+    "summary": "신계시 민간 경비 계약 설정. 12인 무장 팀·방어용 무기·중장갑·200대 이상 차량 기재.",
+    "url": "weapons/combat-systems/#vault-security-a3",
+    "keywords": [
+      "vault security",
+      "a-3",
+      "방어 무기",
+      "중장갑",
+      "신계시"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "무기·총기 목록",
+    "category": "Weapons",
+    "summary": "총기·근접·중화기·특수·즉석 무기 및 공식 시각 확인 자료.",
+    "url": "weapons/arsenal/",
+    "keywords": [
+      "무기",
+      "총기",
+      "근접",
+      "저격",
+      "로켓 런처",
+      "weapons"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "무기 모듈 목록",
+    "category": "Weapons",
+    "summary": "Assault·Posture·Energy·Ranged 슬롯별 무기 모듈 및 강화 칩.",
+    "url": "weapons/modules/",
+    "keywords": [
+      "모듈",
+      "강화",
+      "칩",
+      "modules"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "아이템 연구 색인",
+    "category": "Items",
+    "summary": "무기·모듈 중복을 제외한 재화·소비·재료·강화·수집 아이템 색인.",
+    "url": "weapons/items/",
+    "keywords": [
+      "아이템",
+      "연구 색인",
+      "재료",
+      "items"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "차량 목록",
+    "category": "Vehicles",
+    "summary": "세단, 오프로드, 밴, 슈퍼카, 오토바이, 스쿠터 목록.",
+    "url": "weapons/vehicles/",
+    "keywords": [
+      "차량",
+      "자동차",
+      "오토바이",
+      "vehicles"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "전투 시스템",
+    "category": "Mechanics",
+    "summary": "환경 전투, 맨손 격투, 회피·방어·카운터, 무장 해제 등 공식 확인 시스템.",
+    "url": "weapons/combat-systems/",
+    "keywords": [
+      "전투 시스템",
+      "맨손 격투",
+      "카운터",
+      "무장 해제",
+      "combat"
     ],
     "rank": 2
   }
