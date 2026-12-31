@@ -1743,5 +1743,63 @@
       "chef"
     ],
     "rank": 2
+  },
+  {
+    "title": "Spotlight Invitation",
+    "category": "Items",
+    "summary": "Optional PlayStation Store Pre-Order Supply Pack item (×2, opened Dec 8, 2026). Official numerical effects not yet announced.",
+    "url": "items/#spotlight-invitation",
+    "keywords": [
+      "spotlight invitation",
+      "ps5",
+      "pre-order",
+      "supply pack",
+      "items"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Energy Recharge Brick",
+    "category": "Items",
+    "summary": "Optional PlayStation Store Pre-Order Supply Pack supply item (×2, opened Dec 8, 2026). Official numerical effects not yet announced.",
+    "url": "items/#energy-recharge-brick",
+    "keywords": [
+      "energy recharge brick",
+      "vitality brick",
+      "ps5",
+      "pre-order",
+      "supply pack",
+      "items"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Advanced Combat Guide",
+    "category": "Items",
+    "summary": "Optional PlayStation Store Pre-Order Supply Pack item (×5, opened Dec 8, 2026). Official numerical effects not yet announced.",
+    "url": "items/#advanced-combat-guide",
+    "keywords": [
+      "advanced combat guide",
+      "ps5",
+      "pre-order",
+      "supply pack",
+      "items"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "Whetstone",
+    "category": "Items",
+    "summary": "Optional PlayStation Store Pre-Order Supply Pack repair/maintenance material (×5, opened Dec 8, 2026). Official numerical effects not yet announced.",
+    "url": "items/#whetstone",
+    "keywords": [
+      "whetstone",
+      "repair",
+      "ps5",
+      "pre-order",
+      "supply pack",
+      "items"
+    ],
+    "rank": 2
   }
 ]

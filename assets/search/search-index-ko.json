@@ -1695,5 +1695,62 @@
       "요리사"
     ],
     "rank": 2
+  },
+  {
+    "title": "스페셜 초대장 (Spotlight Invitation)",
+    "category": "아이템·재화",
+    "summary": "PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈) 구성품(×2). 세부 수치는 미공개.",
+    "url": "items/#spotlight-invitation",
+    "keywords": [
+      "스페셜 초대장",
+      "spotlight invitation",
+      "ps5",
+      "예약",
+      "보급 패키지"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "대형 활력 에너지바 (Energy Recharge Brick)",
+    "category": "아이템·재화",
+    "summary": "PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈) 구성품(×2). 세부 수치는 미공개.",
+    "url": "items/#energy-recharge-brick",
+    "keywords": [
+      "대형 활력 에너지바",
+      "energy recharge brick",
+      "vitality brick",
+      "ps5",
+      "보급 패키지"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "상급 전투 가이드 (Advanced Combat Guide)",
+    "category": "아이템·재화",
+    "summary": "PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈) 구성품(×5). 세부 수치는 미공개.",
+    "url": "items/#advanced-combat-guide",
+    "keywords": [
+      "상급 전투 가이드",
+      "advanced combat guide",
+      "ps5",
+      "보급 패키지",
+      "강화"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "연마석 (Whetstone)",
+    "category": "아이템·재화",
+    "summary": "PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈) 구성품(×5). 세부 수치는 미공개.",
+    "url": "items/#whetstone",
+    "keywords": [
+      "연마석",
+      "whetstone",
+      "수리",
+      "소재",
+      "ps5",
+      "보급 패키지"
+    ],
+    "rank": 2
   }
 ]

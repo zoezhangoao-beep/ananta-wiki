@@ -1713,5 +1713,63 @@
       "料理人"
     ],
     "rank": 2
+  },
+  {
+    "title": "スペシャル招待状（Spotlight Invitation）",
+    "category": "アイテム・通貨",
+    "summary": "PlayStation Store プレオーダー特典パック（2026年12月8日受付開始）収録アイテム（×2）。数値効果は未公開。",
+    "url": "items/#spotlight-invitation",
+    "keywords": [
+      "スペシャル招待状",
+      "spotlight invitation",
+      "ps5",
+      "予約特典",
+      "補給"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "リチャージブロック（Energy Recharge Brick）",
+    "category": "アイテム・通貨",
+    "summary": "PlayStation Store プレオーダー特典パック（2026年12月8日受付開始）収録の補給アイテム（×2）。数値効果は未公開。",
+    "url": "items/#energy-recharge-brick",
+    "keywords": [
+      "リチャージブロック",
+      "energy recharge brick",
+      "vitality brick",
+      "ps5",
+      "予約特典",
+      "補給"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "上級戦闘ガイド（Advanced Combat Guide）",
+    "category": "アイテム・通貨",
+    "summary": "PlayStation Store プレオーダー特典パック（2026年12月8日受付開始）収録アイテム（×5）。数値効果は未公開。",
+    "url": "items/#advanced-combat-guide",
+    "keywords": [
+      "上級戦闘ガイド",
+      "advanced combat guide",
+      "ps5",
+      "予約特典",
+      "強化"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "砥石（Whetstone）",
+    "category": "アイテム・通貨",
+    "summary": "PlayStation Store プレオーダー特典パック（2026年12月8日受付開始）収録の整備素材（×5）。数値効果は未公開。",
+    "url": "items/#whetstone",
+    "keywords": [
+      "砥石",
+      "whetstone",
+      "修理",
+      "素材",
+      "ps5",
+      "予約特典"
+    ],
+    "rank": 2
   }
 ]

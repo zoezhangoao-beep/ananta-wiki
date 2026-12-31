@@ -82,7 +82,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="/items/items.css">
+  <link rel="stylesheet" href="/items/items.css?v=20261231-items1">
   <link rel="stylesheet" href="/assets/search/search.css?v=20261225-zh1">
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
@@ -203,208 +203,348 @@
           <span class="status-pill">출시 전 참고 자료</span>
         </div>
         <h1>무한대 ANANTA 아이템·재화 목록</h1>
-        <p class="guide-intro">
-          공식 발표, 사전예약 이벤트, PlayStation Store, 영경 관리국(LSA) 포털에 등장하는 재화, 의상·커스터마이징 보상, 자격증, 세계관 브랜드와 소품을 정리했습니다. 전투용 무기와 총기 정보는 별도의 <a class="inline-link" href="/ko/weapons/">무기·장비 목록</a>에서 확인할 수 있습니다.
-        </p>
+        <p class="guide-intro">공식 발표, PlayStation Store 예약 구매 보급 패키지, 사전예약 이벤트, 영경 관리국(LSA) 포털에 등장하는 재화, 보급·강화 아이템, 의상 커스터마이징 보상, 자격증 및 세계관 소품을 정리했습니다. 전투용 무기는 별도의 <strong>무기·장비</strong> 데이터베이스에서 다룹니다.</p>
         <div class="quick-nav-links">
-          <a class="quick-pill" href="#currencies">재화·바우처</a>
-          <a class="quick-pill" href="#cosmetics">의상·커스터마이징</a>
+          <a class="quick-pill" href="#currencies">재화·바우처 (3)</a>
+          <a class="quick-pill" href="#supplies">보급·강화 (4)</a>
+          <a class="quick-pill" href="#cosmetics">의상·외형 (4)</a>
+          <a class="quick-pill" href="#lore">자격증·세계관 (7)</a>
           <a class="quick-pill" href="#official-rewards">사전예약 보상표</a>
-          <a class="quick-pill" href="#certifications">자격증·배달 화물</a>
-          <a class="quick-pill" href="#lore-mentions">브랜드·세계관 소품</a>
         </div>
       </section>
 
-      <section class="filter-bar" aria-label="아이템 필터">
+      <section class="filter-bar" aria-label="아이템 데이터베이스 필터">
         <div class="filter-search">
           <span aria-hidden="true">⌕</span>
-          <input id="item-search" type="search" aria-label="아이템·재화 키워드 검색" placeholder="아이템·재화·의상 검색...">
+          <input id="item-search" type="search" aria-label="아이템 이름 또는 키워드 검색" placeholder="아이템·재화·보급·세계관 검색...">
         </div>
-        <div class="filter-controls" role="group" aria-label="구분별 필터">
-          <button type="button" class="filter-pill is-active" data-filter="all">전체</button>
-          <button type="button" class="filter-pill" data-filter="currencies">재화 (3)</button>
-          <button type="button" class="filter-pill" data-filter="cosmetics">의상·외형 (4)</button>
-          <button type="button" class="filter-pill" data-filter="official-rewards">달성 보상 (6)</button>
-          <button type="button" class="filter-pill" data-filter="certifications">자격증 등 (4)</button>
-          <button type="button" class="filter-pill" data-filter="lore-mentions">브랜드·소품 (4)</button>
+        <div class="filter-controls" role="group" aria-label="카테고리별 필터">
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">전체 (18)</button>
+          <button type="button" class="filter-pill" data-filter="currencies" aria-pressed="false">재화·바우처 (3)</button>
+          <button type="button" class="filter-pill" data-filter="supplies" aria-pressed="false">보급·강화 (4)</button>
+          <button type="button" class="filter-pill" data-filter="cosmetics" aria-pressed="false">의상·외형 (4)</button>
+          <button type="button" class="filter-pill" data-filter="lore" aria-pressed="false">자격증·세계관 (7)</button>
         </div>
       </section>
 
       <div class="filter-meta">
-          <span><strong id="visible-count">21</strong>개 항목 표시 중 (<strong id="visible-sections">5</strong>개 섹션)</span>
-          <span><a class="source-link" href="#official-references">공식 참고 출처 ↓</a></span>
-        </div>
+        <span>중복 없는 <strong id="visible-count">18</strong>개 항목 표시 중 (<strong id="visible-sections">4</strong>개 카테고리)</span>
+        <span><a class="source-link" href="#official-references">공식 참고 출처 ↓</a></span>
+      </div>
 
       <div class="empty-state" id="empty-state" hidden>
-        <p id="empty-message">조건에 일치하는 아이템이나 자료가 없습니다.</p>
-        <button type="button" class="empty-reset-btn" id="reset-filters-btn">필터 초기화</button>
+        <p id="empty-message">조건에 일치하는 아이템, 보급품 또는 세계관 자료가 없습니다.</p>
+        <button type="button" class="empty-reset-btn" id="reset-filters-btn">검색 및 필터 초기화</button>
       </div>
 
       <section class="dir-section" id="currencies" data-section="currencies" aria-labelledby="currencies-heading">
-        <div class="dir-section-head">
-          <h2 id="currencies-heading">1. 재화 및 바우처</h2>
-          <span>인게임 통화·바우처 정보</span>
-        </div>
-        <div class="item-grid">
-          <article class="item-card" id="golvent" data-group="currencies" data-search="골벤 코인 golvent 재화 10k 500 타피 사전예약">
-            <div class="item-card-badges"><span class="status-chip is-currency">재화</span><span class="status-chip">달성 보상</span></div>
-            <div class="item-media is-contain">
-              <img src="/assets/images/items/reward-core_13d16e0e.webp" alt="10K 골벤 코인(Golvent) 공식 아이콘" width="158" height="158" loading="eager" fetchpriority="high" decoding="async">
+        <button type="button" class="dir-section-toggle" aria-expanded="true" aria-controls="panel-currencies">
+          <span class="dir-section-toggle-left">
+            <h2 id="currencies-heading">1. 재화 및 바우처</h2>
+            <span class="dir-section-count">3</span>
+          </span>
+          <span class="dir-section-toggle-right">
+            <span class="dir-section-kicker">인게임 통화·바우처 단위</span>
+            <svg class="item-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </button>
+        <div class="item-collapse is-expanded" id="panel-currencies" aria-hidden="false">
+          <div class="item-collapse-inner">
+            <div class="item-grid">
+          <article class="item-card" id="golvent" data-item-id="golvent" data-group="currencies" data-search="골벤 코인 golvent 재화 10k 100000 타피 사전예약 ps5">
+            <div class="item-card-badges"><span class="status-chip is-currency">확인된 재화</span><span class="status-chip">달성 보상</span></div>
+            <div class="item-media is-contain"><img src="/assets/images/items/reward-core_13d16e0e.webp" alt="10K 골벤 코인(Golvent) 공식 아이콘" width="158" height="158" loading="eager" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">골벤 코인</h3>
+              <span class="item-qty">10K 구간 · 100K 패키지</span>
             </div>
-            <div class="item-head"><h3 class="item-name">골벤 코인 (Golvent Coin)</h3><span class="item-qty">10K 보상 구간</span></div>
-            <p class="item-quote">"나한테 500 골벤 코인 빚졌잖아. 어떻게 갚을 건데?" (원문: "You owe me 500 Golvent...")</p>
-            <p class="item-desc">글로벌 사전예약 1,500만 명 달성 보상(10K 골벤 코인)이자 <a href="/ko/characters/taffy.html">타피</a> 공식 소개 대사에 등장하는 기본 인게임 재화입니다.</p>
-            <div class="item-card-foot"><a href="#official-rewards">보상표 보기 ↓</a></div>
+            <p class="item-quote">&quot;나한테 500 골벤 코인 빚졌잖아. 어떻게 갚을 건데?&quot;</p>
+            <p class="item-desc">사전예약 1,500만 명 보상(10K), PS5 예약 보급 패키지(×100,000) 및 타피 대사에 등장하는 기본 인게임 재화입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">공식 사이트 / PS Store</span><button type="button" class="item-detail-btn" aria-label="골벤 코인 — 상세 보기">상세 보기 →</button></div>
           </article>
 
-          <article class="item-card" id="jillion-vouchers" data-group="currencies" data-search="만상권 jillion vouchers 바우처 3000만 사전예약">
+          <article class="item-card" id="jillion-vouchers" data-item-id="jillion-vouchers" data-group="currencies" data-search="만상권 jillion vouchers 바우처 3000만 사전예약">
             <div class="item-card-badges"><span class="status-chip">달성 보상</span></div>
-            <div class="item-media is-contain">
-              <img src="/assets/images/items/reward-blue_4e251459.webp" alt="만상권 100장 공식 아이콘" width="192" height="192" loading="eager">
+            <div class="item-media is-contain"><img src="/assets/images/items/reward-blue_4e251459.webp" alt="만상권(Jillion Vouchers) 홀로그램 카드 공식 아이콘" width="192" height="192" loading="eager" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">만상권</h3>
+              <span class="item-qty">×100 (3,000만 구간)</span>
             </div>
-            <div class="item-head"><h3 class="item-name">만상권 (Jillion Vouchers)</h3><span class="item-qty">100장 (3,000만 구간)</span></div>
-            <p class="item-desc">글로벌 사전예약 3,000만 명 달성 목표 보상으로 안내되는 홀로그램 카드형 바우처 아이템입니다.</p>
-            <div class="item-card-foot"><a href="#official-rewards">보상표 보기 ↓</a></div>
+            
+            <p class="item-desc">글로벌 사전예약 3,000만 명 목표 보상으로 안내되는 홀로그램 카드형 바우처 아이템입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">글로벌 사전예약</span><button type="button" class="item-detail-btn" aria-label="만상권 — 상세 보기">상세 보기 →</button></div>
           </article>
 
-          <article class="item-card" id="yuntong" data-group="currencies" data-search="yuntong 중소 lsa 영경 관리국 통화 자판기">
-            <div class="item-card-badges"><span class="status-chip is-currency">재화 (중소)</span></div>
-            <figure class="item-media-figure">
-              <div class="item-media is-contextual">
-                <img src="/assets/images/items/role-captain_c7ae1344.webp" alt="노란색 SNACK 자판기 옆에 서 있는 캡틴" width="1280" height="720" loading="eager">
-              </div>
-              <figcaption class="item-media-caption">자판기 장면 참고 이미지</figcaption>
-            </figure>
-            <div class="item-head"><h3 class="item-name">Yuntong</h3><span class="item-qty">영문 원명 표기</span></div>
-            <p class="item-desc">중소 영경 관리국(LSA) 시민 포털 사례(Case <code>836301910458</code>)에 등장하는 화폐 단위입니다("3.5 Yuntong 차 구매"). 한국어 공식 명칭이 아직 공개되지 않아 영문 원명으로 기재했습니다.</p>
-            <div class="item-card-foot"><span>LSA 사례 836301910458</span></div>
+          <article class="item-card" id="yuntong" data-item-id="yuntong" data-group="currencies" data-search="운통화 yuntong 중소 lsa 영경 관리국 화폐 동전 자판기 836301910458">
+            <div class="item-card-badges"><span class="status-chip is-currency">확인된 재화</span></div>
+            <div class="item-media is-contain"><img src="/assets/images/items/yuntong-coin.webp" alt="구름 문양과 YUNTONG 각인이 새겨진 공식 운통화 동전 아이콘" width="256" height="256" loading="eager" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">운통화 (Yuntong)</h3>
+              <span class="item-qty">동전 · 소수 단위</span>
+            </div>
+            <p class="item-quote">&quot;3.5 Yuntong짜리 차를 사려고 1 Yuntong 동전 4개를 넣었어요!&quot;</p>
+            <p class="item-desc">중소 영경 관리국(LSA) 시민 포털 사례(836301910458)에 등장하는 지역 화폐로, 1 Yuntong 동전과 소수 가격 표기가 확인됩니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">LSA 사례 836301910458</span><button type="button" class="item-detail-btn" aria-label="운통화 (Yuntong) — 상세 보기">상세 보기 →</button></div>
           </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dir-section" id="supplies" data-section="supplies" aria-labelledby="supplies-heading">
+        <button type="button" class="dir-section-toggle" aria-expanded="true" aria-controls="panel-supplies">
+          <span class="dir-section-toggle-left">
+            <h2 id="supplies-heading">2. 보급 및 강화 아이템</h2>
+            <span class="dir-section-count">4</span>
+          </span>
+          <span class="dir-section-toggle-right">
+            <span class="dir-section-kicker">PS5 예약 보급 패키지 · 공식 아이템</span>
+            <svg class="item-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </button>
+        <div class="item-collapse is-expanded" id="panel-supplies" aria-hidden="false">
+          <div class="item-collapse-inner">
+            <div class="item-grid">
+          <article class="item-card" id="spotlight-invitation" data-item-id="spotlight-invitation" data-group="supplies" data-search="스페셜 초대장 spotlight invitation ps5 예약 구매 보급 패키지 2">
+            <div class="item-card-badges"><span class="status-chip is-currency">PS5 예약 패키지</span></div>
+            <div class="item-media is-contain"><img src="/assets/images/items/spotlight-invitation.webp" alt="남색 봉투와 금색 실링 왁스 장식의 스페셜 초대장 공식 아이콘" width="256" height="256" loading="eager" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">스페셜 초대장</h3>
+              <span class="item-qty">×2 (PS5 패키지)</span>
+            </div>
+            
+            <p class="item-desc">2026년 12월 8일 오픈된 선택형 PlayStation Store 예약 구매 보급 패키지에 2장 포함되는 공식 아이템입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">PlayStation Store</span><button type="button" class="item-detail-btn" aria-label="스페셜 초대장 — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="energy-recharge-brick" data-item-id="energy-recharge-brick" data-group="supplies" data-search="대형 활력 에너지바 energy recharge brick vitality ps5 보급 패키지 2">
+            <div class="item-card-badges"><span class="status-chip is-currency">PS5 예약 패키지</span></div>
+            <div class="item-media is-contain"><img src="/assets/images/items/energy-recharge-brick.webp" alt="Vitality Brick이 표기된 대형 활력 에너지바 공식 아이콘" width="256" height="256" loading="eager" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">대형 활력 에너지바</h3>
+              <span class="item-qty">×2 (PS5 패키지)</span>
+            </div>
+            
+            <p class="item-desc">2026년 12월 8일 오픈된 PlayStation Store 예약 구매 보급 패키지에 2개 포함되는 보급 아이템입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">PlayStation Store</span><button type="button" class="item-detail-btn" aria-label="대형 활력 에너지바 — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="advanced-combat-guide" data-item-id="advanced-combat-guide" data-group="supplies" data-search="상급 전투 가이드 advanced combat guide ps5 보급 패키지 5 강화">
+            <div class="item-card-badges"><span class="status-chip is-currency">PS5 예약 패키지</span></div>
+            <div class="item-media is-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="8" x2="16" y2="8"/><line x1="9" y1="12" x2="14" y2="12"/></svg><span>공식 아이콘 확인 중</span></div>
+            <div class="item-head">
+              <h3 class="item-name">상급 전투 가이드</h3>
+              <span class="item-qty">×5 (PS5 패키지)</span>
+            </div>
+            
+            <p class="item-desc">2026년 12월 8일 오픈된 PlayStation Store 예약 구매 보급 패키지에 5개 포함되는 전투·성장 아이템입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">PlayStation Store</span><button type="button" class="item-detail-btn" aria-label="상급 전투 가이드 — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="whetstone" data-item-id="whetstone" data-group="supplies" data-search="연마석 whetstone 수리 소재 ps5 보급 패키지 5">
+            <div class="item-card-badges"><span class="status-chip is-currency">PS5 예약 패키지</span></div>
+            <div class="item-media is-contain"><img src="/assets/images/items/whetstone.webp" alt="회색 2단 블록 형태의 연마석 공식 아이콘" width="256" height="256" loading="eager" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">연마석</h3>
+              <span class="item-qty">×5 (PS5 패키지)</span>
+            </div>
+            
+            <p class="item-desc">2026년 12월 8일 오픈된 PlayStation Store 예약 구매 보급 패키지에 5개 포함되는 정비·수리 소재입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">PlayStation Store</span><button type="button" class="item-detail-btn" aria-label="연마석 — 상세 보기">상세 보기 →</button></div>
+          </article>
+            </div>
+          </div>
         </div>
       </section>
 
       <section class="dir-section" id="cosmetics" data-section="cosmetics" aria-labelledby="cosmetics-heading">
-        <div class="dir-section-head">
-          <h2 id="cosmetics-heading">2. 의상 및 외형 커스터마이징</h2>
-          <span>사전예약 · SNS 달성 보상</span>
-        </div>
-        <div class="item-grid is-two-col">
-          <article class="item-card" id="clothing-dye" data-group="cosmetics" data-search="코스튬 염색제 clothing dye 염색 의상 2000만">
+        <button type="button" class="dir-section-toggle" aria-expanded="false" aria-controls="panel-cosmetics">
+          <span class="dir-section-toggle-left">
+            <h2 id="cosmetics-heading">3. 의상 및 외형 커스터마이징</h2>
+            <span class="dir-section-count">4</span>
+          </span>
+          <span class="dir-section-toggle-right">
+            <span class="dir-section-kicker">외형·명함·차량 도색</span>
+            <svg class="item-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </button>
+        <div class="item-collapse" id="panel-cosmetics" inert aria-hidden="true">
+          <div class="item-collapse-inner">
+            <div class="item-grid">
+          <article class="item-card" id="clothing-dye" data-item-id="clothing-dye" data-group="cosmetics" data-search="코스튬 염색제 clothing dye 염색 2000만 사전예약">
             <div class="item-card-badges"><span class="status-chip">달성 보상</span></div>
-            <div class="item-media is-contain"><img src="/assets/images/items/reward-massage_7408b565.webp" alt="코스튬 염색제 10개 공식 아이콘" width="161" height="161" loading="eager"></div>
-            <div class="item-head"><h3 class="item-name">코스튬 염색제</h3><span class="item-qty">×10</span></div>
-            <p class="item-desc">사전예약 2,000만 명 달성 보상으로 제공되는 흰색 병 모양의 의상 커스터마이징 아이템입니다.</p>
-            <div class="item-card-foot"><a href="#official-rewards">보상표 보기 ↓</a></div>
-          </article>
-
-          <article class="item-card" id="profile-card" data-group="cosmetics" data-search="개인 공간 명함 profile card 프로필 2500만">
-            <div class="item-card-badges"><span class="status-chip">달성 보상</span></div>
-            <div class="item-media is-contain"><img src="/assets/images/items/reward-red_37b8b6b0.webp" alt="개인 공간 명함 1개 공식 아이콘" width="192" height="192" loading="eager"></div>
-            <div class="item-head"><h3 class="item-name">개인 공간 명함</h3><span class="item-qty">×1</span></div>
-            <p class="item-desc">사전예약 2,500만 명 달성 보상으로 지급되는 밤하늘 별자리 디자인의 프로필 꾸미기 아이템입니다.</p>
-            <div class="item-card-foot"><a href="#official-rewards">보상표 보기 ↓</a></div>
-          </article>
-
-          <article class="item-card" id="character-outfit" data-group="cosmetics" data-search="캐릭터 코스튬 세트 의상 스킨 character outfit 3500만">
-            <div class="item-card-badges"><span class="status-chip">달성 보상</span></div>
-            <div class="item-media is-contain"><img src="/assets/images/items/reward-green_99eddef2.webp" alt="캐릭터 코스튬 세트 흰색·파란색 폴로셔츠 공식 아이콘" width="172" height="172" loading="eager"></div>
-            <div class="item-head"><h3 class="item-name">캐릭터 코스튬 세트</h3><span class="item-qty">3,500만 구간</span></div>
-            <p class="item-desc">사전예약 3,500만 명 달성 목표 보상으로 소개된 흰색과 파란색 조합의 반팔 폴로셔츠풍 코스튬입니다.</p>
-            <div class="item-card-foot"><a href="#official-rewards">보상표 보기 ↓</a></div>
-          </article>
-
-          <article class="item-card" id="car-paint-selector" data-group="cosmetics" data-search="페인팅 커스텀 패키지 차량 도색 car paint selector sns 700만">
-            <div class="item-card-badges"><span class="status-chip">달성 보상</span><span class="status-chip is-tbc">차량 외형</span></div>
-            <div class="item-media is-contain"><img id="car-paint-img" src="/assets/images/items/reward-social-slide-02_a2c131fb.webp" alt="페인팅 커스텀 패키지 차량 도색 공식 미리보기" width="264" height="499" loading="eager"></div>
-            <div class="variant-row" role="group" aria-label="페인팅 커스텀 패키지 공식 미리보기 전환">
-              <span class="variant-label">공식 미리보기:</span>
-              <button type="button" class="variant-btn is-active" data-slide="/assets/images/items/reward-social-slide-02_a2c131fb.webp">1</button>
-              <button type="button" class="variant-btn" data-slide="/assets/images/items/reward-social-slide-03_7225085a.webp">2</button>
-              <button type="button" class="variant-btn" data-slide="/assets/images/items/reward-social-slide-04_c4344590.webp">3</button>
-              <button type="button" class="variant-btn" data-slide="/assets/images/items/reward-social-slide-01_ef573422.webp">4</button>
+            <div class="item-media is-contain"><img src="/assets/images/items/reward-massage_7408b565.webp" alt="코스튬 염색제 10개 공식 아이콘" width="161" height="161" loading="lazy" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">코스튬 염색제</h3>
+              <span class="item-qty">×10 (2,000만 구간)</span>
             </div>
-            <div class="item-head"><h3 class="item-name">페인팅 커스텀 패키지</h3><span class="item-qty">×1</span></div>
-            <p class="item-desc">공식 SNS 팔로워 700만 명 달성 목표인 차량 외형 도색 아이템입니다. 상단 버튼으로 4종의 공식 디자인 시안을 전환해 볼 수 있습니다.</p>
-            <div class="item-card-foot"><a href="#official-rewards">보상표 보기 ↓</a></div>
+            
+            <p class="item-desc">사전예약 2,000만 명 달성 보상으로 제공되는 흰색 병 모양의 의상 커스터마이징 아이템입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">글로벌 사전예약</span><button type="button" class="item-detail-btn" aria-label="코스튬 염색제 — 상세 보기">상세 보기 →</button></div>
           </article>
+
+          <article class="item-card" id="profile-card" data-item-id="profile-card" data-group="cosmetics" data-search="개인 공간 명함 profile card 프로필 2500만 사전예약">
+            <div class="item-card-badges"><span class="status-chip">달성 보상</span></div>
+            <div class="item-media is-contain"><img src="/assets/images/items/reward-red_37b8b6b0.webp" alt="개인 공간 명함 공식 아이콘" width="192" height="192" loading="lazy" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">개인 공간 명함</h3>
+              <span class="item-qty">×1 (2,500만 구간)</span>
+            </div>
+            
+            <p class="item-desc">사전예약 2,500만 명 달성 보상으로 지급되는 밤하늘 별자리 디자인의 프로필 꾸미기 아이템입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">글로벌 사전예약</span><button type="button" class="item-detail-btn" aria-label="개인 공간 명함 — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="character-outfit" data-item-id="character-outfit" data-group="cosmetics" data-search="캐릭터 코스튬 세트 character outfit 폴로셔츠 3500만 사전예약">
+            <div class="item-card-badges"><span class="status-chip">달성 보상</span></div>
+            <div class="item-media is-contain"><img src="/assets/images/items/reward-green_99eddef2.webp" alt="캐릭터 코스튬 세트 공식 아이콘" width="172" height="172" loading="lazy" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">캐릭터 코스튬 세트</h3>
+              <span class="item-qty">3,500만 구간</span>
+            </div>
+            
+            <p class="item-desc">사전예약 3,500만 명 달성 목표 보상으로 소개된 흰색과 파란색 조합의 반팔 폴로셔츠풍 코스튬입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">글로벌 사전예약</span><button type="button" class="item-detail-btn" aria-label="캐릭터 코스튬 세트 — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="car-paint-selector" data-item-id="car-paint-selector" data-group="cosmetics" data-search="페인팅 커스텀 패키지 car paint selector 차량 도색 sns 700만">
+            <div class="item-card-badges"><span class="status-chip">달성 보상</span><span class="status-chip is-lore">차량 외형</span></div>
+            <div class="item-media is-portrait-contain"><img id="car-paint-img" src="/assets/images/items/reward-social-slide-02_a2c131fb.webp" alt="페인팅 커스텀 패키지 차량 도색 공식 미리보기" width="264" height="499" loading="lazy" decoding="async"></div><div class="variant-row" data-slide-target="car-paint-img" role="group" aria-label="페인팅 커스텀 패키지"><span class="variant-label">미리보기:</span><button type="button" class="variant-btn is-active" data-slide="/assets/images/items/reward-social-slide-02_a2c131fb.webp">1</button><button type="button" class="variant-btn" data-slide="/assets/images/items/reward-social-slide-03_7225085a.webp">2</button><button type="button" class="variant-btn" data-slide="/assets/images/items/reward-social-slide-04_c4344590.webp">3</button><button type="button" class="variant-btn" data-slide="/assets/images/items/reward-social-slide-01_ef573422.webp">4</button></div>
+            <div class="item-head">
+              <h3 class="item-name">페인팅 커스텀 패키지</h3>
+              <span class="item-qty">×1 (SNS 700만)</span>
+            </div>
+            
+            <p class="item-desc">공식 SNS 팔로워 700만 명 달성 목표인 차량 외형 도색 아이템으로, 4종의 공식 디자인 시안을 확인할 수 있습니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">SNS 팔로워 목표</span><button type="button" class="item-detail-btn" aria-label="페인팅 커스텀 패키지 — 상세 보기">상세 보기 →</button></div>
+          </article>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="dir-section" id="official-rewards" data-section="official-rewards" aria-labelledby="official-rewards-heading">
-        <div class="dir-section-head">
-          <h2 id="official-rewards-heading">3. 사전예약·SNS 달성 보상표</h2>
-          <span>영문 공식 홈페이지 확인 시점 기준</span>
+      <section class="dir-section" id="lore" data-section="lore" aria-labelledby="lore-heading">
+        <button type="button" class="dir-section-toggle" aria-expanded="false" aria-controls="panel-lore">
+          <span class="dir-section-toggle-left">
+            <h2 id="lore-heading">4. 자격증 및 세계관 소품</h2>
+            <span class="dir-section-count">7</span>
+          </span>
+          <span class="dir-section-toggle-right">
+            <span class="dir-section-kicker">기관 서류·브랜드·작중 물건</span>
+            <svg class="item-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </button>
+        <div class="item-collapse" id="panel-lore" inert aria-hidden="true">
+          <div class="item-collapse-inner">
+            <div class="item-grid">
+          <article class="item-card" id="atypical-talent-certificate" data-item-id="atypical-talent-certificate" data-group="lore" data-search="비전형 인재 인증서 기념판 atypical talent certificate commemorative lsa 영경 관리국 명포구">
+            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
+            <div class="item-media is-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg><span>작중 포털 서류</span></div>
+            <div class="item-head">
+              <h3 class="item-name">비전형 인재 인증서</h3>
+              <span class="item-qty">일반판 + 기념판</span>
+            </div>
+            
+            <p class="item-desc">중소 명포구의 영경 관리국(LSA) 포털(#/education)에 기재된 인증 서류로, 기념판은 상세 창 내 변형 항목으로 통합했습니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">LSA 포털 (#/education)</span><button type="button" class="item-detail-btn" aria-label="비전형 인재 인증서 — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="limited-edition-badges" data-item-id="limited-edition-badges" data-group="lore" data-search="한정판 배지 limited-edition badges lsa 봉사 시간">
+            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
+            <div class="item-media is-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M8.2 12.6 7 22l5-2.8L17 22l-1.2-9.4"/></svg><span>작중 수집품</span></div>
+            <div class="item-head">
+              <h3 class="item-name">한정판 배지 (LSA)</h3>
+              <span class="item-qty">봉사 시간 교환</span>
+            </div>
+            <p class="item-quote">&quot;누적된 봉사 시간은 한정판 배지로 교환할 수 있습니다.&quot;</p>
+            <p class="item-desc">영경 관리국(LSA) 봉사 규정상 누적 활동 시간으로 교환할 수 있는 기념 배지입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">LSA 포털</span><button type="button" class="item-detail-btn" aria-label="한정판 배지 (LSA) — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="bizarre-cargo" data-item-id="bizarre-cargo" data-group="lore" data-search="카오스 대책국 acd 배달 화물 상품 타피 taffy">
+            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
+            <div class="item-media is-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span>캐릭터 설정</span></div>
+            <div class="item-head">
+              <h3 class="item-name">카오스 대책국(ACD) 배달 화물</h3>
+              <span class="item-qty">캐릭터 소개 자료</span>
+            </div>
+            <p class="item-quote">&quot;오토바이를 타고 온갖 기묘한 화물을 배달한다&quot; (타피 공식 소개)</p>
+            <p class="item-desc">타피의 공식 소개와 대사에 등장하는 &#x27;온갖 기묘한 화물&#x27;과 상품으로, 공식 키 아트 내 파란색·흰색 상자와 연결됩니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">타피 공식 프로필</span><button type="button" class="item-detail-btn" aria-label="카오스 대책국(ACD) 배달 화물 — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="dream-garden-menu" data-item-id="dream-garden-menu" data-group="lore" data-search="dream garden 시즌 메뉴 미미코 maid aileen 카페 신계시">
+            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
+            <div class="item-media is-artwork"><img src="/assets/images/items/easebar-20250122-b88b855c.webp" alt="방송 중인 미미코와 Dream Garden 상자를 든 Maid Aileen 공식 일러스트" width="1280" height="720" loading="lazy" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">Dream Garden 시즌 메뉴</h3>
+              <span class="item-qty">신계시 카페 메뉴</span>
+            </div>
+            <p class="item-quote">&quot;Dream Garden에서 합리적인 가격의 달콤한 봄 시즌 메뉴를 선보여요! Maid Aileen이 직접 준비했답니다!&quot;</p>
+            <p class="item-desc">2025년 1월 28일 공개된 공식 설날 기사에 등장하는 신계시 카페의 봄 시즌 메뉴입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">공식 설날 기사 (2025-01-28)</span><button type="button" class="item-detail-btn" aria-label="Dream Garden 시즌 메뉴 — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="buddy-paws-blind-bags" data-item-id="buddy-paws-blind-bags" data-group="lore" data-search="buddy paws snowpeak 블라인드 백 연말 크리스마스 ncca">
+            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
+            <div class="item-media is-artwork"><img src="/assets/images/items/easebar-20241225-3518ec08.webp" alt="연말 선물 봉투를 든 캐릭터들의 공식 일러스트" width="1280" height="720" loading="lazy" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">Buddy Paws 블라인드 백 &amp; SnowPeak 연말 상품</h3>
+              <span class="item-qty">2024년 크리스마스 기사</span>
+            </div>
+            <p class="item-quote">&quot;SnowPeak 크리스마스 굿즈가 출시됐어요! Buddy Paws 한정 블라인드 백도 놓치지 마세요!&quot;</p>
+            <p class="item-desc">2024년 12월 25일 공개된 공식 연말 기사에 언급된 작중 브랜드 굿즈와 순찰청(NCCA) 관련 상품입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">공식 게시물 (2024-12-25)</span><button type="button" class="item-detail-btn" aria-label="Buddy Paws 블라인드 백 &amp; SnowPeak 연말 상품 — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="fubao-food" data-item-id="fubao-food" data-group="lore" data-search="fubao food 과자 간식 음료 candy cookie milk frozen">
+            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
+            <div class="item-media is-artwork"><img src="/assets/images/items/captain-full-02_75a72adc.webp" alt="Fubao Food 빨간 음료 컵을 들고 있는 캡틴" width="1280" height="720" loading="lazy" decoding="async"></div>
+            <div class="item-head">
+              <h3 class="item-name">Fubao Food 제품 라인</h3>
+              <span class="item-qty">4개 시리즈</span>
+            </div>
+            <p class="item-quote">&quot;좋은 재료로 만든 맛있는 간식, 맛으로 행복을 전합니다.&quot;</p>
+            <p class="item-desc">공식 홈페이지 협력사 영역에 소개된 작중 간식 브랜드로 Candy / Cookie / Milk / Frozen 4개 시리즈로 구성됩니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">Fubao Food 포털</span><button type="button" class="item-detail-btn" aria-label="Fubao Food 제품 라인 — 상세 보기">상세 보기 →</button></div>
+          </article>
+
+          <article class="item-card" id="worldbuilding-objects" data-item-id="worldbuilding-objects" data-group="lore" data-search="항공권 중소 자판기 차 콜라 infinite cola ncca 리키 세이머 가면 vault security">
+            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
+            <div class="item-media is-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16 8 14 14 8 16 10 10 16 8"/></svg><span>복수 출처 색인</span></div>
+            <div class="item-head">
+              <h3 class="item-name">기타 작중 소품·물건 언급</h3>
+              <span class="item-qty">복수 출처 색인</span>
+            </div>
+            
+            <p class="item-desc">중소행 항공권, 자판기 차·콜라, 순찰청(NCCA) 식단, 세이머 가면, Vault Security 기관 장비의 통합 색인입니다.</p>
+            <div class="item-card-foot"><span class="item-source-mini">Steam / LSA / Vault Security</span><button type="button" class="item-detail-btn" aria-label="기타 작중 소품·물건 언급 — 상세 보기">상세 보기 →</button></div>
+          </article>
+            </div>
+          </div>
         </div>
-        <div class="section-note">영문 공식 홈페이지 확인 당시 사전예약 수치는 약 <code>27,492,701</code>(1,500만~2,500만 구간 달성 표시)이었습니다. 최신 달성 현황과 최종 보상 수령 안내는 공식 홈페이지와 <a class="source-link" href="/ko/pre-registration/">사전예약·보상 페이지</a>를 확인해 주세요.</div>
-        <p class="table-scroll-hint">※ 표는 좌우로 스크롤할 수 있습니다.</p>
+      </section>
+
+      <section class="dir-section" id="official-rewards" aria-labelledby="official-rewards-heading">
+        <div class="dir-section-head">
+          <h2 id="official-rewards-heading">공식 사전예약·SNS 달성 보상표</h2>
+          <span>참고 표 · 18개 총수 미포함</span>
+        </div>
+        <div class="section-note"><strong>참고 표 안내:</strong> 아래 6개 보상은 위 카드와 동일한 항목으로 <strong>18개 총수에 중복 합산하지 않습니다</strong>. 영문 공식 홈페이지 확인 당시 사전예약 수치는 약 <code>27,492,701</code>(1,500만~2,500만 구간 달성 표시)이었습니다. PS5 예약 구매 보급 패키지 구성품은 <a class="reward-jump" href="#supplies">보급·강화 아이템 ↑</a>에서 확인하세요.</div>
         <div class="quick-ref-wrap">
           <table class="quick-ref-table">
-            <thead><tr><th>구분</th><th>목표 인원</th><th>보상 내용</th><th>상세 카드</th></tr></thead>
+            <thead><tr><th>구분</th><th>목표 인원</th><th>확인된 보상 및 수량</th><th>상세 항목</th></tr></thead>
             <tbody>
-              <tr data-group="official-rewards" data-search="1500만 골벤 코인 golvent"><td data-label="구분">사전예약</td><td data-label="목표 인원"><strong>1,500만 명</strong></td><td data-label="보상 내용"><strong>골벤 코인 10K</strong> (10K Golvent)</td><td data-label="상세 카드"><a class="reward-jump" href="#golvent">↑ 이동</a></td></tr>
-              <tr data-group="official-rewards" data-search="2000만 코스튬 염색제 clothing dye"><td data-label="구분">사전예약</td><td data-label="목표 인원"><strong>2,000만 명</strong></td><td data-label="보상 내용"><strong>코스튬 염색제 ×10</strong></td><td data-label="상세 카드"><a class="reward-jump" href="#clothing-dye">↑ 이동</a></td></tr>
-              <tr data-group="official-rewards" data-search="2500만 개인 공간 명함 profile card"><td data-label="구분">사전예약</td><td data-label="목표 인원"><strong>2,500만 명</strong></td><td data-label="보상 내용"><strong>개인 공간 명함 ×1</strong></td><td data-label="상세 카드"><a class="reward-jump" href="#profile-card">↑ 이동</a></td></tr>
-              <tr data-group="official-rewards" data-search="3000만 만상권 jillion vouchers"><td data-label="구분">사전예약</td><td data-label="목표 인원"><strong>3,000만 명</strong></td><td data-label="보상 내용"><strong>만상권 ×100</strong> (100 Jillion Vouchers)</td><td data-label="상세 카드"><a class="reward-jump" href="#jillion-vouchers">↑ 이동</a></td></tr>
-              <tr data-group="official-rewards" data-search="3500만 캐릭터 코스튬 세트 character outfit"><td data-label="구분">사전예약</td><td data-label="목표 인원"><strong>3,500만 명</strong></td><td data-label="보상 내용"><strong>캐릭터 코스튬 세트</strong></td><td data-label="상세 카드"><a class="reward-jump" href="#character-outfit">↑ 이동</a></td></tr>
-              <tr data-group="official-rewards" data-search="700만 sns 페인팅 커스텀 패키지 car paint selector"><td data-label="구분">SNS 목표</td><td data-label="목표 인원"><strong>700만 명</strong></td><td data-label="보상 내용"><strong>페인팅 커스텀 패키지 ×1</strong></td><td data-label="상세 카드"><a class="reward-jump" href="#car-paint-selector">↑ 이동</a></td></tr>
+              <tr><td data-label="구분">사전예약</td><td data-label="목표 인원"><strong>1,500만 명</strong></td><td data-label="확인된 보상 및 수량"><strong>골벤 코인 10K</strong></td><td data-label="상세 항목"><a class="reward-jump" href="#golvent">골벤 코인 ↑</a></td></tr>
+              <tr><td data-label="구분">사전예약</td><td data-label="목표 인원"><strong>2,000만 명</strong></td><td data-label="확인된 보상 및 수량"><strong>코스튬 염색제 ×10</strong></td><td data-label="상세 항목"><a class="reward-jump" href="#clothing-dye">코스튬 염색제 ↑</a></td></tr>
+              <tr><td data-label="구분">사전예약</td><td data-label="목표 인원"><strong>2,500만 명</strong></td><td data-label="확인된 보상 및 수량"><strong>개인 공간 명함 ×1</strong></td><td data-label="상세 항목"><a class="reward-jump" href="#profile-card">개인 공간 명함 ↑</a></td></tr>
+              <tr><td data-label="구분">사전예약</td><td data-label="목표 인원"><strong>3,000만 명</strong></td><td data-label="확인된 보상 및 수량"><strong>만상권 ×100</strong></td><td data-label="상세 항목"><a class="reward-jump" href="#jillion-vouchers">만상권 ↑</a></td></tr>
+              <tr><td data-label="구분">사전예약</td><td data-label="목표 인원"><strong>3,500만 명</strong></td><td data-label="확인된 보상 및 수량"><strong>캐릭터 코스튬 세트</strong></td><td data-label="상세 항목"><a class="reward-jump" href="#character-outfit">캐릭터 코스튬 세트 ↑</a></td></tr>
+              <tr><td data-label="구분">SNS 목표</td><td data-label="목표 인원"><strong>700만 명</strong></td><td data-label="확인된 보상 및 수량"><strong>페인팅 커스텀 패키지 ×1</strong></td><td data-label="상세 항목"><a class="reward-jump" href="#car-paint-selector">페인팅 커스텀 ↑</a></td></tr>
             </tbody>
           </table>
         </div>
-      </section>
-
-      <section class="dir-section" id="certifications" data-section="certifications" aria-labelledby="certifications-heading">
-        <div class="dir-section-head">
-          <h2 id="certifications-heading">4. 자격증·배지·배달 화물 (세계관 자료)</h2>
-          <span>영경 관리국(LSA) 포털 · 캐릭터 소개</span>
-        </div>
-        <div class="item-grid is-two-col">
-          <article class="item-card" id="atypical-talent-certificate" data-group="certifications" data-search="lsa 영경 관리국 자격증 atypical talent certificate"><div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div><div class="item-head"><h3 class="item-name">Atypical Talent Certificate</h3><span class="item-qty">LSA 포털 서류</span></div><p class="item-desc">중소 명포구의 영경 관리국(LSA) 포털에 기재된 이능력 인재 인증 서류입니다.</p></article>
-          <article class="item-card" id="commemorative-certificate" data-group="certifications" data-search="lsa 기념 자격증 commemorative"><div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div><div class="item-head"><h3 class="item-name">Commemorative Atypical Talent Certificate</h3><span class="item-qty">LSA 기념판</span></div><p class="item-desc">일반 인증서와 별도로 안내되는 기념판 이능력 인재 인증서입니다.</p></article>
-          <article class="item-card" id="limited-edition-badges" data-group="certifications" data-search="배지 lsa limited-edition badges 봉사"><div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div><div class="item-head"><h3 class="item-name">Limited-Edition Badges</h3><span class="item-qty">봉사 시간 교환</span></div><p class="item-desc">영경 관리국(LSA) 봉사 규정상 누적 활동 시간으로 교환할 수 있는 한정판 배지입니다.</p></article>
-          <article class="item-card" id="bizarre-cargo" data-group="certifications" data-search="배달 화물 타피 taffy acd 카오스 대책국"><div class="item-card-badges"><span class="status-chip is-lore">캐릭터 소개</span></div><div class="item-head"><h3 class="item-name">카오스 대책국(ACD) 배달 화물</h3><span class="item-qty">타피 관련</span></div><p class="item-desc"><a href="/ko/characters/taffy.html">타피</a>의 공식 소개 문구에 등장하는 '온갖 기묘한 화물'과 대사 속 배달 물품입니다.</p></article>
-        </div>
-      </section>
-
-      <section class="dir-section" id="lore-mentions" data-section="lore-mentions" aria-labelledby="lore-mentions-heading">
-        <div class="dir-section-head">
-          <h2 id="lore-mentions-heading">5. 브랜드·시즌 상품·세계관 소품</h2>
-          <span>공식 뉴스 · 협력사 포털</span>
-        </div>
-        <div class="item-grid is-two-col">
-          <article class="item-card" id="dream-garden-menu" data-group="lore-mentions" data-search="dream garden 미미코 mimiko 메뉴">
-            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
-            <div class="item-media is-artwork"><img src="/assets/images/items/easebar-20250122-b88b855c.webp" alt="방송 중인 미미코와 Dream Garden 선물 상자를 든 Maid Aileen" width="1280" height="720" loading="lazy"></div>
-            <div class="item-head"><h3 class="item-name">Dream Garden Seasonal Menu</h3><span class="item-qty">2025년 설 기사</span></div>
-            <p class="item-desc">2025년 1월 28일 공개된 공식 설날 기사에 등장하는 신계시 카페 시즌 메뉴입니다.</p>
-          </article>
-
-          <article class="item-card" id="buddy-paws-blind-bags" data-group="lore-mentions" data-search="buddy paws snowpeak 크리스마스 순찰청 ncca">
-            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
-            <div class="item-media is-artwork"><img src="/assets/images/items/easebar-20241225-3518ec08.webp" alt="연말 선물 봉투를 들고 있는 캐릭터들의 공식 일러스트" width="1280" height="720" loading="lazy"></div>
-            <div class="item-head"><h3 class="item-name">Buddy Paws / SnowPeak 연말 상품</h3><span class="item-qty">2024년 크리스마스 기사</span></div>
-            <p class="item-desc">2024년 12월 25일 공개된 공식 연말 기사에 언급된 작중 브랜드 굿즈와 순찰청(NCCA) 관련 상품입니다.</p>
-          </article>
-
-          <article class="item-card" id="fubao-food" data-group="lore-mentions" data-search="fubao food 과자 음료 간식">
-            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
-            <div class="item-media is-artwork"><img src="/assets/images/items/captain-full-02_75a72adc.webp" alt="Fubao Food 빨간 음료 컵을 들고 있는 캡틴" width="1280" height="720" loading="lazy"></div>
-            <div class="item-head"><h3 class="item-name">Fubao Food 제품 라인</h3><span class="item-qty">4개 시리즈</span></div>
-            <p class="item-desc">공식 홈페이지 협력사 영역에 소개된 Candy / Cookie / Milk / Frozen 4개 시리즈입니다.</p>
-          </article>
-
-          <article class="item-card is-full-span" id="worldbuilding-objects" data-group="lore-mentions" data-search="항공권 중소 자판기 차 콜라 순찰청 ncca 세이머 가면 vault security">
-            <div class="item-card-badges"><span class="status-chip is-lore">세계관 자료</span></div>
-            <div class="item-head"><h3 class="item-name">기타 작중 소품·물건 언급</h3><span class="item-qty">복수 출처</span></div>
-            <ul class="item-meta-list">
-              <li><strong>중소행 항공권:</strong> Steam·PS Store 소개에 등장하는 '비행기 표 한 장이면 익숙한 중소로 돌아간다'는 이동·서사 설정입니다.</li>
-              <li><strong>자판기 차·간식·콜라:</strong> 영경 관리국(LSA) 사례 <code>836301910458</code>의 3.5 Yuntong 차, 캡틴 아트의 'SNACK' 자판기, 공식 티저의 'Infinite Cola'가 확인됩니다.</li>
-              <li><strong>순찰청(NCCA) 식단 &amp; 세이머 가면:</strong> <a href="/ko/characters/richie.html">리키</a>가 언급한 구내식당 식사와 <a href="/ko/characters/seymour.html">세이머</a>의 가면 및 캠핑카 거처입니다.</li>
-              <li><strong>Vault Security 기관 장비:</strong> A-3 계약 소개의 중장갑·전술 통신 장비 및 장갑차량(세계관 설정 자료이며 실제 플레이어 소지품 여부는 공식 발표되지 않았습니다).</li>
-            </ul>
-            <div class="item-card-foot">
-              <span>무기류는 별도 카테고리(무기·장비)에서 관리</span>
-            </div>
-          </article>
-        </div>
+        <div class="section-note" style="margin-top:14px;margin-bottom:0;"><strong>PS5 예약 구매 보급 패키지(2026년 12월 8일 오픈):</strong> <a class="reward-jump" href="#spotlight-invitation">스페셜 초대장 ×2</a>, <a class="reward-jump" href="#energy-recharge-brick">대형 활력 에너지바 ×2</a>, <a class="reward-jump" href="#advanced-combat-guide">상급 전투 가이드 ×5</a>, <a class="reward-jump" href="#whetstone">연마석 ×5</a>, <a class="reward-jump" href="#golvent">골벤 코인 ×100,000</a>이 포함된 선택형 패키지입니다. 기본 무료 플레이 게임으로 필수 구매가 아닙니다.</div>
       </section>
 
       <section class="dir-section" id="sec-faq" aria-labelledby="batch3-faq-heading">
@@ -501,70 +641,24 @@
       </div>
     </div>
   </footer>
-
-  <script>
-    (function () {
-      var searchInput = document.getElementById('item-search');
-      var filterBtns = document.querySelectorAll('.filter-pill');
-      var sections = document.querySelectorAll('.dir-section[data-section]');
-      var filterItems = document.querySelectorAll('[data-group][data-search]');
-      var countEl = document.getElementById('visible-count');
-      var sectionsCountEl = document.getElementById('visible-sections');
-      var emptyEl = document.getElementById('empty-state');
-      var resetBtn = document.getElementById('reset-filters-btn');
-      var variantBtns = document.querySelectorAll('.variant-btn[data-slide]');
-      var carPaintImg = document.getElementById('car-paint-img');
-      var activeGroup = 'all';
-
-      function applyFilters() {
-        var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
-        var visibleEntries = 0;
-        filterItems.forEach(function (el) {
-          var group = el.getAttribute('data-group') || '';
-          var searchData = (el.getAttribute('data-search') || '').toLowerCase();
-          var textFallback = (el.textContent || '').toLowerCase();
-          var show = (activeGroup === 'all' || group === activeGroup) && (!q || searchData.indexOf(q) !== -1 || textFallback.indexOf(q) !== -1);
-          el.hidden = !show;
-          if (show) visibleEntries++;
-        });
-        var visibleSectionsCount = 0;
-        sections.forEach(function (sec) {
-          var secKey = sec.getAttribute('data-section') || '';
-          var hasVisibleChild = Array.prototype.some.call(sec.querySelectorAll('[data-group][data-search]'), function (c) { return !c.hidden; });
-          var showSec = (activeGroup === 'all' || secKey === activeGroup) && hasVisibleChild;
-          sec.hidden = !showSec;
-          if (showSec) visibleSectionsCount++;
-        });
-        if (countEl) countEl.textContent = String(visibleEntries);
-        if (sectionsCountEl) sectionsCountEl.textContent = String(visibleSectionsCount);
-        if (emptyEl) emptyEl.hidden = visibleEntries > 0;
-      }
-      if (searchInput) searchInput.addEventListener('input', applyFilters);
-      filterBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          activeGroup = btn.getAttribute('data-filter') || 'all';
-          filterBtns.forEach(function (b) { b.classList.toggle('is-active', (b.getAttribute('data-filter') || 'all') === activeGroup); });
-          applyFilters();
-        });
-      });
-      if (resetBtn) resetBtn.addEventListener('click', function () {
-        if (searchInput) searchInput.value = '';
-        activeGroup = 'all';
-        filterBtns.forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-filter') === 'all'); });
-        applyFilters();
-      });
-      variantBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var nextSrc = btn.getAttribute('data-slide');
-          if (carPaintImg && nextSrc) {
-            carPaintImg.src = nextSrc;
-            variantBtns.forEach(function (b) { b.classList.remove('is-active'); });
-            btn.classList.add('is-active');
-          }
-        });
-      });
-    })();
-  </script>
+  <div class="item-modal-backdrop" id="item-modal-backdrop" hidden>
+    <div class="item-modal" id="item-modal" role="dialog" aria-modal="true" aria-labelledby="item-modal-title">
+      <button type="button" class="item-modal-close" id="item-modal-close" aria-label="상세 창 닫기">×</button>
+      <div class="item-modal-media" id="item-modal-media"></div>
+      <div class="item-modal-content">
+        <div class="item-modal-badges" id="item-modal-badges" hidden></div>
+        <div class="item-modal-title-row">
+          <h2 class="item-modal-title" id="item-modal-title"></h2>
+          <span class="item-modal-en" id="item-modal-en" hidden></span>
+        </div>
+        <p class="item-modal-quote" id="item-modal-quote" hidden></p>
+        <div class="item-modal-meta-grid" id="item-modal-meta"></div>
+        <div class="item-modal-body" id="item-modal-body"></div>
+      </div>
+    </div>
+  </div>
+  <script type="application/json" id="item-modal-data">{"labels":{"category":"카테고리","type":"분류","quantity":"수량 · 구간","source":"공식 출처","overview":"개요","details":"확인된 정보","variants":"변형 및 관련 판본","contextRef":"참고 장면 이미지","previews":"공식 도색 미리보기","related":"관련 항목","noIcon":"공식 아이콘 확인 중"},"icons":{"document":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><polyline points=\"14 2 14 8 20 8\"/><line x1=\"8\" y1=\"13\" x2=\"16\" y2=\"13\"/><line x1=\"8\" y1=\"17\" x2=\"13\" y2=\"17\"/><\/svg>","book":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/><line x1=\"9\" y1=\"8\" x2=\"16\" y2=\"8\"/><line x1=\"9\" y1=\"12\" x2=\"14\" y2=\"12\"/><\/svg>","badge":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M8.2 12.6 7 22l5-2.8L17 22l-1.2-9.4\"/><\/svg>","package":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"/><path d=\"m3.3 7 8.7 5 8.7-5\"/><path d=\"M12 22V12\"/><\/svg>","compass":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><polygon points=\"16 8 14 14 8 16 10 10 16 8\"/><\/svg>"},"items":{"golvent":{"name":"골벤 코인","officialName":"Golvent","badges":[{"text":"확인된 재화","cls":"is-currency"},{"text":"달성 보상","cls":""}],"categoryLabel":"재화 및 바우처","typeLabel":"핵심 재화","qtyLabel":"10K 구간 · 100K 패키지","sourceShort":"공식 사이트 / PS Store","quote":"\"나한테 500 골벤 코인 빚졌잖아. 어떻게 갚을 건데?\"","overview":"글로벌 사전예약 1,500만 명 달성 보상(10K)과 선택형 PlayStation Store 보급 패키지(×100,000) 모두에 포함된 핵심 재화입니다.","details":["사전예약 보상: 1,500만 명 구간 10K(달성).","PS5 예약 구매 보급 패키지(2026년 12월 8일): ×100,000.","타피의 카오스 대책국(ACD) 배달비 대사에서 언급됩니다."],"mediaMode":"icon","image":"/assets/images/items/reward-core_13d16e0e.webp","alt":"10K 골벤 코인(Golvent) 공식 아이콘","w":158,"h":158,"links":[{"label":"타피 프로필","href":"/ko/characters/taffy.html"},{"label":"공식 보상표","href":"#official-rewards"}]},"jillion-vouchers":{"name":"만상권","officialName":"Jillion Vouchers","badges":[{"text":"달성 보상","cls":""}],"categoryLabel":"재화 및 바우처","typeLabel":"바우처 · 달성 보상","qtyLabel":"×100 (3,000만 구간)","sourceShort":"글로벌 사전예약","quote":"","overview":"글로벌 사전예약 3,000만 명 달성 목표 보상으로 등록된 바우처 카드형 아이템입니다.","details":["목표 구간: 사전예약 3,000만 명(목표).","확인된 수량: ×100.","구체적인 게임 내 사용처는 아직 공식 발표되지 않았습니다."],"mediaMode":"icon","image":"/assets/images/items/reward-blue_4e251459.webp","alt":"만상권(Jillion Vouchers) 홀로그램 카드 공식 아이콘","w":192,"h":192,"links":[{"label":"공식 보상표","href":"#official-rewards"}]},"yuntong":{"name":"운통화 (Yuntong)","officialName":"Yuntong","badges":[{"text":"확인된 재화","cls":"is-currency"}],"categoryLabel":"재화 및 바우처","typeLabel":"지역 재화 (중소)","qtyLabel":"동전 · 소수 단위","sourceShort":"LSA 사례 836301910458","quote":"\"3.5 Yuntong짜리 차를 사려고 1 Yuntong 동전 4개를 넣었어요!\"","overview":"중소 지역 화폐로 독립된 공식 동전 아이콘이 확인되었으며, 영경 관리국(LSA) 시민 포털 사례(836301910458)의 자판기 구매 기록에 등장합니다.","details":["화폐 표기: 1 Yuntong 동전 및 소수점 단위 가격(3.5 / 2.8 / 0.7).","확인 장면: 중소 자판기 차 구매 기록(Case 836301910458).","한국어 공식 명칭 확정 전까지 영문 원명 Yuntong을 병기합니다."],"mediaMode":"icon","image":"/assets/images/items/yuntong-coin.webp","alt":"구름 문양과 YUNTONG 각인이 새겨진 공식 운통화 동전 아이콘","w":256,"h":256,"contextImage":{"src":"/assets/images/items/role-captain_c7ae1344.webp","alt":"노란색 SNACK 자판기 옆에 서 있는 캡틴 공식 장면","caption":"참고 장면: 자판기 옆 캡틴(LSA 사례 836301910458 관련 맥락 이미지).","w":1280,"h":720},"links":[{"label":"중소","href":"/ko/locations/#chongxiao"}]},"spotlight-invitation":{"name":"스페셜 초대장","officialName":"Spotlight Invitation","badges":[{"text":"PS5 예약 패키지","cls":"is-currency"}],"categoryLabel":"보급 및 강화 아이템","typeLabel":"초대장 · 특별 아이템","qtyLabel":"×2 (PS5 패키지)","sourceShort":"PlayStation Store","quote":"","overview":"선택형 PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 시작)에 포함된 아이템입니다. 공개된 스토어 정보에서는 명칭과 수량만 확인됩니다.","details":["확인된 수량: ×2.","획득 경로: 선택형 PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈).","본편은 기본 무료 플레이이며 필수 구매 항목이 아닙니다."],"mediaMode":"icon","image":"/assets/images/items/spotlight-invitation.webp","alt":"남색 봉투와 금색 실링 왁스 장식의 스페셜 초대장 공식 아이콘","w":256,"h":256,"links":[{"label":"사전예약·보상","href":"/ko/pre-registration/"}],"disclaimer":"공식 공개 자료에는 사용 규칙, 확률 또는 세부 수치 효과가 발표되지 않았습니다."},"energy-recharge-brick":{"name":"대형 활력 에너지바","officialName":"Energy Recharge Brick","badges":[{"text":"PS5 예약 패키지","cls":"is-currency"}],"categoryLabel":"보급 및 강화 아이템","typeLabel":"보급 · 소모품","qtyLabel":"×2 (PS5 패키지)","sourceShort":"PlayStation Store","quote":"","overview":"선택형 PlayStation Store 예약 구매 보급 패키지에 포함된 에너지 보급 아이템으로, 배터리 번개 아이콘이 그려진 바 형태로 표시됩니다.","details":["확인된 수량: ×2.","획득 경로: 선택형 PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈).","본편은 기본 무료 플레이이며 선택 구매 항목입니다."],"mediaMode":"icon","image":"/assets/images/items/energy-recharge-brick.webp","alt":"Vitality Brick이 표기된 대형 활력 에너지바 공식 아이콘","w":256,"h":256,"links":[{"label":"사전예약·보상","href":"/ko/pre-registration/"}],"disclaimer":"구체적인 회복량, 재사용 대기시간 등 세부 수치는 공식 발표되지 않았습니다."},"advanced-combat-guide":{"name":"상급 전투 가이드","officialName":"Advanced Combat Guide","badges":[{"text":"PS5 예약 패키지","cls":"is-currency"}],"categoryLabel":"보급 및 강화 아이템","typeLabel":"전투 · 성장 아이템","qtyLabel":"×5 (PS5 패키지)","sourceShort":"PlayStation Store","quote":"","overview":"선택형 PlayStation Store 예약 구매 보급 패키지에 포함된 아이템입니다. 정확히 일치하는 공식 아이콘이 아직 확인되지 않아 절제된 안내 카드로 표시했습니다.","details":["확인된 수량: ×5.","획득 경로: 선택형 PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈).","본편은 기본 무료 플레이이며 선택 구매 항목입니다."],"mediaMode":"placeholder","placeholderIcon":"book","placeholderLabel":"공식 아이콘 확인 중","links":[{"label":"사전예약·보상","href":"/ko/pre-registration/"},{"label":"전투 가이드","href":"/ko/guides/combat-guide.html"}],"disclaimer":"경험치량이나 강화 수치 등 세부 효과는 공식 발표되지 않았습니다."},"whetstone":{"name":"연마석","officialName":"Whetstone","badges":[{"text":"PS5 예약 패키지","cls":"is-currency"}],"categoryLabel":"보급 및 강화 아이템","typeLabel":"수리 · 정비 소재","qtyLabel":"×5 (PS5 패키지)","sourceShort":"PlayStation Store","quote":"","overview":"선택형 PlayStation Store 예약 구매 보급 패키지에 포함된 소재로, 회색 2단 연마석 블록 아이콘이 확인되었습니다.","details":["확인된 수량: ×5.","획득 경로: 선택형 PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈).","본편은 기본 무료 플레이이며 선택 구매 항목입니다."],"mediaMode":"icon","image":"/assets/images/items/whetstone.webp","alt":"회색 2단 블록 형태의 연마석 공식 아이콘","w":256,"h":256,"links":[{"label":"사전예약·보상","href":"/ko/pre-registration/"},{"label":"무기·장비 목록","href":"/ko/weapons/"}],"disclaimer":"내구도 회복량, 드롭률, 제작 공식 등 세부 수치는 공식 발표되지 않았습니다."},"clothing-dye":{"name":"코스튬 염색제","officialName":"Clothing Dye","badges":[{"text":"달성 보상","cls":""}],"categoryLabel":"의상 및 외형 커스터마이징","typeLabel":"의상 커스터마이징","qtyLabel":"×10 (2,000만 구간)","sourceShort":"글로벌 사전예약","quote":"","overview":"글로벌 사전예약 2,000만 명 달성 보상(달성)으로 지급되는 염색 아이템입니다.","details":["목표 구간: 사전예약 2,000만 명(달성).","확인된 수량: ×10.","전체 색상 목록 및 상점 가격은 아직 발표되지 않았습니다."],"mediaMode":"icon","image":"/assets/images/items/reward-massage_7408b565.webp","alt":"코스튬 염색제 10개 공식 아이콘","w":161,"h":161,"links":[{"label":"공식 보상표","href":"#official-rewards"}]},"profile-card":{"name":"개인 공간 명함","officialName":"Profile Card","badges":[{"text":"달성 보상","cls":""}],"categoryLabel":"의상 및 외형 커스터마이징","typeLabel":"프로필 꾸미기","qtyLabel":"×1 (2,500만 구간)","sourceShort":"글로벌 사전예약","quote":"","overview":"글로벌 사전예약 2,500만 명 달성 보상(달성)으로 제공되는 프로필 명함 아이템입니다.","details":["목표 구간: 사전예약 2,500만 명(달성).","확인된 수량: ×1."],"mediaMode":"icon","image":"/assets/images/items/reward-red_37b8b6b0.webp","alt":"개인 공간 명함 공식 아이콘","w":192,"h":192,"links":[{"label":"공식 보상표","href":"#official-rewards"}]},"character-outfit":{"name":"캐릭터 코스튬 세트","officialName":"Character Outfit","badges":[{"text":"달성 보상","cls":""}],"categoryLabel":"의상 및 외형 커스터마이징","typeLabel":"착용 코스튬","qtyLabel":"3,500만 구간","sourceShort":"글로벌 사전예약","quote":"","overview":"글로벌 사전예약 3,500만 명 목표 보상으로 안내되는 캐릭터 착용 의상입니다.","details":["목표 구간: 사전예약 3,500만 명(목표).","공식 보상 안내에 별도 숫자 수량 표기는 없습니다."],"mediaMode":"icon","image":"/assets/images/items/reward-green_99eddef2.webp","alt":"캐릭터 코스튬 세트 공식 아이콘","w":172,"h":172,"links":[{"label":"공식 보상표","href":"#official-rewards"}]},"car-paint-selector":{"name":"페인팅 커스텀 패키지","officialName":"Car Paint Selector","badges":[{"text":"달성 보상","cls":""},{"text":"차량 외형","cls":"is-lore"}],"categoryLabel":"의상 및 외형 커스터마이징","typeLabel":"차량 외형 도색","qtyLabel":"×1 (SNS 700만)","sourceShort":"SNS 팔로워 목표","quote":"","overview":"공식 SNS 팔로워 700만 명 달성 목표 보상입니다. 탈것 자체는 이동 시스템으로 분류되며 일반 소지 아이템과 구분됩니다.","details":["목표 구간: 공식 SNS 팔로워 700만 명.","확인된 수량: ×1.","공식 차량 도색 미리보기 4종을 전환할 수 있습니다."],"mediaMode":"portrait","slides":[{"label":"1","src":"/assets/images/items/reward-social-slide-02_a2c131fb.webp","alt":"차량 도색 공식 미리보기 1"},{"label":"2","src":"/assets/images/items/reward-social-slide-03_7225085a.webp","alt":"차량 도색 공식 미리보기 2"},{"label":"3","src":"/assets/images/items/reward-social-slide-04_c4344590.webp","alt":"차량 도색 공식 미리보기 3"},{"label":"4","src":"/assets/images/items/reward-social-slide-01_ef573422.webp","alt":"차량 도색 공식 미리보기 4"}],"links":[{"label":"공식 보상표","href":"#official-rewards"}]},"atypical-talent-certificate":{"name":"비전형 인재 인증서","officialName":"Atypical Talent Certificate","badges":[{"text":"세계관 자료","cls":"is-lore"}],"categoryLabel":"자격증 및 세계관 소품","typeLabel":"기관 인증 서류","qtyLabel":"일반판 + 기념판","sourceShort":"LSA 포털 (#/education)","quote":"","overview":"영경 관리국(LSA) 인재 인증 페이지에 기재된 공식 자격 서류이며, 신청 시 유효한 신분증이 함께 요구됩니다. 기념판 인증서를 본 항목으로 통합했습니다.","details":["발급 기관: 영경 관리국(중소 / 명포구).","기재된 필요 서류: 유효한 신분증.","구분: 사전예약 보상이 아닌 세계관 포털 설정 자료."],"mediaMode":"placeholder","placeholderIcon":"document","placeholderLabel":"작중 포털 서류","variants":[{"name":"기념판 비전형 인재 인증서","tag":"기념판 변형","desc":"LSA 포털 인증 규정에서 일반 인증서와 별도로 구분해 안내하는 기념판 버전입니다.","note":"출처: LSA 인재 인증(#/education) · 기존 개별 ID commemorative-certificate 통합."}],"links":[{"label":"명포구","href":"/ko/locations/#mingpu-district"}]},"limited-edition-badges":{"name":"한정판 배지 (LSA)","officialName":"Limited-Edition Badges","badges":[{"text":"세계관 자료","cls":"is-lore"}],"categoryLabel":"자격증 및 세계관 소품","typeLabel":"기념 배지","qtyLabel":"봉사 시간 교환","sourceShort":"LSA 포털","quote":"\"누적된 봉사 시간은 한정판 배지로 교환할 수 있습니다.\"","overview":"영경 관리국(LSA) 봉사·비전형 인재 기록 규정에 언급된 교환형 한정판 배지입니다.","details":["관련 제도: LSA 봉사 및 비전형 인재 기록.","구분: 세계관 설정 참고 자료."],"mediaMode":"placeholder","placeholderIcon":"badge","placeholderLabel":"작중 수집품"},"bizarre-cargo":{"name":"카오스 대책국(ACD) 배달 화물","officialName":"ACD Delivery Cargo / Merchandise","badges":[{"text":"세계관 자료","cls":"is-lore"}],"categoryLabel":"자격증 및 세계관 소품","typeLabel":"배달 화물 · 설정","qtyLabel":"캐릭터 소개 자료","sourceShort":"타피 공식 프로필","quote":"\"오토바이를 타고 온갖 기묘한 화물을 배달한다\" (타피 공식 소개)","overview":"타피의 공식 소개 문구와 대사에 언급되는 배달 화물 및 상품입니다.","details":["관련 캐릭터: 타피(카오스 대책국 · Yeet Squad).","구분: 캐릭터 세계관 참고 자료."],"mediaMode":"placeholder","placeholderIcon":"package","placeholderLabel":"캐릭터 설정","links":[{"label":"타피 프로필","href":"/ko/characters/taffy.html"}]},"dream-garden-menu":{"name":"Dream Garden 시즌 메뉴","officialName":"Dream Garden Seasonal Menu","badges":[{"text":"세계관 자료","cls":"is-lore"}],"categoryLabel":"자격증 및 세계관 소품","typeLabel":"작중 식음료 · 메뉴","qtyLabel":"신계시 카페 메뉴","sourceShort":"공식 설날 기사 (2025-01-28)","quote":"\"Dream Garden에서 합리적인 가격의 달콤한 봄 시즌 메뉴를 선보여요! Maid Aileen이 직접 준비했답니다!\"","overview":"2025년 설날 공식 기사에서 미미코 방송 및 Maid Aileen과 함께 소개된 신계시 카페 메뉴입니다.","details":["게시일: 2025-01-28.","관련 이름: Dream Garden, Maid Aileen, 미미코."],"mediaMode":"artwork","image":"/assets/images/items/easebar-20250122-b88b855c.webp","alt":"방송 중인 미미코와 Dream Garden 상자를 든 Maid Aileen 공식 일러스트","w":1280,"h":720},"buddy-paws-blind-bags":{"name":"Buddy Paws 블라인드 백 & SnowPeak 연말 상품","officialName":"Buddy Paws Blind Bags & SnowPeak Goodies","badges":[{"text":"세계관 자료","cls":"is-lore"}],"categoryLabel":"자격증 및 세계관 소품","typeLabel":"연말 브랜드 굿즈","qtyLabel":"2024년 크리스마스 기사","sourceShort":"공식 게시물 (2024-12-25)","quote":"\"SnowPeak 크리스마스 굿즈가 출시됐어요! Buddy Paws 한정 블라인드 백도 놓치지 마세요!\"","overview":"2024년 크리스마스 공식 게시물에서 소개된 SnowPeak 굿즈, Buddy Paws 블라인드 백, 연말 기프트백입니다.","details":["게시일: 2024-12-25.","언급 기관: 순찰청(NCCA)."],"mediaMode":"artwork","image":"/assets/images/items/easebar-20241225-3518ec08.webp","alt":"연말 선물 봉투를 든 캐릭터들의 공식 일러스트","w":1280,"h":720},"fubao-food":{"name":"Fubao Food 제품 라인","officialName":"Fubao Food Product Lines","badges":[{"text":"세계관 자료","cls":"is-lore"}],"categoryLabel":"자격증 및 세계관 소품","typeLabel":"작중 브랜드","qtyLabel":"4개 시리즈","sourceShort":"Fubao Food 포털","quote":"\"좋은 재료로 만든 맛있는 간식, 맛으로 행복을 전합니다.\"","overview":"글로벌 공식 홈페이지 협력사 영역에서 연결되는 작중 스낵 브랜드입니다.","details":["확인 시리즈: Candy / Cookie / Milk / Frozen.","포털 참조: anantagame.com/fubaofood/."],"mediaMode":"artwork","image":"/assets/images/items/captain-full-02_75a72adc.webp","alt":"Fubao Food 빨간 음료 컵을 들고 있는 캡틴","w":1280,"h":720},"worldbuilding-objects":{"name":"기타 작중 소품·물건 언급","officialName":"Verified Worldbuilding Objects & Props","badges":[{"text":"세계관 자료","cls":"is-lore"}],"categoryLabel":"자격증 및 세계관 소품","typeLabel":"세계관 소품","qtyLabel":"복수 출처 색인","sourceShort":"Steam / LSA / Vault Security","quote":"","overview":"공식 스토어 소개·캐릭터 프로필·기관 포털에 언급된 작중 소품을 모았습니다. 무기는 별도 무기·장비 페이지에서 관리합니다.","details":["중소행 항공권: '비행기 표 한 장이면 익숙한 중소로 돌아간다' (Steam / PS Store).","자판기 차·간식·콜라: 3.5 Yuntong 차(LSA 사례 836301910458), SNACK 자판기, Infinite Cola.","순찰청(NCCA) 식단 & 세이머 가면: 리키가 언급한 구내식당 식사, 세이머의 가면 및 캠핑카 거처.","Vault Security 기관 장비: A-3 계약 소개의 중장갑·전술 통신·장갑차량(설정 자료 전용)."],"mediaMode":"placeholder","placeholderIcon":"compass","placeholderLabel":"복수 출처 색인","links":[{"label":"리키 프로필","href":"/ko/characters/richie.html"},{"label":"세이머 프로필","href":"/ko/characters/seymour.html"},{"label":"무기·장비 목록","href":"/ko/weapons/"}]}}}</script>
+  <script src="/items/items.js?v=20261231-items1" defer></script>
   <script src="/assets/search/search.js?v=20261229-rg1" defer></script>
 </body>
 </html>

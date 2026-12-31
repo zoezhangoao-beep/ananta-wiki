@@ -911,5 +911,63 @@
       "廚師"
     ],
     "rank": 2
+  },
+  {
+    "title": "特輯邀請函（Spotlight Invitation）",
+    "category": "道具",
+    "summary": "PlayStation Store 預購補給包（2026 年 12 月 8 日開放）收錄道具（×2）。具體數值效果官方尚未公布。",
+    "url": "items/#spotlight-invitation",
+    "keywords": [
+      "特輯邀請函",
+      "spotlight invitation",
+      "ps5",
+      "預購補給包",
+      "補給"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "活力充能磚（Energy Recharge Brick）",
+    "category": "道具",
+    "summary": "PlayStation Store 預購補給包（2026 年 12 月 8 日開放）收錄補給道具（×2）。具體數值效果官方尚未公布。",
+    "url": "items/#energy-recharge-brick",
+    "keywords": [
+      "活力充能磚",
+      "energy recharge brick",
+      "vitality brick",
+      "ps5",
+      "預購補給包",
+      "補給"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "進階作戰指南（Advanced Combat Guide）",
+    "category": "道具",
+    "summary": "PlayStation Store 預購補給包（2026 年 12 月 8 日開放）收錄作戰強化道具（×5）。具體數值效果官方尚未公布。",
+    "url": "items/#advanced-combat-guide",
+    "keywords": [
+      "進階作戰指南",
+      "advanced combat guide",
+      "ps5",
+      "預購補給包",
+      "強化"
+    ],
+    "rank": 2
+  },
+  {
+    "title": "磨刀石（Whetstone）",
+    "category": "道具",
+    "summary": "PlayStation Store 預購補給包（2026 年 12 月 8 日開放）收錄整備素材（×5）。具體數值效果官方尚未公布。",
+    "url": "items/#whetstone",
+    "keywords": [
+      "磨刀石",
+      "whetstone",
+      "維修",
+      "素材",
+      "ps5",
+      "預購補給包"
+    ],
+    "rank": 2
   }
 ]
