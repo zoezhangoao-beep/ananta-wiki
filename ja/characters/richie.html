@@ -14,7 +14,7 @@
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/images/characters/richie.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/characters/official/richie-official-art.jpg" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ja_JP">
@@ -134,7 +134,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/characters/characters.css">
+  <link rel="stylesheet" href="/characters/characters.css?v=20270101-port1">
   <link rel="stylesheet" href="/assets/search/search.css?v=20270101-nosub1">
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
@@ -310,7 +310,6 @@
               </div>
             </div>
           </article>
-
           <article class="content-card" id="sec-gallery">
             <div class="content-card-head">
               <h2>4. 公式ギャラリー</h2>
@@ -370,8 +369,8 @@
         <aside class="guide-sidebar" aria-label="キャラクタープロフィール">
           <div class="sidebar-card">
             <h3>公式ビジュアル</h3>
-            <div class="portrait-frame">
-              <img src="/images/characters/richie.webp" alt="無限大ANANTA リキ 公式ポートレート" fetchpriority="high" decoding="async" width="800" height="500">
+                        <div class="portrait-frame is-official-contain">
+              <img src="/assets/images/characters/official/richie-official-art.jpg" alt="リキ — 公式キャラクター立ち絵（全身）" fetchpriority="high" decoding="async" width="1000" height="1779">
             </div>
 
             <h3>プロフィール</h3>
@@ -406,6 +405,8 @@
               </div>
             </div>
           </div>
+
+          <section class="sidebar-card cs-panel" id="cs-panel" data-char-slug="richie" data-locale="ja" aria-labelledby="cs-panel-heading"></section>
         </aside>
       </div>
 
@@ -524,5 +525,7 @@
     </div>
   </footer>
   <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/characters/char-stats.js?v=20270101-cs1" defer></script>
+  <script src="/assets/characters/char-portrait.js?v=20270101-port1" defer></script>
 </body>
 </html>

@@ -14,7 +14,7 @@
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/images/characters/mimiko.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/characters/official/mimiko-official-art.jpg" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ja_JP">
@@ -122,7 +122,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/characters/characters.css">
+  <link rel="stylesheet" href="/characters/characters.css?v=20270101-port1">
   <link rel="stylesheet" href="/assets/search/search.css?v=20270101-nosub1">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -270,7 +270,6 @@
               <li><strong>キッカーズ（「命の恩人にして、遊び仲間。」）：</strong><a class="inline-link" href="/ja/characters/captain.html">キャプテン</a>（男女両姿が掲載）</li>
             </ul>
           </article>
-
           <article class="content-card" id="sec-faq">
             <div class="content-card-head">
               <h2>3. よくある質問（FAQ）</h2>
@@ -286,8 +285,8 @@
         <aside class="guide-sidebar" aria-label="キャラクタープロフィール">
           <div class="sidebar-card">
             <h3>公式ビジュアル</h3>
-            <div class="portrait-frame is-full-card">
-              <img src="/images/characters/mimiko.webp" alt="自撮り棒を持つミミコ — 無限大ANANTA 公式キャラクターカード（Naked Rain Studio / NetEase Games）" width="674" height="1199" fetchpriority="high" decoding="async" style="--mobile-pos: 50% 24%;">
+                        <div class="portrait-frame is-official-contain">
+              <img src="/assets/images/characters/official/mimiko-official-art.jpg" alt="ミミコ — 公式キャラクター立ち絵（全身）" fetchpriority="high" decoding="async" width="1000" height="1779">
             </div>
 
             <h3>プロフィール</h3>
@@ -314,6 +313,8 @@
               </div>
             </div>
           </div>
+
+          <section class="sidebar-card cs-panel" id="cs-panel" data-char-slug="mimiko" data-locale="ja" aria-labelledby="cs-panel-heading"></section>
         </aside>
       </div>
 
@@ -430,5 +431,7 @@
     </div>
   </footer>
   <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/characters/char-stats.js?v=20270101-cs1" defer></script>
+  <script src="/assets/characters/char-portrait.js?v=20270101-port1" defer></script>
 </body>
 </html>

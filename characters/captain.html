@@ -14,7 +14,7 @@
   <link rel="icon" href="../favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
-  <link rel="preload" as="image" href="../images/characters/captain.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/characters/official/captain-chenxiu-art.jpg" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
@@ -138,7 +138,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="characters.css">
+  <link rel="stylesheet" href="characters.css?v=20270101-port1">
   <link rel="stylesheet" href="../assets/search/search.css?v=20270101-nosub1">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -306,7 +306,6 @@
               </div>
             </div>
           </article>
-
           <article class="content-card" id="sec-gallery">
             <div class="content-card-head">
               <h2>4. Official Gallery</h2>
@@ -466,21 +465,48 @@
               <li><a class="inline-link" href="../news/ps5-8-minute-gameplay-overview.html">8-Minute Overview Breakdown (2026-12-08)</a></li>
               <li><a class="inline-link" href="https://www.anantagame.com/news/banner/20250924/41405_1261256.html" target="_blank" rel="noopener noreferrer">ANANTA | Gameplay Video (2025-09-25) ↗</a></li>
               <li><a class="inline-link" href="https://www.anantagame.com/news/banner/20250923/41405_1260743.html" target="_blank" rel="noopener noreferrer">ANANTA | Gameplay Trailer (2025-09-23) ↗</a></li>
+                          <li><a class="inline-link" href="/assets/images/characters/official/captain-rel-chart-2026-12-31.jpg" target="_blank" rel="noopener noreferrer">Official Captain Relationship Chart — 2026-12-31 (Original Image) ↗</a></li>
             </ul>
           </article>
         </div>
         <aside class="guide-sidebar" aria-label="Character profile">
           <div class="sidebar-card">
             <h3>Character Portrait</h3>
-            <div class="portrait-frame">
-              <img src="../images/characters/captain.webp" alt="Captain — Official ANANTA Portrait" fetchpriority="high" decoding="async" width="800" height="500">
+                                    <div class="pc-carousel" id="portrait-carousel" data-portrait-carousel tabindex="0" aria-label="Choose Captain form">
+              <div class="pc-stage">
+                <div class="pc-slide is-active" data-label="Chenxiu (Male)" aria-hidden="false">
+                  <img src="/assets/images/characters/official/captain-chenxiu-art.jpg" alt="Captain — Male Form (Chenxiu) Official Character Artwork" fetchpriority="high" decoding="async" width="1000" height="1779">
+                </div>
+                <div class="pc-slide" data-label="Zhaozhao (Female)" aria-hidden="true">
+                  <img src="/assets/images/characters/official/captain-zhaozhao-art.jpg" alt="Captain — Female Form (Zhaozhao) Official Character Artwork" loading="lazy" decoding="async" width="1000" height="1779">
+                </div>
+              </div>
+              <button type="button" class="pc-arrow pc-prev" aria-label="Previous portrait" title="Previous portrait">&#8249;</button>
+              <button type="button" class="pc-arrow pc-next" aria-label="Next portrait" title="Next portrait">&#8250;</button>
+              <div class="pc-bar">
+                <span class="pc-form-label">Chenxiu (Male)</span>
+                <div class="pc-dots" role="tablist" aria-label="Choose Captain form">
+                  <button type="button" class="pc-dot is-active" role="tab" aria-selected="true" aria-label="Chenxiu (Male)" title="Chenxiu (Male)"></button>
+                  <button type="button" class="pc-dot" role="tab" aria-selected="false" aria-label="Zhaozhao (Female)" title="Zhaozhao (Female)"></button>
+                </div>
+              </div>
             </div>
+
+            
 
             <h3>Character Profile</h3>
             <div class="profile-table">
               <div class="profile-row">
                 <span class="k">Official Name</span>
-                <strong class="v">Captain (Chenxiu &amp; Zhaozhao)</strong>
+                <strong class="v">Captain (Chenxiu / Zhaozhao)</strong>
+              </div>
+              <div class="profile-row">
+                <span class="k">Age</span>
+                <strong class="v">21</strong>
+              </div>
+              <div class="profile-row">
+                <span class="k">Birthplace</span>
+                <strong class="v">Chongxiao</strong>
               </div>
               <div class="profile-row">
                 <span class="k">Playable Status</span>
@@ -500,6 +526,8 @@
               </div>
             </div>
           </div>
+
+          <section class="sidebar-card cs-panel" id="cs-panel" data-char-slug="captain" data-locale="en" aria-labelledby="cs-panel-heading"></section>
         </aside>
       </div>
 
@@ -633,5 +661,7 @@
     </div>
   </footer>
   <script src="../assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/characters/char-stats.js?v=20270101-cs1" defer></script>
+  <script src="/assets/characters/char-portrait.js?v=20270101-port1" defer></script>
 </body>
 </html>

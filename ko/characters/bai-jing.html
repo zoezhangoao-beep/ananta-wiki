@@ -14,7 +14,7 @@
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/images/characters/bai-jing.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/characters/official/bai-jing-official-art.jpg" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ko_KR">
@@ -122,7 +122,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/characters/characters.css">
+  <link rel="stylesheet" href="/characters/characters.css?v=20270101-port1">
   <link rel="stylesheet" href="/assets/search/search.css?v=20270101-nosub1">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -271,7 +271,6 @@
               <li><strong>라이벌(“한때의 절친, 지금은 숙적.”):</strong> 실루엣 2명 (상세 정보는 현재 미공개 상태입니다).</li>
             </ul>
           </article>
-
           <article class="content-card" id="sec-faq">
             <div class="content-card-head">
               <h2>3. 자주 묻는 질문 (FAQ)</h2>
@@ -287,8 +286,8 @@
         <aside class="guide-sidebar" aria-label="캐릭터 프로필">
           <div class="sidebar-card">
             <h3>공식 비주얼</h3>
-            <div class="portrait-frame is-full-card">
-              <img src="/images/characters/bai-jing.webp" alt="중소의 백경 — 무한대 ANANTA 공식 캐릭터 카드 (Naked Rain Studio / NetEase Games)" width="674" height="1199" fetchpriority="high" decoding="async" style="--mobile-pos: 50% 16%;">
+                        <div class="portrait-frame is-official-contain">
+              <img src="/assets/images/characters/official/bai-jing-official-art.jpg" alt="백정 — 공식 캐릭터 일러스트 (전신)" fetchpriority="high" decoding="async" width="1000" height="1779">
             </div>
 
             <h3>프로필</h3>
@@ -315,6 +314,8 @@
               </div>
             </div>
           </div>
+
+          <section class="sidebar-card cs-panel" id="cs-panel" data-char-slug="bai-jing" data-locale="ko" aria-labelledby="cs-panel-heading"></section>
         </aside>
       </div>
 
@@ -431,5 +432,7 @@
     </div>
   </footer>
   <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/characters/char-stats.js?v=20270101-cs1" defer></script>
+  <script src="/assets/characters/char-portrait.js?v=20270101-port1" defer></script>
 </body>
 </html>

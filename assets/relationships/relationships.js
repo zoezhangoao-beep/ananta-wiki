@@ -28,7 +28,7 @@
       charJump: "Jump to Character...",
       relTypesBtn: (on, total) => `Relation Types ${on}/${total}`,
       ring2Btn: (n, on) => (on ? `Hide 2nd Ring` : `2nd Ring +${n}`),
-      mentionedBtn: (on) => (on ? "Hide Mentioned NPCs" : "+ Mentioned NPCs (3)"),
+      mentionedBtn: (on, n = 0) => (on ? "Hide Chart / Mentioned" : `+ Chart / Mentioned (${n})`),
       resetNodes: "Reset Layout",
       backOverview: "← Back to Full Network",
       egoBanner: (name, deg) => `Centered on ${name} · ${deg} direct links`,
@@ -77,7 +77,7 @@
       charJump: "キャラを選択...",
       relTypesBtn: (on, total) => `関係タイプ ${on}/${total}`,
       ring2Btn: (n, on) => (on ? `2次接続を隠す` : `2次接続 +${n}`),
-      mentionedBtn: (on) => (on ? "言及人物を隠す" : "+ 言及人物 (3)"),
+      mentionedBtn: (on, n = 0) => (on ? "相関図・言及人物を隠す" : `+ 相関図・言及 (${n})`),
       resetNodes: "配置をリセット",
       backOverview: "← 全体ネットワークに戻る",
       egoBanner: (name, deg) => `${name} を中心に表示 · 直接関連 ${deg}件`,
@@ -126,7 +126,7 @@
       charJump: "캐릭터 이동...",
       relTypesBtn: (on, total) => `관계 유형 ${on}/${total}`,
       ring2Btn: (n, on) => (on ? `2차 연결 숨기기` : `2차 연결 +${n}`),
-      mentionedBtn: (on) => (on ? "언급 인물 숨기기" : "+ 언급 인물 (3)"),
+      mentionedBtn: (on, n = 0) => (on ? "관계도·언급 인물 숨기기" : `+ 관계도·언급 (${n})`),
       resetNodes: "배치 초기화",
       backOverview: "← 전체 관계도로 돌아가기",
       egoBanner: (name, deg) => `${name} 중심 보기 · 직접 연결 ${deg}건`,
@@ -175,7 +175,7 @@
       charJump: "快速定位角色...",
       relTypesBtn: (on, total) => `關係類型 ${on}/${total}`,
       ring2Btn: (n, on) => (on ? `隱藏二層節點` : `二層關聯 +${n}`),
-      mentionedBtn: (on) => (on ? "隱藏提及人物" : "+ 提及人物 (3)"),
+      mentionedBtn: (on, n = 0) => (on ? "隱藏輕量／提及人物" : `+ 輕量／提及 (${n})`),
       resetNodes: "重設節點位置",
       backOverview: "← 返回全景關係圖",
       egoBanner: (name, deg) => `以 ${name} 為中心 · 直接關聯 ${deg} 筆`,
@@ -746,9 +746,10 @@
     }
 
     if (mentionedBtn) {
+      const hiddenCnt = d.nodes.filter((n) => !n.defaultVisible).length;
       mentionedBtn.classList.toggle("is-on", state.showMentioned);
       mentionedBtn.setAttribute("aria-pressed", String(state.showMentioned));
-      mentionedBtn.textContent = t.mentionedBtn(state.showMentioned);
+      mentionedBtn.textContent = t.mentionedBtn(state.showMentioned, hiddenCnt);
     }
 
     if (resetNodesBtn) {
@@ -1616,18 +1617,22 @@
   function populateControls() {
     const d = state.data;
 
-    // Custom dark Organization Filter dropdown
+    // Custom dark Organization Filter dropdown (count includes toggleable lightweight/chart nodes)
     const orgItems = [
-      { value: "all", label: t.orgAll, dot: "#d8b879", count: d.nodes.filter((n) => n.defaultVisible).length },
+      { value: "all", label: t.orgAll, dot: "#d8b879", count: d.nodes.length },
       ...d.organizations.map((o) => ({
         value: o.id,
         label: pick(o.names),
-        dot: o.color,
-        count: d.nodes.filter((n) => n.defaultVisible && (n.factions || []).includes(o.id)).length,
+        dot: o.color || "#d8b879",
+        count: d.nodes.filter((n) => (n.factions || []).includes(o.id)).length,
       })),
     ];
     orgDdApi = createCustomDropdown(orgDd, orgItems, state.orgFilter, (val) => {
       state.orgFilter = val;
+      if (val !== "all") {
+        const hasHidden = d.nodes.some((n) => !n.defaultVisible && (n.factions || []).includes(val));
+        if (hasHidden) state.showMentioned = true;
+      }
       state.selectedId = null;
       state.selectedEdgeId = null;
       state.hoveredId = null;
@@ -1638,17 +1643,15 @@
       fitView(true);
     });
 
-    // Custom dark Character Jump dropdown
+    // Custom dark Character Jump dropdown (Wiki profile characters first, then lightweight chart nodes)
     const charItems = [
       { value: "", label: t.charJump },
-      ...d.nodes
-        .filter((n) => n.defaultVisible)
-        .map((n) => ({
-          value: n.id,
-          label: pick(n.fullNames || n.names),
-          avatar: n.avatar,
-          crop: n.crop || "50% 18%",
-        })),
+      ...d.nodes.map((n) => ({
+        value: n.id,
+        label: pick(n.fullNames || n.names),
+        avatar: n.avatar,
+        crop: n.crop || "50% 18%",
+      })),
     ];
     charDdApi = createCustomDropdown(charDd, charItems, "", (val) => {
       if (!val) return;
@@ -1755,6 +1758,7 @@
     mentionedBtn?.addEventListener("click", () => {
       state.showMentioned = !state.showMentioned;
       render();
+      fitView(true);
     });
 
     resetNodesBtn?.addEventListener("click", () => {

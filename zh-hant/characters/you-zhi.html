@@ -14,7 +14,7 @@
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/images/characters/you-zhi.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/characters/official/you-zhi-official-art.jpg" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:title" content="柚枝 — ANANTA 官方角色介紹 | ANANTA Wiki">
@@ -127,7 +127,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/characters/characters.css">
+  <link rel="stylesheet" href="/characters/characters.css?v=20270101-port1">
   <link rel="stylesheet" href="/assets/search/search.css?v=20270101-nosub1">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -279,7 +279,6 @@
               <li><strong>關聯頁面：</strong><a class="inline-link" href="/zh-hant/characters/relationships/">角色關係圖譜</a> · <a class="inline-link" href="/zh-hant/locations/#cities">地圖與地點</a> · <a class="inline-link" href="/zh-hant/worldview/">世界觀與設定</a>。</li>
             </ul>
           </article>
-
           <article class="content-card" id="sec-faq">
             <div class="content-card-head">
               <h2>3. 角色常見問題（FAQ）</h2>
@@ -308,8 +307,8 @@
         <aside class="guide-sidebar" aria-label="角色檔案">
           <div class="sidebar-card">
             <h3>官方角色卡</h3>
-            <div class="portrait-frame is-full-card">
-              <img src="/images/characters/you-zhi.webp" alt="柚枝 — 《無限大 ANANTA》官方角色卡（Naked Rain Studio / NetEase Games）" width="960" height="960" fetchpriority="high" decoding="async" style="--mobile-pos: 46% 18%;">
+                        <div class="portrait-frame is-official-contain">
+              <img src="/assets/images/characters/official/you-zhi-official-art.jpg" alt="柚枝 — 官方全身角色立繪" fetchpriority="high" decoding="async" width="1000" height="1779">
             </div>
 
             <h3>角色檔案</h3>
@@ -340,6 +339,8 @@
               </div>
             </div>
           </div>
+
+          <section class="sidebar-card cs-panel" id="cs-panel" data-char-slug="you-zhi" data-locale="zh-hant" aria-labelledby="cs-panel-heading"></section>
         </aside>
       </div>
 
@@ -473,5 +474,7 @@
     </div>
   </footer>
   <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/characters/char-stats.js?v=20270101-cs1" defer></script>
+  <script src="/assets/characters/char-portrait.js?v=20270101-port1" defer></script>
 </body>
 </html>

@@ -14,7 +14,7 @@
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/images/characters/captain.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/characters/official/captain-chenxiu-art.jpg" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ko_KR">
@@ -144,7 +144,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/characters/characters.css">
+  <link rel="stylesheet" href="/characters/characters.css?v=20270101-port1">
   <link rel="stylesheet" href="/assets/search/search.css?v=20270101-nosub1">
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
@@ -324,7 +324,6 @@
               </div>
             </div>
           </article>
-
           <article class="content-card" id="sec-gallery">
             <div class="content-card-head">
               <h2>4. 공식 갤러리</h2>
@@ -487,6 +486,7 @@
               <li><a class="inline-link" href="/ko/news/ps5-8-minute-gameplay-overview.html">8분 게임 소개 영상 정리 (2026-12-08)</a></li>
               <li><a class="inline-link" href="https://www.anantagame.com/news/banner/20250924/41405_1261256.html" target="_blank" rel="noopener noreferrer">ANANTA 게임플레이 영상 발표 (2025-09-25) ↗</a></li>
               <li><a class="inline-link" href="https://www.anantagame.com/news/banner/20250923/41405_1260743.html" target="_blank" rel="noopener noreferrer">ANANTA 게임플레이 트레일러 발표 (2025-09-23) ↗</a></li>
+                          <li><a class="inline-link" href="/assets/images/characters/official/captain-rel-chart-2026-12-31.jpg" target="_blank" rel="noopener noreferrer">캡틴 공식 관계도 (2026-12-31 · 원본) ↗</a></li>
             </ul>
           </article>
         </div>
@@ -494,15 +494,39 @@
         <aside class="guide-sidebar" aria-label="캐릭터 프로필">
           <div class="sidebar-card">
             <h3>공식 비주얼</h3>
-            <div class="portrait-frame">
-              <img src="/images/characters/captain.webp" alt="무한대 ANANTA 캡틴 공식 포트레이트" fetchpriority="high" decoding="async" width="800" height="500">
+                        <div class="pc-carousel" id="portrait-carousel" data-portrait-carousel tabindex="0" aria-label="캡틴 형태 선택">
+              <div class="pc-stage">
+                <div class="pc-slide is-active" data-label="Chenxiu (남성 형태)" aria-hidden="false">
+                  <img src="/assets/images/characters/official/captain-chenxiu-art.jpg" alt="캡틴 남성 형태 (Chenxiu) 공식 캐릭터 일러스트" fetchpriority="high" decoding="async" width="1000" height="1779">
+                </div>
+                <div class="pc-slide" data-label="Zhaozhao (여성 형태)" aria-hidden="true">
+                  <img src="/assets/images/characters/official/captain-zhaozhao-art.jpg" alt="캡틴 여성 형태 (Zhaozhao) 공식 캐릭터 일러스트" loading="lazy" decoding="async" width="1000" height="1779">
+                </div>
+              </div>
+              <button type="button" class="pc-arrow pc-prev" aria-label="이전 일러스트" title="이전 일러스트">&#8249;</button>
+              <button type="button" class="pc-arrow pc-next" aria-label="다음 일러스트" title="다음 일러스트">&#8250;</button>
+              <div class="pc-bar">
+                <span class="pc-form-label">Chenxiu (남성 형태)</span>
+                <div class="pc-dots" role="tablist" aria-label="캡틴 형태 선택">
+                  <button type="button" class="pc-dot is-active" role="tab" aria-selected="true" aria-label="Chenxiu (남성 형태)" title="Chenxiu (남성 형태)"></button>
+                  <button type="button" class="pc-dot" role="tab" aria-selected="false" aria-label="Zhaozhao (여성 형태)" title="Zhaozhao (여성 형태)"></button>
+                </div>
+              </div>
             </div>
 
             <h3>프로필</h3>
             <div class="profile-table">
               <div class="profile-row">
                 <span class="k">공식명</span>
-                <strong class="v">캡틴 (Captain)</strong>
+                <strong class="v">캡틴 (Chenxiu / Zhaozhao)</strong>
+              </div>
+              <div class="profile-row">
+                <span class="k">나이</span>
+                <strong class="v">21세</strong>
+              </div>
+              <div class="profile-row">
+                <span class="k">출신지</span>
+                <strong class="v">중소</strong>
               </div>
               <div class="profile-row">
                 <span class="k">플레이 가능 여부</span>
@@ -522,6 +546,8 @@
               </div>
             </div>
           </div>
+
+          <section class="sidebar-card cs-panel" id="cs-panel" data-char-slug="captain" data-locale="ko" aria-labelledby="cs-panel-heading"></section>
         </aside>
       </div>
 
@@ -640,5 +666,7 @@
     </div>
   </footer>
   <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/characters/char-stats.js?v=20270101-cs1" defer></script>
+  <script src="/assets/characters/char-portrait.js?v=20270101-port1" defer></script>
 </body>
 </html>

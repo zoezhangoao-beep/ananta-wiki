@@ -1,0 +1,219 @@
+{
+    "schemaVersion":  "1.0.0",
+    "updatedAt":  "2027-01-01",
+    "channel":  "https://www.youtube.com/@Ananta_Game/posts",
+    "note":  "All images sourced directly from official ANANTA (@Ananta_Game) YouTube Community Posts at original =s0 resolution, then resized proportionally for web delivery (no cropping, no AI upscaling, no third-party wiki edits). Bansy does not have a dedicated official YouTube character post yet as of 2027-01-01.",
+    "totalAssets":  19,
+    "totalMB":  5.12,
+    "assets":  [
+                   {
+                       "character":  "captain",
+                       "label":  "Captain (Chenxiu)",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/Ugkxpme8SFbt_UHzQZw39v7-X5gh4vB6ve8-",
+                       "publishedDate":  "2026-12-31",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/captain-chenxiu-art.jpg",
+                       "bytes":  264545
+                   },
+                   {
+                       "character":  "captain",
+                       "label":  "Captain (Zhaozhao)",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/Ugkxpme8SFbt_UHzQZw39v7-X5gh4vB6ve8-",
+                       "publishedDate":  "2026-12-31",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/captain-zhaozhao-art.jpg",
+                       "bytes":  258952
+                   },
+                   {
+                       "character":  "captain",
+                       "label":  "Captain Relationship Chart",
+                       "category":  "Official Relationship Chart",
+                       "officialPostUrl":  "https://www.youtube.com/post/Ugkxpme8SFbt_UHzQZw39v7-X5gh4vB6ve8-",
+                       "publishedDate":  "2026-12-31",
+                       "originalResolution":  "2880x3840",
+                       "webResolution":  "1200x1600",
+                       "localPath":  "/assets/images/characters/official/captain-rel-chart-2026-12-31.jpg",
+                       "bytes":  348709
+                   },
+                   {
+                       "character":  "shi-ye",
+                       "label":  "Shi Ye",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxpUryyupBXtny34C4o7wRTbY7RNVnFiNu",
+                       "publishedDate":  "2027-01-01",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/shi-ye-official-art.jpg",
+                       "bytes":  234360
+                   },
+                   {
+                       "character":  "shi-ye",
+                       "label":  "Shi Ye Birthday 2027",
+                       "category":  "Official Promotional Illustration",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxJoog_O2r53Sw6gmI6gf2bRQ6R1b5lbGQ",
+                       "publishedDate":  "2027-01-01",
+                       "originalResolution":  "3000x4000",
+                       "webResolution":  "1080x1440",
+                       "localPath":  "/assets/images/characters/official/shi-ye-birthday-2027.jpg",
+                       "bytes":  231524
+                   },
+                   {
+                       "character":  "shi-ye",
+                       "label":  "Shi Ye Relationship Chart",
+                       "category":  "Official Relationship Chart",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxpUryyupBXtny34C4o7wRTbY7RNVnFiNu",
+                       "publishedDate":  "2027-01-01",
+                       "originalResolution":  "2160x3840",
+                       "webResolution":  "1080x1920",
+                       "localPath":  "/assets/images/characters/official/shi-ye-rel-chart.jpg",
+                       "bytes":  242463
+                   },
+                   {
+                       "character":  "richie",
+                       "label":  "Richie",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxaHTw3SDlnTlHfr0LKKpFKPcW5nUuw4kf",
+                       "publishedDate":  "2026-12 (3w ago)",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/richie-official-art.jpg",
+                       "bytes":  304072
+                   },
+                   {
+                       "character":  "taffy",
+                       "label":  "Taffy",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxdUfcg0Jpv0WxBAMTpfEKkPkOvNhLFrDI",
+                       "publishedDate":  "2026-12 (3w ago)",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/taffy-official-art.jpg",
+                       "bytes":  299317
+                   },
+                   {
+                       "character":  "seymour",
+                       "label":  "Seymour",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/Ugkx1k2AWBYve7vXK6qh74YwA9EKcm-oHAU3",
+                       "publishedDate":  "2026-12 (3w ago)",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/seymour-official-art.jpg",
+                       "bytes":  302682
+                   },
+                   {
+                       "character":  "yinglong",
+                       "label":  "Wei Yinglong",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/Ugkx4tv9nVCcEARlnf2_IF1ahhlodT0cB9Gy",
+                       "publishedDate":  "2026-12-25",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/yinglong-official-art.jpg",
+                       "bytes":  285823
+                   },
+                   {
+                       "character":  "fang-ye",
+                       "label":  "Fang Ye",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxIX2gxM1iMFtCGeLJWfEd1HISIPGNBdX_",
+                       "publishedDate":  "2026-12-28",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/fang-ye-official-art.jpg",
+                       "bytes":  269033
+                   },
+                   {
+                       "character":  "you-zhi",
+                       "label":  "You Zhi",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxkrXHIL3Q9GtVb6KjZtwUYZBZNgbgyMQO",
+                       "publishedDate":  "2026-12-29",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/you-zhi-official-art.jpg",
+                       "bytes":  252999
+                   },
+                   {
+                       "character":  "bai-jing",
+                       "label":  "Bai Jing",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxdzGw--F1tDNS7RK_qiozqdSKo_c_FnhL",
+                       "publishedDate":  "2026-12-24",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/bai-jing-official-art.jpg",
+                       "bytes":  284373
+                   },
+                   {
+                       "character":  "cheng-niang",
+                       "label":  "Cheng Niang",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxMzXMGpRelSj4zAEuNpRY5sbb6i2HyX-6",
+                       "publishedDate":  "2026-12-30",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/cheng-niang-official-art.jpg",
+                       "bytes":  301757
+                   },
+                   {
+                       "character":  "lykaia",
+                       "label":  "Lykaia",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/Ugkx_IX44tqB3Oxw44WmaA8k2S69h2jGZWU8",
+                       "publishedDate":  "2026-12-23",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/lykaia-official-art.jpg",
+                       "bytes":  305374
+                   },
+                   {
+                       "character":  "mechanika",
+                       "label":  "Mechanika",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxUZc2MatU7rSspR8wcH41KDZc5eR-sVWP",
+                       "publishedDate":  "2026-12 (2w ago)",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/mechanika-official-art.jpg",
+                       "bytes":  282022
+                   },
+                   {
+                       "character":  "mimiko",
+                       "label":  "Mimiko",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/UgkxL2VWemYIn1emy_DLrnd8EHgD6Dmy87ia",
+                       "publishedDate":  "2026-12 (2w ago)",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/mimiko-official-art.jpg",
+                       "bytes":  325835
+                   },
+                   {
+                       "character":  "ringo",
+                       "label":  "Ringo",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/Ugkx4Hb26ukvURJhcqk23OR-dYVOzSwbteoQ",
+                       "publishedDate":  "2026-12 (2w ago)",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/ringo-official-art.jpg",
+                       "bytes":  256054
+                   },
+                   {
+                       "character":  "alan",
+                       "label":  "Alan",
+                       "category":  "Official Character Artwork",
+                       "officialPostUrl":  "https://www.youtube.com/post/Ugkx2HfL7Mt2-O2icIx23HtFWUrmG5DI0SvB",
+                       "publishedDate":  "2026-12-21",
+                       "originalResolution":  "2500x4448",
+                       "webResolution":  "1000x1779",
+                       "localPath":  "/assets/images/characters/official/alan-official-art.jpg",
+                       "bytes":  322816
+                   }
+               ]
+}

@@ -14,7 +14,7 @@
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/images/characters/taffy.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/characters/official/taffy-official-art.jpg" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ko_KR">
@@ -130,7 +130,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/characters/characters.css">
+  <link rel="stylesheet" href="/characters/characters.css?v=20270101-port1">
   <link rel="stylesheet" href="/assets/search/search.css?v=20270101-nosub1">
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
@@ -315,7 +315,6 @@
               </div>
             </div>
           </article>
-
           <article class="content-card" id="sec-gallery">
             <div class="content-card-head">
               <h2>4. 공식 갤러리</h2>
@@ -386,8 +385,8 @@
         <aside class="guide-sidebar" aria-label="캐릭터 프로필">
           <div class="sidebar-card">
             <h3>공식 비주얼</h3>
-            <div class="portrait-frame">
-              <img src="/images/characters/taffy.webp" alt="무한대 ANANTA 타피 공식 포트레이트" fetchpriority="high" decoding="async" width="800" height="500">
+                        <div class="portrait-frame is-official-contain">
+              <img src="/assets/images/characters/official/taffy-official-art.jpg" alt="태피 — 공식 캐릭터 일러스트 (전신)" fetchpriority="high" decoding="async" width="1000" height="1779">
             </div>
 
             <h3>프로필</h3>
@@ -422,6 +421,8 @@
               </div>
             </div>
           </div>
+
+          <section class="sidebar-card cs-panel" id="cs-panel" data-char-slug="taffy" data-locale="ko" aria-labelledby="cs-panel-heading"></section>
         </aside>
       </div>
 
@@ -540,5 +541,7 @@
     </div>
   </footer>
   <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/characters/char-stats.js?v=20270101-cs1" defer></script>
+  <script src="/assets/characters/char-portrait.js?v=20270101-port1" defer></script>
 </body>
 </html>

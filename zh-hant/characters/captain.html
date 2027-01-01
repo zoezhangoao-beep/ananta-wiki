@@ -14,7 +14,7 @@
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/images/characters/captain.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/characters/official/captain-chenxiu-art.jpg" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:title" content="隊長（Captain｜辰宿與昭昭）— ANANTA 角色檔案">
@@ -135,7 +135,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/characters/characters.css">
+  <link rel="stylesheet" href="/characters/characters.css?v=20270101-port1">
   <link rel="stylesheet" href="/assets/search/search.css?v=20270101-nosub1">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NM16BHMZB"></script>
@@ -303,7 +303,6 @@
               </div>
             </div>
           </article>
-
           <article class="content-card" id="sec-gallery">
             <div class="content-card-head">
               <h2>4. 官方畫廊</h2>
@@ -464,14 +463,31 @@
               <li><a class="inline-link" href="/zh-hant/news/ps5-8-minute-gameplay-overview.html">8 分鐘總覽解析（2026-12-08）</a></li>
               <li><a class="inline-link" href="https://www.anantagame.com/news/banner/20250924/41405_1261256.html" target="_blank" rel="noopener noreferrer">ANANTA｜實機影片（2025-09-25） ↗</a></li>
               <li><a class="inline-link" href="https://www.anantagame.com/news/banner/20250923/41405_1260743.html" target="_blank" rel="noopener noreferrer">ANANTA｜實機預告（2025-09-23） ↗</a></li>
+                          <li><a class="inline-link" href="/assets/images/characters/official/captain-rel-chart-2026-12-31.jpg" target="_blank" rel="noopener noreferrer">隊長官方關係圖（2026-12-31 原圖） ↗</a></li>
             </ul>
           </article>
         </div>
         <aside class="guide-sidebar" aria-label="角色檔案">
           <div class="sidebar-card">
             <h3>角色立繪</h3>
-            <div class="portrait-frame">
-              <img src="/images/characters/captain.webp" alt="隊長（Captain） — 《無限大 ANANTA》官方肖像" fetchpriority="high" decoding="async" width="800" height="500">
+                        <div class="pc-carousel" id="portrait-carousel" data-portrait-carousel tabindex="0" aria-label="選擇隊長形態">
+              <div class="pc-stage">
+                <div class="pc-slide is-active" data-label="辰宿（男主形態）" aria-hidden="false">
+                  <img src="/assets/images/characters/official/captain-chenxiu-art.jpg" alt="隊長男性形態（Chenxiu／辰宿）官方角色立繪" fetchpriority="high" decoding="async" width="1000" height="1779">
+                </div>
+                <div class="pc-slide" data-label="昭昭（女主形態）" aria-hidden="true">
+                  <img src="/assets/images/characters/official/captain-zhaozhao-art.jpg" alt="隊長女性形態（Zhaozhao／昭昭）官方角色立繪" loading="lazy" decoding="async" width="1000" height="1779">
+                </div>
+              </div>
+              <button type="button" class="pc-arrow pc-prev" aria-label="上一張立繪" title="上一張立繪">&#8249;</button>
+              <button type="button" class="pc-arrow pc-next" aria-label="下一張立繪" title="下一張立繪">&#8250;</button>
+              <div class="pc-bar">
+                <span class="pc-form-label">辰宿（男主形態）</span>
+                <div class="pc-dots" role="tablist" aria-label="選擇隊長形態">
+                  <button type="button" class="pc-dot is-active" role="tab" aria-selected="true" aria-label="辰宿（男主形態）" title="辰宿（男主形態）"></button>
+                  <button type="button" class="pc-dot" role="tab" aria-selected="false" aria-label="昭昭（女主形態）" title="昭昭（女主形態）"></button>
+                </div>
+              </div>
             </div>
 
             <h3>角色檔案</h3>
@@ -479,6 +495,14 @@
               <div class="profile-row">
                 <span class="k">官方名稱</span>
                 <strong class="v">隊長（辰宿／昭昭）</strong>
+              </div>
+              <div class="profile-row">
+                <span class="k">年齡</span>
+                <strong class="v">21 歲</strong>
+              </div>
+              <div class="profile-row">
+                <span class="k">出生地</span>
+                <strong class="v">重霄</strong>
               </div>
               <div class="profile-row">
                 <span class="k">可操作狀態</span>
@@ -498,6 +522,8 @@
               </div>
             </div>
           </div>
+
+          <section class="sidebar-card cs-panel" id="cs-panel" data-char-slug="captain" data-locale="zh-hant" aria-labelledby="cs-panel-heading"></section>
         </aside>
       </div>
 
@@ -631,5 +657,7 @@
     </div>
   </footer>
   <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/characters/char-stats.js?v=20270101-cs1" defer></script>
+  <script src="/assets/characters/char-portrait.js?v=20270101-port1" defer></script>
 </body>
 </html>

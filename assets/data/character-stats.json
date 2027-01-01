@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2027-01-01",
+  "policy": "Official published values and verified in-game observations only. Internal datamined research figures are strictly excluded from public display until officially confirmed.",
+  "maxScales": {
+    "maxHp": 1000,
+    "atk": 500,
+    "def": 100,
+    "psionicGauge": 150,
+    "citySkill": 100
+  },
+  "evidenceEnum": [
+    "official-published",
+    "in-game-observed",
+    "internal-research",
+    "unannounced"
+  ],
+  "characters": {
+    "captain": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "taffy": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "richie": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "seymour": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "shi-ye": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "yinglong": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "fang-ye": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "cheng-niang": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "you-zhi": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "bai-jing": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "lykaia": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "mechanika": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "garm": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "anonym": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "alan": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "ringo": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "mimiko": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    },
+    "hendrick": {
+      "evidenceStatus": "unannounced",
+      "sourceUrls": [],
+      "baseStats": { "maxHp": null, "atk": null, "def": null, "psionicGauge": null },
+      "levels": null,
+      "citySkills": { "strength": null, "agility": null, "stamina": null, "intelligence": null, "tech": null, "intuition": null }
+    }
+  }
+}

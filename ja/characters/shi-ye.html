@@ -14,7 +14,7 @@
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/images/characters/shi-ye.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/characters/official/shi-ye-official-art.jpg" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ja_JP">
@@ -143,7 +143,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/characters/characters.css">
+  <link rel="stylesheet" href="/characters/characters.css?v=20270101-port1">
   <link rel="stylesheet" href="/assets/search/search.css?v=20270101-nosub1">
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
@@ -329,7 +329,6 @@
               </div>
             </div>
           </article>
-
           <article class="content-card" id="sec-gallery">
             <div class="content-card-head">
               <h2>4. 公式ギャラリー</h2>
@@ -389,6 +388,8 @@
             </div>
             <ul class="fact-list">
               <li><a class="inline-link" href="https://www.anantagame.com/en/" target="_blank" rel="noopener noreferrer">ANANTA 英語公式サイト（anantagame.com/en/）↗</a></li>
+                          <li><a class="inline-link" href="/assets/images/characters/official/shi-ye-birthday-2027.jpg" target="_blank" rel="noopener noreferrer">時夜（Shi Ye）2027-01-01 公式誕生日イラスト ↗</a></li>
+              <li><a class="inline-link" href="/assets/images/characters/official/shi-ye-rel-chart.jpg" target="_blank" rel="noopener noreferrer">時夜（Shi Ye）公式相関図（2027-01-01） ↗</a></li>
             </ul>
           </article>
         </div>
@@ -396,8 +397,8 @@
         <aside class="guide-sidebar" aria-label="キャラクタープロフィール">
           <div class="sidebar-card">
             <h3>公式ビジュアル</h3>
-            <div class="portrait-frame">
-              <img src="/images/characters/shi-ye.webp" alt="無限大ANANTA SHIYE 公式ポートレート" fetchpriority="high" decoding="async" width="960" height="540">
+                        <div class="portrait-frame is-official-contain">
+              <img src="/assets/images/characters/official/shi-ye-official-art.jpg" alt="時夜 — 公式キャラクター立ち絵（全身）" fetchpriority="high" decoding="async" width="1000" height="1779">
             </div>
 
             <h3>プロフィール</h3>
@@ -405,6 +406,14 @@
               <div class="profile-row">
                 <span class="k">公式名</span>
                 <strong class="v">SHIYE（時夜）</strong>
+              </div>
+              <div class="profile-row">
+                <span class="k">年齢／誕生日</span>
+                <strong class="v">22歳 · 1月1日</strong>
+              </div>
+              <div class="profile-row">
+                <span class="k">出身地</span>
+                <strong class="v">重霄</strong>
               </div>
               <div class="profile-row">
                 <span class="k">役割</span>
@@ -416,6 +425,8 @@
               </div>
             </div>
           </div>
+
+          <section class="sidebar-card cs-panel" id="cs-panel" data-char-slug="shi-ye" data-locale="ja" aria-labelledby="cs-panel-heading"></section>
         </aside>
       </div>
 
@@ -534,5 +545,7 @@
     </div>
   </footer>
   <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/characters/char-stats.js?v=20270101-cs1" defer></script>
+  <script src="/assets/characters/char-portrait.js?v=20270101-port1" defer></script>
 </body>
 </html>

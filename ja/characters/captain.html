@@ -14,7 +14,7 @@
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/images/characters/captain.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/characters/official/captain-chenxiu-art.jpg" fetchpriority="high">
   <meta property="og:site_name" content="ANANTA Wiki">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ja_JP">
@@ -144,7 +144,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/characters/characters.css">
+  <link rel="stylesheet" href="/characters/characters.css?v=20270101-port1">
   <link rel="stylesheet" href="/assets/search/search.css?v=20270101-nosub1">
   <style>
     .navbar nav.primary-nav .nav-dropdown { background: #15161a; }
@@ -323,7 +323,6 @@
               </div>
             </div>
           </article>
-
           <article class="content-card" id="sec-gallery">
             <div class="content-card-head">
               <h2>4. 公式ギャラリー</h2>
@@ -478,6 +477,7 @@
               <li><a class="inline-link" href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" target="_blank" rel="noopener noreferrer">PlayStation.Blog（2026-12-07） ↗</a></li>
               <li><a class="inline-link" href="https://www.anantagame.com/news/banner/20250924/41405_1261256.html" target="_blank" rel="noopener noreferrer">ANANTA ゲームプレイ映像発表（2025-09-25） ↗</a></li>
               <li><a class="inline-link" href="https://www.anantagame.com/news/banner/20250923/41405_1260743.html" target="_blank" rel="noopener noreferrer">ANANTA ゲームプレイトレーラー発表（2025-09-23） ↗</a></li>
+                          <li><a class="inline-link" href="/assets/images/characters/official/captain-rel-chart-2026-12-31.jpg" target="_blank" rel="noopener noreferrer">キャプテン公式相関図（2026-12-31・原画） ↗</a></li>
             </ul>
           </article>
         </div>
@@ -485,15 +485,39 @@
         <aside class="guide-sidebar" aria-label="キャラクタープロフィール">
           <div class="sidebar-card">
             <h3>公式ビジュアル</h3>
-            <div class="portrait-frame">
-              <img src="/images/characters/captain.webp" alt="無限大ANANTA キャプテン 公式ポートレート" fetchpriority="high" decoding="async" width="800" height="500">
+                        <div class="pc-carousel" id="portrait-carousel" data-portrait-carousel tabindex="0" aria-label="キャプテンの形態を選択">
+              <div class="pc-stage">
+                <div class="pc-slide is-active" data-label="辰宿（男性形態）" aria-hidden="false">
+                  <img src="/assets/images/characters/official/captain-chenxiu-art.jpg" alt="キャプテン（男性形態：辰宿）公式キャラクター立ち絵" fetchpriority="high" decoding="async" width="1000" height="1779">
+                </div>
+                <div class="pc-slide" data-label="昭昭（女性形態）" aria-hidden="true">
+                  <img src="/assets/images/characters/official/captain-zhaozhao-art.jpg" alt="キャプテン（女性形態：昭昭）公式キャラクター立ち絵" loading="lazy" decoding="async" width="1000" height="1779">
+                </div>
+              </div>
+              <button type="button" class="pc-arrow pc-prev" aria-label="前の立ち絵" title="前の立ち絵">&#8249;</button>
+              <button type="button" class="pc-arrow pc-next" aria-label="次の立ち絵" title="次の立ち絵">&#8250;</button>
+              <div class="pc-bar">
+                <span class="pc-form-label">辰宿（男性形態）</span>
+                <div class="pc-dots" role="tablist" aria-label="キャプテンの形態を選択">
+                  <button type="button" class="pc-dot is-active" role="tab" aria-selected="true" aria-label="辰宿（男性形態）" title="辰宿（男性形態）"></button>
+                  <button type="button" class="pc-dot" role="tab" aria-selected="false" aria-label="昭昭（女性形態）" title="昭昭（女性形態）"></button>
+                </div>
+              </div>
             </div>
 
             <h3>プロフィール</h3>
             <div class="profile-table">
               <div class="profile-row">
                 <span class="k">公式名</span>
-                <strong class="v">キャプテン（辰宿・昭昭）</strong>
+                <strong class="v">キャプテン（辰宿／昭昭）</strong>
+              </div>
+              <div class="profile-row">
+                <span class="k">年齢</span>
+                <strong class="v">21歳</strong>
+              </div>
+              <div class="profile-row">
+                <span class="k">出身地</span>
+                <strong class="v">重霄</strong>
               </div>
               <div class="profile-row">
                 <span class="k">プレイアブル</span>
@@ -513,6 +537,8 @@
               </div>
             </div>
           </div>
+
+          <section class="sidebar-card cs-panel" id="cs-panel" data-char-slug="captain" data-locale="ja" aria-labelledby="cs-panel-heading"></section>
         </aside>
       </div>
 
@@ -631,5 +657,7 @@
     </div>
   </footer>
   <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/characters/char-stats.js?v=20270101-cs1" defer></script>
+  <script src="/assets/characters/char-portrait.js?v=20270101-port1" defer></script>
 </body>
 </html>
