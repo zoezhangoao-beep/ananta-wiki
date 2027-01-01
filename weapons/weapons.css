@@ -1793,7 +1793,13 @@ footer .footer-notice .footer-contact a:focus-visible {
 .is-k-energy     { --kc: #22d3ee; --kbg: rgba(34, 211, 238, 0.12);  --kbd: rgba(34, 211, 238, 0.36); }
 .is-k-ranged     { --kc: #60a5fa; --kbg: rgba(96, 165, 250, 0.12);  --kbd: rgba(96, 165, 250, 0.36); }
 .is-k-character  { --kc: #818cf8; --kbg: rgba(129, 140, 248, 0.12); --kbd: rgba(129, 140, 248, 0.34); }
-.is-k-neutral    { --kc: #9ca3af; --kbg: rgba(156, 163, 175, 0.10); --kbd: rgba(156, 163, 175, 0.28); }
+.is-k-currency     { --kc: #fbbf24; --kbg: rgba(251, 191, 36, 0.12);  --kbd: rgba(251, 191, 36, 0.36); }
+.is-k-consumables  { --kc: #34d399; --kbg: rgba(52, 211, 153, 0.12);  --kbd: rgba(52, 211, 153, 0.36); }
+.is-k-materials    { --kc: #fb923c; --kbg: rgba(251, 146, 60, 0.12);  --kbd: rgba(251, 146, 60, 0.36); }
+.is-k-upgrades     { --kc: #60a5fa; --kbg: rgba(96, 165, 250, 0.12);  --kbd: rgba(96, 165, 250, 0.36); }
+.is-k-collectibles { --kc: #f472b6; --kbg: rgba(244, 114, 182, 0.12); --kbd: rgba(244, 114, 182, 0.36); }
+.is-k-utility      { --kc: #2dd4bf; --kbg: rgba(45, 212, 191, 0.12);  --kbd: rgba(45, 212, 191, 0.36); }
+.is-k-neutral      { --kc: #9ca3af; --kbg: rgba(156, 163, 175, 0.10); --kbd: rgba(156, 163, 175, 0.28); }
 
 /* Toolbar inside Category 4 */
 .fra-toolbar {
