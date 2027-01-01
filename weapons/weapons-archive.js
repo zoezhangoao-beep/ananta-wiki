@@ -108,8 +108,9 @@
   }
 
   var PAGE_LANG = (document.documentElement.lang || "en").toLowerCase();
-  var HIDE_RAW_ZH = PAGE_LANG !== "zh-hant";
-  var GROUP_UNLOCALIZED = Boolean(cfg.groupUnlocalized && HIDE_RAW_ZH);
+  var TRUST_LOCALIZED = Boolean(cfg.trustLocalized);
+  var HIDE_RAW_ZH = TRUST_LOCALIZED ? false : (PAGE_LANG !== "zh-hant");
+  var GROUP_UNLOCALIZED = Boolean(cfg.groupUnlocalized && PAGE_LANG !== "zh-hant");
   var RAW_ZH_RE = /[\u4e00-\u9fff]/;
   var KANA_HANGUL_RE = /[\u3040-\u30ff\uac00-\ud7af]/;
 
@@ -337,6 +338,13 @@
   function openSummaryModal(sum, trigger) {
     var k = resolveColorGroup(sum);
     lastTrigger = trigger || null;
+    modal.classList.remove("is-gamecard");
+    var oldHero = modal.querySelector("#fra-modal-hero");
+    if (oldHero) oldHero.hidden = true;
+    var oldNav = modal.querySelector(".fra-modal-nav-group");
+    if (oldNav) oldNav.remove();
+    var headEl = modal.querySelector(".fra-modal-head");
+    if (headEl) headEl.classList.remove("has-hero");
     mIcon.textContent = "";
     var inner = buildThumb({ c: sum.c, st: sum.st, k: sum.k, img: "" }, "fra-modal-icon-inner");
     while (inner.firstChild) mIcon.appendChild(inner.firstChild);
@@ -543,13 +551,77 @@
     }
   }
 
+  var STAT_LABELS = {
+    en: {
+      rarity: "Rarity", atk: "ATK", spd: "Speed", poise: "Poise", range: "Range",
+      mag: "Magazine", dura: "Durability", chips: "Module Slots", enchant: "Enchantment Slots",
+      price: "Price", reload: "Reload", pen: "Armor Pen", wtype: "Weapon Type",
+      slot: "Module Slot", compat: "Applicable", brand: "Brand", class: "Class",
+      seats: "Seats", weight: "Weight", type: "Type", sell: "Tradeable",
+      compare: "Compare similar →", guide: "Combat Guide →",
+      guideHref: "/guides/combat-guide.html",
+    },
+    ja: {
+      rarity: "レア度", atk: "攻撃力", spd: "速度", poise: "体幹", range: "射程",
+      mag: "装弾数", dura: "耐久", chips: "モジュール枠", enchant: "付与枠",
+      price: "価格", reload: "リロード", pen: "装甲貫通", wtype: "装備種別",
+      slot: "モジュール枠", compat: "適合武器", brand: "ブランド", class: "車種",
+      seats: "定員", weight: "重量", type: "種別", sell: "取引",
+      compare: "同分類を比較 →", guide: "戦闘ガイド →",
+      guideHref: "/ja/guides/combat-guide.html",
+    },
+    ko: {
+      rarity: "등급", atk: "공격력", spd: "속도", poise: "자세", range: "사거리",
+      mag: "탄창", dura: "내구도", chips: "모듈 슬롯", enchant: "강화 슬롯",
+      price: "가격", reload: "재장전", pen: "방어 관통", wtype: "장비 유형",
+      slot: "모듈 슬롯", compat: "적용 무기", brand: "브랜드", class: "차종",
+      seats: "탑승 인원", weight: "중량", type: "유형", sell: "거래",
+      compare: "같은 분류 비교 →", guide: "전투 가이드 →",
+      guideHref: "/ko/guides/combat-guide.html",
+    },
+    "zh-hant": {
+      rarity: "稀有度", atk: "攻擊", spd: "速度", poise: "韌性", range: "射程",
+      mag: "彈匣", dura: "耐久度", chips: "模組槽", enchant: "附魔槽",
+      price: "價格", reload: "換彈", pen: "破甲", wtype: "裝備類型",
+      slot: "模組槽位", compat: "適用武器", brand: "品牌", class: "車型",
+      seats: "座位數", weight: "重量", type: "類型", sell: "交易狀態",
+      compare: "比較同類 →", guide: "戰鬥指南 →",
+      guideHref: "/zh-hant/guides/combat-guide.html",
+    },
+  };
+
+  function getStatDict() {
+    if (PAGE_LANG.indexOf("zh") === 0) return STAT_LABELS["zh-hant"];
+    if (PAGE_LANG.indexOf("ja") === 0) return STAT_LABELS.ja;
+    if (PAGE_LANG.indexOf("ko") === 0) return STAT_LABELS.ko;
+    return STAT_LABELS.en;
+  }
+
+  var EXPAND_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/></svg>';
+
   function openModal(rec, trigger) {
     var k = resolveColorGroup(rec);
     var stLabel = rec.st ? cleanCategoryText(rec.st) : (groupLabel(k) || catLabel(rec.c));
     var descTxt = cleanDescText(rec.d);
+    var effTxt = rec.eff ? cleanDescText(rec.eff) : "";
+    var SD = getStatDict();
     lastTrigger = trigger || null;
 
+    modal.classList.add("is-gamecard");
+
+    // Ensure clean inner wrapper around .fra-modal-head and #fra-modal-body
+    var innerWrap = modal.querySelector(".fra-modal-inner");
     var headEl = modal.querySelector(".fra-modal-head");
+    if (!innerWrap) {
+      innerWrap = document.createElement("div");
+      innerWrap.className = "fra-modal-inner";
+      if (headEl && headEl.parentNode) {
+        headEl.parentNode.insertBefore(innerWrap, headEl);
+        innerWrap.appendChild(headEl);
+        if (mBody) innerWrap.appendChild(mBody);
+      }
+    }
+
     var heroBtn = modal.querySelector("#fra-modal-hero");
     if (!heroBtn) {
       heroBtn = document.createElement("button");
@@ -558,32 +630,55 @@
       heroBtn.className = "fra-modal-hero";
       heroBtn.setAttribute("aria-label", "View larger image");
       heroBtn.hidden = true;
-      if (headEl && headEl.parentNode) {
-        headEl.parentNode.insertBefore(heroBtn, headEl);
-      }
+      modal.insertBefore(heroBtn, innerWrap);
     }
 
-    var imgUrl = rec.img ? (cfg.assetBase ? (cfg.assetBase + rec.img.replace(/^\//, "")) : rec.img) : "";
-    heroBtn.textContent = "";
-    if (imgUrl) {
+    // Build image list (supports multi-image gallery if rec.imgs is ever populated)
+    var rawImgs = Array.isArray(rec.imgs) && rec.imgs.length ? rec.imgs : (rec.img ? [rec.img] : []);
+    var imgUrls = rawImgs.map(function (u) { return cfg.assetBase ? (cfg.assetBase + u.replace(/^\//, "")) : u; });
+    var curIdx = 0;
+
+    function renderHero() {
+      heroBtn.textContent = "";
+      var oldNav = modal.querySelector(".fra-modal-nav-group");
+      if (oldNav) oldNav.remove();
+      if (!imgUrls.length) {
+        heroBtn.onclick = null;
+        heroBtn.hidden = true;
+        if (headEl) headEl.classList.remove("has-hero");
+        return;
+      }
+      var curUrl = imgUrls[curIdx];
       var hImg = document.createElement("img");
-      hImg.src = imgUrl;
+      hImg.src = curUrl;
       hImg.alt = safeName(rec.n);
       hImg.decoding = "async";
       var zHint = document.createElement("span");
-      zHint.className = "fra-modal-zoom-hint";
-      zHint.textContent = "⊕";
+      zHint.className = "fra-modal-expand-icon";
+      zHint.innerHTML = EXPAND_SVG;
       heroBtn.appendChild(hImg);
       heroBtn.appendChild(zHint);
-      heroBtn.onclick = function () { openLightbox(imgUrl, safeName(rec.n)); };
+      heroBtn.onclick = function () { openLightbox(curUrl, safeName(rec.n)); };
       heroBtn.hidden = false;
       if (headEl) headEl.classList.add("has-hero");
-    } else {
-      heroBtn.onclick = null;
-      heroBtn.hidden = true;
-      if (headEl) headEl.classList.remove("has-hero");
-    }
 
+      if (imgUrls.length > 1) {
+        var navG = document.createElement("div");
+        navG.className = "fra-modal-nav-group";
+        var prevB = document.createElement("button");
+        prevB.type = "button"; prevB.className = "fra-modal-nav-btn"; prevB.setAttribute("aria-label", "Previous image"); prevB.textContent = "‹";
+        var nextB = document.createElement("button");
+        nextB.type = "button"; nextB.className = "fra-modal-nav-btn"; nextB.setAttribute("aria-label", "Next image"); nextB.textContent = "›";
+        prevB.onclick = function (ev) { ev.stopPropagation(); curIdx = (curIdx - 1 + imgUrls.length) % imgUrls.length; renderHero(); };
+        nextB.onclick = function (ev) { ev.stopPropagation(); curIdx = (curIdx + 1) % imgUrls.length; renderHero(); };
+        navG.appendChild(prevB);
+        navG.appendChild(nextB);
+        modal.insertBefore(navG, heroBtn);
+      }
+    }
+    renderHero();
+
+    // Compact icon beside title when no hero image
     mIcon.textContent = "";
     var inner = buildThumb(rec, "fra-modal-icon-inner");
     while (inner.firstChild) mIcon.appendChild(inner.firstChild);
@@ -592,55 +687,89 @@
     mTitle.textContent = safeName(rec.n);
     mBody.textContent = "";
 
-    var chipRow = document.createElement("div");
-    chipRow.className = "fra-modal-catrow";
+    // Subtitle row: English original name + category pill + working "Compare similar →" button
+    var subRow = document.createElement("div");
+    subRow.className = "fra-modal-subrow";
+    var dispName = safeName(rec.n);
+    if (rec.en && rec.en !== dispName) {
+      var enSpan = document.createElement("span");
+      enSpan.className = "fra-modal-en";
+      enSpan.textContent = rec.en;
+      subRow.appendChild(enSpan);
+    }
     var chip = document.createElement("span");
     chip.className = "fra-card-cat is-k-" + k;
     chip.textContent = stLabel;
-    chipRow.appendChild(chip);
-    var catTxt = document.createElement("span");
-    catTxt.className = "fra-modal-cat-parent";
-    catTxt.textContent = catLabel(rec.c);
-    chipRow.appendChild(catTxt);
-    mBody.appendChild(chipRow);
+    subRow.appendChild(chip);
 
+    if (catsEl && rec.c) {
+      var targetPill = catsEl.querySelector('.fra-pill[data-cat="' + rec.c + '"]');
+      if (targetPill && !targetPill.hidden) {
+        var cmpBtn = document.createElement("button");
+        cmpBtn.type = "button";
+        cmpBtn.className = "fra-modal-inline-link";
+        cmpBtn.textContent = SD.compare;
+        cmpBtn.addEventListener("click", function () {
+          closeModal();
+          targetPill.click();
+          sec.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+        subRow.appendChild(cmpBtn);
+      }
+    }
+    mBody.appendChild(subRow);
+
+    // Special effect (if distinct from description)
+    if (effTxt && effTxt !== descTxt) {
+      var efP = document.createElement("p");
+      efP.className = "fra-modal-eff";
+      efP.textContent = effTxt;
+      mBody.appendChild(efP);
+    }
+
+    // Concise description
     if (descTxt) {
-      var dSec = document.createElement("div");
-      dSec.className = "fra-modal-section";
-      var dLbl = document.createElement("span");
-      dLbl.className = "fra-modal-label";
-      dLbl.textContent = L.descLabel || "Description";
       var dP = document.createElement("p");
       dP.className = "fra-modal-desc";
       dP.textContent = descTxt;
-      dSec.appendChild(dLbl);
-      dSec.appendChild(dP);
-      mBody.appendChild(dSec);
+      mBody.appendChild(dP);
     }
 
-    var safeAttrs = safeAttrsList(rec.a);
-
-    if (safeAttrs.length) {
-      var aSec = document.createElement("div");
-      aSec.className = "fra-modal-section";
-      var aLbl = document.createElement("span");
-      aLbl.className = "fra-modal-label";
-      aLbl.textContent = L.attrsLabel || "Details";
-      var tbl = document.createElement("table");
-      tbl.className = "fra-kv-table";
-      safeAttrs.forEach(function (pair) {
-        var tr = document.createElement("tr");
-        var th = document.createElement("th");
-        th.textContent = pair[0];
-        var td = document.createElement("td");
-        td.textContent = pair[1];
-        tr.appendChild(th);
-        tr.appendChild(td);
-        tbl.appendChild(tr);
+    // Boxed Multi-Column Stat Grid (ONLY real existing fields!)
+    var stats = Array.isArray(rec.stats) ? rec.stats : [];
+    if (stats.length) {
+      var sg = document.createElement("div");
+      sg.className = "fra-stat-grid";
+      stats.forEach(function (pair) {
+        var sk = pair[0];
+        var sv = pair[1];
+        if (sv === undefined || sv === null || String(sv).trim() === "") return;
+        var cell = document.createElement("div");
+        var isText = sk === "wtype" || sk === "slot" || sk === "compat" || sk === "brand" || sk === "class" || sk === "type" || sk === "sell";
+        cell.className = "fra-stat-cell" + (sk === "rarity" ? " is-rarity" : "") + (isText ? " is-text" : "");
+        var lbl = document.createElement("span");
+        lbl.className = "fra-stat-lbl";
+        lbl.textContent = SD[sk] || sk;
+        var val = document.createElement("span");
+        val.className = "fra-stat-val";
+        val.textContent = String(sv);
+        cell.appendChild(lbl);
+        cell.appendChild(val);
+        sg.appendChild(cell);
       });
-      aSec.appendChild(aLbl);
-      aSec.appendChild(tbl);
-      mBody.appendChild(aSec);
+      if (sg.children.length) mBody.appendChild(sg);
+    }
+
+    // Footer contextual link (only real working local guide links!)
+    var isCombatCat = /\/(weapons|modules)(-[a-z-]+)?\.json(\?|$)/i.test(catalogUrl);
+    if (isCombatCat && SD.guideHref) {
+      var fl = document.createElement("div");
+      fl.className = "fra-modal-footer-links";
+      var ga = document.createElement("a");
+      ga.href = SD.guideHref;
+      ga.textContent = SD.guide;
+      fl.appendChild(ga);
+      mBody.appendChild(fl);
     }
 
     backdrop.hidden = false;
