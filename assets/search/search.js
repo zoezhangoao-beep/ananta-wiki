@@ -849,6 +849,7 @@
     '/guides/combat-guide.html': '/ja/guides/combat-guide.html',
     '/guides/exploration-guide.html': '/ja/guides/exploration-guide.html',
     '/locations/': '/ja/locations/',
+    '/map/': '/ja/map/',
     '/weapons/': '/ja/weapons/',
     '/items/': '/ja/items/',
     '/missions/': '/ja/missions/',

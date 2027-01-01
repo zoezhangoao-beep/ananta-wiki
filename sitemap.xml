@@ -1713,4 +1713,36 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/weapons/combat-systems/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/weapons/combat-systems/"/>
   </url>
+  <url>
+    <loc>https://anantawiki.app/map/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/map/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/map/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/map/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/map/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ja/map/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/map/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/map/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/map/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/map/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/ko/map/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/map/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/map/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/map/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/map/"/>
+  </url>
+  <url>
+    <loc>https://anantawiki.app/zh-hant/map/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anantawiki.app/map/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/map/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/map/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anantawiki.app/map/"/>
+  </url>
 </urlset>

@@ -1669,5 +1669,13 @@
       "25m"
     ],
     "rank": 3
+  },
+  {
+    "title": "ANANTA Interactive Map",
+    "category": "Database",
+    "summary": "Interactive schematic map of Nova City and Chongxiao covering 36 official locations, category filters, alias search, favorites, and LocalStorage progress tracking.",
+    "url": "map/",
+    "keywords": ["interactive map", "map", "world map", "nova city", "chongxiao", "lingyun", "markers", "progress", "schematic"],
+    "rank": 1
   }
 ]
