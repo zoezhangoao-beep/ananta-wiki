@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css?v=1.9.4">
   <link rel="stylesheet" href="/assets/vendor/leaflet/MarkerCluster.css?v=1.5.3">
   <link rel="stylesheet" href="/assets/vendor/leaflet/MarkerCluster.Default.css?v=1.5.3">
-  <link rel="stylesheet" href="/assets/map/map.css?v=20270101-p1v2">
+  <link rel="stylesheet" href="/assets/map/map.css?v=20270101-rpanel1">
 </head>
 <body id="top">
 <header>
@@ -185,6 +185,10 @@
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="14" y2="12"/><line x1="4" y1="18" x2="10" y2="18"/></svg>
         </button>
 
+        <button type="button" class="am-toggle-right-fab" id="am-toggle-right-fab" aria-label="Wiki 패널 펼치기" title="Wiki 패널 펼치기" aria-expanded="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="11 18 5 12 11 6"/></svg>
+        </button>
+
         <button type="button" class="am-mobile-filter-fab" id="am-mobile-filter-fab" aria-label="Open filters">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="14" y2="12"/><line x1="4" y1="18" x2="10" y2="18"/></svg>
           <span data-i18n="filtersBtn">필터</span>
@@ -205,7 +209,9 @@
       <aside class="am-detail-panel" aria-label="Location details">
         <div class="am-detail-topbar">
           <span class="am-detail-topbar-title" id="am-detail-topbar-title">장소 상세</span>
-          <button type="button" class="am-detail-close" id="am-detail-close" aria-label="Close details">&times;</button>
+          <button type="button" class="am-detail-close" id="am-detail-close" aria-label="Wiki 패널 접기" title="Wiki 패널 접기" aria-expanded="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+          </button>
         </div>
         <div class="am-detail-scroll" id="am-detail-scroll"></div>
       </aside>
@@ -217,6 +223,6 @@
   <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
   <script src="/assets/vendor/leaflet/leaflet.js?v=1.9.4" defer></script>
   <script src="/assets/vendor/leaflet/leaflet.markercluster.js?v=1.5.3" defer></script>
-  <script src="/assets/map/map.js?v=20270101-hd" defer></script>
+  <script src="/assets/map/map.js?v=20270101-rpanel1" defer></script>
 </body>
 </html>

@@ -77,7 +77,10 @@
       sectionAliases: "Aliases / Original",
       openWiki: "Open in Locations Database →",
       noResults: "No matching POIs found on this map.",
-      shareCopied: "Copied!"
+      shareCopied: "Copied!",
+      collapseRight: "Collapse Wiki panel",
+      expandRight: "Expand Wiki panel",
+      closeSheet: "Close details"
     },
     ja: {
       filtersBtn: "絞り込み",
@@ -140,7 +143,10 @@
       sectionAliases: "別名・原語名",
       openWiki: "マップ・都市データベースで見る →",
       noResults: "一致する地点が見つかりません。",
-      shareCopied: "コピー済"
+      shareCopied: "コピー済",
+      collapseRight: "Wikiパネルを折りたたむ",
+      expandRight: "Wikiパネルを展開",
+      closeSheet: "詳細を閉じる"
     },
     ko: {
       filtersBtn: "필터",
@@ -203,7 +209,10 @@
       sectionAliases: "별칭 / 원문명",
       openWiki: "지도·지역 데이터베이스에서 보기 →",
       noResults: "일치하는 장소가 없습니다.",
-      shareCopied: "복사됨!"
+      shareCopied: "복사됨!",
+      collapseRight: "Wiki 패널 접기",
+      expandRight: "Wiki 패널 펼치기",
+      closeSheet: "상세 닫기"
     },
     "zh-hant": {
       filtersBtn: "篩選",
@@ -266,7 +275,10 @@
       sectionAliases: "別名 / 原名",
       openWiki: "於地圖與地點資料庫開啟 →",
       noResults: "在此地圖上找不到符合條件的地點。",
-      shareCopied: "已複製！"
+      shareCopied: "已複製！",
+      collapseRight: "收合 Wiki 面板",
+      expandRight: "展開 Wiki 面板",
+      closeSheet: "關閉詳情"
     }
   };
   var t = I18N[locale] || I18N.en;
@@ -481,6 +493,7 @@
     workspace: document.getElementById("am-workspace"),
     mapTabs: document.getElementById("am-map-tabs"),
     toggleLeftFab: document.getElementById("am-toggle-left-fab"),
+    toggleRightFab: document.getElementById("am-toggle-right-fab"),
     mobileFilterFab: document.getElementById("am-mobile-filter-fab"),
     sidebarCloseMobile: document.getElementById("am-sidebar-close-mobile"),
     regionSelect: document.getElementById("am-region-select"),
@@ -518,6 +531,39 @@
       if (t[k] !== undefined) n.textContent = t[k];
     });
     if (els.searchInput) els.searchInput.placeholder = t.searchPlaceholder;
+    updateRightToggleA11y();
+  }
+
+  function updateRightToggleA11y() {
+    var closeLabel = isMobile() ? t.closeSheet : t.collapseRight;
+    if (els.detailClose) {
+      els.detailClose.setAttribute("aria-label", closeLabel);
+      els.detailClose.setAttribute("title", closeLabel);
+      els.detailClose.setAttribute("aria-expanded", String(!state.rightCollapsed));
+    }
+    if (els.toggleRightFab) {
+      els.toggleRightFab.setAttribute("aria-label", t.expandRight);
+      els.toggleRightFab.setAttribute("title", t.expandRight);
+      els.toggleRightFab.setAttribute("aria-expanded", String(!state.rightCollapsed));
+    }
+  }
+
+  var resizeRafId = 0;
+  function syncMapSizeForTransition() {
+    if (!state.map) return;
+    if (resizeRafId) window.cancelAnimationFrame(resizeRafId);
+    var start = (window.performance && performance.now) ? performance.now() : Date.now();
+    var duration = 280;
+    function tick() {
+      var now = (window.performance && performance.now) ? performance.now() : Date.now();
+      state.map.invalidateSize({ animate: false, pan: true });
+      if (now - start < duration) {
+        resizeRafId = window.requestAnimationFrame(tick);
+      } else {
+        resizeRafId = 0;
+      }
+    }
+    resizeRafId = window.requestAnimationFrame(tick);
   }
 
   function getMapDef(id) {
@@ -885,8 +931,11 @@
       app.classList.add("is-mobile-detail-open");
       app.classList.remove("is-mobile-filter-open");
     } else {
+      var wasCollapsed = state.rightCollapsed;
       state.rightCollapsed = false;
       els.workspace.classList.remove("is-right-collapsed");
+      updateRightToggleA11y();
+      if (wasCollapsed) syncMapSizeForTransition();
     }
     if (window.history && window.history.replaceState) {
       window.history.replaceState(null, "", "#map-" + m.id + "-" + encodeURIComponent(p.id));
@@ -1259,16 +1308,36 @@
     els.toggleLeftFab.addEventListener("click", function () {
       state.leftCollapsed = !state.leftCollapsed;
       els.workspace.classList.toggle("is-left-collapsed", state.leftCollapsed);
-      window.setTimeout(function () { state.map.invalidateSize(); }, 180);
+      syncMapSizeForTransition();
     });
+    if (els.toggleRightFab) {
+      els.toggleRightFab.addEventListener("click", function () {
+        state.rightCollapsed = false;
+        els.workspace.classList.remove("is-right-collapsed");
+        updateRightToggleA11y();
+        syncMapSizeForTransition();
+      });
+    }
+    els.workspace.addEventListener("transitionend", function (e) {
+      if (e.target === els.workspace && e.propertyName === "grid-template-columns" && state.map) {
+        state.map.invalidateSize({ animate: false, pan: true });
+      }
+    });
+    window.addEventListener("resize", updateRightToggleA11y);
     els.mobileFilterFab.addEventListener("click", function () {
       app.classList.toggle("is-mobile-filter-open");
       app.classList.remove("is-mobile-detail-open");
     });
     els.sidebarCloseMobile.addEventListener("click", function () { app.classList.remove("is-mobile-filter-open"); });
     els.detailClose.addEventListener("click", function () {
-      if (isMobile()) { app.classList.remove("is-mobile-detail-open"); }
-      else { state.selectedPoi = null; renderDetail(); }
+      if (isMobile()) {
+        app.classList.remove("is-mobile-detail-open");
+      } else {
+        state.rightCollapsed = true;
+        els.workspace.classList.add("is-right-collapsed");
+        updateRightToggleA11y();
+        syncMapSizeForTransition();
+      }
     });
     els.backdrop.addEventListener("click", function () {
       app.classList.remove("is-mobile-filter-open");
