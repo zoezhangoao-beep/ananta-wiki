@@ -1334,7 +1334,7 @@
     bindControls();
 
     Promise.all([
-      fetch(dataRoot + "/atlas-config.json").then(function (r) { return r.json(); }),
+      fetch(dataRoot + "/atlas-config.json?v=20270101-hd").then(function (r) { return r.json(); }),
       fetch(dataRoot + "/locations.json").then(function (r) { return r.json(); }),
       fetch(dataRoot + "/wiki-locations-link.json").then(function (r) { return r.json(); })
     ]).then(function (res) {
