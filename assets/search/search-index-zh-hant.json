@@ -507,36 +507,6 @@
     "rank": 1
   },
   {
-    "title": "道具與資源資料庫",
-    "category": "道具",
-    "summary": "金約幣、萬象券、Yuntong（待確認）與事前登錄／預購補給包道具。",
-    "url": "items/",
-    "keywords": [
-      "道具",
-      "物品",
-      "貨幣",
-      "items",
-      "金約幣",
-      "萬象券",
-      "yuntong",
-      "服飾染色劑",
-      "痛車塗裝自選包"
-    ],
-    "rank": 1
-  },
-  {
-    "title": "金約幣（貨幣）",
-    "category": "道具",
-    "summary": "全球事前登錄 ×10,000、PS5 預購補給包 ×100,000。",
-    "url": "items/#golvent",
-    "keywords": [
-      "金約幣",
-      "golvent",
-      "貨幣"
-    ],
-    "rank": 2
-  },
-  {
     "title": "任務與委託資料庫",
     "category": "任務",
     "summary": "主線劇情、職業日常委託與都市突發事件分類。",
@@ -913,64 +883,6 @@
     "rank": 2
   },
   {
-    "title": "特輯邀請函（Spotlight Invitation）",
-    "category": "道具",
-    "summary": "PlayStation Store 預購補給包（2026 年 12 月 8 日開放）收錄道具（×2）。具體數值效果官方尚未公布。",
-    "url": "items/#spotlight-invitation",
-    "keywords": [
-      "特輯邀請函",
-      "spotlight invitation",
-      "ps5",
-      "預購補給包",
-      "補給"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "活力充能磚（Energy Recharge Brick）",
-    "category": "道具",
-    "summary": "PlayStation Store 預購補給包（2026 年 12 月 8 日開放）收錄補給道具（×2）。具體數值效果官方尚未公布。",
-    "url": "items/#energy-recharge-brick",
-    "keywords": [
-      "活力充能磚",
-      "energy recharge brick",
-      "vitality brick",
-      "ps5",
-      "預購補給包",
-      "補給"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "進階作戰指南（Advanced Combat Guide）",
-    "category": "道具",
-    "summary": "PlayStation Store 預購補給包（2026 年 12 月 8 日開放）收錄作戰強化道具（×5）。具體數值效果官方尚未公布。",
-    "url": "items/#advanced-combat-guide",
-    "keywords": [
-      "進階作戰指南",
-      "advanced combat guide",
-      "ps5",
-      "預購補給包",
-      "強化"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "磨刀石（Whetstone）",
-    "category": "道具",
-    "summary": "PlayStation Store 預購補給包（2026 年 12 月 8 日開放）收錄整備素材（×5）。具體數值效果官方尚未公布。",
-    "url": "items/#whetstone",
-    "keywords": [
-      "磨刀石",
-      "whetstone",
-      "維修",
-      "素材",
-      "ps5",
-      "預購補給包"
-    ],
-    "rank": 2
-  },
-  {
     "title": "都市道具武器化",
     "category": "武器",
     "summary": "官方確認可於都市戰鬥中運用高爾夫球桿與垃圾桶等日常物件作為武器。",
@@ -1147,5 +1059,59 @@
       "combat"
     ],
     "rank": 2
+  },
+  {
+    "title": "角色裝扮與家具",
+    "category": "角色裝扮與家具",
+    "summary": "官方已公開的角色服裝套件、服飾染色劑與個人空間名片等外觀客製化一覽。",
+    "url": "items/",
+    "keywords": [
+      "角色裝扮",
+      "家具",
+      "服裝",
+      "染色劑",
+      "個人名片",
+      "外觀",
+      "outfits",
+      "furniture"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "角色服裝套件",
+    "category": "角色裝扮與家具",
+    "summary": "全球事前登錄 3,500 萬人目標對應的可穿戴服裝獎勵。",
+    "url": "items/#character-outfit",
+    "keywords": [
+      "角色服裝套件",
+      "服裝",
+      "事前登錄",
+      "character outfit"
+    ],
+    "rank": 3
+  },
+  {
+    "title": "服飾染色劑",
+    "category": "角色裝扮與家具",
+    "summary": "全球事前登錄 2,000 萬人達成獎勵（×10），供服飾染色自訂用途。",
+    "url": "items/#clothing-dye",
+    "keywords": [
+      "服飾染色劑",
+      "染色",
+      "clothing dye"
+    ],
+    "rank": 3
+  },
+  {
+    "title": "個人空間名片",
+    "category": "角色裝扮與家具",
+    "summary": "全球事前登錄 2,500 萬人達成獎勵（×1）的個人檔案名片。",
+    "url": "items/#profile-card",
+    "keywords": [
+      "個人空間名片",
+      "名片",
+      "profile card"
+    ],
+    "rank": 3
   }
 ]

@@ -1,4 +1,4 @@
-/* ANANTA Wiki — Shared Items & Resources Collapsible + Filter + Accessible Modal Component
+/* ANANTA Wiki — Shared Outfits & Furniture Collapsible + Filter + Accessible Modal Component
  * Used across all four language editions: EN, JA, KO, zh-Hant.
  */
 (function () {
@@ -15,16 +15,13 @@
   var jumpLinks = Array.prototype.slice.call(document.querySelectorAll(".quick-pill, .reward-jump"));
 
   var DEFAULT_OPEN = {
-    currencies: true,
-    supplies: true,
-    cosmetics: false,
-    lore: false,
+    outfits: true,
+    customization: true,
   };
 
   var LEGACY_HASH_ALIASES = {
+    "cosmetics": "outfits",
     "commemorative-certificate": "atypical-talent-certificate",
-    "certifications": "lore",
-    "lore-mentions": "lore",
   };
 
   var activeCategory = "all";

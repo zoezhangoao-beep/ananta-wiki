@@ -899,73 +899,6 @@
     "rank": 1
   },
   {
-    "title": "무한대 ANANTA 아이템·재화 목록 (골벤 코인·만상권·코스튬)",
-    "category": "아이템·재화",
-    "summary": "골벤 코인, 만상권, 코스튬 염색제, 개인 공간 명함, 페인팅 커스텀 패키지 등 공식 재화·보상 아이템 DB.",
-    "url": "items/",
-    "keywords": [
-      "아이템",
-      "재화",
-      "골벤 코인",
-      "만상권",
-      "코스튬 염색제",
-      "개인 공간 명함",
-      "페인팅 커스텀 패키지",
-      "스킨",
-      "items"
-    ],
-    "rank": 1
-  },
-  {
-    "title": "게임 내 재화 (골벤 코인·만상권·Yuntong)",
-    "category": "아이템·재화",
-    "summary": "공식 사이트 사전 예약 달성 보상 및 스토어 표기 재화를 출처별로 정리했습니다.",
-    "url": "items/#currencies",
-    "keywords": [
-      "재화",
-      "화폐",
-      "골벤 코인",
-      "만상권",
-      "yuntong",
-      "golvent"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "코스튬·염색·차량 도색 커스터마이징",
-    "category": "아이템·재화",
-    "summary": "캐릭터 코스튬 세트, 코스튬 염색제, 개인 공간 명함, 차량 페인팅 커스텀 패키지 공식 확인 정보.",
-    "url": "items/#cosmetics",
-    "keywords": [
-      "코스튬",
-      "의상",
-      "염색",
-      "차량 도색",
-      "커스터마이징",
-      "개인 공간 명함",
-      "외형"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "공식 보상·PS5 예약 구매 보급 패키지 아이템",
-    "category": "아이템·재화",
-    "summary": "스페셜 초대장, 대형 활력 에너지바, 상급 전투 가이드, 연마석, 골벤 코인 등 PS5 선택형 예약 구매 보급 패키지 구성품 및 공식 보상 정보.",
-    "url": "items/#official-rewards",
-    "keywords": [
-      "보상",
-      "사전예약 보상",
-      "스페셜 초대장",
-      "리차지 블록",
-      "상급 전투 가이드",
-      "숫돌",
-      "골벤 코인",
-      "연마석",
-      "대형 활력 에너지바"
-    ],
-    "rank": 2
-  },
-  {
     "title": "무한대 ANANTA 임무·의뢰 목록 (스토리·직업·도시 활동)",
     "category": "임무·의뢰",
     "summary": "대책국 재건 스토리, 의뢰 세력(순찰청·견마파·캣 익스프레스), 직업별 역할 활동 및 도시 액티비티 정리.",
@@ -1654,63 +1587,6 @@
     "rank": 2
   },
   {
-    "title": "스페셜 초대장 (Spotlight Invitation)",
-    "category": "아이템·재화",
-    "summary": "PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈) 구성품(×2). 세부 수치는 미공개.",
-    "url": "items/#spotlight-invitation",
-    "keywords": [
-      "스페셜 초대장",
-      "spotlight invitation",
-      "ps5",
-      "예약",
-      "보급 패키지"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "대형 활력 에너지바 (Energy Recharge Brick)",
-    "category": "아이템·재화",
-    "summary": "PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈) 구성품(×2). 세부 수치는 미공개.",
-    "url": "items/#energy-recharge-brick",
-    "keywords": [
-      "대형 활력 에너지바",
-      "energy recharge brick",
-      "vitality brick",
-      "ps5",
-      "보급 패키지"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "상급 전투 가이드 (Advanced Combat Guide)",
-    "category": "아이템·재화",
-    "summary": "PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈) 구성품(×5). 세부 수치는 미공개.",
-    "url": "items/#advanced-combat-guide",
-    "keywords": [
-      "상급 전투 가이드",
-      "advanced combat guide",
-      "ps5",
-      "보급 패키지",
-      "강화"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "연마석 (Whetstone)",
-    "category": "아이템·재화",
-    "summary": "PlayStation Store 예약 구매 보급 패키지(2026년 12월 8일 오픈) 구성품(×5). 세부 수치는 미공개.",
-    "url": "items/#whetstone",
-    "keywords": [
-      "연마석",
-      "whetstone",
-      "수리",
-      "소재",
-      "ps5",
-      "보급 패키지"
-    ],
-    "rank": 2
-  },
-  {
     "title": "도심 환경 오브젝트 무기화",
     "category": "무기·장비",
     "summary": "골프채와 쓰레기통 등 주변 도심 물건을 전투 무기로 활용하는 공식 확인 요소.",
@@ -1887,5 +1763,59 @@
       "combat"
     ],
     "rank": 2
+  },
+  {
+    "title": "의상 및 가구",
+    "category": "의상 및 가구",
+    "summary": "공식 공개된 캐릭터 코스튬, 염색제, 프로필 꾸미기 아이템 데이터베이스.",
+    "url": "items/",
+    "keywords": [
+      "의상",
+      "가구",
+      "코스튬",
+      "염색제",
+      "프로필 카드",
+      "커스터마이징",
+      "outfits",
+      "furniture"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "캐릭터 코스튬 세트",
+    "category": "의상 및 가구",
+    "summary": "글로벌 사전예약 3,500만 명 목표 보상 착용 의상.",
+    "url": "items/#character-outfit",
+    "keywords": [
+      "캐릭터 코스튬",
+      "의상",
+      "사전예약",
+      "character outfit"
+    ],
+    "rank": 3
+  },
+  {
+    "title": "코스튬 염색제",
+    "category": "의상 및 가구",
+    "summary": "글로벌 사전예약 2,000만 명 달성 보상 염색 아이템(×10).",
+    "url": "items/#clothing-dye",
+    "keywords": [
+      "코스튬 염색제",
+      "염색",
+      "clothing dye"
+    ],
+    "rank": 3
+  },
+  {
+    "title": "개인 공간 명함",
+    "category": "의상 및 가구",
+    "summary": "글로벌 사전예약 2,500만 명 달성 보상 프로필 명함(×1).",
+    "url": "items/#profile-card",
+    "keywords": [
+      "개인 공간 명함",
+      "프로필 카드",
+      "profile card"
+    ],
+    "rank": 3
   }
 ]

@@ -692,76 +692,6 @@
     "rank": 1
   },
   {
-    "title": "無限大ANANTA アイテム・通貨一覧（ハブリットコイン・衣装・報酬）",
-    "category": "アイテム・通貨",
-    "summary": "ハブリットコイン、Jillion Vouchers、Yuntong、衣装カラー変更・車両塗装、PS5予約特典パック・公式証明書などのアイテムDB。",
-    "url": "items/",
-    "keywords": [
-      "アイテム",
-      "通貨",
-      "ハブリットコイン",
-      "golvent",
-      "jillion vouchers",
-      "yuntong",
-      "衣装",
-      "スキン",
-      "塗装",
-      "items"
-    ],
-    "rank": 1
-  },
-  {
-    "title": "ゲーム内通貨（ハブリットコイン・Jillion Vouchers・Yuntong）",
-    "category": "アイテム・通貨",
-    "summary": "PlayStation Store公式表記のハブリットコインをはじめ、公式映像・ポータルに登場する通貨表記を出典別に整理。",
-    "url": "items/#currencies",
-    "keywords": [
-      "通貨",
-      "お金",
-      "ハブリットコイン",
-      "golvent",
-      "jillion vouchers",
-      "yuntong",
-      "500ハブ"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "衣装・カラー変更・車両塗装カスタマイズ",
-    "category": "アイテム・通貨",
-    "summary": "キャラクター衣装、衣服の染色、プロフィールカード、車のカラーリング変更（切替プレビュー付き）の公式確認情報。",
-    "url": "items/#cosmetics",
-    "keywords": [
-      "衣装",
-      "服装",
-      "染色",
-      "カラー",
-      "車塗装",
-      "カスタマイズ",
-      "プロフィールカード",
-      "見た目"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "公式報酬・PS5特典アイテム・証明書",
-    "category": "アイテム・通貨",
-    "summary": "スペシャル招待状、リチャージブロック、上級戦闘ガイド、砥石、ハブリットコインなどPS5予約特典パックの公式アイテムと認定証情報。",
-    "url": "items/#official-rewards",
-    "keywords": [
-      "報酬",
-      "特典",
-      "スペシャル招待状",
-      "リチャージブロック",
-      "上級戦闘ガイド",
-      "砥石",
-      "ハブリットコイン",
-      "認定証",
-      "バッジ"
-    ],
-    "rank": 2
-  },
-  {
     "title": "無限大ANANTA ミッション・依頼一覧（ストーリー・職業・都市活動）",
     "category": "ミッション・依頼",
     "summary": "ACD再建ストーリー、依頼元勢力（NCCA・DK9・藍猫運輸）、職業・役割別タスク、都市アクティビティ、LSA/Vault Security案件資料。",
@@ -1670,64 +1600,6 @@
     "rank": 2
   },
   {
-    "title": "スペシャル招待状（Spotlight Invitation）",
-    "category": "アイテム・通貨",
-    "summary": "PlayStation Store プレオーダー特典パック（2026年12月8日受付開始）収録アイテム（×2）。数値効果は未公開。",
-    "url": "items/#spotlight-invitation",
-    "keywords": [
-      "スペシャル招待状",
-      "spotlight invitation",
-      "ps5",
-      "予約特典",
-      "補給"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "リチャージブロック（Energy Recharge Brick）",
-    "category": "アイテム・通貨",
-    "summary": "PlayStation Store プレオーダー特典パック（2026年12月8日受付開始）収録の補給アイテム（×2）。数値効果は未公開。",
-    "url": "items/#energy-recharge-brick",
-    "keywords": [
-      "リチャージブロック",
-      "energy recharge brick",
-      "vitality brick",
-      "ps5",
-      "予約特典",
-      "補給"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "上級戦闘ガイド（Advanced Combat Guide）",
-    "category": "アイテム・通貨",
-    "summary": "PlayStation Store プレオーダー特典パック（2026年12月8日受付開始）収録アイテム（×5）。数値効果は未公開。",
-    "url": "items/#advanced-combat-guide",
-    "keywords": [
-      "上級戦闘ガイド",
-      "advanced combat guide",
-      "ps5",
-      "予約特典",
-      "強化"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "砥石（Whetstone）",
-    "category": "アイテム・通貨",
-    "summary": "PlayStation Store プレオーダー特典パック（2026年12月8日受付開始）収録の整備素材（×5）。数値効果は未公開。",
-    "url": "items/#whetstone",
-    "keywords": [
-      "砥石",
-      "whetstone",
-      "修理",
-      "素材",
-      "ps5",
-      "予約特典"
-    ],
-    "rank": 2
-  },
-  {
     "title": "街の環境オブジェクト武器",
     "category": "武器・装備",
     "summary": "ゴルフクラブやゴミ箱など街の日常物を武器として活用できる公式確認要素。",
@@ -1906,5 +1778,60 @@
       "combat"
     ],
     "rank": 2
+  },
+  {
+    "title": "衣装・家具",
+    "category": "衣装・家具",
+    "summary": "公式発表済みのキャラクター衣装、衣装染色剤、プロフィール装飾アイテム一覧。",
+    "url": "items/",
+    "keywords": [
+      "衣装",
+      "家具",
+      "外見",
+      "カスタマイズ",
+      "染色剤",
+      "プロフィールカード",
+      "outfits",
+      "furniture"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "キャラクター衣装",
+    "category": "衣装・家具",
+    "summary": "グローバル事前登録3,500万人目標の着用衣装報酬。",
+    "url": "items/#character-outfit",
+    "keywords": [
+      "キャラクター衣装",
+      "衣装",
+      "事前登録",
+      "character outfit"
+    ],
+    "rank": 3
+  },
+  {
+    "title": "衣装染色剤",
+    "category": "衣装・家具",
+    "summary": "グローバル事前登録2,000万人達成枠の衣装染色アイテム（×10）。",
+    "url": "items/#clothing-dye",
+    "keywords": [
+      "衣装染色剤",
+      "染色",
+      "カラー",
+      "clothing dye"
+    ],
+    "rank": 3
+  },
+  {
+    "title": "プロフィールカード",
+    "category": "衣装・家具",
+    "summary": "グローバル事前登録2,500万人達成枠のプロフィール装飾カード（×1）。",
+    "url": "items/#profile-card",
+    "keywords": [
+      "プロフィールカード",
+      "名刺",
+      "profile card"
+    ],
+    "rank": 3
   }
 ]

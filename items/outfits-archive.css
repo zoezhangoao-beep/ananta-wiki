@@ -1,0 +1,638 @@
+/* ANANTA Wiki — Outfits & Furniture Field Research Archive
+ * Scoped strictly to #outfits-archive and #ofa-modal-backdrop.
+ * Matches Weapons & Combat Equipment Archive + GC2 Game Detail Card design.
+ */
+
+.ofa-section {
+  margin: 40px 0 32px;
+  scroll-margin-top: 84px;
+}
+
+.ofa-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 20px;
+  background: #141519;
+  border: 1px solid var(--border, #2a2d35);
+  border-radius: 12px;
+  flex-wrap: wrap;
+}
+
+.ofa-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.ofa-title-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: rgba(245, 200, 105, 0.1);
+  border: 1px solid rgba(245, 200, 105, 0.35);
+  color: #f5c869;
+  flex-shrink: 0;
+}
+
+.ofa-title-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ofa-header-left h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  color: #f4f5f7;
+  letter-spacing: 0.01em;
+}
+
+.ofa-count-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #f5c869;
+  background: rgba(245, 200, 105, 0.12);
+  border: 1px solid rgba(245, 200, 105, 0.35);
+}
+
+.ofa-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(245, 200, 105, 0.35);
+  background: rgba(245, 200, 105, 0.08);
+  color: #f5c869;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.ofa-toggle-btn:hover {
+  background: rgba(245, 200, 105, 0.16);
+}
+
+.ofa-toggle-btn svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.2s ease;
+}
+
+.ofa-toggle-btn[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+.ofa-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.24s ease;
+}
+
+.ofa-collapse.is-expanded {
+  grid-template-rows: 1fr;
+}
+
+.ofa-collapse-inner {
+  overflow: hidden;
+  padding-top: 16px;
+}
+
+.ofa-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: #141519;
+  border: 1px solid var(--border, #2a2d35);
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.ofa-search-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.ofa-search-wrap {
+  position: relative;
+  flex: 1 1 280px;
+  display: flex;
+  align-items: center;
+}
+
+.ofa-search-wrap > span {
+  position: absolute;
+  left: 12px;
+  color: #8b92a3;
+  font-size: 14px;
+  pointer-events: none;
+}
+
+.ofa-search-wrap input {
+  width: 100%;
+  padding: 10px 14px 10px 34px;
+  border-radius: 8px;
+  border: 1px solid #2c303a;
+  background: #0d0e12;
+  color: #f3f4f6;
+  font-size: 13.5px;
+}
+
+.ofa-search-wrap input:focus {
+  outline: none;
+  border-color: rgba(245, 200, 105, 0.55);
+}
+
+.ofa-char-select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2c303a;
+  background: #0d0e12;
+  color: #e5e7eb;
+  font-size: 13px;
+  min-width: 180px;
+  cursor: pointer;
+}
+
+.ofa-char-select:focus {
+  outline: none;
+  border-color: rgba(245, 200, 105, 0.55);
+}
+
+.ofa-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ofa-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #2b2f39;
+  background: #101217;
+  color: #c7ccd6;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.ofa-pill-icon {
+  display: inline-flex;
+  width: 14px;
+  height: 14px;
+}
+
+.ofa-pill-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.ofa-pill-count {
+  font-size: 11px;
+  opacity: 0.72;
+  font-weight: 600;
+}
+
+.ofa-pill:hover {
+  border-color: #464c5b;
+  color: #f3f4f6;
+}
+
+.ofa-pill.is-active {
+  background: rgba(245, 200, 105, 0.14);
+  border-color: rgba(245, 200, 105, 0.65);
+  color: #f5c869;
+}
+
+/* Unified category accent palette */
+.ofa-k-sets { --ofa-c: #f5c869; --ofa-bg: rgba(245, 200, 105, 0.12); --ofa-bd: rgba(245, 200, 105, 0.35); }
+.ofa-k-tops { --ofa-c: #60a5fa; --ofa-bg: rgba(96, 165, 250, 0.12); --ofa-bd: rgba(96, 165, 250, 0.35); }
+.ofa-k-bottoms { --ofa-c: #38bdf8; --ofa-bg: rgba(56, 189, 248, 0.12); --ofa-bd: rgba(56, 189, 248, 0.35); }
+.ofa-k-shoes { --ofa-c: #34d399; --ofa-bg: rgba(52, 211, 153, 0.12); --ofa-bd: rgba(52, 211, 153, 0.35); }
+.ofa-k-hair { --ofa-c: #e879f9; --ofa-bg: rgba(232, 121, 249, 0.12); --ofa-bd: rgba(232, 121, 249, 0.35); }
+.ofa-k-accessories { --ofa-c: #fb923c; --ofa-bg: rgba(251, 146, 60, 0.12); --ofa-bd: rgba(251, 146, 60, 0.35); }
+.ofa-k-furniture { --ofa-c: #2dd4bf; --ofa-bg: rgba(45, 212, 191, 0.12); --ofa-bd: rgba(45, 212, 191, 0.35); }
+.ofa-k-all { --ofa-c: #f5c869; --ofa-bg: rgba(245, 200, 105, 0.12); --ofa-bd: rgba(245, 200, 105, 0.35); }
+
+.ofa-pill:not(.is-active) .ofa-pill-icon { color: var(--ofa-c, #f5c869); }
+
+.ofa-status {
+  font-size: 12.5px;
+  color: #9ca3af;
+  margin: 0 2px 12px;
+}
+
+.ofa-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 1199px) { .ofa-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 1023px) { .ofa-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 767px)  { .ofa-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 340px)  { .ofa-grid { grid-template-columns: 1fr; } }
+
+.ofa-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  text-align: left;
+  background: #141519;
+  border: 1px solid #262932;
+  border-radius: 10px;
+  color: #f3f4f6;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
+}
+
+.ofa-card:hover {
+  border-color: var(--ofa-bd, rgba(245, 200, 105, 0.45));
+  background: #181a20;
+  transform: translateY(-1px);
+}
+
+.ofa-card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ofa-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  background: var(--ofa-bg, rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--ofa-bd, #2e323d);
+  color: var(--ofa-c, #9ca3af);
+  overflow: hidden;
+}
+
+.ofa-card-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.ofa-card-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.ofa-card-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #f3f4f6;
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ofa-card-cat {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ofa-c, #f5c869);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ofa-card-desc {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #9ca3af;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ofa-empty {
+  text-align: center;
+  padding: 36px 20px;
+  color: #9ca3af;
+  background: #141519;
+  border: 1px dashed #2e323d;
+  border-radius: 10px;
+}
+
+.ofa-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.ofa-more-btn {
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: 1px solid rgba(245, 200, 105, 0.45);
+  background: rgba(245, 200, 105, 0.08);
+  color: #f5c869;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ofa-more-btn:hover {
+  background: rgba(245, 200, 105, 0.16);
+}
+
+/* ================= GC2 Game Equipment Detail Card Modal ================= */
+.ofa-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(6, 7, 10, 0.8);
+  backdrop-filter: blur(5px);
+}
+
+.ofa-modal-backdrop[hidden] {
+  display: none !important;
+}
+
+.ofa-modal {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-radius: 14px;
+  background: #141519;
+  border: 1px solid rgba(245, 200, 105, 0.35);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
+  color: #f3f4f6;
+}
+
+.ofa-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 8;
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  border: 1px solid rgba(245, 200, 105, 0.65);
+  background: rgba(14, 16, 22, 0.85);
+  color: #f5c869;
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.ofa-modal-close:hover {
+  background: rgba(245, 200, 105, 0.18);
+}
+
+.ofa-modal-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: clamp(220px, 34vw, 300px);
+  padding: 20px;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: radial-gradient(circle at 50% 45%, #1e2636 0%, #10131a 78%);
+  cursor: zoom-in;
+}
+
+.ofa-modal-hero[hidden] {
+  display: none !important;
+}
+
+.ofa-modal-hero img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.5));
+}
+
+.ofa-modal-expand-icon {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(14, 16, 22, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #e5e7eb;
+}
+
+.ofa-modal-expand-icon svg {
+  width: 15px;
+  height: 15px;
+}
+
+.ofa-modal-inner {
+  padding: 20px 22px 24px;
+}
+
+.ofa-modal-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.ofa-modal-head.has-hero {
+  padding-right: 0;
+}
+
+.ofa-modal-head:not(.has-hero) {
+  padding-right: 44px;
+}
+
+.ofa-modal-head.has-hero .ofa-modal-icon {
+  display: none;
+}
+
+.ofa-modal-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--ofa-bg, rgba(245, 200, 105, 0.12));
+  border: 1px solid var(--ofa-bd, rgba(245, 200, 105, 0.35));
+  color: var(--ofa-c, #f5c869);
+  flex-shrink: 0;
+}
+
+.ofa-modal-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.ofa-modal-title {
+  margin: 0;
+  font-size: clamp(20px, 3vw, 26px);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.ofa-modal-subrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0 14px;
+  font-size: 13px;
+}
+
+.ofa-modal-en {
+  color: #9ca3af;
+}
+
+.ofa-modal-chip {
+  font-weight: 600;
+  color: var(--ofa-c, #f5c869);
+}
+
+.ofa-modal-inline-link {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #f5c869;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ofa-modal-inline-link:hover {
+  text-decoration: underline;
+}
+
+.ofa-modal-desc {
+  margin: 0 0 16px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #d1d5db;
+}
+
+.ofa-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px 16px;
+  padding: 16px 18px;
+  border-radius: 10px;
+  background: #0d0f14;
+  border: 1px solid #262a34;
+}
+
+@media (max-width: 560px) {
+  .ofa-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ofa-modal-inner {
+    padding: 16px 16px 20px;
+  }
+}
+
+.ofa-stat-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.ofa-stat-lbl {
+  font-size: 11px;
+  color: #8b92a3;
+}
+
+.ofa-stat-val {
+  font-size: 14px;
+  font-weight: 700;
+  color: #f3f4f6;
+  word-break: break-word;
+}
+
+.ofa-stat-cell.is-rarity .ofa-stat-val {
+  color: #f5c869;
+}
+
+/* Fullscreen Lightbox */
+.ofa-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background: rgba(4, 5, 8, 0.94);
+  cursor: zoom-out;
+}
+
+.ofa-lightbox[hidden] {
+  display: none !important;
+}
+
+.ofa-lightbox img {
+  max-width: 92vw;
+  max-height: 88vh;
+  object-fit: contain;
+  cursor: default;
+}
+
+.ofa-lightbox-close {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 1210;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid rgba(245, 200, 105, 0.65);
+  background: rgba(14, 16, 22, 0.9);
+  color: #f5c869;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}

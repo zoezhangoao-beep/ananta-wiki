@@ -670,215 +670,6 @@
     "rank": 2
   },
   {
-    "title": "ANANTA Items & Resources Database",
-    "category": "Items",
-    "summary": "Currencies (Golvent, Jillion Vouchers, Yuntong), pre-registration cosmetics, LSA certifications, and verified worldbuilding objects.",
-    "url": "items/",
-    "keywords": [
-      "items",
-      "resources",
-      "currencies",
-      "cosmetics",
-      "rewards",
-      "certifications"
-    ],
-    "rank": 1
-  },
-  {
-    "title": "Golvent",
-    "category": "Items",
-    "summary": "Confirmed currency mentioned in official promotional quotes (\"You owe me 500 Golvent. How would you like to pay?\").",
-    "url": "items/#golvent",
-    "keywords": [
-      "golvent",
-      "currency",
-      "money",
-      "500 golvent"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Jillion Vouchers",
-    "category": "Items",
-    "summary": "Official pre-registration milestone reward depicted as an iridescent voucher card.",
-    "url": "items/#jillion-vouchers",
-    "keywords": [
-      "jillion vouchers",
-      "currency",
-      "voucher",
-      "pre-registration reward"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Yuntong",
-    "category": "Items",
-    "summary": "Confirmed currency in 1 Yuntong coin units referenced in LSA Case 836301910458 (buying a 3.5 Yuntong tea from a vending machine).",
-    "url": "items/#yuntong",
-    "keywords": [
-      "yuntong",
-      "coins",
-      "tea",
-      "vending machine",
-      "currency",
-      "lsa"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Clothing Dye",
-    "category": "Items",
-    "summary": "Outfit customization cosmetic item awarded at the 20,000,000 Pre-Registration tier (white dropper bottle icon).",
-    "url": "items/#clothing-dye",
-    "keywords": [
-      "clothing dye",
-      "cosmetic",
-      "outfit",
-      "pre-registration",
-      "20000000"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Profile Card",
-    "category": "Items",
-    "summary": "Player profile cosmetic item awarded at the 25,000,000 Pre-Registration milestone (blue starry emblem card).",
-    "url": "items/#profile-card",
-    "keywords": [
-      "profile card",
-      "cosmetic",
-      "emblem",
-      "pre-registration",
-      "25000000"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Character Outfit",
-    "category": "Items",
-    "summary": "Wearable outfit reward tied to the 35,000,000 Pre-Registration milestone (white-and-blue collared polo shirt).",
-    "url": "items/#character-outfit",
-    "keywords": [
-      "character outfit",
-      "polo shirt",
-      "cosmetic",
-      "wearable",
-      "35000000"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Car Paint Selector",
-    "category": "Items",
-    "summary": "Four-slide vehicle livery customization reward tied to the 7,000,000 Social Media Followers milestone.",
-    "url": "items/#car-paint-selector",
-    "keywords": [
-      "car paint",
-      "livery",
-      "vehicle customization",
-      "followers milestone",
-      "cosmetic"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Atypical Talent Certificate & Commemorative Version",
-    "category": "Items",
-    "summary": "Official LSA certification credentials issued after exam verification and pickup in Chongxiao worldbuilding lore.",
-    "url": "items/#atypical-talent-certificate",
-    "keywords": [
-      "certificate",
-      "atypical talent",
-      "lsa",
-      "exam",
-      "valid id"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Limited-Edition Badges (LSA)",
-    "category": "Items",
-    "summary": "Portal lore collectibles redeemable with accumulated LSA Special Event community service hours.",
-    "url": "items/#limited-edition-badges",
-    "keywords": [
-      "badges",
-      "limited-edition",
-      "lsa",
-      "service hours",
-      "collectible"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "ACD Delivery Cargo / Merchandise",
-    "category": "Items",
-    "summary": "Bizarre cargo delivered by Taffy on her bike and merchandise referenced in official ACD dialogue.",
-    "url": "items/#bizarre-cargo",
-    "keywords": [
-      "acd",
-      "cargo",
-      "merchandise",
-      "taffy",
-      "delivery"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Dream Garden Seasonal Menu",
-    "category": "Items",
-    "summary": "In-universe Dream Garden Sweet Spring Menu whipped up by Maid Aileen in promotional brand lore.",
-    "url": "items/#dream-garden-menu",
-    "keywords": [
-      "dream garden",
-      "sweet spring menu",
-      "maid aileen",
-      "food",
-      "lore"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Buddy Paws Blind Bags & SnowPeak Goodies",
-    "category": "Items",
-    "summary": "Holiday-themed promotional collectibles referenced alongside exclusive Buddy Paws Christmas blind bags.",
-    "url": "items/#buddy-paws-blind-bags",
-    "keywords": [
-      "buddy paws",
-      "blind bags",
-      "snowpeak",
-      "christmas",
-      "goodies"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Fubao Food Product Lines",
-    "category": "Items",
-    "summary": "Official FUBAO FOOD portal product mentions showcasing snack foods and beverages in worldbuilding lore.",
-    "url": "items/#fubao-food",
-    "keywords": [
-      "fubao food",
-      "snacks",
-      "portal",
-      "brand lore"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Verified Worldbuilding Objects & Props",
-    "category": "Items",
-    "summary": "Catalog of lore objects including 3.5 Yuntong tea, Infinite Cola, SNACK vending machine art, and Vault Security equipment.",
-    "url": "items/#worldbuilding-objects",
-    "keywords": [
-      "infinite cola",
-      "snack",
-      "yuntong tea",
-      "vending machine",
-      "worldbuilding"
-    ],
-    "rank": 2
-  },
-  {
     "title": "ANANTA Locations & Maps Database",
     "category": "Locations",
     "summary": "Explore confirmed cities (Nova City and Chongxiao), five showcased areas, and notable landmarks.",
@@ -1745,64 +1536,6 @@
     "rank": 2
   },
   {
-    "title": "Spotlight Invitation",
-    "category": "Items",
-    "summary": "Optional PlayStation Store Pre-Order Supply Pack item (×2, opened Dec 8, 2026). Official numerical effects not yet announced.",
-    "url": "items/#spotlight-invitation",
-    "keywords": [
-      "spotlight invitation",
-      "ps5",
-      "pre-order",
-      "supply pack",
-      "items"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Energy Recharge Brick",
-    "category": "Items",
-    "summary": "Optional PlayStation Store Pre-Order Supply Pack supply item (×2, opened Dec 8, 2026). Official numerical effects not yet announced.",
-    "url": "items/#energy-recharge-brick",
-    "keywords": [
-      "energy recharge brick",
-      "vitality brick",
-      "ps5",
-      "pre-order",
-      "supply pack",
-      "items"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Advanced Combat Guide",
-    "category": "Items",
-    "summary": "Optional PlayStation Store Pre-Order Supply Pack item (×5, opened Dec 8, 2026). Official numerical effects not yet announced.",
-    "url": "items/#advanced-combat-guide",
-    "keywords": [
-      "advanced combat guide",
-      "ps5",
-      "pre-order",
-      "supply pack",
-      "items"
-    ],
-    "rank": 2
-  },
-  {
-    "title": "Whetstone",
-    "category": "Items",
-    "summary": "Optional PlayStation Store Pre-Order Supply Pack repair/maintenance material (×5, opened Dec 8, 2026). Official numerical effects not yet announced.",
-    "url": "items/#whetstone",
-    "keywords": [
-      "whetstone",
-      "repair",
-      "ps5",
-      "pre-order",
-      "supply pack",
-      "items"
-    ],
-    "rank": 2
-  },
-  {
     "title": "Weapons & Guns List (Arsenal)",
     "category": "Weapons",
     "summary": "Firearms, melee, heavy, special, and improvised weapons plus official firearm visual references.",
@@ -1879,5 +1612,62 @@
       "environmental combat"
     ],
     "rank": 2
+  },
+  {
+    "title": "Outfits & Furniture",
+    "category": "Outfits & Furniture",
+    "summary": "Officially confirmed character outfits, clothing dyes, and profile customization items.",
+    "url": "items/",
+    "keywords": [
+      "outfits",
+      "furniture",
+      "costumes",
+      "cosmetics",
+      "clothing dye",
+      "profile card",
+      "customization"
+    ],
+    "rank": 1
+  },
+  {
+    "title": "Character Outfit",
+    "category": "Outfits & Furniture",
+    "summary": "Wearable cosmetic outfit reward tied to the 35,000,000 Pre-Registration milestone.",
+    "url": "items/#character-outfit",
+    "keywords": [
+      "character outfit",
+      "costume",
+      "apparel",
+      "polo",
+      "35m"
+    ],
+    "rank": 3
+  },
+  {
+    "title": "Clothing Dye",
+    "category": "Outfits & Furniture",
+    "summary": "Outfit customization cosmetic item (×10) awarded at the 20,000,000 Pre-Registration tier.",
+    "url": "items/#clothing-dye",
+    "keywords": [
+      "clothing dye",
+      "dye",
+      "color",
+      "outfit customization",
+      "20m"
+    ],
+    "rank": 3
+  },
+  {
+    "title": "Profile Card",
+    "category": "Outfits & Furniture",
+    "summary": "Player profile cosmetic namecard (×1) awarded at the 25,000,000 Pre-Registration tier.",
+    "url": "items/#profile-card",
+    "keywords": [
+      "profile card",
+      "namecard",
+      "cosmetic",
+      "25m"
+    ],
+    "rank": 3
   }
 ]
