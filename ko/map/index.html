@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="description" content="무한대 ANANTA의 신계(신계시)&#183;중소, 주요 지역, 랜드마크, 공식 가이드 시설을 필터&#183;검색&#183;방문 진행률 저장이 가능한 인터랙티브 지도(2,317개 지점·X/Y/Z 좌표 지원)에서 탐색하세요.">
+  <link rel="canonical" href="https://anantawiki.app/ko/map/">
+  <link rel="alternate" hreflang="en" href="https://anantawiki.app/map/">
+  <link rel="alternate" hreflang="ja-JP" href="https://anantawiki.app/ja/map/">
+  <link rel="alternate" hreflang="ko-KR" href="https://anantawiki.app/ko/map/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://anantawiki.app/zh-hant/map/">
+  <link rel="alternate" hreflang="x-default" href="https://anantawiki.app/map/">
+  <title>무한대 ANANTA 인터랙티브 지도 — 신계&#183;중소 모식도 | ANANTA Wiki</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:site_name" content="ANANTA Wiki">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="무한대 ANANTA 인터랙티브 지도 — 신계&#183;중소 모식도 | ANANTA Wiki">
+  <meta property="og:description" content="무한대 ANANTA의 신계(신계시)&#183;중소, 주요 지역, 랜드마크, 공식 가이드 시설을 필터&#183;검색&#183;방문 진행률 저장이 가능한 인터랙티브 지도(2,317개 지점·X/Y/Z 좌표 지원)에서 탐색하세요.">
+  <meta property="og:url" content="https://anantawiki.app/ko/map/">
+  <meta property="og:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="무한대 ANANTA 인터랙티브 지도 — 신계&#183;중소 모식도 | ANANTA Wiki">
+  <meta name="twitter:description" content="무한대 ANANTA의 신계(신계시)&#183;중소, 주요 지역, 랜드마크, 공식 가이드 시설을 필터&#183;검색&#183;방문 진행률 저장이 가능한 인터랙티브 지도(2,317개 지점·X/Y/Z 좌표 지원)에서 탐색하세요.">
+  <meta name="twitter:image" content="https://anantawiki.app/assets/images/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "홈", "item": "https://anantawiki.app/ko/"},
+      {"@type": "ListItem", "position": 2, "name": "지도·지역", "item": "https://anantawiki.app/ko/locations/"},
+      {"@type": "ListItem", "position": 3, "name": "인터랙티브 지도", "item": "https://anantawiki.app/ko/map/"}
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/search/search.css?v=20270101-nosub1">
+  <link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css?v=1.9.4">
+  <link rel="stylesheet" href="/assets/vendor/leaflet/MarkerCluster.css?v=1.5.3">
+  <link rel="stylesheet" href="/assets/vendor/leaflet/MarkerCluster.Default.css?v=1.5.3">
+  <link rel="stylesheet" href="/assets/map/map.css?v=20270101-p1v2">
+</head>
+<body id="top">
+<header>
+    <div class="container navbar">
+      <a href="/ko/" class="logo">ANANTA <span>WIKI</span></a>
+      <nav class="primary-nav" aria-label="주요 내비게이션">
+        <a href="/ko/">홈</a>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/characters/" class="nav-link">캐릭터</a>
+          <button type="button" class="nav-drop-toggle" aria-label="캐릭터 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="캐릭터 하위 메뉴">
+            <a href="/ko/characters/#character-roster" role="menuitem">캐릭터 목록</a>
+            <a href="/ko/characters/#factions" role="menuitem">세력·조직 개요</a>
+            <a href="/ko/characters/#quick-reference" role="menuitem">요약표·전환 목록</a>
+            <a href="/ko/characters/relationships/" role="menuitem">캐릭터 관계도</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/locations/" class="nav-link">데이터베이스</a>
+          <button type="button" class="nav-drop-toggle" aria-label="데이터베이스 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="데이터베이스 하위 메뉴">
+            <a href="/ko/locations/" role="menuitem">지역·도시</a>
+            <a href="/ko/map/" role="menuitem" class="is-current" aria-current="page">인터랙티브 지도</a>
+            <a href="/ko/weapons/" role="menuitem">무기·장비</a>
+            <a href="/ko/items/" role="menuitem">의상 및 가구</a>
+            <a href="/ko/missions/" role="menuitem">임무·의뢰</a>
+            <a href="/ko/mechanics/" role="menuitem">게임 시스템</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ko/factions/" role="menuitem">세력·조직</a>
+            <a href="/ko/worldview/" role="menuitem">세계관·스토리</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="/ko/guides/" class="nav-link">가이드</a>
+          <button type="button" class="nav-drop-toggle" aria-label="가이드 메뉴 열기/닫기" aria-haspopup="true" aria-expanded="false">▾</button>
+          <div class="nav-dropdown" role="menu" aria-label="가이드 하위 메뉴">
+            <a href="/ko/guides/" role="menuitem">공략 가이드 목록</a>
+            <a href="/ko/guides/beginners-guide.html" role="menuitem">입문자 가이드</a>
+            <a href="/ko/guides/combat-guide.html" role="menuitem">전투 가이드</a>
+            <a href="/ko/guides/exploration-guide.html" role="menuitem">탐험·이동 수단</a>
+            <a href="/ko/multiplayer/" role="menuitem">멀티플레이·크로스플레이</a>
+            <div class="nav-drop-divider" role="separator"></div>
+            <a href="/ko/release-date/" role="menuitem">출시일·오픈 시간</a>
+            <a href="/ko/system-requirements/" role="menuitem">권장 사양·용량</a>
+            <a href="/ko/pre-registration/" role="menuitem">사전예약·보상</a>
+            <a href="/ko/codes/" role="menuitem">교환 코드</a>
+            <a href="/ko/download/" role="menuitem">다운로드</a>
+          </div>
+        </div>
+        <a href="/ko/news/">뉴스</a>
+      </nav>
+
+      <div class="nav-search-wrap" data-lang="ko" data-search-base="/ko/" data-search-index="/assets/search/search-index-ko.json">
+        <div class="nav-search">
+          <span class="nav-search-icon" aria-hidden="true">⌕</span>
+          <input id="header-search" type="search" placeholder="위키 검색..." aria-label="ANANTA Wiki 검색" role="combobox" aria-expanded="false" aria-controls="nav-search-results" aria-autocomplete="list" autocomplete="off">
+          <button type="button" id="header-search-clear" class="nav-search-clear" aria-label="검색어 지우기" hidden>✕</button>
+        </div>
+        <div class="nav-search-panel" id="nav-search-results" role="listbox" aria-label="검색 결과" hidden></div>
+      </div>
+      <div class="nav-lang-wrap" data-current-lang="ko">
+        <button type="button" class="nav-lang-btn" aria-label="언어 선택" aria-haspopup="menu" aria-expanded="false" aria-controls="nav-lang-menu">
+          <svg class="nav-lang-globe" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          <span class="nav-lang-label"><span class="nav-lang-label-full">한국어</span><span class="nav-lang-label-short" aria-hidden="true">한국어</span></span>
+          <svg class="nav-lang-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        <div class="nav-lang-menu" id="nav-lang-menu" role="menu" aria-label="사용 가능한 언어" hidden>
+          <a class="nav-lang-option" href="https://anantawiki.app/map/" role="menuitem" hreflang="en"><span>English</span></a>
+          <a class="nav-lang-option" href="https://anantawiki.app/ja/map/" role="menuitem" hreflang="ja-JP"><span>日本語</span></a>
+          <a class="nav-lang-option is-active" href="https://anantawiki.app/ko/map/" role="menuitem" hreflang="ko-KR" aria-current="page"><span>한국어</span><span class="nav-lang-check" aria-hidden="true">&#10003;</span></a>
+          <a class="nav-lang-option" href="https://anantawiki.app/zh-hant/map/" role="menuitem" hreflang="zh-Hant"><span>繁體中文</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="am-shell" id="am-app" data-locale="ko" data-json-root="/assets/data/map">
+    <div class="am-header-strip">
+      <div class="am-title-group">
+        <nav class="am-crumb" aria-label="Breadcrumb">
+          <a href="/ko/">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="/ko/locations/">지도·지역</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" style="color:var(--am-gold);font-weight:700;">인터랙티브 지도</span>
+        </nav>
+        <h1>무한대 ANANTA 인터랙티브 지도</h1>
+        <span class="am-badge-pill">4개 지도 · 2,317 지점</span>
+      </div>
+      <div class="am-progress-strip">
+        <span class="am-stat-chip"><span data-i18n="visited">Visited</span>: <strong id="am-visited-count">0</strong></span>
+        <span class="am-stat-chip"><span data-i18n="favorites">Favorites</span>: <strong id="am-fav-count">0</strong></span>
+      </div>
+    </div>
+
+    <div class="am-workspace" id="am-workspace">
+      <aside class="am-sidebar" aria-label="Map filters and layers">
+        <div class="am-sidebar-top">
+          <div class="am-sidebar-head">
+            <h2 data-i18n="filtersTitle">필터 및 레이어</h2>
+            <button type="button" class="am-sidebar-close-mobile" id="am-sidebar-close-mobile" aria-label="Close filters">&times;</button>
+          </div>
+          <div class="am-search-box">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="am-search-input" type="search" placeholder="Search POI, alias, ID..." autocomplete="off">
+            <button type="button" class="am-search-clear" id="am-search-clear" aria-label="Clear search" hidden>&#10005;</button>
+          </div>
+          <select id="am-region-select" class="am-select" aria-label="Select region"></select>
+          <div class="am-quick-row">
+            <span><span data-i18n="shownLabel">Visible</span>: <strong id="am-shown-count">0</strong> / <span id="am-total-count">0</span></span>
+            <div class="am-mini-actions">
+              <button type="button" class="am-link-btn" id="am-cat-all" data-i18n="showAll">All</button>
+              <button type="button" class="am-link-btn" id="am-cat-clear" data-i18n="hideAll">Clear</button>
+            </div>
+          </div>
+        </div>
+        <div class="am-sidebar-scroll" id="am-sidebar-scroll"></div>
+        <div class="am-sidebar-foot">
+          <div class="am-progress-line"><span id="am-progress-text">0 / 0</span></div>
+          <div class="am-progress-bar"><div class="am-progress-fill" id="am-progress-fill"></div></div>
+          <label class="am-toggle-label is-wiki-filter">
+            <input type="checkbox" id="am-wiki-only">
+            <span data-i18n="wikiOnlyLabel">Wiki 공식 장소만 보기</span>
+          </label>
+          <label class="am-toggle-label">
+            <input type="checkbox" id="am-hide-visited">
+            <span data-i18n="hideVisited">Hide visited</span>
+          </label>
+          <div class="am-io-row">
+            <button type="button" class="am-io-btn" id="am-export-btn" data-i18n="exportBtn">내보내기</button>
+            <button type="button" class="am-io-btn" id="am-import-btn" data-i18n="importBtn">가져오기</button>
+            <input type="file" id="am-import-input" accept=".json,application/json" aria-label="백업 파일 선택" hidden>
+          </div>
+          <div class="am-io-status" id="am-io-status" role="status" aria-live="polite" hidden></div>
+        </div>
+      </aside>
+
+      <section class="am-canvas-wrap" aria-label="Interactive world map">
+        <div id="am-leaflet"></div>
+
+        <button type="button" class="am-toggle-left-fab" id="am-toggle-left-fab" aria-label="Toggle filter panel">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="14" y2="12"/><line x1="4" y1="18" x2="10" y2="18"/></svg>
+        </button>
+
+        <button type="button" class="am-mobile-filter-fab" id="am-mobile-filter-fab" aria-label="Open filters">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="14" y2="12"/><line x1="4" y1="18" x2="10" y2="18"/></svg>
+          <span data-i18n="filtersBtn">필터</span>
+        </button>
+
+        <nav class="am-map-tabs" id="am-map-tabs" aria-label="Switch map"></nav>
+        <div class="am-preview-banner" id="am-preview-banner" hidden></div>
+        <div class="am-wiki-empty" id="am-wiki-empty" hidden></div>
+
+        <div class="am-coord-pill" aria-live="off">
+          <span>X <strong id="am-coord-x">—</strong></span>
+          <span>Z <strong id="am-coord-z">—</strong></span>
+        </div>
+
+        <div class="am-attr-pill" id="am-attr-pill">지도 타일·지점 데이터: <a href="https://anantagamewiki.org/" target="_blank" rel="noopener noreferrer">anantagamewiki.org</a> · Leaflet 1.9.4</div>
+      </section>
+
+      <aside class="am-detail-panel" aria-label="Location details">
+        <div class="am-detail-topbar">
+          <span class="am-detail-topbar-title" id="am-detail-topbar-title">장소 상세</span>
+          <button type="button" class="am-detail-close" id="am-detail-close" aria-label="Close details">&times;</button>
+        </div>
+        <div class="am-detail-scroll" id="am-detail-scroll"></div>
+      </aside>
+    </div>
+
+    <div class="am-sheet-backdrop" id="am-sheet-backdrop"></div>
+  </main>
+
+  <script src="/assets/search/search.js?v=20270101-nosub1" defer></script>
+  <script src="/assets/vendor/leaflet/leaflet.js?v=1.9.4" defer></script>
+  <script src="/assets/vendor/leaflet/leaflet.markercluster.js?v=1.5.3" defer></script>
+  <script src="/assets/map/map.js?v=20270101-p1v2" defer></script>
+</body>
+</html>

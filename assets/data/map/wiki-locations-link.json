@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "2.0.0",
+  "verifiedMatches": 16,
+  "pendingManualReview": 20,
+  "poiToWikiId": {
+    "2:me239": "longqi-village",
+    "2:me238": "bachong-pagoda",
+    "2:in220": "longqi-temple",
+    "2:me234": "lsa-hq",
+    "2:me236": "diurnal-port",
+    "2:tx10": "wutong-building",
+    "1:tx1": "glimmergold-lane",
+    "1:in4": "smokey-drift",
+    "1:in204": "reservoir-hounds-club",
+    "2:tx15": "n8-mall",
+    "2:in257": "red-panda-workshop",
+    "2:in260": "smart-salon",
+    "2:in304": "melodic-ktv",
+    "2:in263": "tea-time",
+    "2:in268": "fuli-milk-tea",
+    "2:in_314": "zhiwei-house"
+  }
+}
